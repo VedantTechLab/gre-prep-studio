@@ -15,10 +15,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -10. Add to the first: 4<i>x</i> = 16 → <i>x</i> = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -10.</li><li>Add to the first: 4<i>x</i> = 16 → <i>x</i> = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -10. Add to the first: 4<i>x</i> = 16 → <i>x</i> = <strong>4</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 5<i>x</i> and 2: -2<i>x</i> = -6 → <i>x</i> = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 5<i>x</i> and 2: -2<i>x</i> = -6 → <i>x</i> = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(C) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 5<i>x</i> and 2: -2<i>x</i> = -6 → <i>x</i> = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(12) = <strong>72</strong> vs <strong>72</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(12) = <strong>72</strong> vs <strong>72</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(12) = <strong>72</strong> vs <strong>72</strong>."
     },
     {
       "type": "qc",
@@ -109,10 +112,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -122,10 +126,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 25. Divide by 5: <i>x</i> + <i>y</i> = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 25.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 25. Divide by 5: <i>x</i> + <i>y</i> = <strong>5</strong>."
     },
     {
       "type": "numeric",
@@ -135,10 +140,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -6. Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -6.</li><li>Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -6. Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>."
     },
     {
       "type": "single_choice",
@@ -169,10 +175,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 4<i>x</i> and 12: 1<i>x</i> = 4 → <i>x</i> = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 4<i>x</i> and 12: 1<i>x</i> = 4 → <i>x</i> = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(C) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 4<i>x</i> and 12: 1<i>x</i> = 4 → <i>x</i> = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -199,10 +206,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(13) = <strong>65</strong> vs <strong>68</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(13) = <strong>65</strong> vs <strong>68</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(13) = <strong>65</strong> vs <strong>68</strong>."
     },
     {
       "type": "qc",
@@ -229,10 +237,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=32) gives B &gt; A, while (<i>x</i>=8, <i>y</i>=0) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=32) gives B &gt; A, while (<i>x</i>=8, <i>y</i>=0) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=32) gives B &gt; A, while (<i>x</i>=8, <i>y</i>=0) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -242,10 +251,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>."
     },
     {
       "type": "numeric",
@@ -255,10 +265,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4. Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4.</li><li>Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4. Add to the first: 7<i>x</i> = 21 → <i>x</i> = <strong>3</strong>."
     },
     {
       "type": "single_choice",
@@ -289,10 +300,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 5<i>x</i> and 9: 2<i>x</i> = 8 → <i>x</i> = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 5<i>x</i> and 9: 2<i>x</i> = 8 → <i>x</i> = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(C) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 5<i>x</i> and 9: 2<i>x</i> = 8 → <i>x</i> = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -319,10 +331,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(10) = <strong>60</strong> vs <strong>60</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(10) = <strong>60</strong> vs <strong>60</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(10) = <strong>60</strong> vs <strong>60</strong>."
     },
     {
       "type": "qc",
@@ -349,10 +362,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -362,10 +376,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>."
     },
     {
       "type": "numeric",
@@ -375,10 +390,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -6. Add to the first: 7<i>x</i> = 35 → <i>x</i> = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -6.</li><li>Add to the first: 7<i>x</i> = 35 → <i>x</i> = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -6. Add to the first: 7<i>x</i> = 35 → <i>x</i> = <strong>5</strong>."
     },
     {
       "type": "single_choice",
@@ -409,10 +425,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 8: 4<i>x</i> = 28 → <i>x</i> = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 1<i>x</i> and 8: 4<i>x</i> = 28 → <i>x</i> = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(C) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 8: 4<i>x</i> = 28 → <i>x</i> = <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -439,10 +456,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(8) = <strong>48</strong> vs <strong>48</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(8) = <strong>48</strong> vs <strong>48</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor Quantity A: 6(<i>x</i> + <i>y</i>) = 6(8) = <strong>48</strong> vs <strong>48</strong>."
     },
     {
       "type": "qc",
@@ -469,10 +487,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=19) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=19) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=19) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -482,10 +501,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60. Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60. Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>."
     },
     {
       "type": "numeric",
@@ -495,10 +515,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = 7. Add to the first: 5<i>x</i> = 45 → <i>x</i> = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = 7.</li><li>Add to the first: 5<i>x</i> = 45 → <i>x</i> = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = 7. Add to the first: 5<i>x</i> = 45 → <i>x</i> = <strong>9</strong>."
     },
     {
       "type": "single_choice",
@@ -529,10 +550,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 15: 7<i>x</i> = -14 → <i>x</i> = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 1<i>x</i> and 15: 7<i>x</i> = -14 → <i>x</i> = <strong>-2</strong>.</li><li>Matching against the five choices gives <strong>(C) -2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 15: 7<i>x</i> = -14 → <i>x</i> = <strong>-2</strong>."
     },
     {
       "type": "qc",
@@ -559,10 +581,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor Quantity A: 4(<i>x</i> + <i>y</i>) = 4(11) = <strong>44</strong> vs <strong>41</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 4(<i>x</i> + <i>y</i>) = 4(11) = <strong>44</strong> vs <strong>41</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor Quantity A: 4(<i>x</i> + <i>y</i>) = 4(11) = <strong>44</strong> vs <strong>41</strong>."
     },
     {
       "type": "qc",
@@ -589,10 +612,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=9, <i>y</i>=2) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=9, <i>y</i>=2) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=9, <i>y</i>=2) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -602,10 +626,11 @@
         "value": 14.0,
         "display": "14"
       },
-      "explanationHtml": "<strong>14.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 70. Divide by 5: <i>x</i> + <i>y</i> = <strong>14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 14</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 70.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>14</strong>.</li><li>Enter <strong>14</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>14.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 70. Divide by 5: <i>x</i> + <i>y</i> = <strong>14</strong>."
     },
     {
       "type": "numeric",
@@ -615,10 +640,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9. Add to the first: 5<i>x</i> = 15 → <i>x</i> = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9.</li><li>Add to the first: 5<i>x</i> = 15 → <i>x</i> = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9. Add to the first: 5<i>x</i> = 15 → <i>x</i> = <strong>3</strong>."
     },
     {
       "type": "single_choice",
@@ -649,10 +675,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 8: 6<i>x</i> = 36 → <i>x</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 1<i>x</i> and 8: 6<i>x</i> = 36 → <i>x</i> = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(C) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 8: 6<i>x</i> = 36 → <i>x</i> = <strong>6</strong>."
     },
     {
       "type": "qc",
@@ -679,10 +706,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(6) = <strong>30</strong> vs <strong>30</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(6) = <strong>30</strong> vs <strong>30</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(6) = <strong>30</strong> vs <strong>30</strong>."
     },
     {
       "type": "qc",
@@ -709,10 +737,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -722,10 +751,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 45. Divide by 5: <i>x</i> + <i>y</i> = <strong>9</strong>."
     },
     {
       "type": "numeric",
@@ -735,10 +765,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = 16. Add to the first: 8<i>x</i> = 40 → <i>x</i> = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = 16.</li><li>Add to the first: 8<i>x</i> = 40 → <i>x</i> = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = 16. Add to the first: 8<i>x</i> = 40 → <i>x</i> = <strong>5</strong>."
     },
     {
       "type": "single_choice",
@@ -769,10 +800,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 6<i>x</i> and 11: 2<i>x</i> = 20 → <i>x</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 6<i>x</i> and 11: 2<i>x</i> = 20 → <i>x</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(C) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 6<i>x</i> and 11: 2<i>x</i> = 20 → <i>x</i> = <strong>10</strong>."
     },
     {
       "type": "qc",
@@ -799,10 +831,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(16) = <strong>80</strong> vs <strong>83</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(16) = <strong>80</strong> vs <strong>83</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(16) = <strong>80</strong> vs <strong>83</strong>."
     },
     {
       "type": "qc",
@@ -829,10 +862,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=30) gives B &gt; A, while (<i>x</i>=7, <i>y</i>=2) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=30) gives B &gt; A, while (<i>x</i>=7, <i>y</i>=2) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=30) gives B &gt; A, while (<i>x</i>=7, <i>y</i>=2) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -842,10 +876,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60. Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 60. Divide by 5: <i>x</i> + <i>y</i> = <strong>12</strong>."
     },
     {
       "type": "numeric",
@@ -855,10 +890,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -4. Add to the first: 6<i>x</i> = 42 → <i>x</i> = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -4.</li><li>Add to the first: 6<i>x</i> = 42 → <i>x</i> = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> Multiply the second equation by 2: 2<i>x</i> − 2<i>y</i> = -4. Add to the first: 6<i>x</i> = 42 → <i>x</i> = <strong>7</strong>."
     },
     {
       "type": "single_choice",
@@ -889,10 +925,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 3<i>x</i> and 3: 4<i>x</i> = -24 → <i>x</i> = <strong>-6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 3<i>x</i> and 3: 4<i>x</i> = -24 → <i>x</i> = <strong>-6</strong>.</li><li>Matching against the five choices gives <strong>(C) -6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 3<i>x</i> and 3: 4<i>x</i> = -24 → <i>x</i> = <strong>-6</strong>."
     },
     {
       "type": "qc",
@@ -919,10 +956,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(7) = <strong>35</strong> vs <strong>32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(7) = <strong>35</strong> vs <strong>32</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor Quantity A: 5(<i>x</i> + <i>y</i>) = 5(7) = <strong>35</strong> vs <strong>32</strong>."
     },
     {
       "type": "qc",
@@ -949,10 +987,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=20) gives B &gt; A, while (<i>x</i>=10, <i>y</i>=0) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=20) gives B &gt; A, while (<i>x</i>=10, <i>y</i>=0) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=20) gives B &gt; A, while (<i>x</i>=10, <i>y</i>=0) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -962,10 +1001,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 35. Divide by 5: <i>x</i> + <i>y</i> = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 35.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 35. Divide by 5: <i>x</i> + <i>y</i> = <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -975,10 +1015,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4. Add to the first: 9<i>x</i> = 27 → <i>x</i> = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4.</li><li>Add to the first: 9<i>x</i> = 27 → <i>x</i> = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Multiply the second equation by 4: 4<i>x</i> − 4<i>y</i> = -4. Add to the first: 9<i>x</i> = 27 → <i>x</i> = <strong>3</strong>."
     },
     {
       "type": "single_choice",
@@ -1009,10 +1050,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 2<i>x</i> and 7: 2<i>x</i> = -6 → <i>x</i> = <strong>-3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 2<i>x</i> and 7: 2<i>x</i> = -6 → <i>x</i> = <strong>-3</strong>.</li><li>Matching against the five choices gives <strong>(C) -3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 2<i>x</i> and 7: 2<i>x</i> = -6 → <i>x</i> = <strong>-3</strong>."
     },
     {
       "type": "qc",
@@ -1039,10 +1081,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(13) = <strong>91</strong> vs <strong>88</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(13) = <strong>91</strong> vs <strong>88</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(13) = <strong>91</strong> vs <strong>88</strong>."
     },
     {
       "type": "qc",
@@ -1069,10 +1112,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=13) gives B &gt; A, while (<i>x</i>=6, <i>y</i>=1) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -1082,10 +1126,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 40. Divide by 5: <i>x</i> + <i>y</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 40.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 40. Divide by 5: <i>x</i> + <i>y</i> = <strong>8</strong>."
     },
     {
       "type": "numeric",
@@ -1095,10 +1140,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = -2. Add to the first: 6<i>x</i> = 12 → <i>x</i> = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = -2.</li><li>Add to the first: 6<i>x</i> = 12 → <i>x</i> = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Multiply the second equation by 1: 1<i>x</i> − 1<i>y</i> = -2. Add to the first: 6<i>x</i> = 12 → <i>x</i> = <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -1129,10 +1175,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 2<i>x</i> and 4: 2<i>x</i> = -2 → <i>x</i> = <strong>-1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 2<i>x</i> and 4: 2<i>x</i> = -2 → <i>x</i> = <strong>-1</strong>.</li><li>Matching against the five choices gives <strong>(C) -1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 2<i>x</i> and 4: 2<i>x</i> = -2 → <i>x</i> = <strong>-1</strong>."
     },
     {
       "type": "qc",
@@ -1159,10 +1206,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(12) = <strong>36</strong> vs <strong>33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(12) = <strong>36</strong> vs <strong>33</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(12) = <strong>36</strong> vs <strong>33</strong>."
     },
     {
       "type": "qc",
@@ -1189,10 +1237,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=33) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=3) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=33) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=3) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=33) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=3) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -1202,10 +1251,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 30. Divide by 5: <i>x</i> + <i>y</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 30.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 30. Divide by 5: <i>x</i> + <i>y</i> = <strong>6</strong>."
     },
     {
       "type": "numeric",
@@ -1215,10 +1265,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9. Add to the first: 6<i>x</i> = 24 → <i>x</i> = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9.</li><li>Add to the first: 6<i>x</i> = 24 → <i>x</i> = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = -9. Add to the first: 6<i>x</i> = 24 → <i>x</i> = <strong>4</strong>."
     },
     {
       "type": "single_choice",
@@ -1249,10 +1300,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 11: 4<i>x</i> = 40 → <i>x</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 1<i>x</i> and 11: 4<i>x</i> = 40 → <i>x</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(C) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 1<i>x</i> and 11: 4<i>x</i> = 40 → <i>x</i> = <strong>10</strong>."
     },
     {
       "type": "qc",
@@ -1279,10 +1331,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(5) = <strong>35</strong> vs <strong>38</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(5) = <strong>35</strong> vs <strong>38</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor Quantity A: 7(<i>x</i> + <i>y</i>) = 7(5) = <strong>35</strong> vs <strong>38</strong>."
     },
     {
       "type": "qc",
@@ -1309,10 +1362,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=26) gives B &gt; A, while (<i>x</i>=4, <i>y</i>=2) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -1322,10 +1376,11 @@
         "value": 19.0,
         "display": "19"
       },
-      "explanationHtml": "<strong>19.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 95. Divide by 5: <i>x</i> + <i>y</i> = <strong>19</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 95.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>19.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 95. Divide by 5: <i>x</i> + <i>y</i> = <strong>19</strong>."
     },
     {
       "type": "numeric",
@@ -1335,10 +1390,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = 6. Add to the first: 7<i>x</i> = 56 → <i>x</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = 6.</li><li>Add to the first: 7<i>x</i> = 56 → <i>x</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Multiply the second equation by 3: 3<i>x</i> − 3<i>y</i> = 6. Add to the first: 7<i>x</i> = 56 → <i>x</i> = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -1369,10 +1425,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Subtract 4<i>x</i> and 6: 3<i>x</i> = -3 → <i>x</i> = <strong>-1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Subtract 4<i>x</i> and 6: 3<i>x</i> = -3 → <i>x</i> = <strong>-1</strong>.</li><li>Matching against the five choices gives <strong>(C) -1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Subtract 4<i>x</i> and 6: 3<i>x</i> = -3 → <i>x</i> = <strong>-1</strong>."
     },
     {
       "type": "qc",
@@ -1399,10 +1456,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(6) = <strong>18</strong> vs <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(6) = <strong>18</strong> vs <strong>18</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor Quantity A: 3(<i>x</i> + <i>y</i>) = 3(6) = <strong>18</strong> vs <strong>18</strong>."
     },
     {
       "type": "qc",
@@ -1429,10 +1487,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=4) gives A &gt; B. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=4) gives A &gt; B.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> One linear equation with two variables has infinitely many solutions: e.g., (<i>x</i>=0, <i>y</i>=29) gives B &gt; A, while (<i>x</i>=5, <i>y</i>=4) gives A &gt; B. Cannot be determined."
     },
     {
       "type": "numeric",
@@ -1442,10 +1501,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 55. Divide by 5: <i>x</i> + <i>y</i> = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Linear Equations & Systems</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Add both equations directly: 5<i>x</i> + 5<i>y</i> = 55.</li><li>Divide by 5: <i>x</i> + <i>y</i> = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> Add both equations directly: 5<i>x</i> + 5<i>y</i> = 55. Divide by 5: <i>x</i> + <i>y</i> = <strong>11</strong>."
     }
   ]
 }

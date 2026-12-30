@@ -265,7 +265,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present a nuanced reassessment of urban biodiversity relative to industrial farmland. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to present a nuanced reassessment of urban biodiversity relative to industrial farmland.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “present a nuanced reassessment of urban biodiversity relative to industrial farmland” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present a nuanced reassessment of urban biodiversity relative to industrial farmland. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 2,
@@ -295,7 +296,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Continuous flowering across varied neighborhood plants” and “Lower routine pesticide exposure than industrial monocultures” are directly supported by the text, whereas “Unbroken old-growth forest canopies in city centers” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Continuous flowering across varied neighborhood plants” and “Lower routine pesticide exposure than industrial monocultures” are directly supported by the text, whereas “Unbroken old-growth forest canopies in city centers” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Continuous flowering across varied neighborhood plants” and “Lower routine pesticide exposure than industrial monocultures” are directly supported by the text, whereas “Unbroken old-growth forest canopies in city centers” contradicts the passage."
     },
     {
       "number": 3,
@@ -308,7 +310,8 @@
         "quote": "Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.",
         "display": "“Still, ecologists caution against treating cities as ecological pana…”"
       },
-      "explanationHtml": "<strong>“Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Still, ecologists caution against treating cities as ecological pana…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 4,
@@ -342,7 +345,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 5,
@@ -376,7 +380,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to qualify a conventional narrative about how printing broadened literacy. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to qualify a conventional narrative about how printing broadened literacy.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “qualify a conventional narrative about how printing broadened literacy” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to qualify a conventional narrative about how printing broadened literacy. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 6,
@@ -406,7 +411,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Low purchase price compared with bound volumes” and “Communal reading aloud in taverns and public spaces” are directly supported by the text, whereas “Direct subsidies from royal libraries to artisans” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Low purchase price compared with bound volumes” and “Communal reading aloud in taverns and public spaces” are directly supported by the text, whereas “Direct subsidies from royal libraries to artisans” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Low purchase price compared with bound volumes” and “Communal reading aloud in taverns and public spaces” are directly supported by the text, whereas “Direct subsidies from royal libraries to artisans” contradicts the passage."
     },
     {
       "number": 7,
@@ -419,7 +425,8 @@
         "quote": "Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.",
         "display": "“Because pamphlets were frequently read aloud in taverns and guild ha…”"
       },
-      "explanationHtml": "<strong>“Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Because pamphlets were frequently read aloud in taverns and guild ha…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 8,
@@ -453,7 +460,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> “Archival estate inventories systematically omitted inexpensive bound books owned by artisans.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Archival estate inventories systematically omitted inexpensive bound books owned by artisans.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (C) wins:</strong> “Archival estate inventories systematically omitted inexpensive bound books owned by artisans.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> “Archival estate inventories systematically omitted inexpensive bound books owned by artisans.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 9,
@@ -487,7 +495,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to show that real-time budget feedback can narrow the spending gap between digital payments and cash. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to show that real-time budget feedback can narrow the spending gap between digital payments and cash.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (B) wins:</strong> “show that real-time budget feedback can narrow the spending gap between digital payments and cash” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> The passage as a whole is structured to show that real-time budget feedback can narrow the spending gap between digital payments and cash. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 10,
@@ -517,7 +526,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Instant visibility of each transaction amount” and “Immediate display of remaining monthly budget balance” are directly supported by the text, whereas “Mandatory three-day waiting periods before every purchase” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Instant visibility of each transaction amount” and “Immediate display of remaining monthly budget balance” are directly supported by the text, whereas “Mandatory three-day waiting periods before every purchase” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Instant visibility of each transaction amount” and “Immediate display of remaining monthly budget balance” are directly supported by the text, whereas “Mandatory three-day waiting periods before every purchase” contradicts the passage."
     },
     {
       "number": 11,
@@ -530,7 +540,8 @@
         "quote": "Immediate feedback, rather than physical bills alone, appears to govern spending restraint.",
         "display": "“Immediate feedback, rather than physical bills alone, appears to gov…”"
       },
-      "explanationHtml": "<strong>“Immediate feedback, rather than physical bills alone, appears to govern spending restraint.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Immediate feedback, rather than physical bills alone, appears to gov…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Immediate feedback, rather than physical bills alone, appears to govern spending restraint.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 12,
@@ -564,7 +575,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 13,
@@ -598,7 +610,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to evaluate a policy critique regarding solar subsidies and peak grid demand. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to evaluate a policy critique regarding solar subsidies and peak grid demand.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (E) wins:</strong> “evaluate a policy critique regarding solar subsidies and peak grid demand” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> The passage as a whole is structured to evaluate a policy critique regarding solar subsidies and peak grid demand. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 14,
@@ -628,7 +641,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Solar output drops sharply after sunset during evening peak hours” and “Households with solar panels often shift heavy appliance use to sunny afternoons” are directly supported by the text, whereas “Evening residential electricity demand falls to zero after 6:00 p.m.” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Solar output drops sharply after sunset during evening peak hours” and “Households with solar panels often shift heavy appliance use to sunny afternoons” are directly supported by the text, whereas “Evening residential electricity demand falls to zero after 6:00 p.m.” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Solar output drops sharply after sunset during evening peak hours” and “Households with solar panels often shift heavy appliance use to sunny afternoons” are directly supported by the text, whereas “Evening residential electricity demand falls to zero after 6:00 p.m.” contradicts the passage."
     },
     {
       "number": 15,
@@ -641,7 +655,8 @@
         "quote": "Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.",
         "display": "“Yet utility pilot programs elsewhere show that solar households freq…”"
       },
-      "explanationHtml": "<strong>“Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Yet utility pilot programs elsewhere show that solar households freq…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 16,
@@ -675,7 +690,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> “In the coastal city, utility rate structures discourage running appliances during midday hours.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“In the coastal city, utility rate structures discourage running appliances during midday hours.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (A) wins:</strong> “In the coastal city, utility rate structures discourage running appliances during midday hours.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> “In the coastal city, utility rate structures discourage running appliances during midday hours.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 17,
@@ -709,7 +725,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (D) wins:</strong> “explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> The passage as a whole is structured to explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 18,
@@ -739,7 +756,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Chemosynthetic bacteria oxidize hydrogen sulfide to produce organic nutrients” and “Complex vent organisms thrive without direct access to sunlight” are directly supported by the text, whereas “Hydrothermal vents occur exclusively on icy moons rather than Earth” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Chemosynthetic bacteria oxidize hydrogen sulfide to produce organic nutrients” and “Complex vent organisms thrive without direct access to sunlight” are directly supported by the text, whereas “Hydrothermal vents occur exclusively on icy moons rather than Earth” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Chemosynthetic bacteria oxidize hydrogen sulfide to produce organic nutrients” and “Complex vent organisms thrive without direct access to sunlight” are directly supported by the text, whereas “Hydrothermal vents occur exclusively on icy moons rather than Earth” contradicts the passage."
     },
     {
       "number": 19,
@@ -752,7 +770,8 @@
         "quote": "Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.",
         "display": "“Consequently, astrobiologists now regard subsurface oceans on icy mo…”"
       },
-      "explanationHtml": "<strong>“Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Consequently, astrobiologists now regard subsurface oceans on icy mo…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 20,
@@ -786,7 +805,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 21,
@@ -820,7 +840,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to offer a more balanced view of how medieval guilds influenced technical progress. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to offer a more balanced view of how medieval guilds influenced technical progress.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (B) wins:</strong> “offer a more balanced view of how medieval guilds influenced technical progress” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> The passage as a whole is structured to offer a more balanced view of how medieval guilds influenced technical progress. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 22,
@@ -850,7 +871,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Standardized apprenticeship training across craft workshops” and “Migration of journeymen carrying tacit skills between cities” are directly supported by the text, whereas “Elimination of all formal trade regulations across Italy” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Standardized apprenticeship training across craft workshops” and “Migration of journeymen carrying tacit skills between cities” are directly supported by the text, whereas “Elimination of all formal trade regulations across Italy” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Standardized apprenticeship training across craft workshops” and “Migration of journeymen carrying tacit skills between cities” are directly supported by the text, whereas “Elimination of all formal trade regulations across Italy” contradicts the passage."
     },
     {
       "number": 23,
@@ -863,7 +885,8 @@
         "quote": "Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.",
         "display": "“Even when guild statutes formally resisted labor-saving looms, they …”"
       },
-      "explanationHtml": "<strong>“Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Even when guild statutes formally resisted labor-saving looms, they …”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 24,
@@ -897,7 +920,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> “Cities without craft guilds produced substantially higher rates of dye and optical innovation.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Cities without craft guilds produced substantially higher rates of dye and optical innovation.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (C) wins:</strong> “Cities without craft guilds produced substantially higher rates of dye and optical innovation.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> “Cities without craft guilds produced substantially higher rates of dye and optical innovation.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 25,
@@ -931,7 +955,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to distinguish settled findings on bilingual development from a more contested cognitive claim. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to distinguish settled findings on bilingual development from a more contested cognitive claim.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (B) wins:</strong> “distinguish settled findings on bilingual development from a more contested cognitive claim” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> The passage as a whole is structured to distinguish settled findings on bilingual development from a more contested cognitive claim. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 26,
@@ -961,7 +986,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Bilingual children achieve conceptual milestones comparable to monolinguals” and “Publication bias may have inflated early estimates of non-verbal executive advantages” are directly supported by the text, whereas “Large-sample meta-analyses proved bilingualism impairs task-switching” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Bilingual children achieve conceptual milestones comparable to monolinguals” and “Publication bias may have inflated early estimates of non-verbal executive advantages” are directly supported by the text, whereas “Large-sample meta-analyses proved bilingualism impairs task-switching” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Bilingual children achieve conceptual milestones comparable to monolinguals” and “Publication bias may have inflated early estimates of non-verbal executive advantages” are directly supported by the text, whereas “Large-sample meta-analyses proved bilingualism impairs task-switching” contradicts the passage."
     },
     {
       "number": 27,
@@ -974,7 +1000,8 @@
         "quote": "More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.",
         "display": "“More contentious is the claim that lifelong bilingualism confers a b…”"
       },
-      "explanationHtml": "<strong>“More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “More contentious is the claim that lifelong bilingualism confers a b…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 28,
@@ -1008,7 +1035,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> “The recent meta-analyses excluded all studies that tested fluent adult bilinguals.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“The recent meta-analyses excluded all studies that tested fluent adult bilinguals.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (E) wins:</strong> “The recent meta-analyses excluded all studies that tested fluent adult bilinguals.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> “The recent meta-analyses excluded all studies that tested fluent adult bilinguals.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 29,
@@ -1042,7 +1070,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to explain the chemical mechanism behind the extraordinary durability of Roman marine concrete. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain the chemical mechanism behind the extraordinary durability of Roman marine concrete.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (E) wins:</strong> “explain the chemical mechanism behind the extraordinary durability of Roman marine concrete” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> The passage as a whole is structured to explain the chemical mechanism behind the extraordinary durability of Roman marine concrete. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 30,
@@ -1072,7 +1101,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Volcanic ash reacting with lime and seawater forms interlocking crystals” and “Residual lime clasts dissolve in seawater to seal microscopic cracks” are directly supported by the text, whereas “Roman engineers embedded stainless-steel bars inside harbor piers” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Volcanic ash reacting with lime and seawater forms interlocking crystals” and “Residual lime clasts dissolve in seawater to seal microscopic cracks” are directly supported by the text, whereas “Roman engineers embedded stainless-steel bars inside harbor piers” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Volcanic ash reacting with lime and seawater forms interlocking crystals” and “Residual lime clasts dissolve in seawater to seal microscopic cracks” are directly supported by the text, whereas “Roman engineers embedded stainless-steel bars inside harbor piers” contradicts the passage."
     },
     {
       "number": 31,
@@ -1085,7 +1115,8 @@
         "quote": "Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.",
         "display": "“Whenever microscopic fractures appear, infiltrating seawater dissolv…”"
       },
-      "explanationHtml": "<strong>“Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Whenever microscopic fractures appear, infiltrating seawater dissolv…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 32,
@@ -1119,7 +1150,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> “Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (A) wins:</strong> “Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> “Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 33,
@@ -1153,7 +1185,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present empirical evidence contradicting a popular rationale for open-plan offices. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to present empirical evidence contradicting a popular rationale for open-plan offices.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “present empirical evidence contradicting a popular rationale for open-plan offices” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present empirical evidence contradicting a popular rationale for open-plan offices. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 34,
@@ -1183,7 +1216,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Face-to-face interaction declined sharply after walls were removed” and “Employees shifted toward email and instant messaging to preserve privacy” are directly supported by the text, whereas “Ambient noise levels fell dramatically in open floor plans” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Face-to-face interaction declined sharply after walls were removed” and “Employees shifted toward email and instant messaging to preserve privacy” are directly supported by the text, whereas “Ambient noise levels fell dramatically in open floor plans” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Face-to-face interaction declined sharply after walls were removed” and “Employees shifted toward email and instant messaging to preserve privacy” are directly supported by the text, whereas “Ambient noise levels fell dramatically in open floor plans” contradicts the passage."
     },
     {
       "number": 35,
@@ -1196,7 +1230,8 @@
         "quote": "Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.",
         "display": "“Confronted with constant ambient noise and zero visual privacy, empl…”"
       },
-      "explanationHtml": "<strong>“Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Confronted with constant ambient noise and zero visual privacy, empl…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 36,
@@ -1230,7 +1265,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “The company simultaneously rolled out a mandatory new chat platform the same week walls were removed.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“The company simultaneously rolled out a mandatory new chat platform the same week walls were removed.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “The company simultaneously rolled out a mandatory new chat platform the same week walls were removed.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “The company simultaneously rolled out a mandatory new chat platform the same week walls were removed.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 37,
@@ -1264,7 +1300,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to contrast popular metaphors about forest fungal networks with evolutionary explanations. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to contrast popular metaphors about forest fungal networks with evolutionary explanations.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (B) wins:</strong> “contrast popular metaphors about forest fungal networks with evolutionary explanations” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> The passage as a whole is structured to contrast popular metaphors about forest fungal networks with evolutionary explanations. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 38,
@@ -1294,7 +1331,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Isotope tracing confirms nutrient movement through fungal root linkages” and “Fungi act to maximize their own fitness rather than out of tree altruism” are directly supported by the text, whereas “Temperate forests lack fungal filaments beneath their soil” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Isotope tracing confirms nutrient movement through fungal root linkages” and “Fungi act to maximize their own fitness rather than out of tree altruism” are directly supported by the text, whereas “Temperate forests lack fungal filaments beneath their soil” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Isotope tracing confirms nutrient movement through fungal root linkages” and “Fungi act to maximize their own fitness rather than out of tree altruism” are directly supported by the text, whereas “Temperate forests lack fungal filaments beneath their soil” contradicts the passage."
     },
     {
       "number": 39,
@@ -1307,7 +1345,8 @@
         "quote": "Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.",
         "display": "“Many forest ecologists, however, warn that such metaphors anthropomo…”"
       },
-      "explanationHtml": "<strong>“Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Many forest ecologists, however, warn that such metaphors anthropomo…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 40,
@@ -1341,7 +1380,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 41,
@@ -1375,7 +1415,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to highlight unintended market risks arising from automated dynamic pricing. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to highlight unintended market risks arising from automated dynamic pricing.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (C) wins:</strong> “highlight unintended market risks arising from automated dynamic pricing” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> The passage as a whole is structured to highlight unintended market risks arising from automated dynamic pricing. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 42,
@@ -1405,7 +1446,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Dynamic software updates prices continuously as inventory shifts” and “Interacting rival algorithms can trigger price spirals or tacitly high prices” are directly supported by the text, whereas “Dynamic pricing requires explicit illegal agreements between rival executives” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Dynamic software updates prices continuously as inventory shifts” and “Interacting rival algorithms can trigger price spirals or tacitly high prices” are directly supported by the text, whereas “Dynamic pricing requires explicit illegal agreements between rival executives” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Dynamic software updates prices continuously as inventory shifts” and “Interacting rival algorithms can trigger price spirals or tacitly high prices” are directly supported by the text, whereas “Dynamic pricing requires explicit illegal agreements between rival executives” contradicts the passage."
     },
     {
       "number": 43,
@@ -1418,7 +1460,8 @@
         "quote": "Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.",
         "display": "“Yet economists studying competitive e-commerce platforms warn that w…”"
       },
-      "explanationHtml": "<strong>“Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Yet economists studying competitive e-commerce platforms warn that w…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 44,
@@ -1452,7 +1495,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> “Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (A) wins:</strong> “Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> “Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 45,
@@ -1486,7 +1530,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain multiple mechanisms through which evening screen use delays sleep. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain multiple mechanisms through which evening screen use delays sleep.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (C) wins:</strong> “explain multiple mechanisms through which evening screen use delays sleep” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain multiple mechanisms through which evening screen use delays sleep. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 46,
@@ -1516,7 +1561,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Short-wavelength blue light suppresses evening melatonin secretion” and “Cognitive and emotional stimulation from evening feeds delays sleep onset” are directly supported by the text, whereas “Firelight suppresses melatonin more strongly than bright midday sunlight” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Short-wavelength blue light suppresses evening melatonin secretion” and “Cognitive and emotional stimulation from evening feeds delays sleep onset” are directly supported by the text, whereas “Firelight suppresses melatonin more strongly than bright midday sunlight” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Short-wavelength blue light suppresses evening melatonin secretion” and “Cognitive and emotional stimulation from evening feeds delays sleep onset” are directly supported by the text, whereas “Firelight suppresses melatonin more strongly than bright midday sunlight” contradicts the passage."
     },
     {
       "number": 47,
@@ -1529,7 +1575,8 @@
         "quote": "However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.",
         "display": "“However, sleep researchers emphasize that screen brightness and cogn…”"
       },
-      "explanationHtml": "<strong>“However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “However, sleep researchers emphasize that screen brightness and cogn…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 48,
@@ -1563,7 +1610,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> “Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (C) wins:</strong> “Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> “Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 49,
@@ -1597,7 +1645,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to show that societies responded unevenly rather than uniformly to Little Ice Age cooling. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to show that societies responded unevenly rather than uniformly to Little Ice Age cooling.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (D) wins:</strong> “show that societies responded unevenly rather than uniformly to Little Ice Age cooling” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> The passage as a whole is structured to show that societies responded unevenly rather than uniformly to Little Ice Age cooling. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 50,
@@ -1627,7 +1676,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Shorter growing seasons caused severe hardship in grain-dependent regions” and “Diversifying crops and expanding grain trade cushioned some coastal economies” are directly supported by the text, whereas “All European regions experienced identical levels of famine” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Shorter growing seasons caused severe hardship in grain-dependent regions” and “Diversifying crops and expanding grain trade cushioned some coastal economies” are directly supported by the text, whereas “All European regions experienced identical levels of famine” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Shorter growing seasons caused severe hardship in grain-dependent regions” and “Diversifying crops and expanding grain trade cushioned some coastal economies” are directly supported by the text, whereas “All European regions experienced identical levels of famine” contradicts the passage."
     },
     {
       "number": 51,
@@ -1640,7 +1690,8 @@
         "quote": "Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.",
         "display": "“Recent climate historians, however, emphasize regional divergence: w…”"
       },
-      "explanationHtml": "<strong>“Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Recent climate historians, however, emphasize regional divergence: w…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 52,
@@ -1674,7 +1725,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> “Dutch coastal regions experienced significantly milder cooling than inland European highlands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Dutch coastal regions experienced significantly milder cooling than inland European highlands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (C) wins:</strong> “Dutch coastal regions experienced significantly milder cooling than inland European highlands.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> “Dutch coastal regions experienced significantly milder cooling than inland European highlands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 53,
@@ -1708,7 +1760,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to outline the central debate surrounding the thorough cleaning of Renaissance paintings. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to outline the central debate surrounding the thorough cleaning of Renaissance paintings.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (E) wins:</strong> “outline the central debate surrounding the thorough cleaning of Renaissance paintings” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> The passage as a whole is structured to outline the central debate surrounding the thorough cleaning of Renaissance paintings. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 54,
@@ -1738,7 +1791,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Removing aged varnish often reveals unexpectedly vivid underlying pigments” and “Aggressive cleaning risks stripping intentional, irreplaceable surface glazes” are directly supported by the text, whereas “Modern conservators can perfectly recreate lost Renaissance glazes” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Removing aged varnish often reveals unexpectedly vivid underlying pigments” and “Aggressive cleaning risks stripping intentional, irreplaceable surface glazes” are directly supported by the text, whereas “Modern conservators can perfectly recreate lost Renaissance glazes” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Removing aged varnish often reveals unexpectedly vivid underlying pigments” and “Aggressive cleaning risks stripping intentional, irreplaceable surface glazes” are directly supported by the text, whereas “Modern conservators can perfectly recreate lost Renaissance glazes” contradicts the passage."
     },
     {
       "number": 55,
@@ -1751,7 +1805,8 @@
         "quote": "Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.",
         "display": "“Skeptics counter that aging alters oil binders irreversibly and that…”"
       },
-      "explanationHtml": "<strong>“Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Skeptics counter that aging alters oil binders irreversibly and that…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 56,
@@ -1785,7 +1840,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> “Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (C) wins:</strong> “Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> “Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 57,
@@ -1819,7 +1875,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain why vertical farming is viable for certain crops but not yet for staple grains. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain why vertical farming is viable for certain crops but not yet for staple grains.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “explain why vertical farming is viable for certain crops but not yet for staple grains” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain why vertical farming is viable for certain crops but not yet for staple grains. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 58,
@@ -1849,7 +1906,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Hydroponic vertical systems drastically reduce water use and runoff” and “High lighting electricity costs restrict profitability mainly to leafy greens and herbs” are directly supported by the text, whereas “Wheat and maize grow more cheaply indoors than in open fields” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Hydroponic vertical systems drastically reduce water use and runoff” and “High lighting electricity costs restrict profitability mainly to leafy greens and herbs” are directly supported by the text, whereas “Wheat and maize grow more cheaply indoors than in open fields” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Hydroponic vertical systems drastically reduce water use and runoff” and “High lighting electricity costs restrict profitability mainly to leafy greens and herbs” are directly supported by the text, whereas “Wheat and maize grow more cheaply indoors than in open fields” contradicts the passage."
     },
     {
       "number": 59,
@@ -1862,7 +1920,8 @@
         "quote": "Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.",
         "display": "“Consequently, commercial operators remain economically competitive c…”"
       },
-      "explanationHtml": "<strong>“Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Consequently, commercial operators remain economically competitive c…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 60,
@@ -1896,7 +1955,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 61,
@@ -1930,7 +1990,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain how microplastics reach remote high-altitude and polar environments. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain how microplastics reach remote high-altitude and polar environments.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “explain how microplastics reach remote high-altitude and polar environments” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain how microplastics reach remote high-altitude and polar environments. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 62,
@@ -1960,7 +2021,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “High-altitude winds transport lightweight synthetic fibers across long distances” and “Snowfall deposits airborne microplastics onto remote glaciers” are directly supported by the text, whereas “Microplastics are restricted exclusively to coastal ocean currents” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “High-altitude winds transport lightweight synthetic fibers across long distances” and “Snowfall deposits airborne microplastics onto remote glaciers” are directly supported by the text, whereas “Microplastics are restricted exclusively to coastal ocean currents” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “High-altitude winds transport lightweight synthetic fibers across long distances” and “Snowfall deposits airborne microplastics onto remote glaciers” are directly supported by the text, whereas “Microplastics are restricted exclusively to coastal ocean currents” contradicts the passage."
     },
     {
       "number": 63,
@@ -1973,7 +2035,8 @@
         "quote": "Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.",
         "display": "“Atmospheric trajectory models indicate that microscopic plastic part…”"
       },
-      "explanationHtml": "<strong>“Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Atmospheric trajectory models indicate that microscopic plastic part…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 64,
@@ -2007,7 +2070,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 65,
@@ -2041,7 +2105,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain why spaced practice outperforms cramming despite feeling less fluent. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain why spaced practice outperforms cramming despite feeling less fluent.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (C) wins:</strong> “explain why spaced practice outperforms cramming despite feeling less fluent” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain why spaced practice outperforms cramming despite feeling less fluent. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 66,
@@ -2071,7 +2136,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Intensive cramming creates short-term familiarity that feels like mastery” and “Effortful retrieval after partial forgetting strengthens long-term memory” are directly supported by the text, whereas “Spaced repetition feels easier and faster during initial study sessions” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Intensive cramming creates short-term familiarity that feels like mastery” and “Effortful retrieval after partial forgetting strengthens long-term memory” are directly supported by the text, whereas “Spaced repetition feels easier and faster during initial study sessions” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Intensive cramming creates short-term familiarity that feels like mastery” and “Effortful retrieval after partial forgetting strengthens long-term memory” are directly supported by the text, whereas “Spaced repetition feels easier and faster during initial study sessions” contradicts the passage."
     },
     {
       "number": 67,
@@ -2084,7 +2150,8 @@
         "quote": "Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.",
         "display": "“Allowing partial forgetting between reviews forces the brain to acti…”"
       },
-      "explanationHtml": "<strong>“Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Allowing partial forgetting between reviews forces the brain to acti…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 68,
@@ -2118,7 +2185,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> “Students tested just two hours after studying scored higher with cramming than with spaced review.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Students tested just two hours after studying scored higher with cramming than with spaced review.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (E) wins:</strong> “Students tested just two hours after studying scored higher with cramming than with spaced review.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> “Students tested just two hours after studying scored higher with cramming than with spaced review.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 69,
@@ -2152,7 +2220,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to identify the physical mechanism responsible for the clear acoustics of Epidaurus. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to identify the physical mechanism responsible for the clear acoustics of Epidaurus.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “identify the physical mechanism responsible for the clear acoustics of Epidaurus” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to identify the physical mechanism responsible for the clear acoustics of Epidaurus. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 70,
@@ -2182,7 +2251,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Corrugated limestone seating filters out low-frequency background murmur” and “Higher-frequency vocal sounds reflect clearly toward distant seats” are directly supported by the text, whereas “Hidden bronze resonators amplify actors' whispers across the theater” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Corrugated limestone seating filters out low-frequency background murmur” and “Higher-frequency vocal sounds reflect clearly toward distant seats” are directly supported by the text, whereas “Hidden bronze resonators amplify actors' whispers across the theater” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Corrugated limestone seating filters out low-frequency background murmur” and “Higher-frequency vocal sounds reflect clearly toward distant seats” are directly supported by the text, whereas “Hidden bronze resonators amplify actors' whispers across the theater” contradicts the passage."
     },
     {
       "number": 71,
@@ -2195,7 +2265,8 @@
         "quote": "Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.",
         "display": "“Their periodic corrugated geometry acts as an acoustic filter that s…”"
       },
-      "explanationHtml": "<strong>“Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Their periodic corrugated geometry acts as an acoustic filter that s…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 72,
@@ -2229,7 +2300,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “Covering the stone rows with plush cushions did not diminish vocal clarity at the back row.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Covering the stone rows with plush cushions did not diminish vocal clarity at the back row.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “Covering the stone rows with plush cushions did not diminish vocal clarity at the back row.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “Covering the stone rows with plush cushions did not diminish vocal clarity at the back row.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 73,
@@ -2263,7 +2335,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to illustrate how efficiency improvements can paradoxically increase total resource consumption. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to illustrate how efficiency improvements can paradoxically increase total resource consumption.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (D) wins:</strong> “illustrate how efficiency improvements can paradoxically increase total resource consumption” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> The passage as a whole is structured to illustrate how efficiency improvements can paradoxically increase total resource consumption. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 74,
@@ -2293,7 +2366,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Lower effective cost per unit of work can stimulate broader adoption” and “Analysts recommend pairing efficiency standards with caps or pricing” are directly supported by the text, whereas “Efficiency improvements always lower total aggregate consumption” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Lower effective cost per unit of work can stimulate broader adoption” and “Analysts recommend pairing efficiency standards with caps or pricing” are directly supported by the text, whereas “Efficiency improvements always lower total aggregate consumption” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Lower effective cost per unit of work can stimulate broader adoption” and “Analysts recommend pairing efficiency standards with caps or pricing” are directly supported by the text, whereas “Efficiency improvements always lower total aggregate consumption” contradicts the passage."
     },
     {
       "number": 75,
@@ -2306,7 +2380,8 @@
         "quote": "Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.",
         "display": "“Modern energy analysts still invoke this “rebound effect” to argue t…”"
       },
-      "explanationHtml": "<strong>“Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Modern energy analysts still invoke this “rebound effect” to argue t…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 76,
@@ -2340,7 +2415,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 77,
@@ -2374,7 +2450,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to describe the biological trigger and consequences of coral bleaching. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to describe the biological trigger and consequences of coral bleaching.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (B) wins:</strong> “describe the biological trigger and consequences of coral bleaching” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> The passage as a whole is structured to describe the biological trigger and consequences of coral bleaching. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 78,
@@ -2404,7 +2481,8 @@
         ],
         "display": "(A) and (C)"
       },
-      "explanationHtml": "<strong>(A) and (C).</strong> Both “Modest ocean temperature spikes trigger expulsion of symbiotic algae” and “Bleached corals can recover if elevated temperatures subside rapidly” are directly supported by the text, whereas “Corals obtain less than 5 percent of their energy from symbiotic algae” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Modest ocean temperature spikes trigger expulsion of symbiotic algae” and “Bleached corals can recover if elevated temperatures subside rapidly” are directly supported by the text, whereas “Corals obtain less than 5 percent of their energy from symbiotic algae” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (C).</strong> Both “Modest ocean temperature spikes trigger expulsion of symbiotic algae” and “Bleached corals can recover if elevated temperatures subside rapidly” are directly supported by the text, whereas “Corals obtain less than 5 percent of their energy from symbiotic algae” contradicts the passage."
     },
     {
       "number": 79,
@@ -2417,7 +2495,8 @@
         "quote": "Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.",
         "display": "“Although bleached corals are not immediately dead and can recover if…”"
       },
-      "explanationHtml": "<strong>“Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Although bleached corals are not immediately dead and can recover if…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 80,
@@ -2451,7 +2530,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> “Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (A) wins:</strong> “Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> “Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 81,
@@ -2485,7 +2565,8 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to correct a common misconception about the soundscape of early cinema. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to correct a common misconception about the soundscape of early cinema.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (A) wins:</strong> “correct a common misconception about the soundscape of early cinema” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(A).</strong> The passage as a whole is structured to correct a common misconception about the soundscape of early cinema. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 82,
@@ -2515,7 +2596,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Live musicians routinely accompanied screenings in both small and grand theaters” and “Musical scores shaped emotional cues and smoothed visual transitions” are directly supported by the text, whereas “Early film screenings were strictly required to remain completely silent” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Live musicians routinely accompanied screenings in both small and grand theaters” and “Musical scores shaped emotional cues and smoothed visual transitions” are directly supported by the text, whereas “Early film screenings were strictly required to remain completely silent” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Live musicians routinely accompanied screenings in both small and grand theaters” and “Musical scores shaped emotional cues and smoothed visual transitions” are directly supported by the text, whereas “Early film screenings were strictly required to remain completely silent” contradicts the passage."
     },
     {
       "number": 83,
@@ -2528,7 +2610,8 @@
         "quote": "Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.",
         "display": "“Far from being a mere distraction to mask projector noise, live musi…”"
       },
-      "explanationHtml": "<strong>“Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Far from being a mere distraction to mask projector noise, live musi…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 84,
@@ -2562,7 +2645,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 85,
@@ -2596,7 +2680,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to compare highway expansion unfavorably with congestion pricing as a traffic remedy. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to compare highway expansion unfavorably with congestion pricing as a traffic remedy.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (C) wins:</strong> “compare highway expansion unfavorably with congestion pricing as a traffic remedy” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> The passage as a whole is structured to compare highway expansion unfavorably with congestion pricing as a traffic remedy. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 86,
@@ -2626,7 +2711,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Widening highways often triggers induced demand that restores gridlock” and “Congestion charges lowered central traffic and funded public transit improvements” are directly supported by the text, whereas “Public opposition to Stockholm's tolls grew stronger after travel times improved” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Widening highways often triggers induced demand that restores gridlock” and “Congestion charges lowered central traffic and funded public transit improvements” are directly supported by the text, whereas “Public opposition to Stockholm's tolls grew stronger after travel times improved” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Widening highways often triggers induced demand that restores gridlock” and “Congestion charges lowered central traffic and funded public transit improvements” are directly supported by the text, whereas “Public opposition to Stockholm's tolls grew stronger after travel times improved” contradicts the passage."
     },
     {
       "number": 87,
@@ -2639,7 +2725,8 @@
         "quote": "Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.",
         "display": "“Public skepticism, initially fierce, subsided noticeably once commut…”"
       },
-      "explanationHtml": "<strong>“Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Public skepticism, initially fierce, subsided noticeably once commut…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 88,
@@ -2673,7 +2760,8 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> “Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (B) wins:</strong> “Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(B).</strong> “Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 89,
@@ -2707,7 +2795,8 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain the nutritional and preservation advantages of prehistoric food fermentation. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to explain the nutritional and preservation advantages of prehistoric food fermentation.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (C) wins:</strong> “explain the nutritional and preservation advantages of prehistoric food fermentation” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain the nutritional and preservation advantages of prehistoric food fermentation. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 90,
@@ -2737,7 +2826,8 @@
         ],
         "display": "(B) and (C)"
       },
-      "explanationHtml": "<strong>(B) and (C).</strong> Both “Fermentation preserved perishable harvests prior to refrigeration” and “Microbial activity neutralized plant toxins and boosted nutrient availability” are directly supported by the text, whereas “Neolithic pottery shows no chemical evidence of fermented grains or dairy” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (B) and (C)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Fermentation preserved perishable harvests prior to refrigeration” and “Microbial activity neutralized plant toxins and boosted nutrient availability” are directly supported by the text, whereas “Neolithic pottery shows no chemical evidence of fermented grains or dairy” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(B) and (C)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(B) and (C).</strong> Both “Fermentation preserved perishable harvests prior to refrigeration” and “Microbial activity neutralized plant toxins and boosted nutrient availability” are directly supported by the text, whereas “Neolithic pottery shows no chemical evidence of fermented grains or dairy” contradicts the passage."
     },
     {
       "number": 91,
@@ -2750,7 +2840,8 @@
         "quote": "Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.",
         "display": "“Some anthropologists therefore argue that microbial fermentation act…”"
       },
-      "explanationHtml": "<strong>“Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Some anthropologists therefore argue that microbial fermentation act…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 92,
@@ -2784,7 +2875,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 93,
@@ -2818,7 +2910,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to describe how satellite imaging transforms inventory tracking while noting a privacy concern. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to describe how satellite imaging transforms inventory tracking while noting a privacy concern.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (D) wins:</strong> “describe how satellite imaging transforms inventory tracking while noting a privacy concern” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> The passage as a whole is structured to describe how satellite imaging transforms inventory tracking while noting a privacy concern. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 94,
@@ -2848,7 +2941,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Daily orbital imagery helps forecast regional food shortages earlier” and “Unregulated high-resolution tracking raises commercial privacy concerns” are directly supported by the text, whereas “Satellite imagery can monitor port queues only once per year” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Daily orbital imagery helps forecast regional food shortages earlier” and “Unregulated high-resolution tracking raises commercial privacy concerns” are directly supported by the text, whereas “Satellite imagery can monitor port queues only once per year” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Daily orbital imagery helps forecast regional food shortages earlier” and “Unregulated high-resolution tracking raises commercial privacy concerns” are directly supported by the text, whereas “Satellite imagery can monitor port queues only once per year” contradicts the passage."
     },
     {
       "number": 95,
@@ -2861,7 +2955,8 @@
         "quote": "Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.",
         "display": "“Financial analysts and humanitarian agencies alike use these real-ti…”"
       },
-      "explanationHtml": "<strong>“Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Financial analysts and humanitarian agencies alike use these real-ti…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 96,
@@ -2895,7 +2990,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> “Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (E) wins:</strong> “Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> “Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     },
     {
       "number": 97,
@@ -2929,7 +3025,8 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to present neurological evidence showing how specific sleep phases consolidate motor skills. The other choices either contradict the passage or introduce unsupported scope."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>The passage as a whole is structured to present neurological evidence showing how specific sleep phases consolidate motor skills.</li><li>The other choices either contradict the passage or introduce unsupported scope.</li><li><strong>Why (E) wins:</strong> “present neurological evidence showing how specific sleep phases consolidate motor skills” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(E).</strong> The passage as a whole is structured to present neurological evidence showing how specific sleep phases consolidate motor skills. The other choices either contradict the passage or introduce unsupported scope."
     },
     {
       "number": 98,
@@ -2959,7 +3056,8 @@
         ],
         "display": "(A) and (B)"
       },
-      "explanationHtml": "<strong>(A) and (B).</strong> Both “Sleep spindles during non-REM sleep replay newly practiced motor patterns” and “Missing sleep on the first night after training prevents the overnight skill gain” are directly supported by the text, whereas “Exhausting late-night practice produces smoother performance than sleeping” contradicts the passage."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (A) and (B)</span></div><ol class=\"exp-steps\"><li><strong>Verify each statement directly in the text:</strong> Treat each option as a standalone True/False claim against the passage.</li><li>Both “Sleep spindles during non-REM sleep replay newly practiced motor patterns” and “Missing sleep on the first night after training prevents the overnight skill gain” are directly supported by the text, whereas “Exhausting late-night practice produces smoother performance than sleeping” contradicts the passage.</li><li><strong>Final combination:</strong> Select <strong>(A) and (B)</strong> and confirm no false or out-of-scope option is included.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> If a choice slightly twists a word (e.g. changing 'some' to 'all' or 'often' to 'exclusively'), eliminate it immediately.</div></div>",
+      "rawExplanationHtml": "<strong>(A) and (B).</strong> Both “Sleep spindles during non-REM sleep replay newly practiced motor patterns” and “Missing sleep on the first night after training prevents the overnight skill gain” are directly supported by the text, whereas “Exhausting late-night practice produces smoother performance than sleeping” contradicts the passage."
     },
     {
       "number": 99,
@@ -2972,7 +3070,8 @@
         "quote": "Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.",
         "display": "“Notably, depriving subjects of sleep during the first night after tr…”"
       },
-      "explanationHtml": "<strong>“Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: “Notably, depriving subjects of sleep during the first night after tr…”</span></div><ol class=\"exp-steps\"><li><strong>Identify the target role:</strong> Note exactly what function the question asks for (a qualification, counterexample, or main takeaway).</li><li>This sentence delivers the passage's central qualification or explanatory takeaway.</li><li><strong>Verify against neighboring sentences:</strong> Check that the sentence you select directly performs that role rather than simply introducing background facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Look for transition markers like 'Still,' 'However,' 'Yet,' 'Consequently,' or 'Notably'—they frequently flag the exact sentence being tested.</div></div>",
+      "rawExplanationHtml": "<strong>“Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
     },
     {
       "number": 100,
@@ -3006,7 +3105,8 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> “Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Reading Comprehension & Logic</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li><strong>Determine the question task:</strong> Distinguish whether the stem asks for the <em>main idea</em> (big picture) or a <em>weaken/strengthen</em> flaw (causal gap).</li><li>“Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim.</li><li><strong>Why (D) wins:</strong> “Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects.” directly satisfies the passage logic without distorting scope or introducing extreme claims.</li><li><strong>Why the other 4 fail:</strong> Wrong RC/Logic choices fall into classic traps: too extreme, out-of-scope background info, reversed cause/effect, or true-sounding but irrelevant facts.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Weaken questions, attack the link between the passage's EVIDENCE and its CONCLUSION—look for an alternative cause or hidden selection bias.</div></div>",
+      "rawExplanationHtml": "<strong>(D).</strong> “Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
     }
   ]
 }

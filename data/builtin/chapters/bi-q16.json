@@ -15,10 +15,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>."
     },
     {
       "type": "fraction",
@@ -32,10 +33,11 @@
         ],
         "display": "6/55"
       },
-      "explanationHtml": "<strong>6/55.</strong> (4/11) × (3/10) = <strong>6/55</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 6/55</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/11) × (3/10) = <strong>6/55</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>6/55</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6/55.</strong> (4/11) × (3/10) = <strong>6/55</strong>."
     },
     {
       "type": "numeric",
@@ -45,10 +47,11 @@
         "value": 37.0,
         "display": "37"
       },
-      "explanationHtml": "<strong>37.</strong> Both = 36 + 41 + 11 − 51 = <strong>37</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 37</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 36 + 41 + 11 − 51 = <strong>37</strong>.</li><li>Enter <strong>37</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>37.</strong> Both = 36 + 41 + 11 − 51 = <strong>37</strong>."
     },
     {
       "type": "single_choice",
@@ -79,10 +82,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
     },
     {
       "type": "qc",
@@ -109,10 +113,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
     },
     {
       "type": "numeric",
@@ -122,10 +127,11 @@
         "value": 84.0,
         "display": "84"
       },
-      "explanationHtml": "<strong>84.</strong> C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 84</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>.</li><li>Enter <strong>84</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>84.</strong> C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>."
     },
     {
       "type": "fraction",
@@ -139,10 +145,11 @@
         ],
         "display": "3/14"
       },
-      "explanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/8) × (3/7) = <strong>3/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>."
     },
     {
       "type": "numeric",
@@ -152,10 +159,11 @@
         "value": 14.0,
         "display": "14"
       },
-      "explanationHtml": "<strong>14.</strong> Both = 37 + 44 + 5 − 72 = <strong>14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 14</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 37 + 44 + 5 − 72 = <strong>14</strong>.</li><li>Enter <strong>14</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>14.</strong> Both = 37 + 44 + 5 − 72 = <strong>14</strong>."
     },
     {
       "type": "single_choice",
@@ -186,10 +194,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
     },
     {
       "type": "qc",
@@ -216,10 +225,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
     },
     {
       "type": "numeric",
@@ -229,10 +239,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
     },
     {
       "type": "fraction",
@@ -246,10 +257,11 @@
         ],
         "display": "3/14"
       },
-      "explanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/8) × (3/7) = <strong>3/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>."
     },
     {
       "type": "numeric",
@@ -259,10 +271,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> Both = 36 + 32 + 4 − 65 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 36 + 32 + 4 − 65 = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> Both = 36 + 32 + 4 − 65 = <strong>7</strong>."
     },
     {
       "type": "single_choice",
@@ -293,10 +306,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -323,10 +337,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
     },
     {
       "type": "numeric",
@@ -336,10 +351,11 @@
         "value": 36.0,
         "display": "36"
       },
-      "explanationHtml": "<strong>36.</strong> C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 36</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>.</li><li>Enter <strong>36</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>36.</strong> C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>."
     },
     {
       "type": "fraction",
@@ -353,10 +369,11 @@
         ],
         "display": "2/9"
       },
-      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
     },
     {
       "type": "numeric",
@@ -366,10 +383,11 @@
         "value": 50.0,
         "display": "50"
       },
-      "explanationHtml": "<strong>50.</strong> Both = 58 + 57 + 15 − 80 = <strong>50</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 50</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 58 + 57 + 15 − 80 = <strong>50</strong>.</li><li>Enter <strong>50</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>50.</strong> Both = 58 + 57 + 15 − 80 = <strong>50</strong>."
     },
     {
       "type": "single_choice",
@@ -400,10 +418,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -430,10 +449,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
     },
     {
       "type": "numeric",
@@ -443,10 +463,11 @@
         "value": 21.0,
         "display": "21"
       },
-      "explanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>."
     },
     {
       "type": "fraction",
@@ -460,10 +481,11 @@
         ],
         "display": "2/9"
       },
-      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
     },
     {
       "type": "numeric",
@@ -473,10 +495,11 @@
         "value": 31.0,
         "display": "31"
       },
-      "explanationHtml": "<strong>31.</strong> Both = 48 + 34 + 14 − 65 = <strong>31</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 48 + 34 + 14 − 65 = <strong>31</strong>.</li><li>Enter <strong>31</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31.</strong> Both = 48 + 34 + 14 − 65 = <strong>31</strong>."
     },
     {
       "type": "single_choice",
@@ -507,10 +530,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
     },
     {
       "type": "qc",
@@ -537,10 +561,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
     },
     {
       "type": "numeric",
@@ -550,10 +575,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
     },
     {
       "type": "fraction",
@@ -567,10 +593,11 @@
         ],
         "display": "5/33"
       },
-      "explanationHtml": "<strong>5/33.</strong> (5/12) × (4/11) = <strong>5/33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/33</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/12) × (4/11) = <strong>5/33</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/33</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/33.</strong> (5/12) × (4/11) = <strong>5/33</strong>."
     },
     {
       "type": "numeric",
@@ -580,10 +607,11 @@
         "value": 21.0,
         "display": "21"
       },
-      "explanationHtml": "<strong>21.</strong> Both = 29 + 33 + 6 − 47 = <strong>21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 29 + 33 + 6 − 47 = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>21.</strong> Both = 29 + 33 + 6 − 47 = <strong>21</strong>."
     },
     {
       "type": "single_choice",
@@ -614,10 +642,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -644,10 +673,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
     },
     {
       "type": "numeric",
@@ -657,10 +687,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
     },
     {
       "type": "fraction",
@@ -674,10 +705,11 @@
         ],
         "display": "2/15"
       },
-      "explanationHtml": "<strong>2/15.</strong> (4/10) × (3/9) = <strong>2/15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/10) × (3/9) = <strong>2/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/15.</strong> (4/10) × (3/9) = <strong>2/15</strong>."
     },
     {
       "type": "numeric",
@@ -687,10 +719,11 @@
         "value": 25.0,
         "display": "25"
       },
-      "explanationHtml": "<strong>25.</strong> Both = 39 + 28 + 14 − 56 = <strong>25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 39 + 28 + 14 − 56 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>25.</strong> Both = 39 + 28 + 14 − 56 = <strong>25</strong>."
     },
     {
       "type": "single_choice",
@@ -721,10 +754,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
     },
     {
       "type": "qc",
@@ -751,10 +785,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
     },
     {
       "type": "numeric",
@@ -764,10 +799,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>."
     },
     {
       "type": "fraction",
@@ -781,10 +817,11 @@
         ],
         "display": "1/3"
       },
-      "explanationHtml": "<strong>1/3.</strong> (6/10) × (5/9) = <strong>1/3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 1/3</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(6/10) × (5/9) = <strong>1/3</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1/3.</strong> (6/10) × (5/9) = <strong>1/3</strong>."
     },
     {
       "type": "numeric",
@@ -794,10 +831,11 @@
         "value": 27.0,
         "display": "27"
       },
-      "explanationHtml": "<strong>27.</strong> Both = 44 + 54 + 15 − 86 = <strong>27</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 27</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 44 + 54 + 15 − 86 = <strong>27</strong>.</li><li>Enter <strong>27</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>27.</strong> Both = 44 + 54 + 15 − 86 = <strong>27</strong>."
     },
     {
       "type": "single_choice",
@@ -828,10 +866,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
     },
     {
       "type": "qc",
@@ -858,10 +897,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
     },
     {
       "type": "numeric",
@@ -871,10 +911,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
     },
     {
       "type": "fraction",
@@ -888,10 +929,11 @@
         ],
         "display": "2/9"
       },
-      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
     },
     {
       "type": "numeric",
@@ -901,10 +943,11 @@
         "value": 45.0,
         "display": "45"
       },
-      "explanationHtml": "<strong>45.</strong> Both = 65 + 53 + 4 − 77 = <strong>45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 65 + 53 + 4 − 77 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>45.</strong> Both = 65 + 53 + 4 − 77 = <strong>45</strong>."
     },
     {
       "type": "single_choice",
@@ -935,10 +978,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -965,10 +1009,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
     },
     {
       "type": "numeric",
@@ -978,10 +1023,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>."
     },
     {
       "type": "fraction",
@@ -995,10 +1041,11 @@
         ],
         "display": "5/22"
       },
-      "explanationHtml": "<strong>5/22.</strong> (6/12) × (5/11) = <strong>5/22</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/22</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(6/12) × (5/11) = <strong>5/22</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/22</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/22.</strong> (6/12) × (5/11) = <strong>5/22</strong>."
     },
     {
       "type": "numeric",
@@ -1008,10 +1055,11 @@
         "value": 53.0,
         "display": "53"
       },
-      "explanationHtml": "<strong>53.</strong> Both = 59 + 58 + 15 − 79 = <strong>53</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 53</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 59 + 58 + 15 − 79 = <strong>53</strong>.</li><li>Enter <strong>53</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>53.</strong> Both = 59 + 58 + 15 − 79 = <strong>53</strong>."
     },
     {
       "type": "single_choice",
@@ -1042,10 +1090,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -1072,10 +1121,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
     },
     {
       "type": "numeric",
@@ -1085,10 +1135,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>."
     },
     {
       "type": "fraction",
@@ -1102,10 +1153,11 @@
         ],
         "display": "3/28"
       },
-      "explanationHtml": "<strong>3/28.</strong> (3/8) × (2/7) = <strong>3/28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/28</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(3/8) × (2/7) = <strong>3/28</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3/28.</strong> (3/8) × (2/7) = <strong>3/28</strong>."
     },
     {
       "type": "numeric",
@@ -1115,10 +1167,11 @@
         "value": 31.0,
         "display": "31"
       },
-      "explanationHtml": "<strong>31.</strong> Both = 45 + 50 + 4 − 68 = <strong>31</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 45 + 50 + 4 − 68 = <strong>31</strong>.</li><li>Enter <strong>31</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31.</strong> Both = 45 + 50 + 4 − 68 = <strong>31</strong>."
     },
     {
       "type": "single_choice",
@@ -1149,10 +1202,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
     },
     {
       "type": "qc",
@@ -1179,10 +1233,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
     },
     {
       "type": "numeric",
@@ -1192,10 +1247,11 @@
         "value": 21.0,
         "display": "21"
       },
-      "explanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>."
     },
     {
       "type": "fraction",
@@ -1209,10 +1265,11 @@
         ],
         "display": "1/6"
       },
-      "explanationHtml": "<strong>1/6.</strong> (4/9) × (3/8) = <strong>1/6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 1/6</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/9) × (3/8) = <strong>1/6</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1/6.</strong> (4/9) × (3/8) = <strong>1/6</strong>."
     },
     {
       "type": "numeric",
@@ -1222,10 +1279,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> Both = 41 + 39 + 5 − 70 = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 41 + 39 + 5 − 70 = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> Both = 41 + 39 + 5 − 70 = <strong>15</strong>."
     },
     {
       "type": "single_choice",
@@ -1256,10 +1314,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
     },
     {
       "type": "qc",
@@ -1286,10 +1345,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
     }
   ]
 }

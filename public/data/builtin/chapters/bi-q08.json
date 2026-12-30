@@ -15,10 +15,11 @@
         "value": -2.0,
         "display": "-2"
       },
-      "explanationHtml": "<strong>-2.</strong> Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>.</li><li>Enter <strong>-2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-2.</strong> Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>.</li><li>Matching against the five choices gives <strong>(B) 61</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>."
     },
     {
       "type": "numeric",
@@ -62,10 +64,11 @@
         "value": -28.0,
         "display": "-28"
       },
-      "explanationHtml": "<strong>-28.</strong> Terms: 2, 0, -4, -12, -28. So <i>a</i><sub>5</sub> = <strong>-28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -28</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 0, -4, -12, -28.</li><li>So <i>a</i><sub>5</sub> = <strong>-28</strong>.</li><li>Enter <strong>-28</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-28.</strong> Terms: 2, 0, -4, -12, -28. So <i>a</i><sub>5</sub> = <strong>-28</strong>."
     },
     {
       "type": "single_choice",
@@ -96,10 +99,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 3 = 21. Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(6) = 3(6) + 3 = 21.</li><li>Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>.</li><li>Matching against the five choices gives <strong>(D) 98</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 3 = 21. Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>."
     },
     {
       "type": "numeric",
@@ -109,10 +113,11 @@
         "value": 71.0,
         "display": "71"
       },
-      "explanationHtml": "<strong>71.</strong> 9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 71</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>.</li><li>Enter <strong>71</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>71.</strong> 9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>."
     },
     {
       "type": "numeric",
@@ -122,10 +127,11 @@
         "value": 21.0,
         "display": "21"
       },
-      "explanationHtml": "<strong>21.</strong> Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>21.</strong> Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>."
     },
     {
       "type": "single_choice",
@@ -156,10 +162,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>.</li><li>Matching against the five choices gives <strong>(C) 67</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>."
     },
     {
       "type": "numeric",
@@ -169,10 +176,11 @@
         "value": 83.0,
         "display": "83"
       },
-      "explanationHtml": "<strong>83.</strong> Terms: 3, 5, 11, 29, 83. So <i>a</i><sub>5</sub> = <strong>83</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 83</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 5, 11, 29, 83.</li><li>So <i>a</i><sub>5</sub> = <strong>83</strong>.</li><li>Enter <strong>83</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>83.</strong> Terms: 3, 5, 11, 29, 83. So <i>a</i><sub>5</sub> = <strong>83</strong>."
     },
     {
       "type": "single_choice",
@@ -203,10 +211,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 4(4) + 3 = 19.</li><li>Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>.</li><li>Matching against the five choices gives <strong>(D) 73</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>."
     },
     {
       "type": "numeric",
@@ -216,10 +225,11 @@
         "value": 45.0,
         "display": "45"
       },
-      "explanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>."
     },
     {
       "type": "numeric",
@@ -229,10 +239,11 @@
         "value": 39.0,
         "display": "39"
       },
-      "explanationHtml": "<strong>39.</strong> Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 39</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>.</li><li>Enter <strong>39</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>39.</strong> Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>."
     },
     {
       "type": "single_choice",
@@ -263,10 +274,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>.</li><li>Matching against the five choices gives <strong>(C) 130</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>."
     },
     {
       "type": "numeric",
@@ -276,10 +288,11 @@
         "value": 33.0,
         "display": "33"
       },
-      "explanationHtml": "<strong>33.</strong> Terms: 3, 5, 9, 17, 33. So <i>a</i><sub>5</sub> = <strong>33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 5, 9, 17, 33.</li><li>So <i>a</i><sub>5</sub> = <strong>33</strong>.</li><li>Enter <strong>33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>33.</strong> Terms: 3, 5, 9, 17, 33. So <i>a</i><sub>5</sub> = <strong>33</strong>."
     },
     {
       "type": "single_choice",
@@ -310,10 +323,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 4(3) + 2 = 14. Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(3) = 4(3) + 2 = 14.</li><li>Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>.</li><li>Matching against the five choices gives <strong>(D) 54</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 4(3) + 2 = 14. Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>."
     },
     {
       "type": "numeric",
@@ -323,10 +337,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> 4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> 4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>."
     },
     {
       "type": "numeric",
@@ -336,10 +351,11 @@
         "value": 83.0,
         "display": "83"
       },
-      "explanationHtml": "<strong>83.</strong> Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 83</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>.</li><li>Enter <strong>83</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>83.</strong> Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>."
     },
     {
       "type": "single_choice",
@@ -370,10 +386,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>.</li><li>Matching against the five choices gives <strong>(C) 73</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>."
     },
     {
       "type": "numeric",
@@ -383,10 +400,11 @@
         "value": 365.0,
         "display": "365"
       },
-      "explanationHtml": "<strong>365.</strong> Terms: 5, 14, 41, 122, 365. So <i>a</i><sub>5</sub> = <strong>365</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 365</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 5, 14, 41, 122, 365.</li><li>So <i>a</i><sub>5</sub> = <strong>365</strong>.</li><li>Enter <strong>365</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>365.</strong> Terms: 5, 14, 41, 122, 365. So <i>a</i><sub>5</sub> = <strong>365</strong>."
     },
     {
       "type": "single_choice",
@@ -417,10 +435,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 3(5) + 3 = 18. Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 3(5) + 3 = 18.</li><li>Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>.</li><li>Matching against the five choices gives <strong>(D) 85</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 3(5) + 3 = 18. Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>."
     },
     {
       "type": "numeric",
@@ -430,10 +449,11 @@
         "value": 1.0,
         "display": "1"
       },
-      "explanationHtml": "<strong>1.</strong> 3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 1</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>.</li><li>Enter <strong>1</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1.</strong> 3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>."
     },
     {
       "type": "numeric",
@@ -443,10 +463,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -477,10 +498,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>.</li><li>Matching against the five choices gives <strong>(B) 164</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>."
     },
     {
       "type": "numeric",
@@ -490,10 +512,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Terms: 2, 2, 2, 2, 2. So <i>a</i><sub>5</sub> = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 2, 2, 2, 2.</li><li>So <i>a</i><sub>5</sub> = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Terms: 2, 2, 2, 2, 2. So <i>a</i><sub>5</sub> = <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -524,10 +547,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 2 = 20. Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(6) = 3(6) + 2 = 20.</li><li>Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>.</li><li>Matching against the five choices gives <strong>(D) 79</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 2 = 20. Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>."
     },
     {
       "type": "numeric",
@@ -537,10 +561,11 @@
         "value": 45.0,
         "display": "45"
       },
-      "explanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>."
     },
     {
       "type": "numeric",
@@ -550,10 +575,11 @@
         "value": 24.0,
         "display": "24"
       },
-      "explanationHtml": "<strong>24.</strong> Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>.</li><li>Enter <strong>24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>24.</strong> Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>."
     },
     {
       "type": "single_choice",
@@ -584,10 +610,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>.</li><li>Matching against the five choices gives <strong>(C) 180</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>."
     },
     {
       "type": "numeric",
@@ -597,10 +624,11 @@
         "value": 123.0,
         "display": "123"
       },
-      "explanationHtml": "<strong>123.</strong> Terms: 3, 6, 15, 42, 123. So <i>a</i><sub>5</sub> = <strong>123</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 123</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 6, 15, 42, 123.</li><li>So <i>a</i><sub>5</sub> = <strong>123</strong>.</li><li>Enter <strong>123</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>123.</strong> Terms: 3, 6, 15, 42, 123. So <i>a</i><sub>5</sub> = <strong>123</strong>."
     },
     {
       "type": "single_choice",
@@ -631,10 +659,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 4(5) + 2 = 22. Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 4(5) + 2 = 22.</li><li>Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>.</li><li>Matching against the five choices gives <strong>(D) 106</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 4(5) + 2 = 22. Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>."
     },
     {
       "type": "numeric",
@@ -644,10 +673,11 @@
         "value": -15.0,
         "display": "-15"
       },
-      "explanationHtml": "<strong>-15.</strong> 3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>.</li><li>Enter <strong>-15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-15.</strong> 3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>."
     },
     {
       "type": "numeric",
@@ -657,10 +687,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -691,10 +722,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>.</li><li>Matching against the five choices gives <strong>(C) 104</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>."
     },
     {
       "type": "numeric",
@@ -704,10 +736,11 @@
         "value": -13.0,
         "display": "-13"
       },
-      "explanationHtml": "<strong>-13.</strong> Terms: 2, 1, -1, -5, -13. So <i>a</i><sub>5</sub> = <strong>-13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -13</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 1, -1, -5, -13.</li><li>So <i>a</i><sub>5</sub> = <strong>-13</strong>.</li><li>Enter <strong>-13</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-13.</strong> Terms: 2, 1, -1, -5, -13. So <i>a</i><sub>5</sub> = <strong>-13</strong>."
     },
     {
       "type": "single_choice",
@@ -738,10 +771,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> First compute <i>g</i>(4) = 2(4) + 2 = 10. Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 2(4) + 2 = 10.</li><li>Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>.</li><li>Matching against the five choices gives <strong>(C) 34</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> First compute <i>g</i>(4) = 2(4) + 2 = 10. Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>."
     },
     {
       "type": "numeric",
@@ -751,10 +785,11 @@
         "value": 32.0,
         "display": "32"
       },
-      "explanationHtml": "<strong>32.</strong> 6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 32</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>.</li><li>Enter <strong>32</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>32.</strong> 6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>."
     },
     {
       "type": "numeric",
@@ -764,10 +799,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>."
     },
     {
       "type": "single_choice",
@@ -798,10 +834,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>.</li><li>Matching against the five choices gives <strong>(B) 44</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>."
     },
     {
       "type": "numeric",
@@ -811,10 +848,11 @@
         "value": 17.0,
         "display": "17"
       },
-      "explanationHtml": "<strong>17.</strong> Terms: 2, 3, 5, 9, 17. So <i>a</i><sub>5</sub> = <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 3, 5, 9, 17.</li><li>So <i>a</i><sub>5</sub> = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>17.</strong> Terms: 2, 3, 5, 9, 17. So <i>a</i><sub>5</sub> = <strong>17</strong>."
     },
     {
       "type": "single_choice",
@@ -845,10 +883,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 2(3) + 4 = 10. Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(3) = 2(3) + 4 = 10.</li><li>Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>.</li><li>Matching against the five choices gives <strong>(D) 43</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 2(3) + 4 = 10. Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>."
     },
     {
       "type": "numeric",
@@ -858,10 +897,11 @@
         "value": -3.0,
         "display": "-3"
       },
-      "explanationHtml": "<strong>-3.</strong> 3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>.</li><li>Enter <strong>-3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-3.</strong> 3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>."
     },
     {
       "type": "numeric",
@@ -871,10 +911,11 @@
         "value": 17.0,
         "display": "17"
       },
-      "explanationHtml": "<strong>17.</strong> Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>17.</strong> Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>."
     },
     {
       "type": "single_choice",
@@ -905,10 +946,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>.</li><li>Matching against the five choices gives <strong>(C) 144</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>."
     },
     {
       "type": "numeric",
@@ -918,10 +960,11 @@
         "value": 244.0,
         "display": "244"
       },
-      "explanationHtml": "<strong>244.</strong> Terms: 4, 10, 28, 82, 244. So <i>a</i><sub>5</sub> = <strong>244</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 244</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 10, 28, 82, 244.</li><li>So <i>a</i><sub>5</sub> = <strong>244</strong>.</li><li>Enter <strong>244</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>244.</strong> Terms: 4, 10, 28, 82, 244. So <i>a</i><sub>5</sub> = <strong>244</strong>."
     },
     {
       "type": "single_choice",
@@ -952,10 +995,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 2(5) + 3 = 13. Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 2(5) + 3 = 13.</li><li>Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>.</li><li>Matching against the five choices gives <strong>(D) 38</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 2(5) + 3 = 13. Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>."
     },
     {
       "type": "numeric",
@@ -965,10 +1009,11 @@
         "value": 30.0,
         "display": "30"
       },
-      "explanationHtml": "<strong>30.</strong> 6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 30</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>.</li><li>Enter <strong>30</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>30.</strong> 6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>."
     },
     {
       "type": "numeric",
@@ -978,10 +1023,11 @@
         "value": 19.0,
         "display": "19"
       },
-      "explanationHtml": "<strong>19.</strong> Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>19.</strong> Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>."
     },
     {
       "type": "single_choice",
@@ -1012,10 +1058,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>.</li><li>Matching against the five choices gives <strong>(C) 88</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>."
     },
     {
       "type": "numeric",
@@ -1025,10 +1072,11 @@
         "value": 163.0,
         "display": "163"
       },
-      "explanationHtml": "<strong>163.</strong> Terms: 3, 7, 19, 55, 163. So <i>a</i><sub>5</sub> = <strong>163</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 163</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 7, 19, 55, 163.</li><li>So <i>a</i><sub>5</sub> = <strong>163</strong>.</li><li>Enter <strong>163</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>163.</strong> Terms: 3, 7, 19, 55, 163. So <i>a</i><sub>5</sub> = <strong>163</strong>."
     },
     {
       "type": "single_choice",
@@ -1059,10 +1107,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 4(4) + 3 = 19.</li><li>Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>.</li><li>Matching against the five choices gives <strong>(D) 32</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>."
     },
     {
       "type": "numeric",
@@ -1072,10 +1121,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> 5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> 5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>."
     },
     {
       "type": "numeric",
@@ -1085,10 +1135,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>."
     },
     {
       "type": "single_choice",
@@ -1119,10 +1170,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>.</li><li>Matching against the five choices gives <strong>(C) 87</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>."
     },
     {
       "type": "numeric",
@@ -1132,10 +1184,11 @@
         "value": 49.0,
         "display": "49"
       },
-      "explanationHtml": "<strong>49.</strong> Terms: 4, 7, 13, 25, 49. So <i>a</i><sub>5</sub> = <strong>49</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 49</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 7, 13, 25, 49.</li><li>So <i>a</i><sub>5</sub> = <strong>49</strong>.</li><li>Enter <strong>49</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>49.</strong> Terms: 4, 7, 13, 25, 49. So <i>a</i><sub>5</sub> = <strong>49</strong>."
     },
     {
       "type": "single_choice",
@@ -1166,10 +1219,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 2(4) + 5 = 13. Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 2(4) + 5 = 13.</li><li>Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>.</li><li>Matching against the five choices gives <strong>(D) 45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 2(4) + 5 = 13. Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>."
     },
     {
       "type": "numeric",
@@ -1179,10 +1233,11 @@
         "value": -4.0,
         "display": "-4"
       },
-      "explanationHtml": "<strong>-4.</strong> 4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>.</li><li>Enter <strong>-4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>-4.</strong> 4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>."
     },
     {
       "type": "numeric",
@@ -1192,10 +1247,11 @@
         "value": 29.0,
         "display": "29"
       },
-      "explanationHtml": "<strong>29.</strong> Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 29</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>.</li><li>Enter <strong>29</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>29.</strong> Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>."
     },
     {
       "type": "single_choice",
@@ -1226,10 +1282,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>.</li><li>Matching against the five choices gives <strong>(C) 101</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>."
     },
     {
       "type": "numeric",
@@ -1239,10 +1296,11 @@
         "value": 19.0,
         "display": "19"
       },
-      "explanationHtml": "<strong>19.</strong> Terms: 4, 5, 7, 11, 19. So <i>a</i><sub>5</sub> = <strong>19</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 5, 7, 11, 19.</li><li>So <i>a</i><sub>5</sub> = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>19.</strong> Terms: 4, 5, 7, 11, 19. So <i>a</i><sub>5</sub> = <strong>19</strong>."
     },
     {
       "type": "single_choice",
@@ -1273,10 +1331,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> First compute <i>g</i>(5) = 3(5) + 1 = 16. Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 3(5) + 1 = 16.</li><li>Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(C) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> First compute <i>g</i>(5) = 3(5) + 1 = 16. Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>."
     },
     {
       "type": "numeric",
@@ -1286,10 +1345,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> 6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> 6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>."
     }
   ]
 }

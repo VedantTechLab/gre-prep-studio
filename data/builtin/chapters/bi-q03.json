@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +10% → 110; −10% → 99, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -45,10 +46,11 @@
         "value": 130.0,
         "display": "130"
       },
-      "explanationHtml": "<strong>130.</strong> 25% of <i>n</i> = 65 → <i>n</i> = 260. Then 50% of 260 = <strong>130</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 130</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>25% of <i>n</i> = 65 → <i>n</i> = 260.</li><li>Then 50% of 260 = <strong>130</strong>.</li><li>Enter <strong>130</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>130.</strong> 25% of <i>n</i> = 65 → <i>n</i> = 260. Then 50% of 260 = <strong>130</strong>."
     },
     {
       "type": "single_choice",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (560 − 400) / 400 = 160/400 = <strong>40%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (560 − 400) / 400 = 160/400 = <strong>40%</strong>.</li><li>Matching against the five choices gives <strong>(C) 40%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (560 − 400) / 400 = 160/400 = <strong>40%</strong>."
     },
     {
       "type": "single_choice",
@@ -113,10 +116,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> $180 × 1.6 × 0.8 = <strong>$230.40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>$180 × 1.6 × 0.8 = <strong>$230.40</strong>.</li><li>Matching against the five choices gives <strong>(C) $230.40</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> $180 × 1.6 × 0.8 = <strong>$230.40</strong>."
     },
     {
       "type": "qc",
@@ -143,10 +147,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 150.</li><li>Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -177,10 +182,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.</li><li>Matching against the five choices gives <strong>(C) 32%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>."
     },
     {
       "type": "qc",
@@ -207,10 +213,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +30% → 130; −30% → 91, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -220,10 +227,11 @@
         "value": 285.0,
         "display": "285"
       },
-      "explanationHtml": "<strong>285.</strong> 25% of <i>n</i> = 95 → <i>n</i> = 380. Then 75% of 380 = <strong>285</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 285</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>25% of <i>n</i> = 95 → <i>n</i> = 380.</li><li>Then 75% of 380 = <strong>285</strong>.</li><li>Enter <strong>285</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>285.</strong> 25% of <i>n</i> = 95 → <i>n</i> = 380. Then 75% of 380 = <strong>285</strong>."
     },
     {
       "type": "single_choice",
@@ -254,10 +262,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (170 − 125) / 125 = 45/125 = <strong>36%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (170 − 125) / 125 = 45/125 = <strong>36%</strong>.</li><li>Matching against the five choices gives <strong>(C) 36%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (170 − 125) / 125 = 45/125 = <strong>36%</strong>."
     },
     {
       "type": "single_choice",
@@ -288,10 +297,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> $60 × 1.25 × 0.9 = <strong>$67.50</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>$60 × 1.25 × 0.9 = <strong>$67.50</strong>.</li><li>Matching against the five choices gives <strong>(B) $67.50</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> $60 × 1.25 × 0.9 = <strong>$67.50</strong>."
     },
     {
       "type": "qc",
@@ -318,10 +328,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 60% of 120 = <strong>72</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 120.</li><li>Quantity B = 60% of 120 = <strong>72</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 60% of 120 = <strong>72</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -352,10 +363,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.</li><li>Matching against the five choices gives <strong>(D) 43%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>."
     },
     {
       "type": "qc",
@@ -382,10 +394,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +10% → 110; −10% → 99, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -395,10 +408,11 @@
         "value": 210.0,
         "display": "210"
       },
-      "explanationHtml": "<strong>210.</strong> 25% of <i>n</i> = 70 → <i>n</i> = 280. Then 75% of 280 = <strong>210</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 210</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>25% of <i>n</i> = 70 → <i>n</i> = 280.</li><li>Then 75% of 280 = <strong>210</strong>.</li><li>Enter <strong>210</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>210.</strong> 25% of <i>n</i> = 70 → <i>n</i> = 280. Then 75% of 280 = <strong>210</strong>."
     },
     {
       "type": "single_choice",
@@ -429,10 +443,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (150 − 125) / 125 = 25/125 = <strong>20%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (150 − 125) / 125 = 25/125 = <strong>20%</strong>.</li><li>Matching against the five choices gives <strong>(C) 20%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (150 − 125) / 125 = 25/125 = <strong>20%</strong>."
     },
     {
       "type": "single_choice",
@@ -463,10 +478,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> $220 × 1.25 × 0.9 = <strong>$247.50</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>$220 × 1.25 × 0.9 = <strong>$247.50</strong>.</li><li>Matching against the five choices gives <strong>(C) $247.50</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> $220 × 1.25 × 0.9 = <strong>$247.50</strong>."
     },
     {
       "type": "qc",
@@ -493,10 +509,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 150.</li><li>Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -527,10 +544,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.</li><li>Matching against the five choices gives <strong>(D) 56.2%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>."
     },
     {
       "type": "qc",
@@ -557,10 +575,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -570,10 +589,11 @@
         "value": 165.0,
         "display": "165"
       },
-      "explanationHtml": "<strong>165.</strong> 40% of <i>n</i> = 88 → <i>n</i> = 220. Then 75% of 220 = <strong>165</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 165</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>40% of <i>n</i> = 88 → <i>n</i> = 220.</li><li>Then 75% of 220 = <strong>165</strong>.</li><li>Enter <strong>165</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>165.</strong> 40% of <i>n</i> = 88 → <i>n</i> = 220. Then 75% of 220 = <strong>165</strong>."
     },
     {
       "type": "single_choice",
@@ -604,10 +624,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (420 − 350) / 350 = 70/350 = <strong>20%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (420 − 350) / 350 = 70/350 = <strong>20%</strong>.</li><li>Matching against the five choices gives <strong>(C) 20%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (420 − 350) / 350 = 70/350 = <strong>20%</strong>."
     },
     {
       "type": "numeric",
@@ -617,10 +638,11 @@
         "value": 135.0,
         "display": "$135"
       },
-      "explanationHtml": "<strong>$135.</strong> Marked up: $120 × 1.25 = $150. After 10% off: $150 × 0.9 = <strong>$135</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $135</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $120 × 1.25 = $150.</li><li>After 10% off: $150 × 0.9 = <strong>$135</strong>.</li><li>Enter <strong>$135</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$135.</strong> Marked up: $120 × 1.25 = $150. After 10% off: $150 × 0.9 = <strong>$135</strong>."
     },
     {
       "type": "qc",
@@ -647,10 +669,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 75% of 160 = <strong>120</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 160.</li><li>Quantity B = 75% of 160 = <strong>120</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 75% of 160 = <strong>120</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -681,10 +704,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.2 = 144, a net increase of <strong>44%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.2 × 1.2 = 144, a net increase of <strong>44%</strong>.</li><li>Matching against the five choices gives <strong>(C) 44%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.2 = 144, a net increase of <strong>44%</strong>."
     },
     {
       "type": "qc",
@@ -711,10 +735,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +30% → 130; −30% → 91, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -724,10 +749,11 @@
         "value": 60.0,
         "display": "60"
       },
-      "explanationHtml": "<strong>60.</strong> 35% of <i>n</i> = 28 → <i>n</i> = 80. Then 75% of 80 = <strong>60</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 60</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>35% of <i>n</i> = 28 → <i>n</i> = 80.</li><li>Then 75% of 80 = <strong>60</strong>.</li><li>Enter <strong>60</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>60.</strong> 35% of <i>n</i> = 28 → <i>n</i> = 80. Then 75% of 80 = <strong>60</strong>."
     },
     {
       "type": "single_choice",
@@ -758,10 +784,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (522 − 450) / 450 = 72/450 = <strong>16%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (522 − 450) / 450 = 72/450 = <strong>16%</strong>.</li><li>Matching against the five choices gives <strong>(C) 16%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (522 − 450) / 450 = 72/450 = <strong>16%</strong>."
     },
     {
       "type": "numeric",
@@ -771,10 +798,11 @@
         "value": 150.0,
         "display": "$150"
       },
-      "explanationHtml": "<strong>$150.</strong> Marked up: $160 × 1.25 = $200. After 25% off: $200 × 0.75 = <strong>$150</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $150</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $160 × 1.25 = $200.</li><li>After 25% off: $200 × 0.75 = <strong>$150</strong>.</li><li>Enter <strong>$150</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$150.</strong> Marked up: $160 × 1.25 = $200. After 25% off: $200 × 0.75 = <strong>$150</strong>."
     },
     {
       "type": "qc",
@@ -801,10 +829,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 75% of 120 = <strong>90</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 120.</li><li>Quantity B = 75% of 120 = <strong>90</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 75% of 120 = <strong>90</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -835,10 +864,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.</li><li>Matching against the five choices gives <strong>(D) 56.2%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>."
     },
     {
       "type": "qc",
@@ -865,10 +895,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -878,10 +909,11 @@
         "value": 40.0,
         "display": "40"
       },
-      "explanationHtml": "<strong>40.</strong> 20% of <i>n</i> = 16 → <i>n</i> = 80. Then 50% of 80 = <strong>40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 40</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>20% of <i>n</i> = 16 → <i>n</i> = 80.</li><li>Then 50% of 80 = <strong>40</strong>.</li><li>Enter <strong>40</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>40.</strong> 20% of <i>n</i> = 16 → <i>n</i> = 80. Then 50% of 80 = <strong>40</strong>."
     },
     {
       "type": "single_choice",
@@ -912,10 +944,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (540 − 375) / 375 = 165/375 = <strong>44%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (540 − 375) / 375 = 165/375 = <strong>44%</strong>.</li><li>Matching against the five choices gives <strong>(C) 44%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (540 − 375) / 375 = 165/375 = <strong>44%</strong>."
     },
     {
       "type": "single_choice",
@@ -946,10 +979,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> $80 × 1.8 × 0.8 = <strong>$115.20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>$80 × 1.8 × 0.8 = <strong>$115.20</strong>.</li><li>Matching against the five choices gives <strong>(B) $115.20</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> $80 × 1.8 × 0.8 = <strong>$115.20</strong>."
     },
     {
       "type": "qc",
@@ -976,10 +1010,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 80% of 120 = <strong>96</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 120.</li><li>Quantity B = 80% of 120 = <strong>96</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 80% of 120 = <strong>96</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -1010,10 +1045,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.</li><li>Matching against the five choices gives <strong>(D) 43%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>."
     },
     {
       "type": "qc",
@@ -1040,10 +1076,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +10% → 110; −10% → 99, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -1053,10 +1090,11 @@
         "value": 144.0,
         "display": "144"
       },
-      "explanationHtml": "<strong>144.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 120% of 120 = <strong>144</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 144</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>25% of <i>n</i> = 30 → <i>n</i> = 120.</li><li>Then 120% of 120 = <strong>144</strong>.</li><li>Enter <strong>144</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>144.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 120% of 120 = <strong>144</strong>."
     },
     {
       "type": "single_choice",
@@ -1087,10 +1125,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (476 − 350) / 350 = 126/350 = <strong>36%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (476 − 350) / 350 = 126/350 = <strong>36%</strong>.</li><li>Matching against the five choices gives <strong>(C) 36%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (476 − 350) / 350 = 126/350 = <strong>36%</strong>."
     },
     {
       "type": "numeric",
@@ -1100,10 +1139,11 @@
         "value": 81.0,
         "display": "$81"
       },
-      "explanationHtml": "<strong>$81.</strong> Marked up: $60 × 1.8 = $108. After 25% off: $108 × 0.75 = <strong>$81</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $81</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $60 × 1.8 = $108.</li><li>After 25% off: $108 × 0.75 = <strong>$81</strong>.</li><li>Enter <strong>$81</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$81.</strong> Marked up: $60 × 1.8 = $108. After 25% off: $108 × 0.75 = <strong>$81</strong>."
     },
     {
       "type": "qc",
@@ -1130,10 +1170,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 80% of 160 = <strong>128</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 160.</li><li>Quantity B = 80% of 160 = <strong>128</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 80% of 160 = <strong>128</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -1164,10 +1205,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.2 = 150, a net increase of <strong>50%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.25 × 1.2 = 150, a net increase of <strong>50%</strong>.</li><li>Matching against the five choices gives <strong>(D) 50%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.2 = 150, a net increase of <strong>50%</strong>."
     },
     {
       "type": "qc",
@@ -1194,10 +1236,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +40% → 140; −40% → 84, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +40% → 140; −40% → 84, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +40% → 140; −40% → 84, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -1207,10 +1250,11 @@
         "value": 256.0,
         "display": "256"
       },
-      "explanationHtml": "<strong>256.</strong> 15% of <i>n</i> = 48 → <i>n</i> = 320. Then 80% of 320 = <strong>256</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 256</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>15% of <i>n</i> = 48 → <i>n</i> = 320.</li><li>Then 80% of 320 = <strong>256</strong>.</li><li>Enter <strong>256</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>256.</strong> 15% of <i>n</i> = 48 → <i>n</i> = 320. Then 80% of 320 = <strong>256</strong>."
     },
     {
       "type": "single_choice",
@@ -1241,10 +1285,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (406 − 350) / 350 = 56/350 = <strong>16%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (406 − 350) / 350 = 56/350 = <strong>16%</strong>.</li><li>Matching against the five choices gives <strong>(C) 16%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (406 − 350) / 350 = 56/350 = <strong>16%</strong>."
     },
     {
       "type": "numeric",
@@ -1254,10 +1299,11 @@
         "value": 240.0,
         "display": "$240"
       },
-      "explanationHtml": "<strong>$240.</strong> Marked up: $200 × 1.5 = $300. After 20% off: $300 × 0.8 = <strong>$240</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $240</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $200 × 1.5 = $300.</li><li>After 20% off: $300 × 0.8 = <strong>$240</strong>.</li><li>Enter <strong>$240</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$240.</strong> Marked up: $200 × 1.5 = $300. After 20% off: $300 × 0.8 = <strong>$240</strong>."
     },
     {
       "type": "qc",
@@ -1284,10 +1330,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 65% of 160 = <strong>104</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 160.</li><li>Quantity B = 65% of 160 = <strong>104</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 65% of 160 = <strong>104</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -1318,10 +1365,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.1 × 1.25 = 137.5, a net increase of <strong>37.5%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.1 × 1.25 = 137.5, a net increase of <strong>37.5%</strong>.</li><li>Matching against the five choices gives <strong>(D) 37.5%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.1 × 1.25 = 137.5, a net increase of <strong>37.5%</strong>."
     },
     {
       "type": "qc",
@@ -1348,10 +1396,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +10% → 110; −10% → 99, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -1361,10 +1410,11 @@
         "value": 112.0,
         "display": "112"
       },
-      "explanationHtml": "<strong>112.</strong> 45% of <i>n</i> = 63 → <i>n</i> = 140. Then 80% of 140 = <strong>112</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 112</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>45% of <i>n</i> = 63 → <i>n</i> = 140.</li><li>Then 80% of 140 = <strong>112</strong>.</li><li>Enter <strong>112</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>112.</strong> 45% of <i>n</i> = 63 → <i>n</i> = 140. Then 80% of 140 = <strong>112</strong>."
     },
     {
       "type": "single_choice",
@@ -1395,10 +1445,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (272 − 200) / 200 = 72/200 = <strong>36%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (272 − 200) / 200 = 72/200 = <strong>36%</strong>.</li><li>Matching against the five choices gives <strong>(C) 36%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (272 − 200) / 200 = 72/200 = <strong>36%</strong>."
     },
     {
       "type": "numeric",
@@ -1408,10 +1459,11 @@
         "value": 126.0,
         "display": "$126"
       },
-      "explanationHtml": "<strong>$126.</strong> Marked up: $80 × 1.75 = $140. After 10% off: $140 × 0.9 = <strong>$126</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $126</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $80 × 1.75 = $140.</li><li>After 10% off: $140 × 0.9 = <strong>$126</strong>.</li><li>Enter <strong>$126</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$126.</strong> Marked up: $80 × 1.75 = $140. After 10% off: $140 × 0.9 = <strong>$126</strong>."
     },
     {
       "type": "qc",
@@ -1438,10 +1490,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 65% of 120 = <strong>78</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 120.</li><li>Quantity B = 65% of 120 = <strong>78</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 65% of 120 = <strong>78</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -1472,10 +1525,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.2 × 1.25 = 150, a net increase of <strong>50%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.2 × 1.25 = 150, a net increase of <strong>50%</strong>.</li><li>Matching against the five choices gives <strong>(D) 50%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.2 × 1.25 = 150, a net increase of <strong>50%</strong>."
     },
     {
       "type": "qc",
@@ -1502,10 +1556,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Start at 100: +25% → 125; −25% → 93.75, which is always less than 100.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Start at 100: +25% → 125; −25% → 93.75, which is always less than 100.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Start at 100: +25% → 125; −25% → 93.75, which is always less than 100."
     },
     {
       "type": "numeric",
@@ -1515,10 +1570,11 @@
         "value": 60.0,
         "display": "60"
       },
-      "explanationHtml": "<strong>60.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 50% of 120 = <strong>60</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: 60</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>25% of <i>n</i> = 30 → <i>n</i> = 120.</li><li>Then 50% of 120 = <strong>60</strong>.</li><li>Enter <strong>60</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>60.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 50% of 120 = <strong>60</strong>."
     },
     {
       "type": "single_choice",
@@ -1549,10 +1605,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Percent increase = (245 − 175) / 175 = 70/175 = <strong>40%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Percent increase = (245 − 175) / 175 = 70/175 = <strong>40%</strong>.</li><li>Matching against the five choices gives <strong>(C) 40%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Percent increase = (245 − 175) / 175 = 70/175 = <strong>40%</strong>."
     },
     {
       "type": "numeric",
@@ -1562,10 +1619,11 @@
         "value": 297.0,
         "display": "$297"
       },
-      "explanationHtml": "<strong>$297.</strong> Marked up: $220 × 1.5 = $330. After 10% off: $330 × 0.9 = <strong>$297</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: $297</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Marked up: $220 × 1.5 = $330.</li><li>After 10% off: $330 × 0.9 = <strong>$297</strong>.</li><li>Enter <strong>$297</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$297.</strong> Marked up: $220 × 1.5 = $330. After 10% off: $330 × 0.9 = <strong>$297</strong>."
     },
     {
       "type": "qc",
@@ -1592,10 +1650,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 80% of 150 = <strong>120</strong> vs Quantity A = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Let <i>y</i> = 100, so <i>x</i> = 150.</li><li>Quantity B = 80% of 150 = <strong>120</strong> vs Quantity A = <strong>100</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 80% of 150 = <strong>120</strong> vs Quantity A = <strong>100</strong>."
     },
     {
       "type": "single_choice",
@@ -1626,10 +1685,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Percent Change & Multipliers</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.</li><li>Matching against the five choices gives <strong>(C) 32%</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>."
     }
   ]
 }

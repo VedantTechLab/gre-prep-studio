@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (15) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (15) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (15) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -45,10 +46,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 5 = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 5 = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 5 = <strong>20</strong>."
     },
     {
       "type": "single_choice",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (124 − 112) / 6 = 12/6 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (124 − 112) / 6 = 12/6 = <strong>2</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (124 − 112) / 6 = 12/6 = <strong>2</strong>."
     },
     {
       "type": "qc",
@@ -109,10 +112,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -139,10 +143,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -169,10 +174,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (36) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (36) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (36) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -182,10 +188,11 @@
         "value": 24.0,
         "display": "24"
       },
-      "explanationHtml": "<strong>24.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 6 = <strong>24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 6 = <strong>24</strong>.</li><li>Enter <strong>24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>24.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 6 = <strong>24</strong>."
     },
     {
       "type": "single_choice",
@@ -216,10 +223,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (110 − 101) / 9 = 9/9 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (110 − 101) / 9 = 9/9 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (110 − 101) / 9 = 9/9 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -246,10 +254,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -276,10 +285,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -306,10 +316,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (22) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (22) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (22) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -319,10 +330,11 @@
         "value": 25.0,
         "display": "25"
       },
-      "explanationHtml": "<strong>25.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 5 = <strong>25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 5 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>25.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 5 = <strong>25</strong>."
     },
     {
       "type": "single_choice",
@@ -353,10 +365,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (83 − 76) / 7 = 7/7 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (83 − 76) / 7 = 7/7 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (83 − 76) / 7 = 7/7 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -383,10 +396,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -413,10 +427,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -443,10 +458,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (6) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (6) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (6) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -456,10 +472,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 5 = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 5 = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 5 = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -490,10 +507,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (128 − 110) / 6 = 18/6 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (128 − 110) / 6 = 18/6 = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (128 − 110) / 6 = 18/6 = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -520,10 +538,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -550,10 +569,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -580,10 +600,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (25) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (25) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (25) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -593,10 +614,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -627,10 +649,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (140 − 116) / 12 = 24/12 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (140 − 116) / 12 = 24/12 = <strong>2</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (140 − 116) / 12 = 24/12 = <strong>2</strong>."
     },
     {
       "type": "qc",
@@ -657,10 +680,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -687,10 +711,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -717,10 +742,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (38) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (38) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (38) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -730,10 +756,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -764,10 +791,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (111 − 89) / 11 = 22/11 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (111 − 89) / 11 = 22/11 = <strong>2</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (111 − 89) / 11 = 22/11 = <strong>2</strong>."
     },
     {
       "type": "qc",
@@ -794,10 +822,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -824,10 +853,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -854,10 +884,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (11) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (11) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (11) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -867,10 +898,11 @@
         "value": 45.0,
         "display": "45"
       },
-      "explanationHtml": "<strong>45.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 9 = <strong>45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 9 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>45.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 9 = <strong>45</strong>."
     },
     {
       "type": "single_choice",
@@ -901,10 +933,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (122 − 107) / 5 = 15/5 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (122 − 107) / 5 = 15/5 = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (122 − 107) / 5 = 15/5 = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -931,10 +964,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -961,10 +995,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -991,10 +1026,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (27) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (27) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (27) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -1004,10 +1040,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>."
     },
     {
       "type": "single_choice",
@@ -1038,10 +1075,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (96 − 85) / 11 = 11/11 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (96 − 85) / 11 = 11/11 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (96 − 85) / 11 = 11/11 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -1068,10 +1106,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -1098,10 +1137,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -1128,10 +1168,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (21) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (21) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (21) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -1141,10 +1182,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 6 = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 6 = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 6 = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -1175,10 +1217,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (74 − 70) / 4 = 4/4 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (74 − 70) / 4 = 4/4 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (74 − 70) / 4 = 4/4 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -1205,10 +1248,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -1235,10 +1279,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -1265,10 +1310,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (33) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (33) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (33) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -1278,10 +1324,11 @@
         "value": 40.0,
         "display": "40"
       },
-      "explanationHtml": "<strong>40.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 8 = <strong>40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 40</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 8 = <strong>40</strong>.</li><li>Enter <strong>40</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>40.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 8 = <strong>40</strong>."
     },
     {
       "type": "single_choice",
@@ -1312,10 +1359,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (75 − 64) / 11 = 11/11 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (75 − 64) / 11 = 11/11 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (75 − 64) / 11 = 11/11 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -1342,10 +1390,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -1372,10 +1421,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -1402,10 +1452,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (32) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (32) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (32) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -1415,10 +1466,11 @@
         "value": 16.0,
         "display": "16"
       },
-      "explanationHtml": "<strong>16.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 8 = <strong>16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 16</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 8 = <strong>16</strong>.</li><li>Enter <strong>16</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>16.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 8 = <strong>16</strong>."
     },
     {
       "type": "single_choice",
@@ -1449,10 +1501,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (125 − 98) / 9 = 27/9 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (125 − 98) / 9 = 27/9 = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (125 − 98) / 9 = 27/9 = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1479,10 +1532,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -1509,10 +1563,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     },
     {
       "type": "qc",
@@ -1539,10 +1594,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Adding a constant (19) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Adding a constant (19) shifts all values equally without changing spread, so both sets have the exact same standard deviation.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Adding a constant (19) shifts all values equally without changing spread, so both sets have the exact same standard deviation."
     },
     {
       "type": "numeric",
@@ -1552,10 +1608,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>."
     },
     {
       "type": "single_choice",
@@ -1586,10 +1643,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (89 − 80) / 9 = 9/9 = <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>z</i> = (89 − 80) / 9 = 9/9 = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(B) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>z</i> = (89 − 80) / 9 = 9/9 = <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -1616,10 +1674,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%."
     },
     {
       "type": "qc",
@@ -1646,10 +1705,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Standard Deviation & Normal Curve</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y."
     }
   ]
 }

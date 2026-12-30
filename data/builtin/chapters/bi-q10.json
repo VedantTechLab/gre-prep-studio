@@ -15,10 +15,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> 432 = 2<sup>4</sup> · 3<sup>3</sup>. Number of factors = (4+1)(3+1) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>432 = 2<sup>4</sup> · 3<sup>3</sup>.</li><li>Number of factors = (4+1)(3+1) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> 432 = 2<sup>4</sup> · 3<sup>3</sup>. Number of factors = (4+1)(3+1) = <strong>20</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 132 = 12 × 11. The largest prime factor is <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 132 = 12 × 11.</li><li>The largest prime factor is <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(D) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 132 = 12 × 11. The largest prime factor is <strong>11</strong>."
     },
     {
       "type": "numeric",
@@ -62,10 +64,11 @@
         "value": 0.0,
         "display": "0"
       },
-      "explanationHtml": "<strong>0.</strong> Test <i>n</i> = 4: 2<i>n</i> = 8. Dividing 8 by 8 leaves remainder <strong>0</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 0</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 4: 2<i>n</i> = 8.</li><li>Dividing 8 by 8 leaves remainder <strong>0</strong>.</li><li>Enter <strong>0</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>0.</strong> Test <i>n</i> = 4: 2<i>n</i> = 8. Dividing 8 by 8 leaves remainder <strong>0</strong>."
     },
     {
       "type": "single_choice",
@@ -96,10 +99,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 14 mod 4 yields units digit <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 9 repeat cyclically.</li><li>Reducing exponent 14 mod 4 yields units digit <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(A) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 14 mod 4 yields units digit <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -126,10 +130,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(16, 24) = 48, and GCD(16, 24) = 8. 8 × 6 = 48. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(16, 24) = 48, and GCD(16, 24) = 8.</li><li>8 × 6 = 48.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(16, 24) = 48, and GCD(16, 24) = 8. 8 × 6 = 48. They are equal."
     },
     {
       "type": "numeric",
@@ -139,10 +144,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> 144 = 2<sup>4</sup> · 3<sup>2</sup>. Number of factors = (4+1)(2+1) = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>144 = 2<sup>4</sup> · 3<sup>2</sup>.</li><li>Number of factors = (4+1)(2+1) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> 144 = 2<sup>4</sup> · 3<sup>2</sup>. Number of factors = (4+1)(2+1) = <strong>15</strong>."
     },
     {
       "type": "single_choice",
@@ -173,10 +179,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 52 = 4 × 13. The largest prime factor is <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 52 = 4 × 13.</li><li>The largest prime factor is <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(D) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 52 = 4 × 13. The largest prime factor is <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -186,10 +193,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Test <i>n</i> = 4: 3<i>n</i> = 12. Dividing 12 by 5 leaves remainder <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 4: 3<i>n</i> = 12.</li><li>Dividing 12 by 5 leaves remainder <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Test <i>n</i> = 4: 3<i>n</i> = 12. Dividing 12 by 5 leaves remainder <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -220,10 +228,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 33 mod 4 yields units digit <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 3 repeat cyclically.</li><li>Reducing exponent 33 mod 4 yields units digit <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 33 mod 4 yields units digit <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -250,10 +259,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(15, 20) = 60, and GCD(15, 20) = 5.</li><li>5 × 12 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -263,10 +273,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> 36 = 2<sup>2</sup> · 3<sup>2</sup>. Number of factors = (2+1)(2+1) = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>36 = 2<sup>2</sup> · 3<sup>2</sup>.</li><li>Number of factors = (2+1)(2+1) = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> 36 = 2<sup>2</sup> · 3<sup>2</sup>. Number of factors = (2+1)(2+1) = <strong>9</strong>."
     },
     {
       "type": "single_choice",
@@ -297,10 +308,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 260 = 20 × 13. The largest prime factor is <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 260 = 20 × 13.</li><li>The largest prime factor is <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(D) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 260 = 20 × 13. The largest prime factor is <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -310,10 +322,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 9 leaves remainder <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 3: 2<i>n</i> = 6.</li><li>Dividing 6 by 9 leaves remainder <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 9 leaves remainder <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -344,10 +357,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 39 mod 4 yields units digit <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 3 repeat cyclically.</li><li>Reducing exponent 39 mod 4 yields units digit <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 39 mod 4 yields units digit <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -374,10 +388,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(15, 20) = 60, and GCD(15, 20) = 5.</li><li>5 × 12 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -387,10 +402,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> 18 = 2<sup>1</sup> · 3<sup>2</sup>. Number of factors = (1+1)(2+1) = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>18 = 2<sup>1</sup> · 3<sup>2</sup>.</li><li>Number of factors = (1+1)(2+1) = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> 18 = 2<sup>1</sup> · 3<sup>2</sup>. Number of factors = (1+1)(2+1) = <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -421,10 +437,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 84 = 12 × 7. The largest prime factor is <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 84 = 12 × 7.</li><li>The largest prime factor is <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 84 = 12 × 7. The largest prime factor is <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -434,10 +451,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Test <i>n</i> = 2: 2<i>n</i> = 4. Dividing 4 by 6 leaves remainder <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 2: 2<i>n</i> = 4.</li><li>Dividing 4 by 6 leaves remainder <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Test <i>n</i> = 2: 2<i>n</i> = 4. Dividing 4 by 6 leaves remainder <strong>4</strong>."
     },
     {
       "type": "single_choice",
@@ -468,10 +486,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 3 repeat cyclically.</li><li>Reducing exponent 25 mod 4 yields units digit <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -498,10 +517,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(15, 20) = 60, and GCD(15, 20) = 5.</li><li>5 × 12 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(15, 20) = 60, and GCD(15, 20) = 5. 5 × 12 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -511,10 +531,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> 54 = 2<sup>1</sup> · 3<sup>3</sup>. Number of factors = (1+1)(3+1) = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>54 = 2<sup>1</sup> · 3<sup>3</sup>.</li><li>Number of factors = (1+1)(3+1) = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> 54 = 2<sup>1</sup> · 3<sup>3</sup>. Number of factors = (1+1)(3+1) = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -545,10 +566,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 204 = 12 × 17. The largest prime factor is <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 204 = 12 × 17.</li><li>The largest prime factor is <strong>17</strong>.</li><li>Matching against the five choices gives <strong>(D) 17</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 204 = 12 × 17. The largest prime factor is <strong>17</strong>."
     },
     {
       "type": "numeric",
@@ -558,10 +580,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Test <i>n</i> = 4: 3<i>n</i> = 12. Dividing 12 by 5 leaves remainder <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 4: 3<i>n</i> = 12.</li><li>Dividing 12 by 5 leaves remainder <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Test <i>n</i> = 4: 3<i>n</i> = 12. Dividing 12 by 5 leaves remainder <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -592,10 +615,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 26 mod 4 yields units digit <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 7 repeat cyclically.</li><li>Reducing exponent 26 mod 4 yields units digit <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(E) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 26 mod 4 yields units digit <strong>9</strong>."
     },
     {
       "type": "qc",
@@ -622,10 +646,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(20, 30) = 60, and GCD(20, 30) = 10.</li><li>10 × 6 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -635,10 +660,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> 18 = 2<sup>1</sup> · 3<sup>2</sup>. Number of factors = (1+1)(2+1) = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>18 = 2<sup>1</sup> · 3<sup>2</sup>.</li><li>Number of factors = (1+1)(2+1) = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> 18 = 2<sup>1</sup> · 3<sup>2</sup>. Number of factors = (1+1)(2+1) = <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -669,10 +695,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 220 = 20 × 11. The largest prime factor is <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 220 = 20 × 11.</li><li>The largest prime factor is <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(D) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 220 = 20 × 11. The largest prime factor is <strong>11</strong>."
     },
     {
       "type": "numeric",
@@ -682,10 +709,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 9 leaves remainder <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 3: 2<i>n</i> = 6.</li><li>Dividing 6 by 9 leaves remainder <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 9 leaves remainder <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -716,10 +744,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 19 mod 4 yields units digit <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 7 repeat cyclically.</li><li>Reducing exponent 19 mod 4 yields units digit <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 19 mod 4 yields units digit <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -746,10 +775,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(12, 18) = 36, and GCD(12, 18) = 6. 6 × 6 = 36. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(12, 18) = 36, and GCD(12, 18) = 6.</li><li>6 × 6 = 36.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(12, 18) = 36, and GCD(12, 18) = 6. 6 × 6 = 36. They are equal."
     },
     {
       "type": "numeric",
@@ -759,10 +789,11 @@
         "value": 16.0,
         "display": "16"
       },
-      "explanationHtml": "<strong>16.</strong> 216 = 2<sup>3</sup> · 3<sup>3</sup>. Number of factors = (3+1)(3+1) = <strong>16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 16</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>216 = 2<sup>3</sup> · 3<sup>3</sup>.</li><li>Number of factors = (3+1)(3+1) = <strong>16</strong>.</li><li>Enter <strong>16</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>16.</strong> 216 = 2<sup>3</sup> · 3<sup>3</sup>. Number of factors = (3+1)(3+1) = <strong>16</strong>."
     },
     {
       "type": "single_choice",
@@ -793,10 +824,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 260 = 20 × 13. The largest prime factor is <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 260 = 20 × 13.</li><li>The largest prime factor is <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(D) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 260 = 20 × 13. The largest prime factor is <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -806,10 +838,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Test <i>n</i> = 3: 4<i>n</i> = 12. Dividing 12 by 8 leaves remainder <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 3: 4<i>n</i> = 12.</li><li>Dividing 12 by 8 leaves remainder <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Test <i>n</i> = 3: 4<i>n</i> = 12. Dividing 12 by 8 leaves remainder <strong>4</strong>."
     },
     {
       "type": "single_choice",
@@ -840,10 +873,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 13 mod 4 yields units digit <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 9 repeat cyclically.</li><li>Reducing exponent 13 mod 4 yields units digit <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(E) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 13 mod 4 yields units digit <strong>9</strong>."
     },
     {
       "type": "qc",
@@ -870,10 +904,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(14, 21) = 42, and GCD(14, 21) = 7. 7 × 6 = 42. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(14, 21) = 42, and GCD(14, 21) = 7.</li><li>7 × 6 = 42.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(14, 21) = 42, and GCD(14, 21) = 7. 7 × 6 = 42. They are equal."
     },
     {
       "type": "numeric",
@@ -883,10 +918,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> 432 = 2<sup>4</sup> · 3<sup>3</sup>. Number of factors = (4+1)(3+1) = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>432 = 2<sup>4</sup> · 3<sup>3</sup>.</li><li>Number of factors = (4+1)(3+1) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> 432 = 2<sup>4</sup> · 3<sup>3</sup>. Number of factors = (4+1)(3+1) = <strong>20</strong>."
     },
     {
       "type": "single_choice",
@@ -917,10 +953,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 105 = 15 × 7. The largest prime factor is <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 105 = 15 × 7.</li><li>The largest prime factor is <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 105 = 15 × 7. The largest prime factor is <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -930,10 +967,11 @@
         "value": 1.0,
         "display": "1"
       },
-      "explanationHtml": "<strong>1.</strong> Test <i>n</i> = 4: 4<i>n</i> = 16. Dividing 16 by 5 leaves remainder <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 1</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 4: 4<i>n</i> = 16.</li><li>Dividing 16 by 5 leaves remainder <strong>1</strong>.</li><li>Enter <strong>1</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1.</strong> Test <i>n</i> = 4: 4<i>n</i> = 16. Dividing 16 by 5 leaves remainder <strong>1</strong>."
     },
     {
       "type": "single_choice",
@@ -964,10 +1002,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 22 mod 4 yields units digit <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 7 repeat cyclically.</li><li>Reducing exponent 22 mod 4 yields units digit <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(E) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 22 mod 4 yields units digit <strong>9</strong>."
     },
     {
       "type": "qc",
@@ -994,10 +1033,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(20, 30) = 60, and GCD(20, 30) = 10.</li><li>10 × 6 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -1007,10 +1047,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> 108 = 2<sup>2</sup> · 3<sup>3</sup>. Number of factors = (2+1)(3+1) = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>108 = 2<sup>2</sup> · 3<sup>3</sup>.</li><li>Number of factors = (2+1)(3+1) = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> 108 = 2<sup>2</sup> · 3<sup>3</sup>. Number of factors = (2+1)(3+1) = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -1041,10 +1082,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 105 = 15 × 7. The largest prime factor is <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 105 = 15 × 7.</li><li>The largest prime factor is <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 105 = 15 × 7. The largest prime factor is <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -1054,10 +1096,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Test <i>n</i> = 2: 4<i>n</i> = 8. Dividing 8 by 6 leaves remainder <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 2: 4<i>n</i> = 8.</li><li>Dividing 8 by 6 leaves remainder <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Test <i>n</i> = 2: 4<i>n</i> = 8. Dividing 8 by 6 leaves remainder <strong>2</strong>."
     },
     {
       "type": "single_choice",
@@ -1088,10 +1131,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 9 repeat cyclically.</li><li>Reducing exponent 25 mod 4 yields units digit <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(E) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Units digits of powers of 9 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>9</strong>."
     },
     {
       "type": "qc",
@@ -1118,10 +1162,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(20, 30) = 60, and GCD(20, 30) = 10.</li><li>10 × 6 = 60.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(20, 30) = 60, and GCD(20, 30) = 10. 10 × 6 = 60. They are equal."
     },
     {
       "type": "numeric",
@@ -1131,10 +1176,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> 48 = 2<sup>4</sup> · 3<sup>1</sup>. Number of factors = (4+1)(1+1) = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>48 = 2<sup>4</sup> · 3<sup>1</sup>.</li><li>Number of factors = (4+1)(1+1) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> 48 = 2<sup>4</sup> · 3<sup>1</sup>. Number of factors = (4+1)(1+1) = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -1165,10 +1211,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 190 = 10 × 19. The largest prime factor is <strong>19</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 190 = 10 × 19.</li><li>The largest prime factor is <strong>19</strong>.</li><li>Matching against the five choices gives <strong>(D) 19</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 190 = 10 × 19. The largest prime factor is <strong>19</strong>."
     },
     {
       "type": "numeric",
@@ -1178,10 +1225,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Test <i>n</i> = 7: 2<i>n</i> = 14. Dividing 14 by 8 leaves remainder <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 7: 2<i>n</i> = 14.</li><li>Dividing 14 by 8 leaves remainder <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Test <i>n</i> = 7: 2<i>n</i> = 14. Dividing 14 by 8 leaves remainder <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -1212,10 +1260,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 47 mod 4 yields units digit <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 3 repeat cyclically.</li><li>Reducing exponent 47 mod 4 yields units digit <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 47 mod 4 yields units digit <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -1242,10 +1291,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(14, 21) = 42, and GCD(14, 21) = 7. 7 × 6 = 42. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(14, 21) = 42, and GCD(14, 21) = 7.</li><li>7 × 6 = 42.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(14, 21) = 42, and GCD(14, 21) = 7. 7 × 6 = 42. They are equal."
     },
     {
       "type": "numeric",
@@ -1255,10 +1305,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> 48 = 2<sup>4</sup> · 3<sup>1</sup>. Number of factors = (4+1)(1+1) = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>48 = 2<sup>4</sup> · 3<sup>1</sup>.</li><li>Number of factors = (4+1)(1+1) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> 48 = 2<sup>4</sup> · 3<sup>1</sup>. Number of factors = (4+1)(1+1) = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -1289,10 +1340,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 78 = 6 × 13. The largest prime factor is <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 78 = 6 × 13.</li><li>The largest prime factor is <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(D) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 78 = 6 × 13. The largest prime factor is <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -1302,10 +1354,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Test <i>n</i> = 6: 2<i>n</i> = 12. Dividing 12 by 7 leaves remainder <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 6: 2<i>n</i> = 12.</li><li>Dividing 12 by 7 leaves remainder <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Test <i>n</i> = 6: 2<i>n</i> = 12. Dividing 12 by 7 leaves remainder <strong>5</strong>."
     },
     {
       "type": "single_choice",
@@ -1336,10 +1389,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 44 mod 4 yields units digit <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 7 repeat cyclically.</li><li>Reducing exponent 44 mod 4 yields units digit <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(A) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Units digits of powers of 7 repeat cyclically. Reducing exponent 44 mod 4 yields units digit <strong>1</strong>."
     },
     {
       "type": "qc",
@@ -1366,10 +1420,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(18, 24) = 72, and GCD(18, 24) = 6. 6 × 12 = 72. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(18, 24) = 72, and GCD(18, 24) = 6.</li><li>6 × 12 = 72.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(18, 24) = 72, and GCD(18, 24) = 6. 6 × 12 = 72. They are equal."
     },
     {
       "type": "numeric",
@@ -1379,10 +1434,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> 54 = 2<sup>1</sup> · 3<sup>3</sup>. Number of factors = (1+1)(3+1) = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>54 = 2<sup>1</sup> · 3<sup>3</sup>.</li><li>Number of factors = (1+1)(3+1) = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> 54 = 2<sup>1</sup> · 3<sup>3</sup>. Number of factors = (1+1)(3+1) = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -1413,10 +1469,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor 170 = 10 × 17. The largest prime factor is <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor 170 = 10 × 17.</li><li>The largest prime factor is <strong>17</strong>.</li><li>Matching against the five choices gives <strong>(D) 17</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor 170 = 10 × 17. The largest prime factor is <strong>17</strong>."
     },
     {
       "type": "numeric",
@@ -1426,10 +1483,11 @@
         "value": 1.0,
         "display": "1"
       },
-      "explanationHtml": "<strong>1.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 5 leaves remainder <strong>1</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: 1</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Test <i>n</i> = 3: 2<i>n</i> = 6.</li><li>Dividing 6 by 5 leaves remainder <strong>1</strong>.</li><li>Enter <strong>1</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1.</strong> Test <i>n</i> = 3: 2<i>n</i> = 6. Dividing 6 by 5 leaves remainder <strong>1</strong>."
     },
     {
       "type": "single_choice",
@@ -1460,10 +1518,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Units digits of powers of 3 repeat cyclically.</li><li>Reducing exponent 25 mod 4 yields units digit <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Units digits of powers of 3 repeat cyclically. Reducing exponent 25 mod 4 yields units digit <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1490,10 +1549,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> LCM(18, 24) = 72, and GCD(18, 24) = 6. 6 × 12 = 72. They are equal.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Divisibility & Number Theory</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>LCM(18, 24) = 72, and GCD(18, 24) = 6.</li><li>6 × 12 = 72.</li><li>They are equal.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> LCM(18, 24) = 72, and GCD(18, 24) = 6. 6 × 12 = 72. They are equal."
     }
   ]
 }

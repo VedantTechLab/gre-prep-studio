@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -62,10 +63,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 2.6 (&gt; 0) and <i>x</i> = -1.8 (&lt; 0). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 2.6 (&gt; 0) and <i>x</i> = -1.8 (&lt; 0).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 2.6 (&gt; 0) and <i>x</i> = -1.8 (&lt; 0). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -96,10 +98,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 3 = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 3 = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(D) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 3 = <strong>6</strong>."
     },
     {
       "type": "numeric",
@@ -109,10 +112,11 @@
         "value": 23.0,
         "display": "23"
       },
-      "explanationHtml": "<strong>23.</strong> −12 &lt; <i>n</i> − (-5) &lt; 12 → -17 &lt; <i>n</i> &lt; 7. Integers run from -16 to 6: total = <strong>23</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 23</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−12 &lt; <i>n</i> − (-5) &lt; 12 → -17 &lt; <i>n</i> &lt; 7.</li><li>Integers run from -16 to 6: total = <strong>23</strong>.</li><li>Enter <strong>23</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>23.</strong> −12 &lt; <i>n</i> − (-5) &lt; 12 → -17 &lt; <i>n</i> &lt; 7. Integers run from -16 to 6: total = <strong>23</strong>."
     },
     {
       "type": "qc",
@@ -139,10 +143,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -169,10 +174,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 8.5, Quantity A is positive and B is negative; if <i>x</i> = 7.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 8.5, Quantity A is positive and B is negative; if <i>x</i> = 7.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 8.5, Quantity A is positive and B is negative; if <i>x</i> = 7.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -199,10 +205,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10 (&gt; 5) and <i>x</i> = 0 (&lt; 5). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 10 (&gt; 5) and <i>x</i> = 0 (&lt; 5).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10 (&gt; 5) and <i>x</i> = 0 (&lt; 5). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -233,10 +240,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 5 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 5 = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(D) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 5 = <strong>5</strong>."
     },
     {
       "type": "numeric",
@@ -246,10 +254,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> −4 &lt; <i>n</i> − (7) &lt; 4 → 3 &lt; <i>n</i> &lt; 11. Integers run from 4 to 10: total = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−4 &lt; <i>n</i> − (7) &lt; 4 → 3 &lt; <i>n</i> &lt; 11.</li><li>Integers run from 4 to 10: total = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> −4 &lt; <i>n</i> − (7) &lt; 4 → 3 &lt; <i>n</i> &lt; 11. Integers run from 4 to 10: total = <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -276,10 +285,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -306,10 +316,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 9.5, Quantity A is positive and B is negative; if <i>x</i> = 8.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -336,10 +347,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 4.2 (&gt; 2) and <i>x</i> = -0.2 (&lt; 2). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 4.2 (&gt; 2) and <i>x</i> = -0.2 (&lt; 2).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 4.2 (&gt; 2) and <i>x</i> = -0.2 (&lt; 2). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -370,10 +382,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 1 = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 1 = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(D) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 9 − 1 = <strong>8</strong>."
     },
     {
       "type": "numeric",
@@ -383,10 +396,11 @@
         "value": 13.0,
         "display": "13"
       },
-      "explanationHtml": "<strong>13.</strong> −7 &lt; <i>n</i> − (9) &lt; 7 → 2 &lt; <i>n</i> &lt; 16. Integers run from 3 to 15: total = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 13</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−7 &lt; <i>n</i> − (9) &lt; 7 → 2 &lt; <i>n</i> &lt; 16.</li><li>Integers run from 3 to 15: total = <strong>13</strong>.</li><li>Enter <strong>13</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13.</strong> −7 &lt; <i>n</i> − (9) &lt; 7 → 2 &lt; <i>n</i> &lt; 16. Integers run from 3 to 15: total = <strong>13</strong>."
     },
     {
       "type": "qc",
@@ -413,10 +427,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>6</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -443,10 +458,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -473,10 +489,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 6.5 (&gt; 1) and <i>x</i> = -3.16667 (&lt; 1). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 6.5 (&gt; 1) and <i>x</i> = -3.16667 (&lt; 1).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 6.5 (&gt; 1) and <i>x</i> = -3.16667 (&lt; 1). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -507,10 +524,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>.</li><li>Matching against the five choices gives <strong>(D) -2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>."
     },
     {
       "type": "numeric",
@@ -520,10 +538,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> −6 &lt; <i>n</i> − (8) &lt; 6 → 2 &lt; <i>n</i> &lt; 14. Integers run from 3 to 13: total = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−6 &lt; <i>n</i> − (8) &lt; 6 → 2 &lt; <i>n</i> &lt; 14.</li><li>Integers run from 3 to 13: total = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> −6 &lt; <i>n</i> − (8) &lt; 6 → 2 &lt; <i>n</i> &lt; 14. Integers run from 3 to 13: total = <strong>11</strong>."
     },
     {
       "type": "qc",
@@ -550,10 +569,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -580,10 +600,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 11.5, Quantity A is positive and B is negative; if <i>x</i> = 10.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -610,10 +631,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.5 (&gt; 5) and <i>x</i> = 0.5 (&lt; 5). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 9.5 (&gt; 5) and <i>x</i> = 0.5 (&lt; 5).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.5 (&gt; 5) and <i>x</i> = 0.5 (&lt; 5). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -644,10 +666,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 15 − 8 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 15 − 8 = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 15 − 8 = <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -657,10 +680,11 @@
         "value": 23.0,
         "display": "23"
       },
-      "explanationHtml": "<strong>23.</strong> −12 &lt; <i>n</i> − (10) &lt; 12 → -2 &lt; <i>n</i> &lt; 22. Integers run from -1 to 21: total = <strong>23</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 23</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−12 &lt; <i>n</i> − (10) &lt; 12 → -2 &lt; <i>n</i> &lt; 22.</li><li>Integers run from -1 to 21: total = <strong>23</strong>.</li><li>Enter <strong>23</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>23.</strong> −12 &lt; <i>n</i> − (10) &lt; 12 → -2 &lt; <i>n</i> &lt; 22. Integers run from -1 to 21: total = <strong>23</strong>."
     },
     {
       "type": "qc",
@@ -687,10 +711,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -717,10 +742,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -747,10 +773,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 10.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -781,10 +808,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 6 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 6 = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(D) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 6 = <strong>4</strong>."
     },
     {
       "type": "numeric",
@@ -794,10 +822,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> −5 &lt; <i>n</i> − (-6) &lt; 5 → -11 &lt; <i>n</i> &lt; -1. Integers run from -10 to -2: total = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−5 &lt; <i>n</i> − (-6) &lt; 5 → -11 &lt; <i>n</i> &lt; -1.</li><li>Integers run from -10 to -2: total = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> −5 &lt; <i>n</i> − (-6) &lt; 5 → -11 &lt; <i>n</i> &lt; -1. Integers run from -10 to -2: total = <strong>9</strong>."
     },
     {
       "type": "qc",
@@ -824,10 +853,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -854,10 +884,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 3.5, Quantity A is positive and B is negative; if <i>x</i> = 2.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -884,10 +915,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 8 (&gt; 2) and <i>x</i> = -2.66667 (&lt; 2). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 8 (&gt; 2) and <i>x</i> = -2.66667 (&lt; 2).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 8 (&gt; 2) and <i>x</i> = -2.66667 (&lt; 2). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -918,10 +950,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>.</li><li>Matching against the five choices gives <strong>(C) -2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>."
     },
     {
       "type": "numeric",
@@ -931,10 +964,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> −8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18. Integers run from 3 to 17: total = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18.</li><li>Integers run from 3 to 17: total = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> −8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18. Integers run from 3 to 17: total = <strong>15</strong>."
     },
     {
       "type": "qc",
@@ -961,10 +995,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -991,10 +1026,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 14.5, Quantity A is positive and B is negative; if <i>x</i> = 13.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 14.5, Quantity A is positive and B is negative; if <i>x</i> = 13.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 14.5, Quantity A is positive and B is negative; if <i>x</i> = 13.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -1021,10 +1057,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.33333 (&gt; 2) and <i>x</i> = -4 (&lt; 2). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 9.33333 (&gt; 2) and <i>x</i> = -4 (&lt; 2).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.33333 (&gt; 2) and <i>x</i> = -4 (&lt; 2). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -1055,10 +1092,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 1 = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 1 = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(D) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 1 = <strong>9</strong>."
     },
     {
       "type": "numeric",
@@ -1068,10 +1106,11 @@
         "value": 29.0,
         "display": "29"
       },
-      "explanationHtml": "<strong>29.</strong> −15 &lt; <i>n</i> − (2) &lt; 15 → -13 &lt; <i>n</i> &lt; 17. Integers run from -12 to 16: total = <strong>29</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 29</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−15 &lt; <i>n</i> − (2) &lt; 15 → -13 &lt; <i>n</i> &lt; 17.</li><li>Integers run from -12 to 16: total = <strong>29</strong>.</li><li>Enter <strong>29</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>29.</strong> −15 &lt; <i>n</i> − (2) &lt; 15 → -13 &lt; <i>n</i> &lt; 17. Integers run from -12 to 16: total = <strong>29</strong>."
     },
     {
       "type": "qc",
@@ -1098,10 +1137,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1128,10 +1168,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -1158,10 +1199,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10.5 (&gt; 5) and <i>x</i> = -0.5 (&lt; 5). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 10.5 (&gt; 5) and <i>x</i> = -0.5 (&lt; 5).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 10.5 (&gt; 5) and <i>x</i> = -0.5 (&lt; 5). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -1192,10 +1234,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>.</li><li>Matching against the five choices gives <strong>(D) -2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 3 − 5 = <strong>-2</strong>."
     },
     {
       "type": "numeric",
@@ -1205,10 +1248,11 @@
         "value": 29.0,
         "display": "29"
       },
-      "explanationHtml": "<strong>29.</strong> −15 &lt; <i>n</i> − (-3) &lt; 15 → -18 &lt; <i>n</i> &lt; 12. Integers run from -17 to 11: total = <strong>29</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 29</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−15 &lt; <i>n</i> − (-3) &lt; 15 → -18 &lt; <i>n</i> &lt; 12.</li><li>Integers run from -17 to 11: total = <strong>29</strong>.</li><li>Enter <strong>29</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>29.</strong> −15 &lt; <i>n</i> − (-3) &lt; 15 → -18 &lt; <i>n</i> &lt; 12. Integers run from -17 to 11: total = <strong>29</strong>."
     },
     {
       "type": "qc",
@@ -1235,10 +1279,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1265,10 +1310,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 12.5, Quantity A is positive and B is negative; if <i>x</i> = 11.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 12.5, Quantity A is positive and B is negative; if <i>x</i> = 11.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 12.5, Quantity A is positive and B is negative; if <i>x</i> = 11.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -1295,10 +1341,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 5.5 (&gt; 0) and <i>x</i> = -5.16667 (&lt; 0). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 5.5 (&gt; 0) and <i>x</i> = -5.16667 (&lt; 0).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 5.5 (&gt; 0) and <i>x</i> = -5.16667 (&lt; 0). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -1329,10 +1376,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 14 − 1 = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 14 − 1 = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(D) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 14 − 1 = <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -1342,10 +1390,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> −8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18. Integers run from 3 to 17: total = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18.</li><li>Integers run from 3 to 17: total = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> −8 &lt; <i>n</i> − (10) &lt; 8 → 2 &lt; <i>n</i> &lt; 18. Integers run from 3 to 17: total = <strong>15</strong>."
     },
     {
       "type": "qc",
@@ -1372,10 +1421,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>7</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1402,10 +1452,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 18.5, Quantity A is positive and B is negative; if <i>x</i> = 17.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 18.5, Quantity A is positive and B is negative; if <i>x</i> = 17.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 18.5, Quantity A is positive and B is negative; if <i>x</i> = 17.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -1432,10 +1483,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 5.66667 (&gt; 1) and <i>x</i> = -2.33333 (&lt; 1). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 5.66667 (&gt; 1) and <i>x</i> = -2.33333 (&lt; 1).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 5.66667 (&gt; 1) and <i>x</i> = -2.33333 (&lt; 1). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -1466,10 +1518,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 2 = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 2 = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(D) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 10 − 2 = <strong>8</strong>."
     },
     {
       "type": "numeric",
@@ -1479,10 +1532,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> −2 &lt; <i>n</i> − (2) &lt; 2 → 0 &lt; <i>n</i> &lt; 4. Integers run from 1 to 3: total = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−2 &lt; <i>n</i> − (2) &lt; 2 → 0 &lt; <i>n</i> &lt; 4.</li><li>Integers run from 1 to 3: total = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> −2 &lt; <i>n</i> − (2) &lt; 2 → 0 &lt; <i>n</i> &lt; 4. Integers run from 1 to 3: total = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1509,10 +1563,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>2</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1539,10 +1594,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative. Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative.</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> If <i>x</i> = 13.5, Quantity A is positive and B is negative; if <i>x</i> = 12.5, B is positive and A is negative. Cannot be determined."
     },
     {
       "type": "qc",
@@ -1569,10 +1625,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3). Cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Solving both cases yields <i>x</i> = 9.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3).</li><li>Cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Solving both cases yields <i>x</i> = 9.5 (&gt; 3) and <i>x</i> = -3.5 (&lt; 3). Cannot be determined."
     },
     {
       "type": "single_choice",
@@ -1603,10 +1660,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>.</li><li>Matching against the five choices gives <strong>(C) -2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Maximize <i>x</i> − <i>y</i> by taking max(<i>x</i>) − min(<i>y</i>) = 5 − 7 = <strong>-2</strong>."
     },
     {
       "type": "numeric",
@@ -1616,10 +1674,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> −2 &lt; <i>n</i> − (10) &lt; 2 → 8 &lt; <i>n</i> &lt; 12. Integers run from 9 to 11: total = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>−2 &lt; <i>n</i> − (10) &lt; 2 → 8 &lt; <i>n</i> &lt; 12.</li><li>Integers run from 9 to 11: total = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> −2 &lt; <i>n</i> − (10) &lt; 2 → 8 &lt; <i>n</i> &lt; 12. Integers run from 9 to 11: total = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1646,10 +1705,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Inequalities & Absolute Values</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> For any negative number <i>x</i>, the even power <i>x</i><sup>4</sup> is positive while the odd power <i>x</i><sup>3</sup> is negative. Quantity A is greater."
     }
   ]
 }

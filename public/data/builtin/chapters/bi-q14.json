@@ -15,10 +15,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> 3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> 3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180. Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180.</li><li>Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(B) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180. Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>."
     },
     {
       "type": "fraction",
@@ -66,10 +68,11 @@
         ],
         "display": "12/65"
       },
-      "explanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/65</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 65 L.</li><li>Fraction = <strong>12/65</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/65</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>."
     },
     {
       "type": "numeric",
@@ -79,10 +82,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> (170 − 34) / 17 = 136/17 = <strong>8 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(170 − 34) / 17 = 136/17 = <strong>8 hours</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> (170 − 34) / 17 = 136/17 = <strong>8 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -113,10 +117,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 99 / 3 = 33. Greatest integer = <strong>34</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 99 / 3 = 33.</li><li>Greatest integer = <strong>34</strong>.</li><li>Matching against the five choices gives <strong>(C) 34</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 99 / 3 = 33. Greatest integer = <strong>34</strong>."
     },
     {
       "type": "numeric",
@@ -126,10 +131,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -160,10 +166,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320. Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320.</li><li>Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(C) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320. Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>."
     },
     {
       "type": "fraction",
@@ -177,10 +184,11 @@
         ],
         "display": "1/10"
       },
-      "explanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 3 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>1/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>."
     },
     {
       "type": "numeric",
@@ -190,10 +198,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> (118 − 34) / 28 = 84/28 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(118 − 34) / 28 = 84/28 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> (118 − 34) / 28 = 84/28 = <strong>3 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -224,10 +233,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 81 / 3 = 27. Greatest integer = <strong>28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 81 / 3 = 27.</li><li>Greatest integer = <strong>28</strong>.</li><li>Matching against the five choices gives <strong>(C) 28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 81 / 3 = 27. Greatest integer = <strong>28</strong>."
     },
     {
       "type": "numeric",
@@ -237,10 +247,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>."
     },
     {
       "type": "single_choice",
@@ -271,10 +282,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210. Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210.</li><li>Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(C) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210. Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>."
     },
     {
       "type": "fraction",
@@ -288,10 +300,11 @@
         ],
         "display": "4/25"
       },
-      "explanationHtml": "<strong>4/25.</strong> Salt = 8 L. New total = 50 L. Fraction = <strong>4/25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4/25</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 8 L.</li><li>New total = 50 L.</li><li>Fraction = <strong>4/25</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>4/25</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4/25.</strong> Salt = 8 L. New total = 50 L. Fraction = <strong>4/25</strong>."
     },
     {
       "type": "numeric",
@@ -301,10 +314,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> (262 − 76) / 31 = 186/31 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(262 − 76) / 31 = 186/31 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> (262 − 76) / 31 = 186/31 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -335,10 +349,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 84 / 3 = 28.</li><li>Greatest integer = <strong>29</strong>.</li><li>Matching against the five choices gives <strong>(C) 29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>."
     },
     {
       "type": "numeric",
@@ -348,10 +363,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> 3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> 3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>."
     },
     {
       "type": "single_choice",
@@ -382,10 +398,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295. Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295.</li><li>Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(B) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295. Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>."
     },
     {
       "type": "fraction",
@@ -399,10 +416,11 @@
         ],
         "display": "12/65"
       },
-      "explanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/65</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 65 L.</li><li>Fraction = <strong>12/65</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/65</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>."
     },
     {
       "type": "numeric",
@@ -412,10 +430,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> (228 − 30) / 22 = 198/22 = <strong>9 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(228 − 30) / 22 = 198/22 = <strong>9 hours</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> (228 − 30) / 22 = 198/22 = <strong>9 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -446,10 +465,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 108 / 3 = 36.</li><li>Greatest integer = <strong>37</strong>.</li><li>Matching against the five choices gives <strong>(C) 37</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>."
     },
     {
       "type": "numeric",
@@ -459,10 +479,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -493,10 +514,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253. Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253.</li><li>Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(C) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253. Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>."
     },
     {
       "type": "fraction",
@@ -510,10 +532,11 @@
         ],
         "display": "4/15"
       },
-      "explanationHtml": "<strong>4/15.</strong> Salt = 8 L. New total = 30 L. Fraction = <strong>4/15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 8 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>4/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>4/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4/15.</strong> Salt = 8 L. New total = 30 L. Fraction = <strong>4/15</strong>."
     },
     {
       "type": "numeric",
@@ -523,10 +546,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> (174 − 55) / 17 = 119/17 = <strong>7 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(174 − 55) / 17 = 119/17 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> (174 − 55) / 17 = 119/17 = <strong>7 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -557,10 +581,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 75 / 3 = 25. Greatest integer = <strong>26</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 75 / 3 = 25.</li><li>Greatest integer = <strong>26</strong>.</li><li>Matching against the five choices gives <strong>(C) 26</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 75 / 3 = 25. Greatest integer = <strong>26</strong>."
     },
     {
       "type": "numeric",
@@ -570,10 +595,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>."
     },
     {
       "type": "single_choice",
@@ -604,10 +630,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377. Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377.</li><li>Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(B) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377. Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>."
     },
     {
       "type": "fraction",
@@ -621,10 +648,11 @@
         ],
         "display": "7/40"
       },
-      "explanationHtml": "<strong>7/40.</strong> Salt = 7 L. New total = 40 L. Fraction = <strong>7/40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7/40</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 7 L.</li><li>New total = 40 L.</li><li>Fraction = <strong>7/40</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>7/40</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7/40.</strong> Salt = 7 L. New total = 40 L. Fraction = <strong>7/40</strong>."
     },
     {
       "type": "numeric",
@@ -634,10 +662,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> (264 − 47) / 31 = 217/31 = <strong>7 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(264 − 47) / 31 = 217/31 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> (264 − 47) / 31 = 217/31 = <strong>7 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -668,10 +697,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 60 / 3 = 20. Greatest integer = <strong>21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 60 / 3 = 20.</li><li>Greatest integer = <strong>21</strong>.</li><li>Matching against the five choices gives <strong>(C) 21</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 60 / 3 = 20. Greatest integer = <strong>21</strong>."
     },
     {
       "type": "numeric",
@@ -681,10 +711,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -715,10 +746,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240. Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240.</li><li>Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(B) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240. Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>."
     },
     {
       "type": "fraction",
@@ -732,10 +764,11 @@
         ],
         "display": "2/45"
       },
-      "explanationHtml": "<strong>2/45.</strong> Salt = 2 L. New total = 45 L. Fraction = <strong>2/45</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 2/45</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 2 L.</li><li>New total = 45 L.</li><li>Fraction = <strong>2/45</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/45.</strong> Salt = 2 L. New total = 45 L. Fraction = <strong>2/45</strong>."
     },
     {
       "type": "numeric",
@@ -745,10 +778,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> (154 − 35) / 17 = 119/17 = <strong>7 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(154 − 35) / 17 = 119/17 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> (154 − 35) / 17 = 119/17 = <strong>7 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -779,10 +813,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 33 / 3 = 11. Greatest integer = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 33 / 3 = 11.</li><li>Greatest integer = <strong>12</strong>.</li><li>Matching against the five choices gives <strong>(C) 12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 33 / 3 = 11. Greatest integer = <strong>12</strong>."
     },
     {
       "type": "numeric",
@@ -792,10 +827,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -826,10 +862,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350. Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350.</li><li>Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(B) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350. Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>."
     },
     {
       "type": "fraction",
@@ -843,10 +880,11 @@
         ],
         "display": "6/25"
       },
-      "explanationHtml": "<strong>6/25.</strong> Salt = 12 L. New total = 50 L. Fraction = <strong>6/25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6/25</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 50 L.</li><li>Fraction = <strong>6/25</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>6/25</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6/25.</strong> Salt = 12 L. New total = 50 L. Fraction = <strong>6/25</strong>."
     },
     {
       "type": "numeric",
@@ -856,10 +894,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> (171 − 51) / 30 = 120/30 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(171 − 51) / 30 = 120/30 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> (171 − 51) / 30 = 120/30 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -890,10 +929,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 87 / 3 = 29. Greatest integer = <strong>30</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 87 / 3 = 29.</li><li>Greatest integer = <strong>30</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 87 / 3 = 29. Greatest integer = <strong>30</strong>."
     },
     {
       "type": "numeric",
@@ -903,10 +943,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -937,10 +978,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326. Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326.</li><li>Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(B) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326. Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>."
     },
     {
       "type": "fraction",
@@ -954,10 +996,11 @@
         ],
         "display": "2/15"
       },
-      "explanationHtml": "<strong>2/15.</strong> Salt = 10 L. New total = 75 L. Fraction = <strong>2/15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 2/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 10 L.</li><li>New total = 75 L.</li><li>Fraction = <strong>2/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/15.</strong> Salt = 10 L. New total = 75 L. Fraction = <strong>2/15</strong>."
     },
     {
       "type": "numeric",
@@ -967,10 +1010,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> (151 − 39) / 14 = 112/14 = <strong>8 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(151 − 39) / 14 = 112/14 = <strong>8 hours</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> (151 − 39) / 14 = 112/14 = <strong>8 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1001,10 +1045,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 78 / 3 = 26. Greatest integer = <strong>27</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 78 / 3 = 26.</li><li>Greatest integer = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(C) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 78 / 3 = 26. Greatest integer = <strong>27</strong>."
     },
     {
       "type": "numeric",
@@ -1014,10 +1059,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
     },
     {
       "type": "single_choice",
@@ -1048,10 +1094,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442. Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442.</li><li>Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>.</li><li>Matching against the five choices gives <strong>(C) 14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442. Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>."
     },
     {
       "type": "fraction",
@@ -1065,10 +1112,11 @@
         ],
         "display": "1/14"
       },
-      "explanationHtml": "<strong>1/14.</strong> Salt = 5 L. New total = 70 L. Fraction = <strong>1/14</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 5 L.</li><li>New total = 70 L.</li><li>Fraction = <strong>1/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1/14.</strong> Salt = 5 L. New total = 70 L. Fraction = <strong>1/14</strong>."
     },
     {
       "type": "numeric",
@@ -1078,10 +1126,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> (135 − 66) / 23 = 69/23 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(135 − 66) / 23 = 69/23 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> (135 − 66) / 23 = 69/23 = <strong>3 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1112,10 +1161,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 84 / 3 = 28.</li><li>Greatest integer = <strong>29</strong>.</li><li>Matching against the five choices gives <strong>(C) 29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>."
     },
     {
       "type": "numeric",
@@ -1125,10 +1175,11 @@
         "value": 7.0,
         "display": "7"
       },
-      "explanationHtml": "<strong>7.</strong> 3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7.</strong> 3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>."
     },
     {
       "type": "single_choice",
@@ -1159,10 +1210,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194. Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194.</li><li>Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194. Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>."
     },
     {
       "type": "fraction",
@@ -1176,10 +1228,11 @@
         ],
         "display": "1/10"
       },
-      "explanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 3 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>1/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>."
     },
     {
       "type": "numeric",
@@ -1189,10 +1242,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> (172 − 68) / 26 = 104/26 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(172 − 68) / 26 = 104/26 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> (172 − 68) / 26 = 104/26 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1223,10 +1277,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 108 / 3 = 36.</li><li>Greatest integer = <strong>37</strong>.</li><li>Matching against the five choices gives <strong>(C) 37</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>."
     },
     {
       "type": "numeric",
@@ -1236,10 +1291,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>."
     },
     {
       "type": "single_choice",
@@ -1270,10 +1326,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208. Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208.</li><li>Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(B) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208. Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>."
     },
     {
       "type": "fraction",
@@ -1287,10 +1344,11 @@
         ],
         "display": "12/55"
       },
-      "explanationHtml": "<strong>12/55.</strong> Salt = 12 L. New total = 55 L. Fraction = <strong>12/55</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/55</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 55 L.</li><li>Fraction = <strong>12/55</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/55</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12/55.</strong> Salt = 12 L. New total = 55 L. Fraction = <strong>12/55</strong>."
     },
     {
       "type": "numeric",
@@ -1300,10 +1358,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> (154 − 55) / 33 = 99/33 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(154 − 55) / 33 = 99/33 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> (154 − 55) / 33 = 99/33 = <strong>3 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1334,10 +1393,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Middle integer = 36 / 3 = 12. Greatest integer = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 36 / 3 = 12.</li><li>Greatest integer = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(C) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 36 / 3 = 12. Greatest integer = <strong>13</strong>."
     }
   ]
 }

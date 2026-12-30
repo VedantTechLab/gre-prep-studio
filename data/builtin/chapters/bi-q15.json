@@ -15,10 +15,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/6 + 1/12 = 18/72.</li><li>Time = 72/18 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 65 + 52 = 117 mph. Time = 702 / 117 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 65 + 52 = 117 mph.</li><li>Time = 702 / 117 = <strong>6 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 65 + 52 = 117 mph. Time = 702 / 117 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -83,10 +85,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>."
     },
     {
       "type": "fraction",
@@ -100,10 +103,11 @@
         ],
         "display": "13/2"
       },
-      "explanationHtml": "<strong>13/2.</strong> Time = 52 / (60 − 52) = <strong>13/2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 13/2</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 52 / (60 − 52) = <strong>13/2 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>13/2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13/2.</strong> Time = 52 / (60 − 52) = <strong>13/2 hours</strong>."
     },
     {
       "type": "numeric",
@@ -113,10 +117,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Total work = 5 × 12 = 60 worker-hours. With 10 workers: 60 / 10 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 5 × 12 = 60 worker-hours.</li><li>With 10 workers: 60 / 10 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Total work = 5 × 12 = 60 worker-hours. With 10 workers: 60 / 10 = <strong>6 hours</strong>."
     },
     {
       "type": "numeric",
@@ -126,10 +131,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/6 + 1/3 = 9/18.</li><li>Time = 18/9 = <strong>2 hours</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -160,10 +166,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 51 + 54 = 105 mph. Time = 420 / 105 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 51 + 54 = 105 mph.</li><li>Time = 420 / 105 = <strong>4 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 51 + 54 = 105 mph. Time = 420 / 105 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -194,10 +201,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(40)(60) / (40+60) = <strong>48 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(40)(60) / (40+60) = <strong>48 mph</strong>.</li><li>Matching against the five choices gives <strong>(B) 48</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Harmonic mean = 2(40)(60) / (40+60) = <strong>48 mph</strong>."
     },
     {
       "type": "numeric",
@@ -207,10 +215,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Head start = 45 mi. Relative speed = 15 mph. Time = 45/15 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Head start = 45 mi.</li><li>Relative speed = 15 mph.</li><li>Time = 45/15 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Head start = 45 mi. Relative speed = 15 mph. Time = 45/15 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -220,10 +229,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 3 × 8 = 24 worker-hours.</li><li>With 6 workers: 24 / 6 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>."
     },
     {
       "type": "numeric",
@@ -233,10 +243,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Combined rate = 1/12 + 1/4 = 16/48. Time = 48/16 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/12 + 1/4 = 16/48.</li><li>Time = 48/16 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Combined rate = 1/12 + 1/4 = 16/48. Time = 48/16 = <strong>3 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -267,10 +278,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 42 + 60 = 102 mph. Time = 306 / 102 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 42 + 60 = 102 mph.</li><li>Time = 306 / 102 = <strong>3 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 42 + 60 = 102 mph. Time = 306 / 102 = <strong>3 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -301,10 +313,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>."
     },
     {
       "type": "fraction",
@@ -318,10 +331,11 @@
         ],
         "display": "39/11"
       },
-      "explanationHtml": "<strong>39/11.</strong> Time = 117 / (72 − 39) = <strong>39/11 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 39/11</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 117 / (72 − 39) = <strong>39/11 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>39/11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>39/11.</strong> Time = 117 / (72 − 39) = <strong>39/11 hours</strong>."
     },
     {
       "type": "numeric",
@@ -331,10 +345,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 9 = 36 worker-hours.</li><li>With 6 workers: 36 / 6 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>."
     },
     {
       "type": "numeric",
@@ -344,10 +359,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/6 + 1/3 = 9/18.</li><li>Time = 18/9 = <strong>2 hours</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -378,10 +394,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 64 + 46 = 110 mph. Time = 550 / 110 = <strong>5 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 64 + 46 = 110 mph.</li><li>Time = 550 / 110 = <strong>5 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 64 + 46 = 110 mph. Time = 550 / 110 = <strong>5 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -412,10 +429,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(30)(60) / (30+60) = <strong>40 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(30)(60) / (30+60) = <strong>40 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 40</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(30)(60) / (30+60) = <strong>40 mph</strong>."
     },
     {
       "type": "fraction",
@@ -429,10 +447,11 @@
         ],
         "display": "22/5"
       },
-      "explanationHtml": "<strong>22/5.</strong> Time = 88 / (64 − 44) = <strong>22/5 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 22/5</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 88 / (64 − 44) = <strong>22/5 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>22/5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>22/5.</strong> Time = 88 / (64 − 44) = <strong>22/5 hours</strong>."
     },
     {
       "type": "numeric",
@@ -442,10 +461,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 6 = 24 worker-hours.</li><li>With 8 workers: 24 / 8 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -455,10 +475,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/8 + 1/24 = 32/192.</li><li>Time = 192/32 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -489,10 +510,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 59 + 75 = 134 mph. Time = 670 / 134 = <strong>5 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 59 + 75 = 134 mph.</li><li>Time = 670 / 134 = <strong>5 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 59 + 75 = 134 mph. Time = 670 / 134 = <strong>5 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -523,10 +545,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>."
     },
     {
       "type": "fraction",
@@ -540,10 +563,11 @@
         ],
         "display": "53/11"
       },
-      "explanationHtml": "<strong>53/11.</strong> Time = 53 / (64 − 53) = <strong>53/11 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 53/11</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 53 / (64 − 53) = <strong>53/11 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>53/11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>53/11.</strong> Time = 53 / (64 − 53) = <strong>53/11 hours</strong>."
     },
     {
       "type": "numeric",
@@ -553,10 +577,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 6 = 24 worker-hours.</li><li>With 8 workers: 24 / 8 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -566,10 +591,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/6 + 1/12 = 18/72.</li><li>Time = 72/18 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -600,10 +626,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 42 + 71 = 113 mph. Time = 226 / 113 = <strong>2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 42 + 71 = 113 mph.</li><li>Time = 226 / 113 = <strong>2 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 42 + 71 = 113 mph. Time = 226 / 113 = <strong>2 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -634,10 +661,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>."
     },
     {
       "type": "numeric",
@@ -647,10 +675,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Head start = 132 mi. Relative speed = 22 mph. Time = 132/22 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Head start = 132 mi.</li><li>Relative speed = 22 mph.</li><li>Time = 132/22 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Head start = 132 mi. Relative speed = 22 mph. Time = 132/22 = <strong>6 hours</strong>."
     },
     {
       "type": "numeric",
@@ -660,10 +689,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 6 = 24 worker-hours.</li><li>With 8 workers: 24 / 8 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -673,10 +703,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/8 + 1/24 = 32/192.</li><li>Time = 192/32 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -707,10 +738,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 59 + 56 = 115 mph. Time = 230 / 115 = <strong>2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 59 + 56 = 115 mph.</li><li>Time = 230 / 115 = <strong>2 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 59 + 56 = 115 mph. Time = 230 / 115 = <strong>2 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -741,10 +773,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>."
     },
     {
       "type": "fraction",
@@ -758,10 +791,11 @@
         ],
         "display": "5/3"
       },
-      "explanationHtml": "<strong>5/3.</strong> Time = 40 / (64 − 40) = <strong>5/3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 5/3</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 40 / (64 − 40) = <strong>5/3 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/3.</strong> Time = 40 / (64 − 40) = <strong>5/3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -771,10 +805,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 9 = 36 worker-hours.</li><li>With 6 workers: 36 / 6 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>."
     },
     {
       "type": "numeric",
@@ -784,10 +819,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/8 + 1/24 = 32/192.</li><li>Time = 192/32 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -818,10 +854,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 51 + 70 = 121 mph. Time = 605 / 121 = <strong>5 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 51 + 70 = 121 mph.</li><li>Time = 605 / 121 = <strong>5 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 51 + 70 = 121 mph. Time = 605 / 121 = <strong>5 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -852,10 +889,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>."
     },
     {
       "type": "fraction",
@@ -869,10 +907,11 @@
         ],
         "display": "76/29"
       },
-      "explanationHtml": "<strong>76/29.</strong> Time = 76 / (67 − 38) = <strong>76/29 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 76/29</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 76 / (67 − 38) = <strong>76/29 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>76/29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>76/29.</strong> Time = 76 / (67 − 38) = <strong>76/29 hours</strong>."
     },
     {
       "type": "numeric",
@@ -882,10 +921,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 9 = 36 worker-hours.</li><li>With 6 workers: 36 / 6 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>."
     },
     {
       "type": "numeric",
@@ -895,10 +935,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Combined rate = 1/10 + 1/15 = 25/150. Time = 150/25 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/10 + 1/15 = 25/150.</li><li>Time = 150/25 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Combined rate = 1/10 + 1/15 = 25/150. Time = 150/25 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -929,10 +970,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 57 + 53 = 110 mph. Time = 440 / 110 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 57 + 53 = 110 mph.</li><li>Time = 440 / 110 = <strong>4 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 57 + 53 = 110 mph. Time = 440 / 110 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -963,10 +1005,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>."
     },
     {
       "type": "fraction",
@@ -980,10 +1023,11 @@
         ],
         "display": "11/2"
       },
-      "explanationHtml": "<strong>11/2.</strong> Time = 55 / (65 − 55) = <strong>11/2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 11/2</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 55 / (65 − 55) = <strong>11/2 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>11/2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11/2.</strong> Time = 55 / (65 − 55) = <strong>11/2 hours</strong>."
     },
     {
       "type": "numeric",
@@ -993,10 +1037,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 6 = 24 worker-hours.</li><li>With 8 workers: 24 / 8 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1006,10 +1051,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Combined rate = 1/9 + 1/18 = 27/162. Time = 162/27 = <strong>6 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/9 + 1/18 = 27/162.</li><li>Time = 162/27 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Combined rate = 1/9 + 1/18 = 27/162. Time = 162/27 = <strong>6 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1040,10 +1086,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 61 + 45 = 106 mph. Time = 424 / 106 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 61 + 45 = 106 mph.</li><li>Time = 424 / 106 = <strong>4 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 61 + 45 = 106 mph. Time = 424 / 106 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1074,10 +1121,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>."
     },
     {
       "type": "fraction",
@@ -1091,10 +1139,11 @@
         ],
         "display": "105/47"
       },
-      "explanationHtml": "<strong>105/47.</strong> Time = 105 / (82 − 35) = <strong>105/47 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 105/47</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 105 / (82 − 35) = <strong>105/47 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>105/47</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>105/47.</strong> Time = 105 / (82 − 35) = <strong>105/47 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1104,10 +1153,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 4 × 6 = 24 worker-hours.</li><li>With 8 workers: 24 / 8 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1117,10 +1167,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/6 + 1/12 = 18/72.</li><li>Time = 72/18 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1151,10 +1202,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 62 + 53 = 115 mph. Time = 460 / 115 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 62 + 53 = 115 mph.</li><li>Time = 460 / 115 = <strong>4 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 62 + 53 = 115 mph. Time = 460 / 115 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1185,10 +1237,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>."
     },
     {
       "type": "fraction",
@@ -1202,10 +1255,11 @@
         ],
         "display": "42/29"
       },
-      "explanationHtml": "<strong>42/29.</strong> Time = 42 / (71 − 42) = <strong>42/29 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 42/29</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 42 / (71 − 42) = <strong>42/29 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>42/29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>42/29.</strong> Time = 42 / (71 − 42) = <strong>42/29 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1215,10 +1269,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Total work = 6 × 10 = 60 worker-hours. With 15 workers: 60 / 15 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 6 × 10 = 60 worker-hours.</li><li>With 15 workers: 60 / 15 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Total work = 6 × 10 = 60 worker-hours. With 15 workers: 60 / 15 = <strong>4 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1228,10 +1283,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Combined rate = 1/20 + 1/5 = 25/100. Time = 100/25 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Combined rate = 1/20 + 1/5 = 25/100.</li><li>Time = 100/25 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Combined rate = 1/20 + 1/5 = 25/100. Time = 100/25 = <strong>4 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1262,10 +1318,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Combined speed = 48 + 46 = 94 mph. Time = 188 / 94 = <strong>2 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Combined speed = 48 + 46 = 94 mph.</li><li>Time = 188 / 94 = <strong>2 hours</strong>.</li><li>Matching against the five choices gives <strong>(B) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Combined speed = 48 + 46 = 94 mph. Time = 188 / 94 = <strong>2 hours</strong>."
     },
     {
       "type": "single_choice",
@@ -1296,10 +1353,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.</li><li>Matching against the five choices gives <strong>(C) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>."
     },
     {
       "type": "fraction",
@@ -1313,10 +1371,11 @@
         ],
         "display": "37/39"
       },
-      "explanationHtml": "<strong>37/39.</strong> Time = 37 / (76 − 37) = <strong>37/39 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 37/39</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Time = 37 / (76 − 37) = <strong>37/39 hours</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>37/39</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>37/39.</strong> Time = 37 / (76 − 37) = <strong>37/39 hours</strong>."
     },
     {
       "type": "numeric",
@@ -1326,10 +1385,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Rates, Work & Combined Speed</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total work = 3 × 8 = 24 worker-hours.</li><li>With 6 workers: 24 / 6 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>."
     }
   ]
 }

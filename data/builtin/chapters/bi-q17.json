@@ -15,10 +15,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -45,10 +46,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 36; circle area = 9π ≈ 28.27.</li><li>Shaded area ≈ <strong>7.73</strong> vs 10.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10."
     },
     {
       "type": "numeric",
@@ -58,10 +60,11 @@
         "value": 60.0,
         "display": "60"
       },
-      "explanationHtml": "<strong>60.</strong> 2<i>y</i> + 60 = 180 → 2<i>y</i> = 120 → <i>y</i> = <strong>60</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 60</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 60 = 180 → 2<i>y</i> = 120 → <i>y</i> = <strong>60</strong>.</li><li>Enter <strong>60</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>60.</strong> 2<i>y</i> + 60 = 180 → 2<i>y</i> = 120 → <i>y</i> = <strong>60</strong>."
     },
     {
       "type": "single_choice",
@@ -92,10 +95,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (12 − 2) × 180° = <strong>1800°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (12 − 2) × 180° = <strong>1800°</strong>.</li><li>Matching against the five choices gives <strong>(C) 1800°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (12 − 2) × 180° = <strong>1800°</strong>."
     },
     {
       "type": "qc",
@@ -122,10 +126,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 7 + 5 = 12. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 7 + 5 = 12.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 7 + 5 = 12. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -152,10 +157,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 125π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 63π vs V<sub>B</sub> = 125π.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 125π."
     },
     {
       "type": "numeric",
@@ -165,10 +171,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>."
     },
     {
       "type": "qc",
@@ -195,10 +202,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 144; circle area = 36π ≈ 113.10.</li><li>Shaded area ≈ <strong>30.90</strong> vs 33.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33."
     },
     {
       "type": "numeric",
@@ -208,10 +216,11 @@
         "value": 55.0,
         "display": "55"
       },
-      "explanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 55</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.</li><li>Enter <strong>55</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>."
     },
     {
       "type": "single_choice",
@@ -242,10 +251,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (6 − 2) × 180° = <strong>720°</strong>.</li><li>Matching against the five choices gives <strong>(C) 720°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>."
     },
     {
       "type": "qc",
@@ -272,10 +282,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 13 = 24. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 11 + 13 = 24.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 13 = 24. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -302,10 +313,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 12π vs V<sub>B</sub> = 16π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 12π vs V<sub>B</sub> = 16π.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 12π vs V<sub>B</sub> = 16π."
     },
     {
       "type": "numeric",
@@ -315,10 +327,11 @@
         "value": 25.0,
         "display": "25"
       },
-      "explanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>."
     },
     {
       "type": "qc",
@@ -345,10 +358,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 29.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 144; circle area = 36π ≈ 113.10.</li><li>Shaded area ≈ <strong>30.90</strong> vs 29.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 29."
     },
     {
       "type": "numeric",
@@ -358,10 +372,11 @@
         "value": 75.0,
         "display": "75"
       },
-      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>."
     },
     {
       "type": "single_choice",
@@ -392,10 +407,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (7 − 2) × 180° = <strong>900°</strong>.</li><li>Matching against the five choices gives <strong>(C) 900°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>."
     },
     {
       "type": "qc",
@@ -422,10 +438,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 5 = 16. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 11 + 5 = 16.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 5 = 16. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -452,10 +469,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 28π vs V<sub>B</sub> = 20π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 28π vs V<sub>B</sub> = 20π.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 28π vs V<sub>B</sub> = 20π."
     },
     {
       "type": "numeric",
@@ -465,10 +483,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> By the Pythagorean theorem: <i>x</i> = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> By the Pythagorean theorem: <i>x</i> = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = <strong>15</strong>."
     },
     {
       "type": "qc",
@@ -495,10 +514,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 36; circle area = 9π ≈ 28.27.</li><li>Shaded area ≈ <strong>7.73</strong> vs 10.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10."
     },
     {
       "type": "numeric",
@@ -508,10 +528,11 @@
         "value": 75.0,
         "display": "75"
       },
-      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>."
     },
     {
       "type": "single_choice",
@@ -542,10 +563,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (8 − 2) × 180° = <strong>1080°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (8 − 2) × 180° = <strong>1080°</strong>.</li><li>Matching against the five choices gives <strong>(C) 1080°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (8 − 2) × 180° = <strong>1080°</strong>."
     },
     {
       "type": "qc",
@@ -572,10 +594,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 11 = 22. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 11 + 11 = 22.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 11 = 22. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -602,10 +625,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 125π vs V<sub>B</sub> = 75π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 125π vs V<sub>B</sub> = 75π.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 125π vs V<sub>B</sub> = 75π."
     },
     {
       "type": "numeric",
@@ -615,10 +639,11 @@
         "value": 17.0,
         "display": "17"
       },
-      "explanationHtml": "<strong>17.</strong> By the Pythagorean theorem: <i>x</i> = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>17.</strong> By the Pythagorean theorem: <i>x</i> = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>."
     },
     {
       "type": "qc",
@@ -645,10 +670,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 100; circle area = 25π ≈ 78.54.</li><li>Shaded area ≈ <strong>21.46</strong> vs 19.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19."
     },
     {
       "type": "numeric",
@@ -658,10 +684,11 @@
         "value": 55.0,
         "display": "55"
       },
-      "explanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 55</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.</li><li>Enter <strong>55</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>."
     },
     {
       "type": "single_choice",
@@ -692,10 +719,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (5 − 2) × 180° = <strong>540°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (5 − 2) × 180° = <strong>540°</strong>.</li><li>Matching against the five choices gives <strong>(C) 540°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (5 − 2) × 180° = <strong>540°</strong>."
     },
     {
       "type": "qc",
@@ -722,10 +750,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 14 = 26. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 12 + 14 = 26.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 14 = 26. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -752,10 +781,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 54π vs V<sub>B</sub> = 24π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 54π vs V<sub>B</sub> = 24π.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 54π vs V<sub>B</sub> = 24π."
     },
     {
       "type": "numeric",
@@ -765,10 +795,11 @@
         "value": 13.0,
         "display": "13"
       },
-      "explanationHtml": "<strong>13.</strong> By the Pythagorean theorem: <i>x</i> = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 13</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.</li><li>Enter <strong>13</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13.</strong> By the Pythagorean theorem: <i>x</i> = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>."
     },
     {
       "type": "qc",
@@ -795,10 +826,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 196; circle area = 49π ≈ 153.94.</li><li>Shaded area ≈ <strong>42.06</strong> vs 44.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44."
     },
     {
       "type": "numeric",
@@ -808,10 +840,11 @@
         "value": 65.0,
         "display": "65"
       },
-      "explanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 65</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.</li><li>Enter <strong>65</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>."
     },
     {
       "type": "single_choice",
@@ -842,10 +875,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (7 − 2) × 180° = <strong>900°</strong>.</li><li>Matching against the five choices gives <strong>(C) 900°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>."
     },
     {
       "type": "qc",
@@ -872,10 +906,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 5 + 11 = 16. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 5 + 11 = 16.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 5 + 11 = 16. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -902,10 +937,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 150π vs V<sub>B</sub> = 80π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 150π vs V<sub>B</sub> = 80π.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 150π vs V<sub>B</sub> = 80π."
     },
     {
       "type": "numeric",
@@ -915,10 +951,11 @@
         "value": 10.0,
         "display": "10"
       },
-      "explanationHtml": "<strong>10.</strong> By the Pythagorean theorem: <i>x</i> = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>10.</strong> By the Pythagorean theorem: <i>x</i> = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>."
     },
     {
       "type": "qc",
@@ -945,10 +982,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 144; circle area = 36π ≈ 113.10.</li><li>Shaded area ≈ <strong>30.90</strong> vs 33.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33."
     },
     {
       "type": "numeric",
@@ -958,10 +996,11 @@
         "value": 40.0,
         "display": "40"
       },
-      "explanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 40</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.</li><li>Enter <strong>40</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>."
     },
     {
       "type": "single_choice",
@@ -992,10 +1031,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (7 − 2) × 180° = <strong>900°</strong>.</li><li>Matching against the five choices gives <strong>(C) 900°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>."
     },
     {
       "type": "qc",
@@ -1022,10 +1062,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 8 = 20. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 12 + 8 = 20.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 8 = 20. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -1052,10 +1093,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 128π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 63π vs V<sub>B</sub> = 128π.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 128π."
     },
     {
       "type": "numeric",
@@ -1065,10 +1107,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -1095,10 +1138,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 196; circle area = 49π ≈ 153.94.</li><li>Shaded area ≈ <strong>42.06</strong> vs 44.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44."
     },
     {
       "type": "numeric",
@@ -1108,10 +1152,11 @@
         "value": 75.0,
         "display": "75"
       },
-      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>."
     },
     {
       "type": "single_choice",
@@ -1142,10 +1187,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (7 − 2) × 180° = <strong>900°</strong>.</li><li>Matching against the five choices gives <strong>(C) 900°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>."
     },
     {
       "type": "qc",
@@ -1172,10 +1218,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 14 = 25. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 11 + 14 = 25.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 14 = 25. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -1202,10 +1249,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 24π vs V<sub>B</sub> = 63π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 24π vs V<sub>B</sub> = 63π.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 24π vs V<sub>B</sub> = 63π."
     },
     {
       "type": "numeric",
@@ -1215,10 +1263,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>."
     },
     {
       "type": "qc",
@@ -1245,10 +1294,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 36; circle area = 9π ≈ 28.27.</li><li>Shaded area ≈ <strong>7.73</strong> vs 10.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10."
     },
     {
       "type": "numeric",
@@ -1258,10 +1308,11 @@
         "value": 65.0,
         "display": "65"
       },
-      "explanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 65</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.</li><li>Enter <strong>65</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>."
     },
     {
       "type": "single_choice",
@@ -1292,10 +1343,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (6 − 2) × 180° = <strong>720°</strong>.</li><li>Matching against the five choices gives <strong>(C) 720°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>."
     },
     {
       "type": "qc",
@@ -1322,10 +1374,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 6 + 6 = 12. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 6 + 6 = 12.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 6 + 6 = 12. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -1352,10 +1405,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 175π vs V<sub>B</sub> = 28π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 175π vs V<sub>B</sub> = 28π.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 175π vs V<sub>B</sub> = 28π."
     },
     {
       "type": "numeric",
@@ -1365,10 +1419,11 @@
         "value": 25.0,
         "display": "25"
       },
-      "explanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>."
     },
     {
       "type": "qc",
@@ -1395,10 +1450,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Square area = 100; circle area = 25π ≈ 78.54.</li><li>Shaded area ≈ <strong>21.46</strong> vs 19.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19."
     },
     {
       "type": "numeric",
@@ -1408,10 +1464,11 @@
         "value": 40.0,
         "display": "40"
       },
-      "explanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: 40</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.</li><li>Enter <strong>40</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>."
     },
     {
       "type": "single_choice",
@@ -1442,10 +1499,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Sum = (10 − 2) × 180° = <strong>1440°</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Sum = (10 − 2) × 180° = <strong>1440°</strong>.</li><li>Matching against the five choices gives <strong>(C) 1440°</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Sum = (10 − 2) × 180° = <strong>1440°</strong>."
     },
     {
       "type": "qc",
@@ -1472,10 +1530,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 9 + 5 = 14. Quantity B is always greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>By the Triangle Inequality, <i>s</i> &lt; 9 + 5 = 14.</li><li>Quantity B is always greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 9 + 5 = 14. Quantity B is always greater."
     },
     {
       "type": "qc",
@@ -1502,10 +1561,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 48π vs V<sub>B</sub> = 96π.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Geometry & 3D Solids</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>V<sub>A</sub> = 48π vs V<sub>B</sub> = 96π.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 48π vs V<sub>B</sub> = 96π."
     }
   ]
 }

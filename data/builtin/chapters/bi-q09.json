@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>. Compare exponents 10 vs 11.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>.</li><li>Compare exponents 10 vs 11.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>. Compare exponents 10 vs 11."
     },
     {
       "type": "single_choice",
@@ -66,10 +67,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor out 5<sup>10</sup>: 5 × 5<sup>10</sup> = <strong>5<sup>11</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 5<sup>10</sup>: 5 × 5<sup>10</sup> = <strong>5<sup>11</sup></strong>.</li><li>Matching against the five choices gives <strong>(A) 5^11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor out 5<sup>10</sup>: 5 × 5<sup>10</sup> = <strong>5<sup>11</sup></strong>."
     },
     {
       "type": "numeric",
@@ -79,10 +81,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -109,10 +112,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Simplify radicals: 4√3 + 3√3 = 7√3 vs 8√3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 4√3 + 3√3 = 7√3 vs 8√3.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Simplify radicals: 4√3 + 3√3 = 7√3 vs 8√3."
     },
     {
       "type": "qc",
@@ -139,10 +143,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (4)<sup>2</sup> = +16. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(16) = −16.</li><li>Quantity B = (4)<sup>2</sup> = +16.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (4)<sup>2</sup> = +16. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -169,10 +174,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>. Compare exponents 10 vs 10.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>.</li><li>Compare exponents 10 vs 10.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Rewrite 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>. Compare exponents 10 vs 10."
     },
     {
       "type": "single_choice",
@@ -203,10 +209,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>.</li><li>Matching against the five choices gives <strong>(A) 2^9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>."
     },
     {
       "type": "numeric",
@@ -216,10 +223,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Prime factorize 864 = 2<sup>5</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 5 + 3 = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 864 = 2<sup>5</sup> · 3<sup>3</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 5 + 3 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Prime factorize 864 = 2<sup>5</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 5 + 3 = <strong>8</strong>."
     },
     {
       "type": "qc",
@@ -246,10 +254,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Simplify radicals: 6√3 + 5√3 = 11√3 vs 11√3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 6√3 + 5√3 = 11√3 vs 11√3.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Simplify radicals: 6√3 + 5√3 = 11√3 vs 11√3."
     },
     {
       "type": "qc",
@@ -276,10 +285,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(81) = −81.</li><li>Quantity B = (3)<sup>4</sup> = +81.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -306,10 +316,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 25<sup>6</sup> = (5<sup>2</sup>)<sup>6</sup> = 5<sup>12</sup>. Compare exponents 12 vs 13.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 25<sup>6</sup> = (5<sup>2</sup>)<sup>6</sup> = 5<sup>12</sup>.</li><li>Compare exponents 12 vs 13.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 25<sup>6</sup> = (5<sup>2</sup>)<sup>6</sup> = 5<sup>12</sup>. Compare exponents 12 vs 13."
     },
     {
       "type": "single_choice",
@@ -340,10 +351,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor out 2<sup>7</sup>: 2 × 2<sup>7</sup> = <strong>2<sup>8</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 2<sup>7</sup>: 2 × 2<sup>7</sup> = <strong>2<sup>8</sup></strong>.</li><li>Matching against the five choices gives <strong>(B) 2^8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor out 2<sup>7</sup>: 2 × 2<sup>7</sup> = <strong>2<sup>8</sup></strong>."
     },
     {
       "type": "numeric",
@@ -353,10 +365,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>."
     },
     {
       "type": "qc",
@@ -383,10 +396,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Simplify radicals: 5√5 + 4√5 = 9√5 vs 9√5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 5√5 + 4√5 = 9√5 vs 9√5.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Simplify radicals: 5√5 + 4√5 = 9√5 vs 9√5."
     },
     {
       "type": "qc",
@@ -413,10 +427,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (2)<sup>4</sup> = +16. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(16) = −16.</li><li>Quantity B = (2)<sup>4</sup> = +16.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (2)<sup>4</sup> = +16. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -443,10 +458,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Rewrite 25<sup>9</sup> = (5<sup>2</sup>)<sup>9</sup> = 5<sup>18</sup>. Compare exponents 18 vs 17.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 25<sup>9</sup> = (5<sup>2</sup>)<sup>9</sup> = 5<sup>18</sup>.</li><li>Compare exponents 18 vs 17.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Rewrite 25<sup>9</sup> = (5<sup>2</sup>)<sup>9</sup> = 5<sup>18</sup>. Compare exponents 18 vs 17."
     },
     {
       "type": "single_choice",
@@ -477,10 +493,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor out 5<sup>13</sup>: 5 × 5<sup>13</sup> = <strong>5<sup>14</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 5<sup>13</sup>: 5 × 5<sup>13</sup> = <strong>5<sup>14</sup></strong>.</li><li>Matching against the five choices gives <strong>(D) 5^14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor out 5<sup>13</sup>: 5 × 5<sup>13</sup> = <strong>5<sup>14</sup></strong>."
     },
     {
       "type": "numeric",
@@ -490,10 +507,11 @@
         "value": 2.0,
         "display": "2"
       },
-      "explanationHtml": "<strong>2.</strong> Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2.</strong> Prime factorize 6 = 2<sup>1</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 1 + 1 = <strong>2</strong>."
     },
     {
       "type": "qc",
@@ -520,10 +538,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Simplify radicals: 2√3 + 4√3 = 6√3 vs 7√3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 2√3 + 4√3 = 6√3 vs 7√3.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Simplify radicals: 2√3 + 4√3 = 6√3 vs 7√3."
     },
     {
       "type": "qc",
@@ -550,10 +569,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(81) = −81.</li><li>Quantity B = (3)<sup>4</sup> = +81.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -580,10 +600,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>. Compare exponents 14 vs 15.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>.</li><li>Compare exponents 14 vs 15.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>. Compare exponents 14 vs 15."
     },
     {
       "type": "single_choice",
@@ -614,10 +635,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor out 2<sup>9</sup>: 2 × 2<sup>9</sup> = <strong>2<sup>10</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 2<sup>9</sup>: 2 × 2<sup>9</sup> = <strong>2<sup>10</sup></strong>.</li><li>Matching against the five choices gives <strong>(E) 2^10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor out 2<sup>9</sup>: 2 × 2<sup>9</sup> = <strong>2<sup>10</sup></strong>."
     },
     {
       "type": "numeric",
@@ -627,10 +649,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -657,10 +680,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Simplify radicals: 5√3 + 4√3 = 9√3 vs 8√3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 5√3 + 4√3 = 9√3 vs 8√3.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Simplify radicals: 5√3 + 4√3 = 9√3 vs 8√3."
     },
     {
       "type": "qc",
@@ -687,10 +711,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(625) = −625. Quantity B = (5)<sup>4</sup> = +625. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(625) = −625.</li><li>Quantity B = (5)<sup>4</sup> = +625.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(625) = −625. Quantity B = (5)<sup>4</sup> = +625. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -717,10 +742,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Rewrite 25<sup>5</sup> = (5<sup>2</sup>)<sup>5</sup> = 5<sup>10</sup>. Compare exponents 10 vs 9.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 25<sup>5</sup> = (5<sup>2</sup>)<sup>5</sup> = 5<sup>10</sup>.</li><li>Compare exponents 10 vs 9.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Rewrite 25<sup>5</sup> = (5<sup>2</sup>)<sup>5</sup> = 5<sup>10</sup>. Compare exponents 10 vs 9."
     },
     {
       "type": "single_choice",
@@ -751,10 +777,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>.</li><li>Matching against the five choices gives <strong>(C) 2^9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor out 2<sup>8</sup>: 2 × 2<sup>8</sup> = <strong>2<sup>9</sup></strong>."
     },
     {
       "type": "numeric",
@@ -764,10 +791,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Prime factorize 96 = 2<sup>5</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 5 + 1 = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 96 = 2<sup>5</sup> · 3<sup>1</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 5 + 1 = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Prime factorize 96 = 2<sup>5</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 5 + 1 = <strong>6</strong>."
     },
     {
       "type": "qc",
@@ -794,10 +822,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Simplify radicals: 3√2 + 4√2 = 7√2 vs 8√2.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 3√2 + 4√2 = 7√2 vs 8√2.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Simplify radicals: 3√2 + 4√2 = 7√2 vs 8√2."
     },
     {
       "type": "qc",
@@ -824,10 +853,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(4) = −4. Quantity B = (2)<sup>2</sup> = +4. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(4) = −4.</li><li>Quantity B = (2)<sup>2</sup> = +4.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(4) = −4. Quantity B = (2)<sup>2</sup> = +4. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -854,10 +884,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 4<sup>4</sup> = (2<sup>2</sup>)<sup>4</sup> = 2<sup>8</sup>. Compare exponents 8 vs 9.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 4<sup>4</sup> = (2<sup>2</sup>)<sup>4</sup> = 2<sup>8</sup>.</li><li>Compare exponents 8 vs 9.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 4<sup>4</sup> = (2<sup>2</sup>)<sup>4</sup> = 2<sup>8</sup>. Compare exponents 8 vs 9."
     },
     {
       "type": "single_choice",
@@ -888,10 +919,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>.</li><li>Matching against the five choices gives <strong>(C) 3^16</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>."
     },
     {
       "type": "numeric",
@@ -901,10 +933,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -931,10 +964,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Simplify radicals: 6√5 + 5√5 = 11√5 vs 10√5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 6√5 + 5√5 = 11√5 vs 10√5.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Simplify radicals: 6√5 + 5√5 = 11√5 vs 10√5."
     },
     {
       "type": "qc",
@@ -961,10 +995,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(25) = −25.</li><li>Quantity B = (5)<sup>2</sup> = +25.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -991,10 +1026,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 4<sup>7</sup> = (2<sup>2</sup>)<sup>7</sup> = 2<sup>14</sup>. Compare exponents 14 vs 15.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 4<sup>7</sup> = (2<sup>2</sup>)<sup>7</sup> = 2<sup>14</sup>.</li><li>Compare exponents 14 vs 15.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 4<sup>7</sup> = (2<sup>2</sup>)<sup>7</sup> = 2<sup>14</sup>. Compare exponents 14 vs 15."
     },
     {
       "type": "single_choice",
@@ -1025,10 +1061,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor out 3<sup>11</sup>: 3 × 3<sup>11</sup> = <strong>3<sup>12</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 3<sup>11</sup>: 3 × 3<sup>11</sup> = <strong>3<sup>12</sup></strong>.</li><li>Matching against the five choices gives <strong>(C) 3^12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor out 3<sup>11</sup>: 3 × 3<sup>11</sup> = <strong>3<sup>12</sup></strong>."
     },
     {
       "type": "numeric",
@@ -1038,10 +1075,11 @@
         "value": 5.0,
         "display": "5"
       },
-      "explanationHtml": "<strong>5.</strong> Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5.</strong> Prime factorize 108 = 2<sup>2</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 2 + 3 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -1068,10 +1106,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Simplify radicals: 2√5 + 2√5 = 4√5 vs 3√5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 2√5 + 2√5 = 4√5 vs 3√5.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Simplify radicals: 2√5 + 2√5 = 4√5 vs 3√5."
     },
     {
       "type": "qc",
@@ -1098,10 +1137,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(25) = −25.</li><li>Quantity B = (5)<sup>2</sup> = +25.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -1128,10 +1168,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>. Compare exponents 18 vs 19.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>.</li><li>Compare exponents 18 vs 19.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>. Compare exponents 18 vs 19."
     },
     {
       "type": "single_choice",
@@ -1162,10 +1203,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor out 2<sup>12</sup>: 2 × 2<sup>12</sup> = <strong>2<sup>13</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 2<sup>12</sup>: 2 × 2<sup>12</sup> = <strong>2<sup>13</sup></strong>.</li><li>Matching against the five choices gives <strong>(C) 2^13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor out 2<sup>12</sup>: 2 × 2<sup>12</sup> = <strong>2<sup>13</sup></strong>."
     },
     {
       "type": "numeric",
@@ -1175,10 +1217,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Prime factorize 24 = 2<sup>3</sup> · 3<sup>1</sup>. Thus <i>x</i> + <i>y</i> = 3 + 1 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -1205,10 +1248,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Simplify radicals: 3√2 + 2√2 = 5√2 vs 4√2.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 3√2 + 2√2 = 5√2 vs 4√2.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Simplify radicals: 3√2 + 2√2 = 5√2 vs 4√2."
     },
     {
       "type": "qc",
@@ -1235,10 +1279,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(625) = −625. Quantity B = (5)<sup>4</sup> = +625. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(625) = −625.</li><li>Quantity B = (5)<sup>4</sup> = +625.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(625) = −625. Quantity B = (5)<sup>4</sup> = +625. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -1265,10 +1310,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Rewrite 4<sup>6</sup> = (2<sup>2</sup>)<sup>6</sup> = 2<sup>12</sup>. Compare exponents 12 vs 12.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 4<sup>6</sup> = (2<sup>2</sup>)<sup>6</sup> = 2<sup>12</sup>.</li><li>Compare exponents 12 vs 12.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Rewrite 4<sup>6</sup> = (2<sup>2</sup>)<sup>6</sup> = 2<sup>12</sup>. Compare exponents 12 vs 12."
     },
     {
       "type": "single_choice",
@@ -1299,10 +1345,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor out 3<sup>6</sup>: 3 × 3<sup>6</sup> = <strong>3<sup>7</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 3<sup>6</sup>: 3 × 3<sup>6</sup> = <strong>3<sup>7</sup></strong>.</li><li>Matching against the five choices gives <strong>(E) 3^7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor out 3<sup>6</sup>: 3 × 3<sup>6</sup> = <strong>3<sup>7</sup></strong>."
     },
     {
       "type": "numeric",
@@ -1312,10 +1359,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Prime factorize 54 = 2<sup>1</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 1 + 3 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 54 = 2<sup>1</sup> · 3<sup>3</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 1 + 3 = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Prime factorize 54 = 2<sup>1</sup> · 3<sup>3</sup>. Thus <i>x</i> + <i>y</i> = 1 + 3 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -1342,10 +1390,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Simplify radicals: 2√5 + 4√5 = 6√5 vs 7√5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 2√5 + 4√5 = 6√5 vs 7√5.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Simplify radicals: 2√5 + 4√5 = 6√5 vs 7√5."
     },
     {
       "type": "qc",
@@ -1372,10 +1421,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(81) = −81.</li><li>Quantity B = (3)<sup>4</sup> = +81.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(81) = −81. Quantity B = (3)<sup>4</sup> = +81. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -1402,10 +1452,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>. Compare exponents 14 vs 13.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>.</li><li>Compare exponents 14 vs 13.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Rewrite 9<sup>7</sup> = (3<sup>2</sup>)<sup>7</sup> = 3<sup>14</sup>. Compare exponents 14 vs 13."
     },
     {
       "type": "single_choice",
@@ -1436,10 +1487,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor out 4<sup>13</sup>: 4 × 4<sup>13</sup> = <strong>4<sup>14</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 4<sup>13</sup>: 4 × 4<sup>13</sup> = <strong>4<sup>14</sup></strong>.</li><li>Matching against the five choices gives <strong>(E) 4^14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor out 4<sup>13</sup>: 4 × 4<sup>13</sup> = <strong>4<sup>14</sup></strong>."
     },
     {
       "type": "numeric",
@@ -1449,10 +1501,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Prime factorize 36 = 2<sup>2</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 2 + 2 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -1479,10 +1532,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Simplify radicals: 5√5 + 3√5 = 8√5 vs 7√5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 5√5 + 3√5 = 8√5 vs 7√5.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Simplify radicals: 5√5 + 3√5 = 8√5 vs 7√5."
     },
     {
       "type": "qc",
@@ -1509,10 +1563,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (2)<sup>4</sup> = +16. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(16) = −16.</li><li>Quantity B = (2)<sup>4</sup> = +16.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(16) = −16. Quantity B = (2)<sup>4</sup> = +16. Quantity B is greater."
     },
     {
       "type": "qc",
@@ -1539,10 +1594,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>. Compare exponents 18 vs 17.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>.</li><li>Compare exponents 18 vs 17.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Rewrite 9<sup>9</sup> = (3<sup>2</sup>)<sup>9</sup> = 3<sup>18</sup>. Compare exponents 18 vs 17."
     },
     {
       "type": "single_choice",
@@ -1573,10 +1629,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>.</li><li>Matching against the five choices gives <strong>(D) 3^16</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Factor out 3<sup>15</sup>: 3 × 3<sup>15</sup> = <strong>3<sup>16</sup></strong>."
     },
     {
       "type": "numeric",
@@ -1586,10 +1643,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Prime factorize 18 = 2<sup>1</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 1 + 2 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Prime factorize 18 = 2<sup>1</sup> · 3<sup>2</sup>.</li><li>Thus <i>x</i> + <i>y</i> = 1 + 2 = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Prime factorize 18 = 2<sup>1</sup> · 3<sup>2</sup>. Thus <i>x</i> + <i>y</i> = 1 + 2 = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1616,10 +1674,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Simplify radicals: 3√3 + 3√3 = 6√3 vs 7√3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Simplify radicals: 3√3 + 3√3 = 6√3 vs 7√3.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Simplify radicals: 3√3 + 3√3 = 6√3 vs 7√3."
     },
     {
       "type": "qc",
@@ -1646,10 +1705,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Exponents & Roots</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = −(25) = −25.</li><li>Quantity B = (5)<sup>2</sup> = +25.</li><li>Quantity B is greater.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = −(25) = −25. Quantity B = (5)<sup>2</sup> = +25. Quantity B is greater."
     }
   ]
 }

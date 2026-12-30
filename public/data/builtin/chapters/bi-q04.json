@@ -36,10 +36,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 65 / (2+3) = 13. Difference = (3 − 2) × 13 = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 65 / (2+3) = 13.</li><li>Difference = (3 − 2) × 13 = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(B) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 65 / (2+3) = 13. Difference = (3 − 2) × 13 = <strong>13</strong>."
     },
     {
       "type": "numeric",
@@ -49,10 +50,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Sophomores = 27, juniors = 18. Need 27 − 18 = <strong>9</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 27, juniors = 18.</li><li>Need 27 − 18 = <strong>9</strong> more juniors.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Sophomores = 27, juniors = 18. Need 27 − 18 = <strong>9</strong> more juniors."
     },
     {
       "type": "qc",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3.</li><li>Compare 3 vs 3.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3."
     },
     {
       "type": "numeric",
@@ -92,10 +95,11 @@
         "value": 33.0,
         "display": "$33"
       },
-      "explanationHtml": "<strong>$33.</strong> Total parts = 8. One part = $11. Second lab receives 3 × $11 = <strong>$33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $11.</li><li>Second lab receives 3 × $11 = <strong>$33</strong>.</li><li>Enter <strong>$33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$33.</strong> Total parts = 8. One part = $11. Second lab receives 3 × $11 = <strong>$33</strong>."
     },
     {
       "type": "numeric",
@@ -105,10 +109,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Ratio = 1/3. Cement = 9 × (1/3) = <strong>3 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/3.</li><li>Cement = 9 × (1/3) = <strong>3 kg</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Ratio = 1/3. Cement = 9 × (1/3) = <strong>3 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -139,10 +144,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (3+4) = 9. Difference = (4 − 3) × 9 = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 63 / (3+4) = 9.</li><li>Difference = (4 − 3) × 9 = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(B) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 63 / (3+4) = 9. Difference = (4 − 3) × 9 = <strong>9</strong>."
     },
     {
       "type": "numeric",
@@ -152,10 +158,11 @@
         "value": 18.0,
         "display": "18"
       },
-      "explanationHtml": "<strong>18.</strong> Sophomores = 45, juniors = 27. Need 45 − 27 = <strong>18</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 45, juniors = 27.</li><li>Need 45 − 27 = <strong>18</strong> more juniors.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>18.</strong> Sophomores = 45, juniors = 27. Need 45 − 27 = <strong>18</strong> more juniors."
     },
     {
       "type": "qc",
@@ -182,10 +189,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 2) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 6. Compare 3 vs 6.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 2) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 6.</li><li>Compare 3 vs 6.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 2) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 6. Compare 3 vs 6."
     },
     {
       "type": "numeric",
@@ -195,10 +203,11 @@
         "value": 18.0,
         "display": "$18"
       },
-      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $6. Second lab receives 3 × $6 = <strong>$18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $6.</li><li>Second lab receives 3 × $6 = <strong>$18</strong>.</li><li>Enter <strong>$18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $6. Second lab receives 3 × $6 = <strong>$18</strong>."
     },
     {
       "type": "numeric",
@@ -208,10 +217,11 @@
         "value": 15.0,
         "display": "15"
       },
-      "explanationHtml": "<strong>15.</strong> Ratio = 3/4. Cement = 20 × (3/4) = <strong>15 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 3/4.</li><li>Cement = 20 × (3/4) = <strong>15 kg</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> Ratio = 3/4. Cement = 20 × (3/4) = <strong>15 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -242,10 +252,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 112 / (3+5) = 14. Difference = (5 − 3) × 14 = <strong>28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 112 / (3+5) = 14.</li><li>Difference = (5 − 3) × 14 = <strong>28</strong>.</li><li>Matching against the five choices gives <strong>(B) 28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 112 / (3+5) = 14. Difference = (5 − 3) × 14 = <strong>28</strong>."
     },
     {
       "type": "numeric",
@@ -255,10 +266,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Sophomores = 36, juniors = 24. Need 36 − 24 = <strong>12</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 36, juniors = 24.</li><li>Need 36 − 24 = <strong>12</strong> more juniors.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Sophomores = 36, juniors = 24. Need 36 − 24 = <strong>12</strong> more juniors."
     },
     {
       "type": "qc",
@@ -285,10 +297,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 2) = 6: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 6 : 9. Compare 4 vs 9.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(3, 2) = 6: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 6 : 9.</li><li>Compare 4 vs 9.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 2) = 6: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 6 : 9. Compare 4 vs 9."
     },
     {
       "type": "numeric",
@@ -298,10 +311,11 @@
         "value": 18.0,
         "display": "$18"
       },
-      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $9.</li><li>Second lab receives 2 × $9 = <strong>$18</strong>.</li><li>Enter <strong>$18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>."
     },
     {
       "type": "numeric",
@@ -311,10 +325,11 @@
         "value": 16.0,
         "display": "16"
       },
-      "explanationHtml": "<strong>16.</strong> Ratio = 4/2. Cement = 8 × (4/2) = <strong>16 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 16</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 4/2.</li><li>Cement = 8 × (4/2) = <strong>16 kg</strong>.</li><li>Enter <strong>16</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>16.</strong> Ratio = 4/2. Cement = 8 × (4/2) = <strong>16 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -345,10 +360,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 25 / (2+3) = 5. Difference = (3 − 2) × 5 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 25 / (2+3) = 5.</li><li>Difference = (3 − 2) × 5 = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 25 / (2+3) = 5. Difference = (3 − 2) × 5 = <strong>5</strong>."
     },
     {
       "type": "numeric",
@@ -358,10 +374,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Sophomores = 20, juniors = 12. Need 20 − 12 = <strong>8</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 20, juniors = 12.</li><li>Need 20 − 12 = <strong>8</strong> more juniors.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Sophomores = 20, juniors = 12. Need 20 − 12 = <strong>8</strong> more juniors."
     },
     {
       "type": "qc",
@@ -388,10 +405,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(5, 2) = 10: <i>a</i> : <i>b</i> : <i>c</i> = 8 : 10 : 15. Compare 8 vs 15.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(5, 2) = 10: <i>a</i> : <i>b</i> : <i>c</i> = 8 : 10 : 15.</li><li>Compare 8 vs 15.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(5, 2) = 10: <i>a</i> : <i>b</i> : <i>c</i> = 8 : 10 : 15. Compare 8 vs 15."
     },
     {
       "type": "numeric",
@@ -401,10 +419,11 @@
         "value": 20.0,
         "display": "$20"
       },
-      "explanationHtml": "<strong>$20.</strong> Total parts = 12. One part = $5. Second lab receives 4 × $5 = <strong>$20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 12.</li><li>One part = $5.</li><li>Second lab receives 4 × $5 = <strong>$20</strong>.</li><li>Enter <strong>$20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$20.</strong> Total parts = 12. One part = $5. Second lab receives 4 × $5 = <strong>$20</strong>."
     },
     {
       "type": "numeric",
@@ -414,10 +433,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/4.</li><li>Cement = 16 × (1/4) = <strong>4 kg</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -448,10 +468,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 120 / (5+7) = 10. Difference = (7 − 5) × 10 = <strong>20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 120 / (5+7) = 10.</li><li>Difference = (7 − 5) × 10 = <strong>20</strong>.</li><li>Matching against the five choices gives <strong>(B) 20</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 120 / (5+7) = 10. Difference = (7 − 5) × 10 = <strong>20</strong>."
     },
     {
       "type": "numeric",
@@ -461,10 +482,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Sophomores = 20, juniors = 8. Need 20 − 8 = <strong>12</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 20, juniors = 8.</li><li>Need 20 − 8 = <strong>12</strong> more juniors.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Sophomores = 20, juniors = 8. Need 20 − 8 = <strong>12</strong> more juniors."
     },
     {
       "type": "qc",
@@ -491,10 +513,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 3) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 9 : 12 : 20. Compare 9 vs 20.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 3) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 9 : 12 : 20.</li><li>Compare 9 vs 20.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 3) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 9 : 12 : 20. Compare 9 vs 20."
     },
     {
       "type": "numeric",
@@ -504,10 +527,11 @@
         "value": 12.0,
         "display": "$12"
       },
-      "explanationHtml": "<strong>$12.</strong> Total parts = 10. One part = $4. Second lab receives 3 × $4 = <strong>$12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 10.</li><li>One part = $4.</li><li>Second lab receives 3 × $4 = <strong>$12</strong>.</li><li>Enter <strong>$12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$12.</strong> Total parts = 10. One part = $4. Second lab receives 3 × $4 = <strong>$12</strong>."
     },
     {
       "type": "numeric",
@@ -517,10 +541,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/2.</li><li>Cement = 8 × (1/2) = <strong>4 kg</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -551,10 +576,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (4+5) = 7. Difference = (5 − 4) × 7 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 63 / (4+5) = 7.</li><li>Difference = (5 − 4) × 7 = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(B) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 63 / (4+5) = 7. Difference = (5 − 4) × 7 = <strong>7</strong>."
     },
     {
       "type": "numeric",
@@ -564,10 +590,11 @@
         "value": 24.0,
         "display": "24"
       },
-      "explanationHtml": "<strong>24.</strong> Sophomores = 56, juniors = 32. Need 56 − 32 = <strong>24</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 56, juniors = 32.</li><li>Need 56 − 32 = <strong>24</strong> more juniors.</li><li>Enter <strong>24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>24.</strong> Sophomores = 56, juniors = 32. Need 56 − 32 = <strong>24</strong> more juniors."
     },
     {
       "type": "qc",
@@ -594,10 +621,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(4, 5) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 15 : 20 : 8. Compare 15 vs 8.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 5) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 15 : 20 : 8.</li><li>Compare 15 vs 8.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(4, 5) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 15 : 20 : 8. Compare 15 vs 8."
     },
     {
       "type": "numeric",
@@ -607,10 +635,11 @@
         "value": 26.0,
         "display": "$26"
       },
-      "explanationHtml": "<strong>$26.</strong> Total parts = 8. One part = $13. Second lab receives 2 × $13 = <strong>$26</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $26</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $13.</li><li>Second lab receives 2 × $13 = <strong>$26</strong>.</li><li>Enter <strong>$26</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$26.</strong> Total parts = 8. One part = $13. Second lab receives 2 × $13 = <strong>$26</strong>."
     },
     {
       "type": "numeric",
@@ -620,10 +649,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/2.</li><li>Cement = 8 × (1/2) = <strong>4 kg</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -654,10 +684,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 35 / (2+5) = 5. Difference = (5 − 2) × 5 = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 35 / (2+5) = 5.</li><li>Difference = (5 − 2) × 5 = <strong>15</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 35 / (2+5) = 5. Difference = (5 − 2) × 5 = <strong>15</strong>."
     },
     {
       "type": "numeric",
@@ -667,10 +698,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 36, juniors = 27.</li><li>Need 36 − 27 = <strong>9</strong> more juniors.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors."
     },
     {
       "type": "qc",
@@ -697,10 +729,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(3, 4) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 20 : 12 : 9. Compare 20 vs 9.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(3, 4) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 20 : 12 : 9.</li><li>Compare 20 vs 9.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(3, 4) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 20 : 12 : 9. Compare 20 vs 9."
     },
     {
       "type": "numeric",
@@ -710,10 +743,11 @@
         "value": 39.0,
         "display": "$39"
       },
-      "explanationHtml": "<strong>$39.</strong> Total parts = 8. One part = $13. Second lab receives 3 × $13 = <strong>$39</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $39</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $13.</li><li>Second lab receives 3 × $13 = <strong>$39</strong>.</li><li>Enter <strong>$39</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$39.</strong> Total parts = 8. One part = $13. Second lab receives 3 × $13 = <strong>$39</strong>."
     },
     {
       "type": "numeric",
@@ -723,10 +757,11 @@
         "value": 28.0,
         "display": "28"
       },
-      "explanationHtml": "<strong>28.</strong> Ratio = 4/3. Cement = 21 × (4/3) = <strong>28 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 28</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 4/3.</li><li>Cement = 21 × (4/3) = <strong>28 kg</strong>.</li><li>Enter <strong>28</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>28.</strong> Ratio = 4/3. Cement = 21 × (4/3) = <strong>28 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -757,10 +792,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 135 / (4+5) = 15. Difference = (5 − 4) × 15 = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 135 / (4+5) = 15.</li><li>Difference = (5 − 4) × 15 = <strong>15</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 135 / (4+5) = 15. Difference = (5 − 4) × 15 = <strong>15</strong>."
     },
     {
       "type": "numeric",
@@ -770,10 +806,11 @@
         "value": 24.0,
         "display": "24"
       },
-      "explanationHtml": "<strong>24.</strong> Sophomores = 60, juniors = 36. Need 60 − 36 = <strong>24</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 60, juniors = 36.</li><li>Need 60 − 36 = <strong>24</strong> more juniors.</li><li>Enter <strong>24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>24.</strong> Sophomores = 60, juniors = 36. Need 60 − 36 = <strong>24</strong> more juniors."
     },
     {
       "type": "qc",
@@ -800,10 +837,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 5) = 5: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 5 : 2. Compare 4 vs 2.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(5, 5) = 5: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 5 : 2.</li><li>Compare 4 vs 2.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 5) = 5: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 5 : 2. Compare 4 vs 2."
     },
     {
       "type": "numeric",
@@ -813,10 +851,11 @@
         "value": 24.0,
         "display": "$24"
       },
-      "explanationHtml": "<strong>$24.</strong> Total parts = 12. One part = $6. Second lab receives 4 × $6 = <strong>$24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 12.</li><li>One part = $6.</li><li>Second lab receives 4 × $6 = <strong>$24</strong>.</li><li>Enter <strong>$24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$24.</strong> Total parts = 12. One part = $6. Second lab receives 4 × $6 = <strong>$24</strong>."
     },
     {
       "type": "numeric",
@@ -826,10 +865,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Ratio = 1/2. Cement = 12 × (1/2) = <strong>6 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/2.</li><li>Cement = 12 × (1/2) = <strong>6 kg</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Ratio = 1/2. Cement = 12 × (1/2) = <strong>6 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -860,10 +900,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 45 / (4+5) = 5. Difference = (5 − 4) × 5 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 45 / (4+5) = 5.</li><li>Difference = (5 − 4) × 5 = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 45 / (4+5) = 5. Difference = (5 − 4) × 5 = <strong>5</strong>."
     },
     {
       "type": "numeric",
@@ -873,10 +914,11 @@
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<strong>6.</strong> Sophomores = 15, juniors = 9. Need 15 − 9 = <strong>6</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 15, juniors = 9.</li><li>Need 15 − 9 = <strong>6</strong> more juniors.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> Sophomores = 15, juniors = 9. Need 15 − 9 = <strong>6</strong> more juniors."
     },
     {
       "type": "qc",
@@ -903,10 +945,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3.</li><li>Compare 3 vs 3.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3."
     },
     {
       "type": "numeric",
@@ -916,10 +959,11 @@
         "value": 27.0,
         "display": "$27"
       },
-      "explanationHtml": "<strong>$27.</strong> Total parts = 10. One part = $9. Second lab receives 3 × $9 = <strong>$27</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $27</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 10.</li><li>One part = $9.</li><li>Second lab receives 3 × $9 = <strong>$27</strong>.</li><li>Enter <strong>$27</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$27.</strong> Total parts = 10. One part = $9. Second lab receives 3 × $9 = <strong>$27</strong>."
     },
     {
       "type": "numeric",
@@ -929,10 +973,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Ratio = 1/5. Cement = 20 × (1/5) = <strong>4 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/5.</li><li>Cement = 20 × (1/5) = <strong>4 kg</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Ratio = 1/5. Cement = 20 × (1/5) = <strong>4 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -963,10 +1008,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 77 / (2+5) = 11. Difference = (5 − 2) × 11 = <strong>33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 77 / (2+5) = 11.</li><li>Difference = (5 − 2) × 11 = <strong>33</strong>.</li><li>Matching against the five choices gives <strong>(B) 33</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 77 / (2+5) = 11. Difference = (5 − 2) × 11 = <strong>33</strong>."
     },
     {
       "type": "numeric",
@@ -976,10 +1022,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> Sophomores = 33, juniors = 22. Need 33 − 22 = <strong>11</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 33, juniors = 22.</li><li>Need 33 − 22 = <strong>11</strong> more juniors.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> Sophomores = 33, juniors = 22. Need 33 − 22 = <strong>11</strong> more juniors."
     },
     {
       "type": "qc",
@@ -1006,10 +1053,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 4) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 16 : 20 : 15. Compare 16 vs 15.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(5, 4) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 16 : 20 : 15.</li><li>Compare 16 vs 15.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 4) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 16 : 20 : 15. Compare 16 vs 15."
     },
     {
       "type": "numeric",
@@ -1019,10 +1067,11 @@
         "value": 18.0,
         "display": "$18"
       },
-      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $9.</li><li>Second lab receives 2 × $9 = <strong>$18</strong>.</li><li>Enter <strong>$18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>."
     },
     {
       "type": "numeric",
@@ -1032,10 +1081,11 @@
         "value": 14.0,
         "display": "14"
       },
-      "explanationHtml": "<strong>14.</strong> Ratio = 2/4. Cement = 28 × (2/4) = <strong>14 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 14</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 2/4.</li><li>Cement = 28 × (2/4) = <strong>14 kg</strong>.</li><li>Enter <strong>14</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>14.</strong> Ratio = 2/4. Cement = 28 × (2/4) = <strong>14 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -1066,10 +1116,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (2+5) = 9. Difference = (5 − 2) × 9 = <strong>27</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 63 / (2+5) = 9.</li><li>Difference = (5 − 2) × 9 = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(B) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 63 / (2+5) = 9. Difference = (5 − 2) × 9 = <strong>27</strong>."
     },
     {
       "type": "numeric",
@@ -1079,10 +1130,11 @@
         "value": 20.0,
         "display": "20"
       },
-      "explanationHtml": "<strong>20.</strong> Sophomores = 50, juniors = 30. Need 50 − 30 = <strong>20</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 50, juniors = 30.</li><li>Need 50 − 30 = <strong>20</strong> more juniors.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>20.</strong> Sophomores = 50, juniors = 30. Need 50 − 30 = <strong>20</strong> more juniors."
     },
     {
       "type": "qc",
@@ -1109,10 +1161,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3.</li><li>Compare 3 vs 3.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3."
     },
     {
       "type": "numeric",
@@ -1122,10 +1175,11 @@
         "value": 21.0,
         "display": "$21"
       },
-      "explanationHtml": "<strong>$21.</strong> Total parts = 8. One part = $7. Second lab receives 3 × $7 = <strong>$21</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 8.</li><li>One part = $7.</li><li>Second lab receives 3 × $7 = <strong>$21</strong>.</li><li>Enter <strong>$21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$21.</strong> Total parts = 8. One part = $7. Second lab receives 3 × $7 = <strong>$21</strong>."
     },
     {
       "type": "numeric",
@@ -1135,10 +1189,11 @@
         "value": 4.0,
         "display": "4"
       },
-      "explanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 1/4.</li><li>Cement = 16 × (1/4) = <strong>4 kg</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>."
     },
     {
       "type": "single_choice",
@@ -1169,10 +1224,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Multiplier = 120 / (3+5) = 15. Difference = (5 − 3) × 15 = <strong>30</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Multiplier = 120 / (3+5) = 15.</li><li>Difference = (5 − 3) × 15 = <strong>30</strong>.</li><li>Matching against the five choices gives <strong>(B) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Multiplier = 120 / (3+5) = 15. Difference = (5 − 3) × 15 = <strong>30</strong>."
     },
     {
       "type": "numeric",
@@ -1182,10 +1238,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Sophomores = 36, juniors = 27.</li><li>Need 36 − 27 = <strong>9</strong> more juniors.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors."
     },
     {
       "type": "qc",
@@ -1212,10 +1269,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 3) = 3: <i>a</i> : <i>b</i> : <i>c</i> = 2 : 3 : 5. Compare 2 vs 5.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Scale <i>b</i> to LCM(3, 3) = 3: <i>a</i> : <i>b</i> : <i>c</i> = 2 : 3 : 5.</li><li>Compare 2 vs 5.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 3) = 3: <i>a</i> : <i>b</i> : <i>c</i> = 2 : 3 : 5. Compare 2 vs 5."
     },
     {
       "type": "numeric",
@@ -1225,10 +1283,11 @@
         "value": 24.0,
         "display": "$24"
       },
-      "explanationHtml": "<strong>$24.</strong> Total parts = 10. One part = $8. Second lab receives 3 × $8 = <strong>$24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: $24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total parts = 10.</li><li>One part = $8.</li><li>Second lab receives 3 × $8 = <strong>$24</strong>.</li><li>Enter <strong>$24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>$24.</strong> Total parts = 10. One part = $8. Second lab receives 3 × $8 = <strong>$24</strong>."
     },
     {
       "type": "numeric",
@@ -1238,10 +1297,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Ratio = 3/5. Cement = 20 × (3/5) = <strong>12 kg</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Ratios & Proportions</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Ratio = 3/5.</li><li>Cement = 20 × (3/5) = <strong>12 kg</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Ratio = 3/5. Cement = 20 × (3/5) = <strong>12 kg</strong>."
     }
   ]
 }

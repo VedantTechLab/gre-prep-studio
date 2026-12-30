@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 5×8 = 40 vs 5×9 = 45.</li><li>Thus 5/9 vs 5/8.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8."
     },
     {
       "type": "fraction",
@@ -49,10 +50,11 @@
         ],
         "display": "27/28"
       },
-      "explanationHtml": "<strong>27/28.</strong> Common denominator 28: (7 + 20) / 28 = <strong>27/28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 27/28</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 28: (7 + 20) / 28 = <strong>27/28</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>27/28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>27/28.</strong> Common denominator 28: (7 + 20) / 28 = <strong>27/28</strong>."
     },
     {
       "type": "qc",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>296</strong>. Quantity B = <strong>295</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>296</strong>.</li><li>Quantity B = <strong>295</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>296</strong>. Quantity B = <strong>295</strong>."
     },
     {
       "type": "single_choice",
@@ -113,10 +116,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 60 × (13/30) = <strong>26 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/6 = 17/30.</li><li>Remaining fraction = 13/30.</li><li>Remaining distance = 60 × (13/30) = <strong>26 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 26</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 60 × (13/30) = <strong>26 km</strong>."
     },
     {
       "type": "qc",
@@ -143,10 +147,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.1313… = 13/99 &gt; 13/100 = 0.13. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.1313… = 13/99 &gt; 13/100 = 0.13.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.1313… = 13/99 &gt; 13/100 = 0.13. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -173,10 +178,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×8 = 40 vs 2×10 = 20. Thus 1/2 vs 1/4.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 5×8 = 40 vs 2×10 = 20.</li><li>Thus 1/2 vs 1/4.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 5×8 = 40 vs 2×10 = 20. Thus 1/2 vs 1/4."
     },
     {
       "type": "fraction",
@@ -190,10 +196,11 @@
         ],
         "display": "5/6"
       },
-      "explanationHtml": "<strong>5/6.</strong> Common denominator 12: (4 + 6) / 12 = <strong>5/6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 5/6</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 12: (4 + 6) / 12 = <strong>5/6</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/6.</strong> Common denominator 12: (4 + 6) / 12 = <strong>5/6</strong>."
     },
     {
       "type": "qc",
@@ -220,10 +227,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>224</strong>. Quantity B = <strong>224</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>224</strong>.</li><li>Quantity B = <strong>224</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>224</strong>. Quantity B = <strong>224</strong>."
     },
     {
       "type": "single_choice",
@@ -254,10 +262,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/4 = 13/20. Remaining fraction = 7/20. Remaining distance = 48 × (7/20) = <strong>16 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/4 = 13/20.</li><li>Remaining fraction = 7/20.</li><li>Remaining distance = 48 × (7/20) = <strong>16 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 16</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/4 = 13/20. Remaining fraction = 7/20. Remaining distance = 48 × (7/20) = <strong>16 km</strong>."
     },
     {
       "type": "qc",
@@ -284,10 +293,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.6262… = 62/99 &gt; 62/100 = 0.62.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -314,10 +324,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×11 = 55 vs 4×10 = 40. Thus 1/2 vs 4/11.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 5×11 = 55 vs 4×10 = 40.</li><li>Thus 1/2 vs 4/11.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 5×11 = 55 vs 4×10 = 40. Thus 1/2 vs 4/11."
     },
     {
       "type": "fraction",
@@ -331,10 +342,11 @@
         ],
         "display": "11/12"
       },
-      "explanationHtml": "<strong>11/12.</strong> Common denominator 12: (8 + 3) / 12 = <strong>11/12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 11/12</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 12: (8 + 3) / 12 = <strong>11/12</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>11/12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11/12.</strong> Common denominator 12: (8 + 3) / 12 = <strong>11/12</strong>."
     },
     {
       "type": "qc",
@@ -361,10 +373,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = <strong>270</strong>. Quantity B = <strong>271</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>270</strong>.</li><li>Quantity B = <strong>271</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = <strong>270</strong>. Quantity B = <strong>271</strong>."
     },
     {
       "type": "single_choice",
@@ -395,10 +408,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/4 + 1/4 = 1/2. Remaining fraction = 1/2. Remaining distance = 120 × (1/2) = <strong>60 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 1/4 + 1/4 = 1/2.</li><li>Remaining fraction = 1/2.</li><li>Remaining distance = 120 × (1/2) = <strong>60 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 60</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 1/4 + 1/4 = 1/2. Remaining fraction = 1/2. Remaining distance = 120 × (1/2) = <strong>60 km</strong>."
     },
     {
       "type": "qc",
@@ -425,10 +439,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.6262… = 62/99 &gt; 62/100 = 0.62.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -455,10 +470,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 5×11 = 55. Thus 1/11 vs 5/6.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 1×6 = 6 vs 5×11 = 55.</li><li>Thus 1/11 vs 5/6.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 5×11 = 55. Thus 1/11 vs 5/6."
     },
     {
       "type": "fraction",
@@ -472,10 +488,11 @@
         ],
         "display": "37/30"
       },
-      "explanationHtml": "<strong>37/30.</strong> Common denominator 30: (12 + 25) / 30 = <strong>37/30</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 37/30</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 30: (12 + 25) / 30 = <strong>37/30</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>37/30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>37/30.</strong> Common denominator 30: (12 + 25) / 30 = <strong>37/30</strong>."
     },
     {
       "type": "qc",
@@ -502,10 +519,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>78</strong>. Quantity B = <strong>78</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>78</strong>.</li><li>Quantity B = <strong>78</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Quantity A = <strong>78</strong>. Quantity B = <strong>78</strong>."
     },
     {
       "type": "single_choice",
@@ -536,10 +554,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/6 = 17/30.</li><li>Remaining fraction = 13/30.</li><li>Remaining distance = 72 × (13/30) = <strong>31 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 31</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>."
     },
     {
       "type": "qc",
@@ -566,10 +585,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.3131… = 31/99 &gt; 31/100 = 0.31.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -596,10 +616,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 3×11 = 33 vs 2×10 = 20. Thus 3/10 vs 2/11.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 3×11 = 33 vs 2×10 = 20.</li><li>Thus 3/10 vs 2/11.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 3×11 = 33 vs 2×10 = 20. Thus 3/10 vs 2/11."
     },
     {
       "type": "fraction",
@@ -613,10 +634,11 @@
         ],
         "display": "31/20"
       },
-      "explanationHtml": "<strong>31/20.</strong> Common denominator 20: (15 + 16) / 20 = <strong>31/20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 31/20</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 20: (15 + 16) / 20 = <strong>31/20</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>31/20</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31/20.</strong> Common denominator 20: (15 + 16) / 20 = <strong>31/20</strong>."
     },
     {
       "type": "qc",
@@ -643,10 +665,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>320</strong>. Quantity B = <strong>319</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>320</strong>.</li><li>Quantity B = <strong>319</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>320</strong>. Quantity B = <strong>319</strong>."
     },
     {
       "type": "single_choice",
@@ -677,10 +700,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/6 = 17/30.</li><li>Remaining fraction = 13/30.</li><li>Remaining distance = 72 × (13/30) = <strong>31 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 31</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>."
     },
     {
       "type": "qc",
@@ -707,10 +731,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.2323… = 23/99 &gt; 23/100 = 0.23. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.2323… = 23/99 &gt; 23/100 = 0.23.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.2323… = 23/99 &gt; 23/100 = 0.23. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -737,10 +762,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 3×6 = 18 vs 2×6 = 12. Thus 1/2 vs 1/3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 3×6 = 18 vs 2×6 = 12.</li><li>Thus 1/2 vs 1/3.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 3×6 = 18 vs 2×6 = 12. Thus 1/2 vs 1/3."
     },
     {
       "type": "fraction",
@@ -754,10 +780,11 @@
         ],
         "display": "22/15"
       },
-      "explanationHtml": "<strong>22/15.</strong> Common denominator 30: (24 + 20) / 30 = <strong>22/15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 22/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 30: (24 + 20) / 30 = <strong>22/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>22/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>22/15.</strong> Common denominator 30: (24 + 20) / 30 = <strong>22/15</strong>."
     },
     {
       "type": "qc",
@@ -784,10 +811,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>34</strong>. Quantity B = <strong>34</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>34</strong>.</li><li>Quantity B = <strong>34</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Quantity A = <strong>34</strong>. Quantity B = <strong>34</strong>."
     },
     {
       "type": "single_choice",
@@ -818,10 +846,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 48 × (4/15) = <strong>12 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/3 = 11/15.</li><li>Remaining fraction = 4/15.</li><li>Remaining distance = 48 × (4/15) = <strong>12 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 48 × (4/15) = <strong>12 km</strong>."
     },
     {
       "type": "qc",
@@ -848,10 +877,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.5757… = 57/99 &gt; 57/100 = 0.57. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.5757… = 57/99 &gt; 57/100 = 0.57.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.5757… = 57/99 &gt; 57/100 = 0.57. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -878,10 +908,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 3×9 = 27 vs 3×11 = 33. Thus 3/11 vs 1/3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 3×9 = 27 vs 3×11 = 33.</li><li>Thus 3/11 vs 1/3.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 3×9 = 27 vs 3×11 = 33. Thus 3/11 vs 1/3."
     },
     {
       "type": "fraction",
@@ -895,10 +926,11 @@
         ],
         "display": "13/12"
       },
-      "explanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 13/12</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>13/12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>."
     },
     {
       "type": "qc",
@@ -925,10 +957,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Quantity A = <strong>56</strong>. Quantity B = <strong>57</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>56</strong>.</li><li>Quantity B = <strong>57</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Quantity A = <strong>56</strong>. Quantity B = <strong>57</strong>."
     },
     {
       "type": "single_choice",
@@ -959,10 +992,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 90 × (13/30) = <strong>39 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/6 = 17/30.</li><li>Remaining fraction = 13/30.</li><li>Remaining distance = 90 × (13/30) = <strong>39 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 39</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 90 × (13/30) = <strong>39 km</strong>."
     },
     {
       "type": "qc",
@@ -989,10 +1023,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.3131… = 31/99 &gt; 31/100 = 0.31.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1019,10 +1054,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 5×8 = 40 vs 5×9 = 45.</li><li>Thus 5/9 vs 5/8.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8."
     },
     {
       "type": "fraction",
@@ -1036,10 +1072,11 @@
         ],
         "display": "31/24"
       },
-      "explanationHtml": "<strong>31/24.</strong> Common denominator 24: (16 + 15) / 24 = <strong>31/24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 31/24</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 24: (16 + 15) / 24 = <strong>31/24</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>31/24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31/24.</strong> Common denominator 24: (16 + 15) / 24 = <strong>31/24</strong>."
     },
     {
       "type": "qc",
@@ -1066,10 +1103,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>232</strong>. Quantity B = <strong>232</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>232</strong>.</li><li>Quantity B = <strong>232</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>232</strong>. Quantity B = <strong>232</strong>."
     },
     {
       "type": "single_choice",
@@ -1100,10 +1138,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 36 × (5/12) = <strong>15 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 1/3 + 1/4 = 7/12.</li><li>Remaining fraction = 5/12.</li><li>Remaining distance = 36 × (5/12) = <strong>15 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 36 × (5/12) = <strong>15 km</strong>."
     },
     {
       "type": "qc",
@@ -1130,10 +1169,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.2121… = 21/99 &gt; 21/100 = 0.21. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.2121… = 21/99 &gt; 21/100 = 0.21.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.2121… = 21/99 &gt; 21/100 = 0.21. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1160,10 +1200,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 4×7 = 28 vs 3×7 = 21. Thus 4/7 vs 3/7.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 4×7 = 28 vs 3×7 = 21.</li><li>Thus 4/7 vs 3/7.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 4×7 = 28 vs 3×7 = 21. Thus 4/7 vs 3/7."
     },
     {
       "type": "fraction",
@@ -1177,10 +1218,11 @@
         ],
         "display": "13/12"
       },
-      "explanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 13/12</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>13/12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>."
     },
     {
       "type": "qc",
@@ -1207,10 +1249,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>76</strong>. Quantity B = <strong>75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>76</strong>.</li><li>Quantity B = <strong>75</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>76</strong>. Quantity B = <strong>75</strong>."
     },
     {
       "type": "single_choice",
@@ -1241,10 +1284,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 48 × (5/12) = <strong>20 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 1/3 + 1/4 = 7/12.</li><li>Remaining fraction = 5/12.</li><li>Remaining distance = 48 × (5/12) = <strong>20 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 20</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 48 × (5/12) = <strong>20 km</strong>."
     },
     {
       "type": "qc",
@@ -1271,10 +1315,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.4242… = 42/99 &gt; 42/100 = 0.42. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.4242… = 42/99 &gt; 42/100 = 0.42.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.4242… = 42/99 &gt; 42/100 = 0.42. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1301,10 +1346,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 4×8 = 32. Thus 1/8 vs 2/3.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 1×6 = 6 vs 4×8 = 32.</li><li>Thus 1/8 vs 2/3.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 4×8 = 32. Thus 1/8 vs 2/3."
     },
     {
       "type": "fraction",
@@ -1318,10 +1364,11 @@
         ],
         "display": "9/10"
       },
-      "explanationHtml": "<strong>9/10.</strong> Common denominator 20: (10 + 8) / 20 = <strong>9/10</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 9/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 20: (10 + 8) / 20 = <strong>9/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>9/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9/10.</strong> Common denominator 20: (10 + 8) / 20 = <strong>9/10</strong>."
     },
     {
       "type": "qc",
@@ -1348,10 +1395,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>75</strong>. Quantity B = <strong>75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>75</strong>.</li><li>Quantity B = <strong>75</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Quantity A = <strong>75</strong>. Quantity B = <strong>75</strong>."
     },
     {
       "type": "single_choice",
@@ -1382,10 +1430,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/6 = 17/30.</li><li>Remaining fraction = 13/30.</li><li>Remaining distance = 72 × (13/30) = <strong>31 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 31</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>."
     },
     {
       "type": "qc",
@@ -1412,10 +1461,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.7474… = 74/99 &gt; 74/100 = 0.74.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1442,10 +1492,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×10 = 50 vs 3×7 = 21. Thus 5/7 vs 3/10.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 5×10 = 50 vs 3×7 = 21.</li><li>Thus 5/7 vs 3/10.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Cross-multiply: 5×10 = 50 vs 3×7 = 21. Thus 5/7 vs 3/10."
     },
     {
       "type": "fraction",
@@ -1459,10 +1510,11 @@
         ],
         "display": "41/28"
       },
-      "explanationHtml": "<strong>41/28.</strong> Common denominator 28: (21 + 20) / 28 = <strong>41/28</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 41/28</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 28: (21 + 20) / 28 = <strong>41/28</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>41/28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>41/28.</strong> Common denominator 28: (21 + 20) / 28 = <strong>41/28</strong>."
     },
     {
       "type": "qc",
@@ -1489,10 +1541,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>172</strong>. Quantity B = <strong>171</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>172</strong>.</li><li>Quantity B = <strong>171</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = <strong>172</strong>. Quantity B = <strong>171</strong>."
     },
     {
       "type": "single_choice",
@@ -1523,10 +1576,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/3 = 2/3. Remaining fraction = 1/3. Remaining distance = 90 × (1/3) = <strong>30 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 1/3 + 1/3 = 2/3.</li><li>Remaining fraction = 1/3.</li><li>Remaining distance = 90 × (1/3) = <strong>30 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/3 = 2/3. Remaining fraction = 1/3. Remaining distance = 90 × (1/3) = <strong>30 km</strong>."
     },
     {
       "type": "qc",
@@ -1553,10 +1607,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.7676… = 76/99 &gt; 76/100 = 0.76. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.7676… = 76/99 &gt; 76/100 = 0.76.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.7676… = 76/99 &gt; 76/100 = 0.76. Quantity A is greater."
     },
     {
       "type": "qc",
@@ -1583,10 +1638,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 4×7 = 28 vs 5×6 = 30. Thus 2/3 vs 5/7.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Cross-multiply: 4×7 = 28 vs 5×6 = 30.</li><li>Thus 2/3 vs 5/7.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Cross-multiply: 4×7 = 28 vs 5×6 = 30. Thus 2/3 vs 5/7."
     },
     {
       "type": "fraction",
@@ -1600,10 +1656,11 @@
         ],
         "display": "37/24"
       },
-      "explanationHtml": "<strong>37/24.</strong> Common denominator 24: (16 + 21) / 24 = <strong>37/24</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: 37/24</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Common denominator 24: (16 + 21) / 24 = <strong>37/24</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>37/24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>37/24.</strong> Common denominator 24: (16 + 21) / 24 = <strong>37/24</strong>."
     },
     {
       "type": "qc",
@@ -1630,10 +1687,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>370</strong>. Quantity B = <strong>370</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = <strong>370</strong>.</li><li>Quantity B = <strong>370</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Quantity A = <strong>370</strong>. Quantity B = <strong>370</strong>."
     },
     {
       "type": "single_choice",
@@ -1664,10 +1722,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 120 × (4/15) = <strong>32 km</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Completed fraction = 2/5 + 1/3 = 11/15.</li><li>Remaining fraction = 4/15.</li><li>Remaining distance = 120 × (4/15) = <strong>32 km</strong>.</li><li>Matching against the five choices gives <strong>(B) 32</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 120 × (4/15) = <strong>32 km</strong>."
     },
     {
       "type": "qc",
@@ -1694,10 +1753,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Fractions & Decimals</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>0.7474… = 74/99 &gt; 74/100 = 0.74.</li><li>Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater."
     }
   ]
 }

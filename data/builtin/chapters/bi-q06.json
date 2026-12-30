@@ -15,10 +15,11 @@
         "value": 17.0,
         "display": "17"
       },
-      "explanationHtml": "<strong>17.</strong> Factor as (<i>x</i> − 7)(<i>x</i> − 10) = 0. Roots are 7 and 10; sum = <strong>17</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 7)(<i>x</i> − 10) = 0.</li><li>Roots are 7 and 10; sum = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>17.</strong> Factor as (<i>x</i> − 7)(<i>x</i> − 10) = 0. Roots are 7 and 10; sum = <strong>17</strong>."
     },
     {
       "type": "single_choice",
@@ -49,10 +50,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 3)(<i>x</i> + 3) / [4(<i>x</i> − 3)] = <strong>(<i>x</i> + 3) / 4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 3)(<i>x</i> + 3) / [4(<i>x</i> − 3)] = <strong>(<i>x</i> + 3) / 4</strong>.</li><li>Matching against the five choices gives <strong>(B) (x + 3) / 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 3)(<i>x</i> + 3) / [4(<i>x</i> − 3)] = <strong>(<i>x</i> + 3) / 4</strong>."
     },
     {
       "type": "qc",
@@ -79,10 +81,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>.</li><li>Since 4<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -92,10 +95,11 @@
         "value": 70.0,
         "display": "70"
       },
-      "explanationHtml": "<strong>70.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 10<sup>2</sup> − 2(15) = 100 − 30 = <strong>70</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 70</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 10<sup>2</sup> − 2(15) = 100 − 30 = <strong>70</strong>.</li><li>Enter <strong>70</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>70.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 10<sup>2</sup> − 2(15) = 100 − 30 = <strong>70</strong>."
     },
     {
       "type": "qc",
@@ -122,10 +126,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +8 (&gt; 5) or −8 (&lt; 5). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +8 (&gt; 5) or −8 (&lt; 5).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +8 (&gt; 5) or −8 (&lt; 5). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -135,10 +140,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Factor as (<i>x</i> − 1)(<i>x</i> − 8) = 0. Roots are 1 and 8; sum = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 1)(<i>x</i> − 8) = 0.</li><li>Roots are 1 and 8; sum = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Factor as (<i>x</i> − 1)(<i>x</i> − 8) = 0. Roots are 1 and 8; sum = <strong>9</strong>."
     },
     {
       "type": "single_choice",
@@ -169,10 +175,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 8)(<i>x</i> + 8) / [6(<i>x</i> − 8)] = <strong>(<i>x</i> + 8) / 6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 8)(<i>x</i> + 8) / [6(<i>x</i> − 8)] = <strong>(<i>x</i> + 8) / 6</strong>.</li><li>Matching against the five choices gives <strong>(B) (x + 8) / 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 8)(<i>x</i> + 8) / [6(<i>x</i> − 8)] = <strong>(<i>x</i> + 8) / 6</strong>."
     },
     {
       "type": "qc",
@@ -199,10 +206,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 10<i>xy</i> + 25<i>y</i><sup>2</sup>. Since 10<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 10<i>xy</i> + 25<i>y</i><sup>2</sup>.</li><li>Since 10<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 10<i>xy</i> + 25<i>y</i><sup>2</sup>. Since 10<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -212,10 +220,11 @@
         "value": 130.0,
         "display": "130"
       },
-      "explanationHtml": "<strong>130.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(7) = 144 − 14 = <strong>130</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 130</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(7) = 144 − 14 = <strong>130</strong>.</li><li>Enter <strong>130</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>130.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(7) = 144 − 14 = <strong>130</strong>."
     },
     {
       "type": "qc",
@@ -242,10 +251,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 5) or −7 (&lt; 5). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +7 (&gt; 5) or −7 (&lt; 5).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 5) or −7 (&lt; 5). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -255,10 +265,11 @@
         "value": 16.0,
         "display": "16"
       },
-      "explanationHtml": "<strong>16.</strong> Factor as (<i>x</i> − 9)(<i>x</i> − 7) = 0. Roots are 9 and 7; sum = <strong>16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 16</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 9)(<i>x</i> − 7) = 0.</li><li>Roots are 9 and 7; sum = <strong>16</strong>.</li><li>Enter <strong>16</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>16.</strong> Factor as (<i>x</i> − 9)(<i>x</i> − 7) = 0. Roots are 9 and 7; sum = <strong>16</strong>."
     },
     {
       "type": "single_choice",
@@ -289,10 +300,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>.</li><li>Matching against the five choices gives <strong>(C) (x + 2) / 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>."
     },
     {
       "type": "qc",
@@ -319,10 +331,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>.</li><li>Since 4<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -332,10 +345,11 @@
         "value": 191.0,
         "display": "191"
       },
-      "explanationHtml": "<strong>191.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(17) = 225 − 34 = <strong>191</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 191</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(17) = 225 − 34 = <strong>191</strong>.</li><li>Enter <strong>191</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>191.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(17) = 225 − 34 = <strong>191</strong>."
     },
     {
       "type": "qc",
@@ -362,10 +376,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +12 (&gt; 9) or −12 (&lt; 9). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +12 (&gt; 9) or −12 (&lt; 9).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +12 (&gt; 9) or −12 (&lt; 9). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -375,10 +390,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Factor as (<i>x</i> − 6)(<i>x</i> − 2) = 0. Roots are 6 and 2; sum = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 6)(<i>x</i> − 2) = 0.</li><li>Roots are 6 and 2; sum = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Factor as (<i>x</i> − 6)(<i>x</i> − 2) = 0. Roots are 6 and 2; sum = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -409,10 +425,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [2(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [2(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 2</strong>.</li><li>Matching against the five choices gives <strong>(B) (x + 7) / 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [2(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 2</strong>."
     },
     {
       "type": "qc",
@@ -439,10 +456,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>.</li><li>Since 4<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -452,10 +470,11 @@
         "value": 110.0,
         "display": "110"
       },
-      "explanationHtml": "<strong>110.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 110</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>.</li><li>Enter <strong>110</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>110.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>."
     },
     {
       "type": "qc",
@@ -482,10 +501,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -495,10 +515,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> Factor as (<i>x</i> − 8)(<i>x</i> − 3) = 0. Roots are 8 and 3; sum = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 8)(<i>x</i> − 3) = 0.</li><li>Roots are 8 and 3; sum = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> Factor as (<i>x</i> − 8)(<i>x</i> − 3) = 0. Roots are 8 and 3; sum = <strong>11</strong>."
     },
     {
       "type": "single_choice",
@@ -529,10 +550,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [2(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [2(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 2</strong>.</li><li>Matching against the five choices gives <strong>(C) (x + 5) / 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [2(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 2</strong>."
     },
     {
       "type": "qc",
@@ -559,10 +581,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>. Since 14<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>.</li><li>Since 14<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>. Since 14<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -572,10 +595,11 @@
         "value": 97.0,
         "display": "97"
       },
-      "explanationHtml": "<strong>97.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 11<sup>2</sup> − 2(12) = 121 − 24 = <strong>97</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 97</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 11<sup>2</sup> − 2(12) = 121 − 24 = <strong>97</strong>.</li><li>Enter <strong>97</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>97.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 11<sup>2</sup> − 2(12) = 121 − 24 = <strong>97</strong>."
     },
     {
       "type": "qc",
@@ -602,10 +626,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 6) or −7 (&lt; 6). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +7 (&gt; 6) or −7 (&lt; 6).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 6) or −7 (&lt; 6). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -615,10 +640,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Factor as (<i>x</i> − 4)(<i>x</i> − 8) = 0. Roots are 4 and 8; sum = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 4)(<i>x</i> − 8) = 0.</li><li>Roots are 4 and 8; sum = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Factor as (<i>x</i> − 4)(<i>x</i> − 8) = 0. Roots are 4 and 8; sum = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -649,10 +675,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [4(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [4(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 4</strong>.</li><li>Matching against the five choices gives <strong>(C) (x + 7) / 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 7)(<i>x</i> + 7) / [4(<i>x</i> − 7)] = <strong>(<i>x</i> + 7) / 4</strong>."
     },
     {
       "type": "qc",
@@ -679,10 +706,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>. Since 6<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>.</li><li>Since 6<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>. Since 6<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -692,10 +720,11 @@
         "value": 149.0,
         "display": "149"
       },
-      "explanationHtml": "<strong>149.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 13<sup>2</sup> − 2(10) = 169 − 20 = <strong>149</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 149</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 13<sup>2</sup> − 2(10) = 169 − 20 = <strong>149</strong>.</li><li>Enter <strong>149</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>149.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 13<sup>2</sup> − 2(10) = 169 − 20 = <strong>149</strong>."
     },
     {
       "type": "qc",
@@ -722,10 +751,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +3 (&gt; 2) or −3 (&lt; 2). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +3 (&gt; 2) or −3 (&lt; 2).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +3 (&gt; 2) or −3 (&lt; 2). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -735,10 +765,11 @@
         "value": 8.0,
         "display": "8"
       },
-      "explanationHtml": "<strong>8.</strong> Factor as (<i>x</i> − 5)(<i>x</i> − 3) = 0. Roots are 5 and 3; sum = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 5)(<i>x</i> − 3) = 0.</li><li>Roots are 5 and 3; sum = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> Factor as (<i>x</i> − 5)(<i>x</i> − 3) = 0. Roots are 5 and 3; sum = <strong>8</strong>."
     },
     {
       "type": "single_choice",
@@ -769,10 +800,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 4)(<i>x</i> + 4) / [3(<i>x</i> − 4)] = <strong>(<i>x</i> + 4) / 3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 4)(<i>x</i> + 4) / [3(<i>x</i> − 4)] = <strong>(<i>x</i> + 4) / 3</strong>.</li><li>Matching against the five choices gives <strong>(B) (x + 4) / 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 4)(<i>x</i> + 4) / [3(<i>x</i> − 4)] = <strong>(<i>x</i> + 4) / 3</strong>."
     },
     {
       "type": "qc",
@@ -799,10 +831,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>. Since 6<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>.</li><li>Since 6<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 6<i>xy</i> + 9<i>y</i><sup>2</sup>. Since 6<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -812,10 +845,11 @@
         "value": 33.0,
         "display": "33"
       },
-      "explanationHtml": "<strong>33.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>.</li><li>Enter <strong>33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>33.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>."
     },
     {
       "type": "qc",
@@ -842,10 +876,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +9 (&gt; 3) or −9 (&lt; 3). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +9 (&gt; 3) or −9 (&lt; 3).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +9 (&gt; 3) or −9 (&lt; 3). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -855,10 +890,11 @@
         "value": 9.0,
         "display": "9"
       },
-      "explanationHtml": "<strong>9.</strong> Factor as (<i>x</i> − 7)(<i>x</i> − 2) = 0. Roots are 7 and 2; sum = <strong>9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 7)(<i>x</i> − 2) = 0.</li><li>Roots are 7 and 2; sum = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Factor as (<i>x</i> − 7)(<i>x</i> − 2) = 0. Roots are 7 and 2; sum = <strong>9</strong>."
     },
     {
       "type": "single_choice",
@@ -889,10 +925,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>.</li><li>Matching against the five choices gives <strong>(E) (x + 2) / 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 2)(<i>x</i> + 2) / [5(<i>x</i> − 2)] = <strong>(<i>x</i> + 2) / 5</strong>."
     },
     {
       "type": "qc",
@@ -919,10 +956,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>. Since 12<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>.</li><li>Since 12<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>. Since 12<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -932,10 +970,11 @@
         "value": 33.0,
         "display": "33"
       },
-      "explanationHtml": "<strong>33.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>.</li><li>Enter <strong>33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>33.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 7<sup>2</sup> − 2(8) = 49 − 16 = <strong>33</strong>."
     },
     {
       "type": "qc",
@@ -962,10 +1001,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +11 (&gt; 4) or −11 (&lt; 4). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +11 (&gt; 4) or −11 (&lt; 4).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +11 (&gt; 4) or −11 (&lt; 4). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -975,10 +1015,11 @@
         "value": 12.0,
         "display": "12"
       },
-      "explanationHtml": "<strong>12.</strong> Factor as (<i>x</i> − 5)(<i>x</i> − 7) = 0. Roots are 5 and 7; sum = <strong>12</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 12</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 5)(<i>x</i> − 7) = 0.</li><li>Roots are 5 and 7; sum = <strong>12</strong>.</li><li>Enter <strong>12</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>12.</strong> Factor as (<i>x</i> − 5)(<i>x</i> − 7) = 0. Roots are 5 and 7; sum = <strong>12</strong>."
     },
     {
       "type": "single_choice",
@@ -1009,10 +1050,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [5(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [5(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 5</strong>.</li><li>Matching against the five choices gives <strong>(E) (x + 5) / 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [5(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 5</strong>."
     },
     {
       "type": "qc",
@@ -1039,10 +1081,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>. Since 12<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>.</li><li>Since 12<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 12<i>xy</i> + 36<i>y</i><sup>2</sup>. Since 12<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -1052,10 +1095,11 @@
         "value": 128.0,
         "display": "128"
       },
-      "explanationHtml": "<strong>128.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(8) = 144 − 16 = <strong>128</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 128</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(8) = 144 − 16 = <strong>128</strong>.</li><li>Enter <strong>128</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>128.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(8) = 144 − 16 = <strong>128</strong>."
     },
     {
       "type": "qc",
@@ -1082,10 +1126,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +11 (&gt; 2) or −11 (&lt; 2). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +11 (&gt; 2) or −11 (&lt; 2).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +11 (&gt; 2) or −11 (&lt; 2). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -1095,10 +1140,11 @@
         "value": 11.0,
         "display": "11"
       },
-      "explanationHtml": "<strong>11.</strong> Factor as (<i>x</i> − 4)(<i>x</i> − 7) = 0. Roots are 4 and 7; sum = <strong>11</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 4)(<i>x</i> − 7) = 0.</li><li>Roots are 4 and 7; sum = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11.</strong> Factor as (<i>x</i> − 4)(<i>x</i> − 7) = 0. Roots are 4 and 7; sum = <strong>11</strong>."
     },
     {
       "type": "single_choice",
@@ -1129,10 +1175,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 6)(<i>x</i> + 6) / [5(<i>x</i> − 6)] = <strong>(<i>x</i> + 6) / 5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 6)(<i>x</i> + 6) / [5(<i>x</i> − 6)] = <strong>(<i>x</i> + 6) / 5</strong>.</li><li>Matching against the five choices gives <strong>(B) (x + 6) / 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Factor difference of squares: (<i>x</i> − 6)(<i>x</i> + 6) / [5(<i>x</i> − 6)] = <strong>(<i>x</i> + 6) / 5</strong>."
     },
     {
       "type": "qc",
@@ -1159,10 +1206,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>. Since 14<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>.</li><li>Since 14<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 14<i>xy</i> + 49<i>y</i><sup>2</sup>. Since 14<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -1172,10 +1220,11 @@
         "value": 211.0,
         "display": "211"
       },
-      "explanationHtml": "<strong>211.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(7) = 225 − 14 = <strong>211</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 211</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(7) = 225 − 14 = <strong>211</strong>.</li><li>Enter <strong>211</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>211.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(7) = 225 − 14 = <strong>211</strong>."
     },
     {
       "type": "qc",
@@ -1202,10 +1251,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +5 (&gt; 4) or −5 (&lt; 4). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +5 (&gt; 4) or −5 (&lt; 4).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +5 (&gt; 4) or −5 (&lt; 4). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -1215,10 +1265,11 @@
         "value": 3.0,
         "display": "3"
       },
-      "explanationHtml": "<strong>3.</strong> Factor as (<i>x</i> − 1)(<i>x</i> − 2) = 0. Roots are 1 and 2; sum = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 1)(<i>x</i> − 2) = 0.</li><li>Roots are 1 and 2; sum = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3.</strong> Factor as (<i>x</i> − 1)(<i>x</i> − 2) = 0. Roots are 1 and 2; sum = <strong>3</strong>."
     },
     {
       "type": "single_choice",
@@ -1249,10 +1300,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 9)(<i>x</i> + 9) / [4(<i>x</i> − 9)] = <strong>(<i>x</i> + 9) / 4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 9)(<i>x</i> + 9) / [4(<i>x</i> − 9)] = <strong>(<i>x</i> + 9) / 4</strong>.</li><li>Matching against the five choices gives <strong>(C) (x + 9) / 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Factor difference of squares: (<i>x</i> − 9)(<i>x</i> + 9) / [4(<i>x</i> − 9)] = <strong>(<i>x</i> + 9) / 4</strong>."
     },
     {
       "type": "qc",
@@ -1279,10 +1331,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>.</li><li>Since 4<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 4<i>xy</i> + 4<i>y</i><sup>2</sup>. Since 4<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -1292,10 +1345,11 @@
         "value": 110.0,
         "display": "110"
       },
-      "explanationHtml": "<strong>110.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 110</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>.</li><li>Enter <strong>110</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>110.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 12<sup>2</sup> − 2(17) = 144 − 34 = <strong>110</strong>."
     },
     {
       "type": "qc",
@@ -1322,10 +1376,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 2) or −7 (&lt; 2). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +7 (&gt; 2) or −7 (&lt; 2).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +7 (&gt; 2) or −7 (&lt; 2). The relationship cannot be determined."
     },
     {
       "type": "numeric",
@@ -1335,10 +1390,11 @@
         "value": 13.0,
         "display": "13"
       },
-      "explanationHtml": "<strong>13.</strong> Factor as (<i>x</i> − 6)(<i>x</i> − 7) = 0. Roots are 6 and 7; sum = <strong>13</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 13</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Factor as (<i>x</i> − 6)(<i>x</i> − 7) = 0.</li><li>Roots are 6 and 7; sum = <strong>13</strong>.</li><li>Enter <strong>13</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13.</strong> Factor as (<i>x</i> − 6)(<i>x</i> − 7) = 0. Roots are 6 and 7; sum = <strong>13</strong>."
     },
     {
       "type": "single_choice",
@@ -1369,10 +1425,11 @@
         "kind": "single",
         "choice": "E"
       },
-      "explanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [3(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [3(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 3</strong>.</li><li>Matching against the five choices gives <strong>(E) (x + 5) / 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Factor difference of squares: (<i>x</i> − 5)(<i>x</i> + 5) / [3(<i>x</i> − 5)] = <strong>(<i>x</i> + 5) / 3</strong>."
     },
     {
       "type": "qc",
@@ -1399,10 +1456,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 8<i>xy</i> + 16<i>y</i><sup>2</sup>. Since 8<i>xy</i> &gt; 0, Quantity A is greater.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A expands to <i>x</i><sup>2</sup> + 8<i>xy</i> + 16<i>y</i><sup>2</sup>.</li><li>Since 8<i>xy</i> &gt; 0, Quantity A is greater.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A expands to <i>x</i><sup>2</sup> + 8<i>xy</i> + 16<i>y</i><sup>2</sup>. Since 8<i>xy</i> &gt; 0, Quantity A is greater."
     },
     {
       "type": "numeric",
@@ -1412,10 +1470,11 @@
         "value": 205.0,
         "display": "205"
       },
-      "explanationHtml": "<strong>205.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(10) = 225 − 20 = <strong>205</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: 205</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(10) = 225 − 20 = <strong>205</strong>.</li><li>Enter <strong>205</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>205.</strong> Use (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup>: <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 15<sup>2</sup> − 2(10) = 225 − 20 = <strong>205</strong>."
     },
     {
       "type": "qc",
@@ -1442,10 +1501,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> <i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3). The relationship cannot be determined.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Quadratics & Factoring</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3).</li><li>The relationship cannot be determined.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <i>x</i> can be +10 (&gt; 3) or −10 (&lt; 3). The relationship cannot be determined."
     }
   ]
 }

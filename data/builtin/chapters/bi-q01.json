@@ -32,10 +32,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 59 − (10) = <strong>49</strong>. Quantity B = 40 − 9 = <strong>31</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 59 − (10) = <strong>49</strong>.</li><li>Quantity B = 40 − 9 = <strong>31</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 1,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 59 − (10) = <strong>49</strong>. Quantity B = 40 − 9 = <strong>31</strong>."
     },
     {
       "type": "numeric",
@@ -45,10 +46,11 @@
         "value": 65.0,
         "display": "65"
       },
-      "explanationHtml": "<strong>65.</strong> Parentheses first: (5 − 12) = -7. Multiply: −3(-7) = 21. Exponent: 4<sup>2</sup> = 16. Total = 28 + 21 + 16 = <strong>65</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 65</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (5 − 12) = -7.</li><li>Multiply: −3(-7) = 21.</li><li>Exponent: 4<sup>2</sup> = 16.</li><li>Total = 28 + 21 + 16 = <strong>65</strong>.</li><li>Enter <strong>65</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>65.</strong> Parentheses first: (5 − 12) = -7. Multiply: −3(-7) = 21. Exponent: 4<sup>2</sup> = 16. Total = 28 + 21 + 16 = <strong>65</strong>."
     },
     {
       "type": "numeric",
@@ -58,10 +60,11 @@
         "value": 219.0,
         "display": "219"
       },
-      "explanationHtml": "<strong>219.</strong> All integers from −108 to +108 cancel out to 0. Only 109, 110 remain, summing to <strong>219</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 219</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −108 to +108 cancel out to 0.</li><li>Only 109, 110 remain, summing to <strong>219</strong>.</li><li>Enter <strong>219</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>219.</strong> All integers from −108 to +108 cancel out to 0. Only 109, 110 remain, summing to <strong>219</strong>."
     },
     {
       "type": "single_choice",
@@ -92,10 +95,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 101 / 4 = <strong>25.25</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>101 / 4 = <strong>25.25</strong>.</li><li>Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(C) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 101 / 4 = <strong>25.25</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -122,10 +126,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 80% = <strong>$19.20</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $4 = <strong>$20.00</strong>.</li><li>Store B: 6 × $4 × 80% = <strong>$19.20</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 5,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 80% = <strong>$19.20</strong>."
     },
     {
       "type": "single_choice",
@@ -156,10 +161,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>4 ft = 48 in.</li><li>Along each edge, 48/3 = 16 tiles fit.</li><li>Total = 16<sup>2</sup> = <strong>256</strong>.</li><li>Matching against the five choices gives <strong>(C) 256</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 6,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>."
     },
     {
       "type": "qc",
@@ -186,10 +192,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 32 − (24) = <strong>8</strong>. Quantity B = 3 − 5 = <strong>-2</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 32 − (24) = <strong>8</strong>.</li><li>Quantity B = 3 − 5 = <strong>-2</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 7,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 32 − (24) = <strong>8</strong>. Quantity B = 3 − 5 = <strong>-2</strong>."
     },
     {
       "type": "numeric",
@@ -199,10 +206,11 @@
         "value": 81.0,
         "display": "81"
       },
-      "explanationHtml": "<strong>81.</strong> Parentheses first: (6 − 14) = -8. Multiply: −6(-8) = 48. Exponent: 4<sup>2</sup> = 16. Total = 17 + 48 + 16 = <strong>81</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 81</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (6 − 14) = -8.</li><li>Multiply: −6(-8) = 48.</li><li>Exponent: 4<sup>2</sup> = 16.</li><li>Total = 17 + 48 + 16 = <strong>81</strong>.</li><li>Enter <strong>81</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>81.</strong> Parentheses first: (6 − 14) = -8. Multiply: −6(-8) = 48. Exponent: 4<sup>2</sup> = 16. Total = 17 + 48 + 16 = <strong>81</strong>."
     },
     {
       "type": "numeric",
@@ -212,10 +220,11 @@
         "value": 96.0,
         "display": "96"
       },
-      "explanationHtml": "<strong>96.</strong> All integers from −95 to +95 cancel out to 0. Only 96 remain, summing to <strong>96</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 96</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −95 to +95 cancel out to 0.</li><li>Only 96 remain, summing to <strong>96</strong>.</li><li>Enter <strong>96</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>96.</strong> All integers from −95 to +95 cancel out to 0. Only 96 remain, summing to <strong>96</strong>."
     },
     {
       "type": "single_choice",
@@ -246,10 +255,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 156 / 5 = <strong>31.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>156 / 5 = <strong>31.20</strong>.</li><li>Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(C) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 10,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 156 / 5 = <strong>31.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -276,10 +286,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 75% = <strong>$18.00</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $4 = <strong>$20.00</strong>.</li><li>Store B: 6 × $4 × 75% = <strong>$18.00</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 11,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 75% = <strong>$18.00</strong>."
     },
     {
       "type": "single_choice",
@@ -310,10 +321,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/12 = 4 tiles fit. Total = 4<sup>2</sup> = <strong>16</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>4 ft = 48 in.</li><li>Along each edge, 48/12 = 4 tiles fit.</li><li>Total = 4<sup>2</sup> = <strong>16</strong>.</li><li>Matching against the five choices gives <strong>(C) 16</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 12,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/12 = 4 tiles fit. Total = 4<sup>2</sup> = <strong>16</strong>."
     },
     {
       "type": "qc",
@@ -340,10 +352,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 30 − (12) = <strong>18</strong>. Quantity B = 13 − 5 = <strong>8</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 30 − (12) = <strong>18</strong>.</li><li>Quantity B = 13 − 5 = <strong>8</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 13,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 30 − (12) = <strong>18</strong>. Quantity B = 13 − 5 = <strong>8</strong>."
     },
     {
       "type": "numeric",
@@ -353,10 +366,11 @@
         "value": 47.0,
         "display": "47"
       },
-      "explanationHtml": "<strong>47.</strong> Parentheses first: (3 − 11) = -8. Multiply: −4(-8) = 32. Exponent: 2<sup>2</sup> = 4. Total = 11 + 32 + 4 = <strong>47</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 47</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (3 − 11) = -8.</li><li>Multiply: −4(-8) = 32.</li><li>Exponent: 2<sup>2</sup> = 4.</li><li>Total = 11 + 32 + 4 = <strong>47</strong>.</li><li>Enter <strong>47</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>47.</strong> Parentheses first: (3 − 11) = -8. Multiply: −4(-8) = 32. Exponent: 2<sup>2</sup> = 4. Total = 11 + 32 + 4 = <strong>47</strong>."
     },
     {
       "type": "numeric",
@@ -366,10 +380,11 @@
         "value": 183.0,
         "display": "183"
       },
-      "explanationHtml": "<strong>183.</strong> All integers from −182 to +182 cancel out to 0. Only 183 remain, summing to <strong>183</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 183</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −182 to +182 cancel out to 0.</li><li>Only 183 remain, summing to <strong>183</strong>.</li><li>Enter <strong>183</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 15,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>183.</strong> All integers from −182 to +182 cancel out to 0. Only 183 remain, summing to <strong>183</strong>."
     },
     {
       "type": "single_choice",
@@ -400,10 +415,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 90 / 4 = <strong>22.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>90 / 4 = <strong>22.50</strong>.</li><li>Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(C) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 16,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 90 / 4 = <strong>22.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -430,10 +446,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 85% = <strong>$21.25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 4 × $5 = <strong>$20.00</strong>.</li><li>Store B: 5 × $5 × 85% = <strong>$21.25</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 17,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 85% = <strong>$21.25</strong>."
     },
     {
       "type": "single_choice",
@@ -464,10 +481,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 5 ft = 60 in. Along each edge, 60/6 = 10 tiles fit. Total = 10<sup>2</sup> = <strong>100</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>5 ft = 60 in.</li><li>Along each edge, 60/6 = 10 tiles fit.</li><li>Total = 10<sup>2</sup> = <strong>100</strong>.</li><li>Matching against the five choices gives <strong>(D) 100</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 18,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 5 ft = 60 in. Along each edge, 60/6 = 10 tiles fit. Total = 10<sup>2</sup> = <strong>100</strong>."
     },
     {
       "type": "qc",
@@ -494,10 +512,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 31 − (30) = <strong>1</strong>. Quantity B = -4 − 5 = <strong>-9</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 31 − (30) = <strong>1</strong>.</li><li>Quantity B = -4 − 5 = <strong>-9</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 19,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 31 − (30) = <strong>1</strong>. Quantity B = -4 − 5 = <strong>-9</strong>."
     },
     {
       "type": "numeric",
@@ -507,10 +526,11 @@
         "value": 61.0,
         "display": "61"
       },
-      "explanationHtml": "<strong>61.</strong> Parentheses first: (2 − 10) = -8. Multiply: −3(-8) = 24. Exponent: 3<sup>2</sup> = 9. Total = 28 + 24 + 9 = <strong>61</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 61</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (2 − 10) = -8.</li><li>Multiply: −3(-8) = 24.</li><li>Exponent: 3<sup>2</sup> = 9.</li><li>Total = 28 + 24 + 9 = <strong>61</strong>.</li><li>Enter <strong>61</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 20,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>61.</strong> Parentheses first: (2 − 10) = -8. Multiply: −3(-8) = 24. Exponent: 3<sup>2</sup> = 9. Total = 28 + 24 + 9 = <strong>61</strong>."
     },
     {
       "type": "numeric",
@@ -520,10 +540,11 @@
         "value": 756.0,
         "display": "756"
       },
-      "explanationHtml": "<strong>756.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252, 253 remain, summing to <strong>756</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 756</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −250 to +250 cancel out to 0.</li><li>Only 251, 252, 253 remain, summing to <strong>756</strong>.</li><li>Enter <strong>756</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>756.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252, 253 remain, summing to <strong>756</strong>."
     },
     {
       "type": "single_choice",
@@ -554,10 +575,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 181 / 5 = <strong>36.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>181 / 5 = <strong>36.20</strong>.</li><li>Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(C) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 181 / 5 = <strong>36.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>."
     },
     {
       "type": "qc",
@@ -584,10 +606,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $3 = <strong>$15.00</strong>. Store B: 6 × $3 × 80% = <strong>$14.40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $3 = <strong>$15.00</strong>.</li><li>Store B: 6 × $3 × 80% = <strong>$14.40</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 23,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 5 × $3 = <strong>$15.00</strong>. Store B: 6 × $3 × 80% = <strong>$14.40</strong>."
     },
     {
       "type": "single_choice",
@@ -618,10 +641,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/6 = 18 tiles fit. Total = 18<sup>2</sup> = <strong>324</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>9 ft = 108 in.</li><li>Along each edge, 108/6 = 18 tiles fit.</li><li>Total = 18<sup>2</sup> = <strong>324</strong>.</li><li>Matching against the five choices gives <strong>(D) 324</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 24,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/6 = 18 tiles fit. Total = 18<sup>2</sup> = <strong>324</strong>."
     },
     {
       "type": "qc",
@@ -648,10 +672,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 64 − (6) = <strong>58</strong>. Quantity B = 42 − 16 = <strong>26</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 64 − (6) = <strong>58</strong>.</li><li>Quantity B = 42 − 16 = <strong>26</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 25,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 64 − (6) = <strong>58</strong>. Quantity B = 42 − 16 = <strong>26</strong>."
     },
     {
       "type": "numeric",
@@ -661,10 +686,11 @@
         "value": 53.0,
         "display": "53"
       },
-      "explanationHtml": "<strong>53.</strong> Parentheses first: (8 − 10) = -2. Multiply: −4(-2) = 8. Exponent: 4<sup>2</sup> = 16. Total = 29 + 8 + 16 = <strong>53</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 53</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (8 − 10) = -2.</li><li>Multiply: −4(-2) = 8.</li><li>Exponent: 4<sup>2</sup> = 16.</li><li>Total = 29 + 8 + 16 = <strong>53</strong>.</li><li>Enter <strong>53</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 26,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>53.</strong> Parentheses first: (8 − 10) = -2. Multiply: −4(-2) = 8. Exponent: 4<sup>2</sup> = 16. Total = 29 + 8 + 16 = <strong>53</strong>."
     },
     {
       "type": "numeric",
@@ -674,10 +700,11 @@
         "value": 285.0,
         "display": "285"
       },
-      "explanationHtml": "<strong>285.</strong> All integers from −141 to +141 cancel out to 0. Only 142, 143 remain, summing to <strong>285</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 285</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −141 to +141 cancel out to 0.</li><li>Only 142, 143 remain, summing to <strong>285</strong>.</li><li>Enter <strong>285</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 27,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>285.</strong> All integers from −141 to +141 cancel out to 0. Only 142, 143 remain, summing to <strong>285</strong>."
     },
     {
       "type": "single_choice",
@@ -708,10 +735,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 430 / 20 = <strong>21.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>430 / 20 = <strong>21.50</strong>.</li><li>Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(C) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 430 / 20 = <strong>21.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -738,10 +766,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 4 × $3 = <strong>$12.00</strong>. Store B: 5 × $3 × 75% = <strong>$11.25</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 4 × $3 = <strong>$12.00</strong>.</li><li>Store B: 5 × $3 × 75% = <strong>$11.25</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 29,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 4 × $3 = <strong>$12.00</strong>. Store B: 5 × $3 × 75% = <strong>$11.25</strong>."
     },
     {
       "type": "single_choice",
@@ -772,10 +801,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/3 = 36 tiles fit. Total = 36<sup>2</sup> = <strong>1296</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>9 ft = 108 in.</li><li>Along each edge, 108/3 = 36 tiles fit.</li><li>Total = 36<sup>2</sup> = <strong>1296</strong>.</li><li>Matching against the five choices gives <strong>(D) 1296</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 30,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/3 = 36 tiles fit. Total = 36<sup>2</sup> = <strong>1296</strong>."
     },
     {
       "type": "qc",
@@ -802,10 +832,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 40 − (13) = <strong>27</strong>. Quantity B = 21 − 6 = <strong>15</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 40 − (13) = <strong>27</strong>.</li><li>Quantity B = 21 − 6 = <strong>15</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 31,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 40 − (13) = <strong>27</strong>. Quantity B = 21 − 6 = <strong>15</strong>."
     },
     {
       "type": "numeric",
@@ -815,10 +846,11 @@
         "value": 51.0,
         "display": "51"
       },
-      "explanationHtml": "<strong>51.</strong> Parentheses first: (6 − 9) = -3. Multiply: −3(-3) = 9. Exponent: 4<sup>2</sup> = 16. Total = 26 + 9 + 16 = <strong>51</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 51</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (6 − 9) = -3.</li><li>Multiply: −3(-3) = 9.</li><li>Exponent: 4<sup>2</sup> = 16.</li><li>Total = 26 + 9 + 16 = <strong>51</strong>.</li><li>Enter <strong>51</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 32,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>51.</strong> Parentheses first: (6 − 9) = -3. Multiply: −3(-3) = 9. Exponent: 4<sup>2</sup> = 16. Total = 26 + 9 + 16 = <strong>51</strong>."
     },
     {
       "type": "numeric",
@@ -828,10 +860,11 @@
         "value": 339.0,
         "display": "339"
       },
-      "explanationHtml": "<strong>339.</strong> All integers from −168 to +168 cancel out to 0. Only 169, 170 remain, summing to <strong>339</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 339</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −168 to +168 cancel out to 0.</li><li>Only 169, 170 remain, summing to <strong>339</strong>.</li><li>Enter <strong>339</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>339.</strong> All integers from −168 to +168 cancel out to 0. Only 169, 170 remain, summing to <strong>339</strong>."
     },
     {
       "type": "single_choice",
@@ -862,10 +895,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 390 / 20 = <strong>19.50</strong>. Tens digit = 1, tenths digit = 5; sum = 1 + 5 = <strong>6</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>390 / 20 = <strong>19.50</strong>.</li><li>Tens digit = 1, tenths digit = 5; sum = 1 + 5 = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(C) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 34,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 390 / 20 = <strong>19.50</strong>. Tens digit = 1, tenths digit = 5; sum = 1 + 5 = <strong>6</strong>."
     },
     {
       "type": "qc",
@@ -892,10 +926,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 80% = <strong>$24.00</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $5 = <strong>$25.00</strong>.</li><li>Store B: 6 × $5 × 80% = <strong>$24.00</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 35,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 80% = <strong>$24.00</strong>."
     },
     {
       "type": "single_choice",
@@ -926,10 +961,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 9 ft = 108 in. Along each edge, 108/12 = 9 tiles fit. Total = 9<sup>2</sup> = <strong>81</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>9 ft = 108 in.</li><li>Along each edge, 108/12 = 9 tiles fit.</li><li>Total = 9<sup>2</sup> = <strong>81</strong>.</li><li>Matching against the five choices gives <strong>(C) 81</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 36,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 9 ft = 108 in. Along each edge, 108/12 = 9 tiles fit. Total = 9<sup>2</sup> = <strong>81</strong>."
     },
     {
       "type": "qc",
@@ -956,10 +992,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 44 − (10) = <strong>34</strong>. Quantity B = 26 − 8 = <strong>18</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 44 − (10) = <strong>34</strong>.</li><li>Quantity B = 26 − 8 = <strong>18</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 37,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 44 − (10) = <strong>34</strong>. Quantity B = 26 − 8 = <strong>18</strong>."
     },
     {
       "type": "numeric",
@@ -969,10 +1006,11 @@
         "value": 61.0,
         "display": "61"
       },
-      "explanationHtml": "<strong>61.</strong> Parentheses first: (4 − 14) = -10. Multiply: −3(-10) = 30. Exponent: 4<sup>2</sup> = 16. Total = 15 + 30 + 16 = <strong>61</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 61</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (4 − 14) = -10.</li><li>Multiply: −3(-10) = 30.</li><li>Exponent: 4<sup>2</sup> = 16.</li><li>Total = 15 + 30 + 16 = <strong>61</strong>.</li><li>Enter <strong>61</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 38,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>61.</strong> Parentheses first: (4 − 14) = -10. Multiply: −3(-10) = 30. Exponent: 4<sup>2</sup> = 16. Total = 15 + 30 + 16 = <strong>61</strong>."
     },
     {
       "type": "numeric",
@@ -982,10 +1020,11 @@
         "value": 271.0,
         "display": "271"
       },
-      "explanationHtml": "<strong>271.</strong> All integers from −134 to +134 cancel out to 0. Only 135, 136 remain, summing to <strong>271</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 271</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −134 to +134 cancel out to 0.</li><li>Only 135, 136 remain, summing to <strong>271</strong>.</li><li>Enter <strong>271</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 39,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>271.</strong> All integers from −134 to +134 cancel out to 0. Only 135, 136 remain, summing to <strong>271</strong>."
     },
     {
       "type": "single_choice",
@@ -1016,10 +1055,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 131 / 5 = <strong>26.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>131 / 5 = <strong>26.20</strong>.</li><li>Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(C) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 40,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 131 / 5 = <strong>26.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -1046,10 +1086,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 75% = <strong>$18.75</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 4 × $5 = <strong>$20.00</strong>.</li><li>Store B: 5 × $5 × 75% = <strong>$18.75</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 41,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 75% = <strong>$18.75</strong>."
     },
     {
       "type": "single_choice",
@@ -1080,10 +1121,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>4 ft = 48 in.</li><li>Along each edge, 48/3 = 16 tiles fit.</li><li>Total = 16<sup>2</sup> = <strong>256</strong>.</li><li>Matching against the five choices gives <strong>(C) 256</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 42,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>."
     },
     {
       "type": "qc",
@@ -1110,10 +1152,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 81 − (18) = <strong>63</strong>. Quantity B = 52 − 11 = <strong>41</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 81 − (18) = <strong>63</strong>.</li><li>Quantity B = 52 − 11 = <strong>41</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 43,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 81 − (18) = <strong>63</strong>. Quantity B = 52 − 11 = <strong>41</strong>."
     },
     {
       "type": "numeric",
@@ -1123,10 +1166,11 @@
         "value": 43.0,
         "display": "43"
       },
-      "explanationHtml": "<strong>43.</strong> Parentheses first: (5 − 9) = -4. Multiply: −2(-4) = 8. Exponent: 3<sup>2</sup> = 9. Total = 26 + 8 + 9 = <strong>43</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 43</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (5 − 9) = -4.</li><li>Multiply: −2(-4) = 8.</li><li>Exponent: 3<sup>2</sup> = 9.</li><li>Total = 26 + 8 + 9 = <strong>43</strong>.</li><li>Enter <strong>43</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 44,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>43.</strong> Parentheses first: (5 − 9) = -4. Multiply: −2(-4) = 8. Exponent: 3<sup>2</sup> = 9. Total = 26 + 8 + 9 = <strong>43</strong>."
     },
     {
       "type": "numeric",
@@ -1136,10 +1180,11 @@
         "value": 503.0,
         "display": "503"
       },
-      "explanationHtml": "<strong>503.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252 remain, summing to <strong>503</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 503</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −250 to +250 cancel out to 0.</li><li>Only 251, 252 remain, summing to <strong>503</strong>.</li><li>Enter <strong>503</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 45,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>503.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252 remain, summing to <strong>503</strong>."
     },
     {
       "type": "single_choice",
@@ -1170,10 +1215,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 470 / 20 = <strong>23.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>470 / 20 = <strong>23.50</strong>.</li><li>Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(C) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 46,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 470 / 20 = <strong>23.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>."
     },
     {
       "type": "qc",
@@ -1200,10 +1246,11 @@
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<strong>(B).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 85% = <strong>$20.40</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $4 = <strong>$20.00</strong>.</li><li>Store B: 6 × $4 × 85% = <strong>$20.40</strong>.</li><li>Since Quantity B is strictly larger than Quantity A under all valid conditions, select <strong>(B)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 47,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 85% = <strong>$20.40</strong>."
     },
     {
       "type": "single_choice",
@@ -1234,10 +1281,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 10 ft = 120 in. Along each edge, 120/8 = 15 tiles fit. Total = 15<sup>2</sup> = <strong>225</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>10 ft = 120 in.</li><li>Along each edge, 120/8 = 15 tiles fit.</li><li>Total = 15<sup>2</sup> = <strong>225</strong>.</li><li>Matching against the five choices gives <strong>(D) 225</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 48,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 10 ft = 120 in. Along each edge, 120/8 = 15 tiles fit. Total = 15<sup>2</sup> = <strong>225</strong>."
     },
     {
       "type": "qc",
@@ -1264,10 +1312,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 38 − (7) = <strong>31</strong>. Quantity B = 13 − 18 = <strong>-5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 38 − (7) = <strong>31</strong>.</li><li>Quantity B = 13 − 18 = <strong>-5</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 49,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 38 − (7) = <strong>31</strong>. Quantity B = 13 − 18 = <strong>-5</strong>."
     },
     {
       "type": "numeric",
@@ -1277,10 +1326,11 @@
         "value": 81.0,
         "display": "81"
       },
-      "explanationHtml": "<strong>81.</strong> Parentheses first: (2 − 15) = -13. Multiply: −4(-13) = 52. Exponent: 3<sup>2</sup> = 9. Total = 20 + 52 + 9 = <strong>81</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 81</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (2 − 15) = -13.</li><li>Multiply: −4(-13) = 52.</li><li>Exponent: 3<sup>2</sup> = 9.</li><li>Total = 20 + 52 + 9 = <strong>81</strong>.</li><li>Enter <strong>81</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 50,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>81.</strong> Parentheses first: (2 − 15) = -13. Multiply: −4(-13) = 52. Exponent: 3<sup>2</sup> = 9. Total = 20 + 52 + 9 = <strong>81</strong>."
     },
     {
       "type": "numeric",
@@ -1290,10 +1340,11 @@
         "value": 462.0,
         "display": "462"
       },
-      "explanationHtml": "<strong>462.</strong> All integers from −152 to +152 cancel out to 0. Only 153, 154, 155 remain, summing to <strong>462</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 462</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −152 to +152 cancel out to 0.</li><li>Only 153, 154, 155 remain, summing to <strong>462</strong>.</li><li>Enter <strong>462</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 51,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>462.</strong> All integers from −152 to +152 cancel out to 0. Only 153, 154, 155 remain, summing to <strong>462</strong>."
     },
     {
       "type": "single_choice",
@@ -1324,10 +1375,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 81 / 5 = <strong>16.20</strong>. Tens digit = 1, tenths digit = 2; sum = 1 + 2 = <strong>3</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>81 / 5 = <strong>16.20</strong>.</li><li>Tens digit = 1, tenths digit = 2; sum = 1 + 2 = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(C) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 52,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 81 / 5 = <strong>16.20</strong>. Tens digit = 1, tenths digit = 2; sum = 1 + 2 = <strong>3</strong>."
     },
     {
       "type": "qc",
@@ -1354,10 +1406,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 75% = <strong>$22.50</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 5 × $5 = <strong>$25.00</strong>.</li><li>Store B: 6 × $5 × 75% = <strong>$22.50</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 53,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 75% = <strong>$22.50</strong>."
     },
     {
       "type": "single_choice",
@@ -1388,10 +1441,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 6 ft = 72 in. Along each edge, 72/3 = 24 tiles fit. Total = 24<sup>2</sup> = <strong>576</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>6 ft = 72 in.</li><li>Along each edge, 72/3 = 24 tiles fit.</li><li>Total = 24<sup>2</sup> = <strong>576</strong>.</li><li>Matching against the five choices gives <strong>(D) 576</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 54,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 6 ft = 72 in. Along each edge, 72/3 = 24 tiles fit. Total = 24<sup>2</sup> = <strong>576</strong>."
     },
     {
       "type": "qc",
@@ -1418,10 +1472,11 @@
         "kind": "single",
         "choice": "A"
       },
-      "explanationHtml": "<strong>(A).</strong> Quantity A = 29 − (20) = <strong>9</strong>. Quantity B = 2 − 7 = <strong>-5</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Quantity A = 29 − (20) = <strong>9</strong>.</li><li>Quantity B = 2 − 7 = <strong>-5</strong>.</li><li>Since Quantity A is strictly larger than Quantity B under all valid conditions, select <strong>(A)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 55,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Quantity A = 29 − (20) = <strong>9</strong>. Quantity B = 2 − 7 = <strong>-5</strong>."
     },
     {
       "type": "numeric",
@@ -1431,10 +1486,11 @@
         "value": 43.0,
         "display": "43"
       },
-      "explanationHtml": "<strong>43.</strong> Parentheses first: (3 − 12) = -9. Multiply: −2(-9) = 18. Exponent: 2<sup>2</sup> = 4. Total = 21 + 18 + 4 = <strong>43</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 43</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Parentheses first: (3 − 12) = -9.</li><li>Multiply: −2(-9) = 18.</li><li>Exponent: 2<sup>2</sup> = 4.</li><li>Total = 21 + 18 + 4 = <strong>43</strong>.</li><li>Enter <strong>43</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>43.</strong> Parentheses first: (3 − 12) = -9. Multiply: −2(-9) = 18. Exponent: 2<sup>2</sup> = 4. Total = 21 + 18 + 4 = <strong>43</strong>."
     },
     {
       "type": "numeric",
@@ -1444,10 +1500,11 @@
         "value": 201.0,
         "display": "201"
       },
-      "explanationHtml": "<strong>201.</strong> All integers from −99 to +99 cancel out to 0. Only 100, 101 remain, summing to <strong>201</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: 201</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>All integers from −99 to +99 cancel out to 0.</li><li>Only 100, 101 remain, summing to <strong>201</strong>.</li><li>Enter <strong>201</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 57,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>201.</strong> All integers from −99 to +99 cancel out to 0. Only 100, 101 remain, summing to <strong>201</strong>."
     },
     {
       "type": "single_choice",
@@ -1478,10 +1535,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> 136 / 5 = <strong>27.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>136 / 5 = <strong>27.20</strong>.</li><li>Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(C) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 58,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> 136 / 5 = <strong>27.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>."
     },
     {
       "type": "qc",
@@ -1508,10 +1566,11 @@
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<strong>(C).</strong> Store A: 3 × $5 = <strong>$15.00</strong>. Store B: 4 × $5 × 75% = <strong>$15.00</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>Store A: 3 × $5 = <strong>$15.00</strong>.</li><li>Store B: 4 × $5 × 75% = <strong>$15.00</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 59,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Store A: 3 × $5 = <strong>$15.00</strong>. Store B: 4 × $5 × 75% = <strong>$15.00</strong>."
     },
     {
       "type": "single_choice",
@@ -1542,10 +1601,11 @@
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<strong>(D).</strong> 7 ft = 84 in. Along each edge, 84/6 = 14 tiles fit. Total = 14<sup>2</sup> = <strong>196</strong>.",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Arithmetic & PEMDAS</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>7 ft = 84 in.</li><li>Along each edge, 84/6 = 14 tiles fit.</li><li>Total = 14<sup>2</sup> = <strong>196</strong>.</li><li>Matching against the five choices gives <strong>(D) 196</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 60,
       "contextId": null,
-      "renderMode": "html"
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> 7 ft = 84 in. Along each edge, 84/6 = 14 tiles fit. Total = 14<sup>2</sup> = <strong>196</strong>."
     }
   ]
 }
