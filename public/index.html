@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GRE Prep Studio — 1,520+ Timed Practice Bank &amp; Test Maker</title>
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
 </head>
 <body>
   <!-- TOP NAVIGATION BAR (Dashboard Mode) -->
@@ -19,12 +19,12 @@
       </button>
 
       <div class="topbar-actions">
-        <button type="button" id="btn-nav-home" class="nav-pill-btn active" title="Back to Home Dashboard">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <button type="button" id="btn-nav-home" class="nav-pill-btn hidden" title="Back to Home">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
           <span>Home</span>
         </button>
 
-        <button type="button" id="btn-open-report" class="report-nav-btn" title="View your GRE performance report and chapter stats">
+        <button type="button" id="btn-open-report" class="report-nav-btn" title="View your performance report">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
           <span>Report</span>
         </button>
@@ -46,29 +46,30 @@
     <!-- Question Bank Switcher + Custom Test Maker CTA -->
     <div class="bank-switcher-bar">
       <div class="preset-group segmented-control" id="bank-switcher" role="group" aria-label="Choose question bank">
-        <button type="button" class="chip-btn active" data-bank="builtin">GRE Practice Bank (1,520 Qs · Instant)</button>
-        <button type="button" class="chip-btn" data-bank="book">Bring Your Own 5 lb. PDF (1,508 Qs)</button>
+        <button type="button" class="chip-btn active" data-bank="builtin">Practice Bank (1,520 Qs)</button>
+        <button type="button" class="chip-btn" data-bank="book">Manhattan 5 lb. PDF</button>
       </div>
-      <button type="button" id="btn-open-testmaker" class="btn btn-primary">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        <span>Create Custom Test</span>
-      </button>
+      <div class="bank-switcher-right">
+        <label id="btn-change-pdf" for="pdf-file-input" class="btn btn-ghost btn-sm hidden">Change PDF</label>
+        <button type="button" id="btn-open-testmaker" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span>Custom Test</span>
+        </button>
+      </div>
     </div>
 
-    <!-- Cloud / Vercel Bring-Your-Own-PDF Banner (shown only in 5 lb. Book mode on Vercel) -->
-    <section id="pdf-upload-banner" class="pdf-banner hidden">
-      <div class="pdf-banner-copy">
-        <span class="exam-chapter-badge">100% Local in Browser</span>
-        <h3>Load Your Manhattan 5 lb. PDF to Render Questions &amp; Solutions</h3>
-        <p id="pdf-banner-status">Select your copy of the <em>Manhattan Prep 5 lb. Book (4th Edition)</em> PDF. It never leaves your browser — every diagram, formula, and explanation renders privately on your device.</p>
+    <!-- Exclusive Manhattan 5 lb. PDF Upload View (shown alone when Manhattan tab is selected before upload) -->
+    <section id="pdf-upload-banner" class="pdf-upload-solo hidden">
+      <div class="pdf-solo-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="M9 15l3-3 3 3"/></svg>
       </div>
-      <div class="pdf-banner-actions">
-        <label class="btn btn-primary" for="pdf-file-input">Choose PDF File…</label>
-        <input type="file" id="pdf-file-input" accept="application/pdf" class="hidden" />
-      </div>
+      <h3>Upload Your Manhattan 5 lb. PDF</h3>
+      <p id="pdf-banner-status">Select your <em>5 lb. Book of GRE Practice Problems (4th Edition)</em> PDF. It renders 100% privately inside your browser — nothing is uploaded to a server.</p>
+      <label class="btn btn-primary pdf-upload-cta" for="pdf-file-input">Upload Manhattan 5 lb. PDF</label>
+      <input type="file" id="pdf-file-input" accept="application/pdf" class="hidden" />
     </section>
 
-    <section class="stats-strip" aria-label="Overall preparation statistics">
+    <section id="dashboard-stats-strip" class="stats-strip" aria-label="Overall preparation statistics">
       <div class="stat-card stat-indigo">
         <div class="stat-head">
           <span class="stat-label">Overall Progress</span>
@@ -111,7 +112,7 @@
       </div>
     </section>
 
-    <section class="filter-bar">
+    <section id="dashboard-filter-bar" class="filter-bar">
       <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filter chapters by section">
         <button type="button" class="tab-btn active" data-cat="All">All <span class="tab-count" id="cnt-All">44</span></button>
         <button type="button" class="tab-btn" data-cat="Quant">Quant <span class="tab-count" id="cnt-Quant">24</span></button>
@@ -234,7 +235,7 @@
               <span class="hotkey-hint" id="hotkey-hint">A–E or 1–5 to select · Enter to submit</span>
             </div>
             <div class="action-right">
-              <button type="button" id="btn-reveal" class="btn btn-secondary">Show Solution</button>
+              <button type="button" id="btn-reveal" class="btn btn-ghost">Show Solution</button>
               <button type="button" id="btn-submit" class="btn btn-primary">Submit Answer</button>
               <button type="button" id="btn-next-q" class="btn btn-primary hidden">Next Question →</button>
             </div>
@@ -279,12 +280,12 @@
       </div>
       <div class="results-cta">
         <button type="button" id="btn-retry-mistakes" class="btn btn-primary">Retry Missed</button>
-        <button type="button" id="btn-restart-chapter" class="btn btn-secondary">New Session</button>
+        <button type="button" id="btn-restart-chapter" class="btn btn-secondary">Practice Again</button>
         <button type="button" id="btn-results-report" class="btn btn-secondary">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-          <span>Full Report</span>
+          <span>Report</span>
         </button>
-        <button type="button" id="btn-back-home" class="btn btn-secondary">
+        <button type="button" id="btn-back-home" class="btn btn-ghost">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           <span>Home</span>
         </button>
@@ -338,7 +339,6 @@
       </div>
       <div class="results-cta">
         <button type="button" id="btn-export-report" class="btn btn-secondary">Export CSV</button>
-        <button type="button" id="btn-close-report" class="btn btn-primary">← Back to Chapters</button>
       </div>
     </section>
 
@@ -434,7 +434,7 @@
         <div class="table-controls">
           <div class="preset-group segmented-control" id="rep-table-filter">
             <button type="button" class="chip-btn active" data-rtf="attempted">Attempted</button>
-            <button type="button" class="chip-btn" data-rtf="all">All 44 Chapters</button>
+            <button type="button" class="chip-btn" id="rep-all-chapters-btn" data-rtf="all">All Chapters</button>
           </div>
           <select id="rep-table-sort" class="select-input select-sm" aria-label="Sort chapters">
             <option value="order">Book Order</option>
@@ -475,7 +475,6 @@
       <div class="results-cta">
         <button type="button" id="btn-admin-refresh" class="btn btn-secondary">Refresh</button>
         <button type="button" id="btn-admin-export" class="btn btn-primary">Export Emails CSV</button>
-        <button type="button" id="btn-admin-close" class="btn btn-ghost">← Back to Chapters</button>
       </div>
     </section>
 
@@ -582,9 +581,7 @@
           <div class="tm-topic-head">
             <label class="field-label">Select Chapters / Topics</label>
             <div class="tm-topic-links">
-              <button type="button" class="link-btn" id="tm-sel-all">All</button>
-              <button type="button" class="link-btn" id="tm-sel-quant">Quant Only</button>
-              <button type="button" class="link-btn" id="tm-sel-verbal">Verbal Only</button>
+              <button type="button" class="link-btn" id="tm-sel-all">Select All</button>
               <button type="button" class="link-btn" id="tm-sel-clear">Clear</button>
             </div>
           </div>
@@ -627,8 +624,7 @@
       <div class="modal-footer">
         <span class="stat-sub" id="tm-summary">Select topics to assemble your custom test</span>
         <div class="modal-footer-right">
-          <button type="button" id="tm-cancel" class="btn btn-ghost">Cancel</button>
-          <button type="submit" id="tm-start-btn" class="btn btn-primary">Generate &amp; Start Test →</button>
+          <button type="submit" id="tm-start-btn" class="btn btn-primary">Start Custom Test →</button>
         </div>
       </div>
     </form>
@@ -677,9 +673,6 @@
               <button type="button" class="chip-btn" data-sec="30">30s</button>
               <button type="button" class="chip-btn active" data-sec="45">45s</button>
               <button type="button" class="chip-btn" data-sec="60">60s</button>
-              <button type="button" class="chip-btn" data-sec="75">75s</button>
-              <button type="button" class="chip-btn" data-sec="90">90s</button>
-              <button type="button" class="chip-btn" data-sec="120">120s</button>
               <button type="button" class="chip-btn" data-sec="0">Untimed</button>
             </div>
             <label class="custom-sec-box">
@@ -738,7 +731,6 @@
       <div class="modal-footer">
         <button type="button" id="btn-reset-chapter" class="btn btn-ghost btn-sm danger-text">Reset History</button>
         <div class="modal-footer-right">
-          <button type="button" id="modal-cancel" class="btn btn-ghost">Cancel</button>
           <button type="submit" id="modal-start-btn" class="btn btn-primary">Start Practice →</button>
         </div>
       </div>
@@ -802,6 +794,6 @@
     <button type="button" id="calc-transfer" class="calc-transfer-btn">Transfer to Answer</button>
   </aside>
 
-  <script src="/app.js?v=3" defer></script>
+  <script src="/app.js?v=4" defer></script>
 </body>
 </html>

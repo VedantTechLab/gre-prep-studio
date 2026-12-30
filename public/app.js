@@ -269,9 +269,32 @@ async function loadInitialData() {
   }
 }
 
+function isAwaitingManhattanPdf() {
+  return state.activeBank === "book" && !state.hasServerSlice && !state.clientPdfDoc;
+}
+
+function syncDashboardVisibility() {
+  const awaitingPdf = isAwaitingManhattanPdf();
+  document.getElementById("pdf-upload-banner").classList.toggle("hidden", !awaitingPdf);
+  document.getElementById("dashboard-stats-strip").classList.toggle("hidden", awaitingPdf);
+  document.getElementById("dashboard-filter-bar").classList.toggle("hidden", awaitingPdf);
+  document.getElementById("chapters-grid").classList.toggle("hidden", awaitingPdf);
+  document.getElementById("btn-open-testmaker").classList.toggle("hidden", awaitingPdf);
+  const showChangePdf = state.activeBank === "book" && !state.hasServerSlice && Boolean(state.clientPdfDoc);
+  document.getElementById("btn-change-pdf").classList.toggle("hidden", !showChangePdf);
+
+  const onDash = !document.getElementById("view-dashboard").classList.contains("hidden");
+  const repBtn = document.getElementById("btn-open-report");
+  if (repBtn && onDash) {
+    repBtn.classList.toggle("hidden", awaitingPdf);
+  }
+}
+
 function switchQuestionBank(bank, shouldRender = true) {
   state.activeBank = bank;
-  state.manifest = state.manifests[bank] || state.manifests.builtin || state.manifests.book;
+  state.manifest = bank === "book"
+    ? state.manifests.book
+    : (state.manifests.builtin || state.manifests.book);
   state.filterCategory = "All";
   document.querySelectorAll("#bank-switcher .chip-btn").forEach((b) => {
     b.classList.toggle("active", b.dataset.bank === bank);
@@ -279,16 +302,177 @@ function switchQuestionBank(bank, shouldRender = true) {
   document.querySelectorAll("#category-tabs .tab-btn").forEach((b) => {
     b.classList.toggle("active", b.dataset.cat === "All");
   });
-  // Only show PDF upload banner when user selects 5 lb. Book mode on Vercel/web
-  const showPdfBanner = bank === "book" && !state.hasServerSlice;
-  document.getElementById("pdf-upload-banner").classList.toggle("hidden", !showPdfBanner);
+  syncDashboardVisibility();
   const subEl = document.getElementById("brand-sub");
-  if (subEl && state.manifest) {
-    subEl.textContent = bank === "builtin"
-      ? `${state.manifest.totalQuestions.toLocaleString()} Timed Practice Questions · Custom Test Maker`
-      : `Manhattan 5 lb. Book Mode · ${state.manifest.totalQuestions.toLocaleString()} Problems`;
+  if (subEl) {
+    if (bank === "builtin" && state.manifest) {
+      subEl.textContent = `${state.manifest.totalQuestions.toLocaleString()} Timed Practice Questions · Custom Test Maker`;
+    } else if (bank === "book" && state.manifest) {
+      subEl.textContent = `Manhattan 5 lb. Book Mode · ${state.manifest.totalQuestions.toLocaleString()} Problems`;
+    } else {
+      subEl.textContent = "Manhattan 5 lb. Book Mode · Private Browser PDF";
+    }
   }
   if (shouldRender) renderDashboard();
+}
+
+async function resolveOutlinePageNumber(pdfDoc, dest) {
+  if (!dest) return null;
+  let explicit = dest;
+  if (typeof dest === "string") {
+    explicit = await pdfDoc.getDestination(dest);
+  }
+  if (!Array.isArray(explicit) || !explicit[0]) return null;
+  const idx = await pdfDoc.getPageIndex(explicit[0]);
+  return idx + 1;
+}
+
+async function buildBookManifestFromClientPdf(pdfDoc) {
+  const outline = (await pdfDoc.getOutline()) || [];
+  const entries = [];
+  for (const item of outline) {
+    const startPage = await resolveOutlinePageNumber(pdfDoc, item.dest);
+    let ansPage = null;
+    if (Array.isArray(item.items)) {
+      const ansItem = item.items.find((sub) => /answer/i.test(sub.title || ""));
+      if (ansItem) ansPage = await resolveOutlinePageNumber(pdfDoc, ansItem.dest);
+    }
+    if (startPage) {
+      entries.push({ title: String(item.title || "").trim(), startPage, ansPage });
+    }
+  }
+  const sections = [];
+  for (let i = 0; i < entries.length; i++) {
+    const cur = entries[i];
+    const m = cur.title.match(/^(\d+)\.\s+(.+)$/);
+    if (!m || !cur.ansPage) continue;
+    const chNum = Number(m[1]);
+    const cleanTitle = m[2].trim();
+    const nextStart = entries[i + 1] ? entries[i + 1].startPage : pdfDoc.numPages + 1;
+    const endPage = Math.max(cur.ansPage, nextStart - 1);
+    const category = chNum <= 2 ? "Diagnostic" : chNum <= 6 ? "Verbal" : "Quant";
+    sections.push({
+      id: `ch-${String(chNum).padStart(2, "0")}`,
+      numberLabel: `Ch. ${chNum}`,
+      title: cleanTitle,
+      category,
+      questionCount: Math.max(15, (cur.ansPage - cur.startPage) * 2),
+      typeCounts: {},
+      _pdfRange: { startPage: cur.startPage, ansPage: cur.ansPage, endPage },
+    });
+  }
+  if (!sections.length) return null;
+  const totalQuestions = sections.reduce((s, c) => s + c.questionCount, 0);
+  return {
+    bookTitle: "Manhattan 5 lb. Book (Browser PDF)",
+    totalSections: sections.length,
+    totalQuestions,
+    sections,
+  };
+}
+
+async function extractClientPdfChapter(secMeta) {
+  const doc = state.clientPdfDoc;
+  const rng = secMeta._pdfRange;
+  if (!doc || !rng) throw new Error("PDF range unavailable");
+
+  async function scanNumberedAnchors(fromPage, toPage, isAnswerSection) {
+    const anchors = [];
+    let expected = 1;
+    for (let p = fromPage; p <= toPage; p++) {
+      const page = await doc.getPage(p);
+      const tc = await page.getTextContent();
+      const linesByY = new Map();
+      for (const it of tc.items) {
+        if (!it.str || !it.str.trim()) continue;
+        const x = it.transform[4];
+        const y = Math.round(it.transform[5]);
+        if (!linesByY.has(y)) linesByY.set(y, []);
+        linesByY.get(y).push({ x, y: it.transform[5], str: it.str });
+      }
+      const ys = Array.from(linesByY.keys()).sort((a, b) => b - a);
+      for (const yKey of ys) {
+        const parts = linesByY.get(yKey).sort((a, b) => a.x - b.x);
+        const leftX = parts[0].x;
+        if (leftX > 125) continue;
+        const lineText = parts.map((pt) => pt.str).join(" ").trim();
+        const m = lineText.match(/^(\d{1,3})\.\s*(.*)$/);
+        if (!m) continue;
+        const num = Number(m[1]);
+        if (num === expected || (num > expected && num <= expected + 3)) {
+          anchors.push({ num, page: p, yTop: Math.min(735, parts[0].y + 16), rest: m[2] || "", fullLine: lineText });
+          expected = num + 1;
+        } else if (isAnswerSection && anchors.length === 0 && num === 1) {
+          anchors.push({ num, page: p, yTop: Math.min(735, parts[0].y + 16), rest: m[2] || "", fullLine: lineText });
+          expected = 2;
+        }
+      }
+    }
+    const map = new Map();
+    for (let i = 0; i < anchors.length; i++) {
+      const cur = anchors[i];
+      const nxt = anchors[i + 1];
+      const spans = [];
+      if (nxt && nxt.page === cur.page) {
+        spans.push({ page: cur.page, yBottom: Math.max(58, nxt.yTop - 6), yTop: cur.yTop });
+      } else {
+        spans.push({ page: cur.page, yBottom: 62, yTop: cur.yTop });
+        const lastP = nxt ? nxt.page : Math.min(toPage, cur.page + 1);
+        for (let mp = cur.page + 1; mp < lastP; mp++) {
+          spans.push({ page: mp, yBottom: 62, yTop: 724 });
+        }
+        if (nxt && nxt.page > cur.page && nxt.yTop < 705) {
+          spans.push({ page: nxt.page, yBottom: Math.max(58, nxt.yTop - 6), yTop: 724 });
+        }
+      }
+      map.set(cur.num, { ...cur, spans });
+    }
+    return map;
+  }
+
+  const [qMap, aMap] = await Promise.all([
+    scanNumberedAnchors(rng.startPage, rng.ansPage - 1, false),
+    scanNumberedAnchors(rng.ansPage, rng.endPage, true),
+  ]);
+
+  const questions = [];
+  const nums = Array.from(qMap.keys()).sort((a, b) => a - b);
+  for (const n of nums) {
+    const qa = qMap.get(n);
+    const aa = aMap.get(n);
+    const ansLine = aa ? aa.rest : "";
+    const choiceMatch = ansLine.match(/^\(?([A-E])\)?[\.\):,\s]/);
+    let qType = "single_choice";
+    let choices = ["A", "B", "C", "D", "E"].map((id) => ({ id, label: `Option (${id}) — see problem above` }));
+    let answer = { kind: "single", choice: choiceMatch ? choiceMatch[1] : "A", display: choiceMatch ? `(${choiceMatch[1]})` : ansLine.slice(0, 24) };
+
+    if (!choiceMatch) {
+      const numMatch = ansLine.match(/^(-?\d+(?:\.\d+)?)\b/);
+      if (numMatch && secMeta.category !== "Verbal") {
+        qType = "numeric";
+        choices = [];
+        answer = { kind: "numeric", value: Number(numMatch[1]), display: numMatch[1] };
+      }
+    }
+    questions.push({
+      number: n,
+      type: qType,
+      choices,
+      answer,
+      questionSpans: qa.spans,
+      explanationSpans: aa ? aa.spans : qa.spans,
+    });
+  }
+  secMeta.questionCount = questions.length || secMeta.questionCount;
+  return {
+    id: secMeta.id,
+    numberLabel: secMeta.numberLabel,
+    title: secMeta.title,
+    category: secMeta.category,
+    questionCount: questions.length,
+    contexts: {},
+    questions,
+  };
 }
 
 async function getChapterDoc(secId) {
@@ -297,24 +481,40 @@ async function getChapterDoc(secId) {
   const url = state.activeBank === "builtin"
     ? `/api/builtin/chapter/${encodeURIComponent(secId)}`
     : `/api/chapter/${encodeURIComponent(secId)}`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error("Failed to load chapter");
-  const doc = await res.json();
-  state.chaptersCache[cacheKey] = doc;
-  return doc;
+  const res = await fetch(url).catch(() => null);
+  if (res && res.ok) {
+    const doc = await res.json();
+    state.chaptersCache[cacheKey] = doc;
+    return doc;
+  }
+  if (state.activeBank === "book" && state.clientPdfDoc && state.manifest) {
+    const secMeta = (state.manifest.sections || []).find((s) => s.id === secId);
+    if (secMeta && secMeta._pdfRange) {
+      const doc = await extractClientPdfChapter(secMeta);
+      state.chaptersCache[cacheKey] = doc;
+      renderDashboard();
+      return doc;
+    }
+  }
+  throw new Error("Failed to load chapter");
 }
 
 async function loadClientPdfFromSource(src, label) {
   const statusEl = document.getElementById("pdf-banner-status");
-  const banner = document.getElementById("pdf-upload-banner");
-  statusEl.textContent = "Loading PDF in browser…";
+  statusEl.textContent = "Reading PDF privately in your browser…";
   try {
     const pdfjsLib = await ensurePdfJsLoaded();
     const doc = await pdfjsLib.getDocument(src).promise;
     state.clientPdfDoc = doc;
     state.clientSliceCache = {};
-    banner.classList.add("loaded");
-    statusEl.textContent = `✓ ${label} (${doc.numPages} pages ready privately in your browser).`;
+    if (!state.manifests.book) {
+      state.manifests.book = await buildBookManifestFromClientPdf(doc);
+    }
+    if (state.activeBank === "book") {
+      state.manifest = state.manifests.book;
+    }
+    statusEl.textContent = `✓ ${label} (${doc.numPages} pages loaded).`;
+    switchQuestionBank(state.activeBank, true);
   } catch (err) {
     statusEl.textContent = `Could not load PDF: ${err.message}`;
   }
@@ -337,6 +537,8 @@ function syncDefaultTimerUI(sec) {
 
 /* DASHBOARD RENDERING */
 function renderDashboard() {
+  syncDashboardVisibility();
+  if (isAwaitingManhattanPdf()) return;
   if (!state.manifest) return;
   const attempts = Object.values(state.progress.attempts);
   const solvedCount = attempts.length;
@@ -370,13 +572,33 @@ function renderDashboard() {
   const flaggedTotal = Object.values(state.progress.flagged).filter(Boolean).length;
   document.getElementById("stat-flagged").textContent = String(flaggedTotal);
 
-  // Category counts
+  // Category counts — auto-hide tabs with 0 chapters so there are no dead buttons
   const sections = state.manifest.sections || [];
-  document.getElementById("cnt-All").textContent = sections.length;
-  document.getElementById("cnt-Quant").textContent = sections.filter((s) => s.category === "Quant").length;
-  document.getElementById("cnt-Verbal").textContent = sections.filter((s) => s.category === "Verbal").length;
-  document.getElementById("cnt-Diagnostic").textContent = sections.filter((s) => s.category === "Diagnostic").length;
-  document.getElementById("cnt-Practice").textContent = sections.filter((s) => s.category === "Practice Sections").length;
+  const catCounts = {
+    All: sections.length,
+    Quant: sections.filter((s) => s.category === "Quant").length,
+    Verbal: sections.filter((s) => s.category === "Verbal").length,
+    Diagnostic: sections.filter((s) => s.category === "Diagnostic").length,
+    "Practice Sections": sections.filter((s) => s.category === "Practice Sections").length,
+  };
+  document.getElementById("cnt-All").textContent = catCounts.All;
+  document.getElementById("cnt-Quant").textContent = catCounts.Quant;
+  document.getElementById("cnt-Verbal").textContent = catCounts.Verbal;
+  document.getElementById("cnt-Diagnostic").textContent = catCounts.Diagnostic;
+  document.getElementById("cnt-Practice").textContent = catCounts["Practice Sections"];
+
+  document.querySelectorAll("#category-tabs .tab-btn").forEach((btn) => {
+    const cat = btn.dataset.cat;
+    if (cat !== "All") {
+      btn.classList.toggle("hidden", !catCounts[cat]);
+    }
+  });
+  if (state.filterCategory !== "All" && !catCounts[state.filterCategory]) {
+    state.filterCategory = "All";
+    document.querySelectorAll("#category-tabs .tab-btn").forEach((b) => {
+      b.classList.toggle("active", b.dataset.cat === "All");
+    });
+  }
 
   const q = state.searchQuery.trim().toLowerCase();
   const filtered = sections.filter((sec) => {
@@ -443,8 +665,8 @@ function renderDashboard() {
       <div class="ch-card-bottom">
         <div class="mini-progress ${pct === 100 ? "complete" : ""}"><div style="width:${pct}%"></div></div>
         <div class="ch-progress-meta">
-          <span>${chSolved > 0 ? `${chSolved}/${sec.questionCount} · ${accStr}${avgCh}` : `${defSec ? `${defSec}s / Q` : "Untimed"}`}</span>
-          <span class="ch-action-pill">${chSolved > 0 && chSolved < sec.questionCount ? "Resume →" : "Start →"}</span>
+          <span>${chSolved > 0 ? `${chSolved}/${sec.questionCount} · ${accStr}${avgCh}` : "Not started"}</span>
+          <span class="ch-hover-arrow" aria-hidden="true">→</span>
         </div>
       </div>
     `;
@@ -490,6 +712,13 @@ async function openSetupModal(secMeta) {
   document.getElementById("qf-cnt-unsolved").textContent = unsolved;
   document.getElementById("qf-cnt-mistakes").textContent = mistakes;
   document.getElementById("qf-cnt-flagged").textContent = flagged;
+
+  // Hide empty / redundant filter chips & Reset button so the modal stays minimal
+  const solvedInCh = doc.questions.length - unsolved;
+  document.querySelector('#modal-filter-presets [data-qf="unsolved"]').classList.toggle("hidden", unsolved === 0 || solvedInCh === 0);
+  document.querySelector('#modal-filter-presets [data-qf="mistakes"]').classList.toggle("hidden", mistakes === 0);
+  document.querySelector('#modal-filter-presets [data-qf="flagged"]').classList.toggle("hidden", flagged === 0);
+  document.getElementById("btn-reset-chapter").classList.toggle("hidden", solvedInCh === 0);
 
   document.getElementById("range-from").max = doc.questions.length;
   document.getElementById("range-to").max = doc.questions.length;
@@ -621,10 +850,15 @@ function showView(name) {
   document.getElementById("view-results").classList.toggle("hidden", name !== "results");
   document.getElementById("view-report").classList.toggle("hidden", name !== "report");
   document.getElementById("view-admin").classList.toggle("hidden", name !== "admin");
+  // Show Home in topbar only on Report/Admin (Dashboard is already Home; Results has Home & Report right in its header)
   const homeBtn = document.getElementById("btn-nav-home");
-  if (homeBtn) homeBtn.classList.toggle("active", name === "dashboard");
+  if (homeBtn) {
+    homeBtn.classList.toggle("hidden", name !== "report" && name !== "admin");
+  }
   const repBtn = document.getElementById("btn-open-report");
-  if (repBtn) repBtn.classList.toggle("active", name === "report");
+  if (repBtn) {
+    repBtn.classList.toggle("hidden", name !== "dashboard" || isAwaitingManhattanPdf());
+  }
   if (name !== "exam") {
     document.getElementById("calc-widget").classList.add("hidden");
   }
@@ -653,6 +887,12 @@ function renderActiveQuestion() {
   } else {
     prevTag.classList.add("hidden");
   }
+
+  // Smart contextual tools: hide Calculator on Verbal questions & Enlarge on HTML questions
+  const isVerbalQ = ["tc_1", "tc_2", "tc_3", "se", "select_sentence"].includes(q.type) || doc.category === "Verbal";
+  document.getElementById("btn-calc").classList.toggle("hidden", isVerbalQ);
+  if (isVerbalQ) document.getElementById("calc-widget").classList.add("hidden");
+  document.getElementById("btn-zoom-q").classList.toggle("hidden", Boolean(q.promptHtml));
 
   // Flag button state
   const fKey = attemptKey(doc.id, q.number);
@@ -729,14 +969,16 @@ function renderActiveQuestion() {
   renderAnswerControls(q, rec, ctx);
 
   // Navigation & Submit buttons
-  document.getElementById("btn-prev-q").disabled = sess.index === 0;
+  const prevBtn = document.getElementById("btn-prev-q");
+  prevBtn.disabled = sess.index === 0;
+  prevBtn.classList.toggle("hidden", sess.index === 0);
   const showExp = rec.submitted && (sess.config.feedbackMode === "instant" || rec.forceShowSolution);
   document.getElementById("btn-submit").classList.toggle("hidden", rec.submitted);
   const revealBtn = document.getElementById("btn-reveal");
-  if (!rec.submitted) {
+  if (!rec.submitted && sess.config.feedbackMode === "instant") {
     revealBtn.classList.remove("hidden");
     revealBtn.textContent = "Show Solution";
-  } else if (sess.config.feedbackMode !== "instant") {
+  } else if (rec.submitted && sess.config.feedbackMode !== "instant") {
     revealBtn.classList.remove("hidden");
     revealBtn.textContent = showExp ? "Hide Solution" : "Show Solution";
   } else {
@@ -1419,12 +1661,29 @@ function renderScorecard(filter = "all") {
   document.getElementById("res-total-time").textContent = `Total active time: ${Math.floor(totSec / 60)}m ${totSec % 60}s`;
 
   const hasRetryPool = recs.some((r) => !r.submitted || r.correct === false || !r.onTime);
-  document.getElementById("btn-retry-mistakes").disabled = !hasRetryPool;
+  const retryBtn = document.getElementById("btn-retry-mistakes");
+  retryBtn.disabled = !hasRetryPool;
+  retryBtn.classList.toggle("hidden", !hasRetryPool);
 
-  // Review list
+  // Auto-hide empty review filter chips so only relevant filters show
+  const rfCounts = {
+    all: recs.length,
+    wrong: recs.filter((r) => !r.submitted || r.correct !== true).length,
+    overtime: recs.filter((r) => !r.onTime || r.timedOut).length,
+    correct: recs.filter((r) => r.correct === true).length,
+    flagged: recs.filter((r) => Boolean(state.progress.flagged[attemptKey(doc.id, r.question.number)])).length,
+  };
+  let nonEmptyBuckets = 0;
   document.querySelectorAll("#review-filters .chip-btn").forEach((b) => {
-    b.classList.toggle("active", b.dataset.rf === filter);
+    const k = b.dataset.rf;
+    if (k !== "all") {
+      const hasItems = rfCounts[k] > 0;
+      b.classList.toggle("hidden", !hasItems);
+      if (hasItems) nonEmptyBuckets++;
+    }
+    b.classList.toggle("active", k === filter);
   });
+  document.getElementById("review-filters").classList.toggle("hidden", nonEmptyBuckets <= 1 && filter === "all");
 
   const list = document.getElementById("review-list");
   list.innerHTML = "";
@@ -1728,6 +1987,8 @@ function renderReportView() {
   }
 
   // 5. Chapter-by-Chapter Table
+  const allChaptersBtn = document.getElementById("rep-all-chapters-btn");
+  if (allChaptersBtn) allChaptersBtn.textContent = `All ${chStats.length} Chapters`;
   let rows = state.reportTableFilter === "attempted" ? chStats.filter((c) => c.solved > 0) : [...chStats];
   if (!rows.length && state.reportTableFilter === "attempted") {
     rows = [...chStats];
@@ -2028,7 +2289,7 @@ async function generateAndStartCustomTest(e) {
     });
   } finally {
     btn.disabled = false;
-    btn.textContent = "Generate & Start Test →";
+    btn.textContent = "Start Custom Test →";
   }
 }
 
@@ -2193,10 +2454,6 @@ document.addEventListener("DOMContentLoaded", () => {
     state.adminKey = document.getElementById("admin-passcode").value.trim();
     await loadAndShowAdmin();
   });
-  document.getElementById("btn-admin-close").addEventListener("click", () => {
-    showView("dashboard");
-    renderDashboard();
-  });
   document.getElementById("btn-admin-refresh").addEventListener("click", loadAndShowAdmin);
   document.getElementById("btn-admin-export").addEventListener("click", exportAdminCSV);
   document.getElementById("admin-user-search").addEventListener("input", (e) => {
@@ -2254,7 +2511,6 @@ document.addEventListener("DOMContentLoaded", () => {
     showView("report");
     renderReportView();
   });
-  document.getElementById("btn-close-report").addEventListener("click", goHome);
   document.getElementById("btn-export-report").addEventListener("click", exportReportCSV);
   document.querySelectorAll("#rep-table-filter .chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -2276,10 +2532,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Custom Test Maker events
   document.getElementById("btn-open-testmaker").addEventListener("click", openTestMakerDialog);
   document.getElementById("tm-close").addEventListener("click", () => document.getElementById("testmaker-dialog").close());
-  document.getElementById("tm-cancel").addEventListener("click", () => document.getElementById("testmaker-dialog").close());
   document.getElementById("tm-sel-all").addEventListener("click", () => setTestMakerSelection("all"));
-  document.getElementById("tm-sel-quant").addEventListener("click", () => setTestMakerSelection("quant"));
-  document.getElementById("tm-sel-verbal").addEventListener("click", () => setTestMakerSelection("verbal"));
   document.getElementById("tm-sel-clear").addEventListener("click", () => setTestMakerSelection("clear"));
   document.getElementById("tm-chapter-list").addEventListener("change", updateTestMakerSummary);
   document.getElementById("tm-count").addEventListener("input", updateTestMakerSummary);
@@ -2338,7 +2591,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.getElementById("setup-form").addEventListener("submit", startSessionFromModal);
   document.getElementById("modal-close").addEventListener("click", () => document.getElementById("setup-dialog").close());
-  document.getElementById("modal-cancel").addEventListener("click", () => document.getElementById("setup-dialog").close());
+
+  // Close any dialog cleanly when clicking on its backdrop
+  document.querySelectorAll("dialog.modal-dialog").forEach((dlg) => {
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg) dlg.close();
+    });
+  });
 
   document.getElementById("btn-reset-chapter").addEventListener("click", () => {
     if (!state.setupChapterMeta) return;
@@ -2448,10 +2707,14 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.getElementById("btn-restart-chapter").addEventListener("click", () => {
     if (!state.session) return;
-    const meta = state.manifest.sections.find((s) => s.id === state.session.chapter.id);
+    const isCustom = state.session.chapter && state.session.chapter.category === "Custom";
+    const meta = state.manifest && state.manifest.sections
+      ? state.manifest.sections.find((s) => s.id === state.session.chapter.id)
+      : null;
     showView("dashboard");
     renderDashboard();
-    if (meta) openSetupModal(meta);
+    if (isCustom) openTestMakerDialog();
+    else if (meta) openSetupModal(meta);
   });
   document.getElementById("btn-retry-mistakes").addEventListener("click", () => {
     const sess = state.session;
