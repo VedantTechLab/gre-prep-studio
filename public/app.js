@@ -333,10 +333,6 @@ function applyTheme(theme) {
 function syncDefaultTimerUI(sec) {
   const val = Math.max(0, Number(sec) || 0);
   state.progress.settings.defaultTimeSec = val;
-  document.getElementById("header-custom-sec").value = val;
-  document.querySelectorAll("#header-timer-presets .chip-btn").forEach((b) => {
-    b.classList.toggle("active", Number(b.dataset.sec) === val);
-  });
 }
 
 /* DASHBOARD RENDERING */
@@ -2270,21 +2266,6 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("rep-table-sort").addEventListener("change", (e) => {
     state.reportTableSort = e.target.value;
     renderReportView();
-  });
-
-  // Header default timer presets
-  document.querySelectorAll("#header-timer-presets .chip-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      syncDefaultTimerUI(Number(btn.dataset.sec));
-      saveProgress();
-      renderDashboard();
-    });
-  });
-
-  document.getElementById("header-custom-sec").addEventListener("change", (e) => {
-    syncDefaultTimerUI(Number(e.target.value));
-    saveProgress();
-    renderDashboard();
   });
 
   // Bank switcher (Built-In Instant Bank vs Manhattan 5 lb. Book)
