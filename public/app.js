@@ -625,6 +625,8 @@ function showView(name) {
   document.getElementById("view-results").classList.toggle("hidden", name !== "results");
   document.getElementById("view-report").classList.toggle("hidden", name !== "report");
   document.getElementById("view-admin").classList.toggle("hidden", name !== "admin");
+  const homeBtn = document.getElementById("btn-nav-home");
+  if (homeBtn) homeBtn.classList.toggle("active", name === "dashboard");
   const repBtn = document.getElementById("btn-open-report");
   if (repBtn) repBtn.classList.toggle("active", name === "report");
   if (name !== "exam") {
@@ -2233,21 +2235,30 @@ document.addEventListener("DOMContentLoaded", () => {
     handle.addEventListener("pointerup", () => { dragging = false; });
   })();
 
+  // Topbar Home & Report buttons
+  const goHome = () => {
+    state.session = null;
+    showView("dashboard");
+    renderDashboard();
+  };
+  document.getElementById("btn-nav-home").addEventListener("click", goHome);
+  document.getElementById("brand-home-btn").addEventListener("click", goHome);
+
   // Stats & Performance Report button
   document.getElementById("btn-open-report").addEventListener("click", () => {
     const isShowing = !document.getElementById("view-report").classList.contains("hidden");
     if (isShowing) {
-      showView("dashboard");
-      renderDashboard();
+      goHome();
     } else {
       showView("report");
       renderReportView();
     }
   });
-  document.getElementById("btn-close-report").addEventListener("click", () => {
-    showView("dashboard");
-    renderDashboard();
+  document.getElementById("btn-results-report").addEventListener("click", () => {
+    showView("report");
+    renderReportView();
   });
+  document.getElementById("btn-close-report").addEventListener("click", goHome);
   document.getElementById("btn-export-report").addEventListener("click", exportReportCSV);
   document.querySelectorAll("#rep-table-filter .chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {

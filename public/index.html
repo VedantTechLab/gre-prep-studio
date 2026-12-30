@@ -10,13 +10,13 @@
   <!-- TOP NAVIGATION BAR (Dashboard Mode) -->
   <header id="dashboard-header" class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
+      <button type="button" id="brand-home-btn" class="brand brand-btn" title="Go to Home">
         <div class="brand-mark" aria-hidden="true">G<span>RE</span></div>
         <div class="brand-copy">
           <h1 class="brand-title">GRE Prep Studio</h1>
           <p class="brand-sub" id="brand-sub">1,520 Timed Practice Questions · Custom Test Maker</p>
         </div>
-      </div>
+      </button>
 
       <div class="topbar-actions">
         <div class="quick-timer-pill" title="Default time limit per question">
@@ -34,9 +34,14 @@
           </label>
         </div>
 
+        <button type="button" id="btn-nav-home" class="nav-pill-btn active" title="Back to Home Dashboard">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </button>
+
         <button type="button" id="btn-open-report" class="report-nav-btn" title="View your GRE performance report and chapter stats">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-          <span>Stats &amp; Report</span>
+          <span>Report</span>
         </button>
 
         <button type="button" id="btn-user-chip" class="user-chip-btn hidden" title="Switch account or sign out">
@@ -288,9 +293,16 @@
         <p id="res-subtitle">Completed 20 questions · 45s pace</p>
       </div>
       <div class="results-cta">
-        <button type="button" id="btn-retry-mistakes" class="btn btn-primary">Retry Missed &amp; Overtime</button>
+        <button type="button" id="btn-retry-mistakes" class="btn btn-primary">Retry Missed</button>
         <button type="button" id="btn-restart-chapter" class="btn btn-secondary">New Session</button>
-        <button type="button" id="btn-back-home" class="btn btn-ghost">All Chapters</button>
+        <button type="button" id="btn-results-report" class="btn btn-secondary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          <span>Full Report</span>
+        </button>
+        <button type="button" id="btn-back-home" class="btn btn-secondary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </button>
       </div>
     </section>
 
