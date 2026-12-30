@@ -1,0 +1,1295 @@
+{
+  "id": "bi-q16",
+  "numberLabel": "Quant 16",
+  "title": "Probability, Combinatorics & Sets",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 4 red balls and 7 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.10909090909090909,
+        "fraction": [
+          6,
+          55
+        ],
+        "display": "6/55"
+      },
+      "explanationHtml": "<strong>6/55.</strong> (4/11) × (3/10) = <strong>6/55</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 51 students, 36 take Biology, 41 take Chemistry, and 11 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 37.0,
+        "display": "37"
+      },
+      "explanationHtml": "<strong>37.</strong> Both = 36 + 41 + 11 − 51 = <strong>37</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "20"
+        },
+        {
+          "id": "B",
+          "label": "24"
+        },
+        {
+          "id": "C",
+          "label": "25"
+        },
+        {
+          "id": "D",
+          "label": "60"
+        },
+        {
+          "id": "E",
+          "label": "120"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 9 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 84.0,
+        "display": "84"
+      },
+      "explanationHtml": "<strong>84.</strong> C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 4 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.21428571428571427,
+        "fraction": [
+          3,
+          14
+        ],
+        "display": "3/14"
+      },
+      "explanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 72 students, 37 take Biology, 44 take Chemistry, and 5 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 14.0,
+        "display": "14"
+      },
+      "explanationHtml": "<strong>14.</strong> Both = 37 + 44 + 5 − 72 = <strong>14</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "120"
+        },
+        {
+          "id": "D",
+          "label": "360"
+        },
+        {
+          "id": "E",
+          "label": "720"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 4 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.21428571428571427,
+        "fraction": [
+          3,
+          14
+        ],
+        "display": "3/14"
+      },
+      "explanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 65 students, 36 take Biology, 32 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 7.0,
+        "display": "7"
+      },
+      "explanationHtml": "<strong>7.</strong> Both = 36 + 32 + 4 − 65 = <strong>7</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 9 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 36.0,
+        "display": "36"
+      },
+      "explanationHtml": "<strong>36.</strong> C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.2222222222222222,
+        "fraction": [
+          2,
+          9
+        ],
+        "display": "2/9"
+      },
+      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 80 students, 58 take Biology, 57 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 50.0,
+        "display": "50"
+      },
+      "explanationHtml": "<strong>50.</strong> Both = 58 + 57 + 15 − 80 = <strong>50</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 7 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "21"
+      },
+      "explanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.2222222222222222,
+        "fraction": [
+          2,
+          9
+        ],
+        "display": "2/9"
+      },
+      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 65 students, 48 take Biology, 34 take Chemistry, and 14 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 31.0,
+        "display": "31"
+      },
+      "explanationHtml": "<strong>31.</strong> Both = 48 + 34 + 14 − 65 = <strong>31</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "20"
+        },
+        {
+          "id": "B",
+          "label": "24"
+        },
+        {
+          "id": "C",
+          "label": "25"
+        },
+        {
+          "id": "D",
+          "label": "60"
+        },
+        {
+          "id": "E",
+          "label": "120"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 5 red balls and 7 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.15151515151515152,
+        "fraction": [
+          5,
+          33
+        ],
+        "display": "5/33"
+      },
+      "explanationHtml": "<strong>5/33.</strong> (5/12) × (4/11) = <strong>5/33</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 47 students, 29 take Biology, 33 take Chemistry, and 6 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "21"
+      },
+      "explanationHtml": "<strong>21.</strong> Both = 29 + 33 + 6 − 47 = <strong>21</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 4 red balls and 6 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.13333333333333333,
+        "fraction": [
+          2,
+          15
+        ],
+        "display": "2/15"
+      },
+      "explanationHtml": "<strong>2/15.</strong> (4/10) × (3/9) = <strong>2/15</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 56 students, 39 take Biology, 28 take Chemistry, and 14 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 25.0,
+        "display": "25"
+      },
+      "explanationHtml": "<strong>25.</strong> Both = 39 + 28 + 14 − 56 = <strong>25</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "120"
+        },
+        {
+          "id": "D",
+          "label": "360"
+        },
+        {
+          "id": "E",
+          "label": "720"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 5 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 6 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.3333333333333333,
+        "fraction": [
+          1,
+          3
+        ],
+        "display": "1/3"
+      },
+      "explanationHtml": "<strong>1/3.</strong> (6/10) × (5/9) = <strong>1/3</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 86 students, 44 take Biology, 54 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 27.0,
+        "display": "27"
+      },
+      "explanationHtml": "<strong>27.</strong> Both = 44 + 54 + 15 − 86 = <strong>27</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "120"
+        },
+        {
+          "id": "D",
+          "label": "360"
+        },
+        {
+          "id": "E",
+          "label": "720"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.2222222222222222,
+        "fraction": [
+          2,
+          9
+        ],
+        "display": "2/9"
+      },
+      "explanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 77 students, 65 take Biology, 53 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 45.0,
+        "display": "45"
+      },
+      "explanationHtml": "<strong>45.</strong> Both = 65 + 53 + 4 − 77 = <strong>45</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 5 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 6 red balls and 6 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.22727272727272727,
+        "fraction": [
+          5,
+          22
+        ],
+        "display": "5/22"
+      },
+      "explanationHtml": "<strong>5/22.</strong> (6/12) × (5/11) = <strong>5/22</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 79 students, 59 take Biology, 58 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 53.0,
+        "display": "53"
+      },
+      "explanationHtml": "<strong>53.</strong> Both = 59 + 58 + 15 − 79 = <strong>53</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 6 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 3 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.10714285714285714,
+        "fraction": [
+          3,
+          28
+        ],
+        "display": "3/28"
+      },
+      "explanationHtml": "<strong>3/28.</strong> (3/8) × (2/7) = <strong>3/28</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 68 students, 45 take Biology, 50 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 31.0,
+        "display": "31"
+      },
+      "explanationHtml": "<strong>31.</strong> Both = 45 + 50 + 4 − 68 = <strong>31</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "24"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 7 candidates?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "21"
+      },
+      "explanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>An urn holds 4 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.16666666666666666,
+        "fraction": [
+          1,
+          6
+        ],
+        "display": "1/6"
+      },
+      "explanationHtml": "<strong>1/6.</strong> (4/9) × (3/8) = <strong>1/6</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Among 70 students, 41 take Biology, 39 take Chemistry, and 5 take neither. How many take <strong>both</strong>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<strong>15.</strong> Both = 41 + 39 + 5 − 70 = <strong>15</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "20"
+        },
+        {
+          "id": "B",
+          "label": "24"
+        },
+        {
+          "id": "C",
+          "label": "25"
+        },
+        {
+          "id": "D",
+          "label": "60"
+        },
+        {
+          "id": "E",
+          "label": "120"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

@@ -1,0 +1,1295 @@
+{
+  "id": "bi-q18",
+  "numberLabel": "Quant 18",
+  "title": "Coordinate Geometry & Data Interpretation",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(-4, -2)</code> and <code>(-1, 2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> Distance = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(1, 0)</code> and <code>(7, 3)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.5,
+        "fraction": [
+          1,
+          2
+        ],
+        "display": "1/2"
+      },
+      "explanationHtml": "<strong>1/2.</strong> Slope = (3 − (0)) / (7 − (1)) = 3/6 = <strong>1/2</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -3<i>x</i> − 2.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> <i>x</i>-intercept (set <i>y</i>=0) = -2/3; <i>y</i>-intercept = -2.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">70</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">35</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"100.0\" width=\"34\" height=\"30.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"95.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">20</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"40.0\" width=\"34\" height=\"90.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"35.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 55.0,
+        "display": "55"
+      },
+      "explanationHtml": "<strong>55.</strong> Total = 70 + 20 + 60 + 70 = 220. Average = 220 / 4 = <strong>55</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">50</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">25</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"71.2\" width=\"34\" height=\"58.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"66.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">28</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"73.3\" width=\"34\" height=\"56.7\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"68.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">27</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"77.5\" width=\"34\" height=\"52.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"72.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">25</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">50</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14%"
+        },
+        {
+          "id": "B",
+          "label": "18%"
+        },
+        {
+          "id": "C",
+          "label": "22%"
+        },
+        {
+          "id": "D",
+          "label": "27%"
+        },
+        {
+          "id": "E",
+          "label": "33%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 28, Total = 130. 28 / 130 ≈ <strong>22%</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(-3, -3)</code> and <code>(3, 5)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> Distance = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(-2, 3)</code> and <code>(4, -1)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -0.6666666666666666,
+        "fraction": [
+          -2,
+          3
+        ],
+        "display": "-2/3"
+      },
+      "explanationHtml": "<strong>-2/3.</strong> Slope = (-1 − (3)) / (4 − (-2)) = -4/6 = <strong>-2/3</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -3<i>x</i> + 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 5/3; <i>y</i>-intercept = 5.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"60.0\" width=\"34\" height=\"70.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"55.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 55.0,
+        "display": "55"
+      },
+      "explanationHtml": "<strong>55.</strong> Total = 40 + 60 + 60 + 60 = 220. Average = 220 / 4 = <strong>55</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">70</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">35</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"106.0\" width=\"34\" height=\"24.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"101.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">16</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"74.5\" width=\"34\" height=\"55.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"69.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">37</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"50.5\" width=\"34\" height=\"79.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"45.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">53</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"35.5\" width=\"34\" height=\"94.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"30.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">63</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5%"
+        },
+        {
+          "id": "B",
+          "label": "9%"
+        },
+        {
+          "id": "C",
+          "label": "10%"
+        },
+        {
+          "id": "D",
+          "label": "14%"
+        },
+        {
+          "id": "E",
+          "label": "20%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> North = 16, Total = 169. 16 / 169 ≈ <strong>9%</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(2, -2)</code> and <code>(7, 10)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 13.0,
+        "display": "13"
+      },
+      "explanationHtml": "<strong>13.</strong> Distance = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(3, 1)</code> and <code>(5, -3)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -2.0,
+        "fraction": [
+          -2,
+          1
+        ],
+        "display": "-2/1"
+      },
+      "explanationHtml": "<strong>-2/1.</strong> Slope = (-3 − (1)) / (5 − (3)) = -4/2 = <strong>-2/1</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = 2<i>x</i> + 2.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = -1; <i>y</i>-intercept = 2.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">80</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">40</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"77.5\" width=\"34\" height=\"52.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"72.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"51.2\" width=\"34\" height=\"78.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"46.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 65.0,
+        "display": "65"
+      },
+      "explanationHtml": "<strong>65.</strong> Total = 40 + 80 + 80 + 60 = 260. Average = 260 / 4 = <strong>65</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"61.8\" width=\"34\" height=\"68.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"56.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">39</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"40.8\" width=\"34\" height=\"89.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"35.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">51</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"96.8\" width=\"34\" height=\"33.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"91.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">19</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"58.2\" width=\"34\" height=\"71.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"53.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">41</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "18%"
+        },
+        {
+          "id": "B",
+          "label": "22%"
+        },
+        {
+          "id": "C",
+          "label": "26%"
+        },
+        {
+          "id": "D",
+          "label": "31%"
+        },
+        {
+          "id": "E",
+          "label": "37%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 39, Total = 150. 39 / 150 ≈ <strong>26%</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(0, 2)</code> and <code>(8, 17)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> Distance = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(-1, 2)</code> and <code>(3, 4)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.5,
+        "fraction": [
+          1,
+          2
+        ],
+        "display": "1/2"
+      },
+      "explanationHtml": "<strong>1/2.</strong> Slope = (4 − (2)) / (3 − (-1)) = 2/4 = <strong>1/2</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -3<i>x</i> + 6.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 2; <i>y</i>-intercept = 6.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">70</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">35</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"70.0\" width=\"34\" height=\"60.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"65.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"85.0\" width=\"34\" height=\"45.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"80.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 52.5,
+        "display": "52.5"
+      },
+      "explanationHtml": "<strong>52.5.</strong> Total = 70 + 40 + 30 + 70 = 210. Average = 210 / 4 = <strong>52.5</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">50</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">25</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"43.9\" width=\"34\" height=\"86.1\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"38.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">41</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"90.1\" width=\"34\" height=\"39.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"85.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">19</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"35.5\" width=\"34\" height=\"94.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"30.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">45</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"48.1\" width=\"34\" height=\"81.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"43.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">39</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "20%"
+        },
+        {
+          "id": "B",
+          "label": "24%"
+        },
+        {
+          "id": "C",
+          "label": "28%"
+        },
+        {
+          "id": "D",
+          "label": "33%"
+        },
+        {
+          "id": "E",
+          "label": "39%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 41, Total = 144. 41 / 144 ≈ <strong>28%</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(-4, -1)</code> and <code>(-1, 3)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> Distance = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(0, -1)</code> and <code>(2, 3)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "fraction": [
+          2,
+          1
+        ],
+        "display": "2/1"
+      },
+      "explanationHtml": "<strong>2/1.</strong> Slope = (3 − (-1)) / (2 − (0)) = 4/2 = <strong>2/1</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = 2<i>x</i> + 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 0; <i>y</i>-intercept = 0.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">90</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">45</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"83.3\" width=\"34\" height=\"46.7\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"78.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">90</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"95.0\" width=\"34\" height=\"35.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"90.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"83.3\" width=\"34\" height=\"46.7\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"78.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 50.0,
+        "display": "50"
+      },
+      "explanationHtml": "<strong>50.</strong> Total = 40 + 90 + 30 + 40 = 200. Average = 200 / 4 = <strong>50</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"26.8\" width=\"34\" height=\"103.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"21.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">59</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"58.2\" width=\"34\" height=\"71.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"53.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">41</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"33.8\" width=\"34\" height=\"96.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">55</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"103.8\" width=\"34\" height=\"26.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"98.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">15</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27%"
+        },
+        {
+          "id": "B",
+          "label": "31%"
+        },
+        {
+          "id": "C",
+          "label": "35%"
+        },
+        {
+          "id": "D",
+          "label": "40%"
+        },
+        {
+          "id": "E",
+          "label": "46%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 59, Total = 170. 59 / 170 ≈ <strong>35%</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(-2, 3)</code> and <code>(4, 11)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> Distance = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(-2, -3)</code> and <code>(0, 3)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "fraction": [
+          3,
+          1
+        ],
+        "display": "3/1"
+      },
+      "explanationHtml": "<strong>3/1.</strong> Slope = (3 − (-3)) / (0 − (-2)) = 6/2 = <strong>3/1</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -2<i>x</i> − 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> <i>x</i>-intercept (set <i>y</i>=0) = -3/2; <i>y</i>-intercept = -3.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">80</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">40</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"64.4\" width=\"34\" height=\"65.6\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"59.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">50</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"38.1\" width=\"34\" height=\"91.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"33.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"64.4\" width=\"34\" height=\"65.6\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"59.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">50</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 62.5,
+        "display": "62.5"
+      },
+      "explanationHtml": "<strong>62.5.</strong> Total = 50 + 70 + 50 + 80 = 250. Average = 250 / 4 = <strong>62.5</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">70</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">35</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"107.5\" width=\"34\" height=\"22.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"102.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">15</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"38.5\" width=\"34\" height=\"91.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"33.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">61</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"85.0\" width=\"34\" height=\"45.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"80.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"94.0\" width=\"34\" height=\"36.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"89.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">24</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5%"
+        },
+        {
+          "id": "B",
+          "label": "8%"
+        },
+        {
+          "id": "C",
+          "label": "12%"
+        },
+        {
+          "id": "D",
+          "label": "17%"
+        },
+        {
+          "id": "E",
+          "label": "23%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 15, Total = 130. 15 / 130 ≈ <strong>12%</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(1, 3)</code> and <code>(6, 15)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 13.0,
+        "display": "13"
+      },
+      "explanationHtml": "<strong>13.</strong> Distance = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(0, -2)</code> and <code>(2, 2)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "fraction": [
+          2,
+          1
+        ],
+        "display": "2/1"
+      },
+      "explanationHtml": "<strong>2/1.</strong> Slope = (2 − (-2)) / (2 − (0)) = 4/2 = <strong>2/1</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -2<i>x</i> + 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 3/2; <i>y</i>-intercept = 3.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">80</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">40</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"103.8\" width=\"34\" height=\"26.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"98.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">20</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"90.6\" width=\"34\" height=\"39.4\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"85.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 52.5,
+        "display": "52.5"
+      },
+      "explanationHtml": "<strong>52.5.</strong> Total = 80 + 20 + 30 + 80 = 210. Average = 210 / 4 = <strong>52.5</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"86.2\" width=\"34\" height=\"43.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"81.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">25</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"81.0\" width=\"34\" height=\"49.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">28</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"30.2\" width=\"34\" height=\"99.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"25.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">57</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"68.8\" width=\"34\" height=\"61.3\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"63.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">35</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9%"
+        },
+        {
+          "id": "B",
+          "label": "13%"
+        },
+        {
+          "id": "C",
+          "label": "17%"
+        },
+        {
+          "id": "D",
+          "label": "22%"
+        },
+        {
+          "id": "E",
+          "label": "28%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 25, Total = 145. 25 / 145 ≈ <strong>17%</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(4, 0)</code> and <code>(12, 15)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> Distance = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(-1, 3)</code> and <code>(2, 11)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.6666666666666665,
+        "fraction": [
+          8,
+          3
+        ],
+        "display": "8/3"
+      },
+      "explanationHtml": "<strong>8/3.</strong> Slope = (11 − (3)) / (2 − (-1)) = 8/3 = <strong>8/3</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -3<i>x</i> + 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 1; <i>y</i>-intercept = 3.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">90</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">45</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">90</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"36.7\" width=\"34\" height=\"93.3\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"31.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"83.3\" width=\"34\" height=\"46.7\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"78.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"106.7\" width=\"34\" height=\"23.3\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"101.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">20</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 57.5,
+        "display": "57.5"
+      },
+      "explanationHtml": "<strong>57.5.</strong> Total = 90 + 80 + 40 + 20 = 230. Average = 230 / 4 = <strong>57.5</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">70</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">35</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"88.0\" width=\"34\" height=\"42.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"83.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">28</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"97.0\" width=\"34\" height=\"33.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"92.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">22</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"35.5\" width=\"34\" height=\"94.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"30.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">63</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"53.5\" width=\"34\" height=\"76.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"48.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">51</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9%"
+        },
+        {
+          "id": "B",
+          "label": "13%"
+        },
+        {
+          "id": "C",
+          "label": "17%"
+        },
+        {
+          "id": "D",
+          "label": "22%"
+        },
+        {
+          "id": "E",
+          "label": "28%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 28, Total = 164. 28 / 164 ≈ <strong>17%</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(-4, -4)</code> and <code>(-1, 0)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> Distance = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(2, 3)</code> and <code>(6, 11)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "fraction": [
+          2,
+          1
+        ],
+        "display": "2/1"
+      },
+      "explanationHtml": "<strong>2/1.</strong> Slope = (11 − (3)) / (6 − (2)) = 8/4 = <strong>2/1</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -2<i>x</i> − 1.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> <i>x</i>-intercept (set <i>y</i>=0) = -1/2; <i>y</i>-intercept = -1.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">80</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">40</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"38.1\" width=\"34\" height=\"91.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"33.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"38.1\" width=\"34\" height=\"91.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"33.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">70</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"51.2\" width=\"34\" height=\"78.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"46.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 70.0,
+        "display": "70"
+      },
+      "explanationHtml": "<strong>70.</strong> Total = 80 + 70 + 70 + 60 = 280. Average = 280 / 4 = <strong>70</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"40.8\" width=\"34\" height=\"89.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"35.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">51</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"79.2\" width=\"34\" height=\"50.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"74.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">29</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"32.0\" width=\"34\" height=\"98.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"27.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">56</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"84.5\" width=\"34\" height=\"45.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"79.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">26</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "23%"
+        },
+        {
+          "id": "B",
+          "label": "27%"
+        },
+        {
+          "id": "C",
+          "label": "31%"
+        },
+        {
+          "id": "D",
+          "label": "36%"
+        },
+        {
+          "id": "E",
+          "label": "42%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 51, Total = 162. 51 / 162 ≈ <strong>31%</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(3, -2)</code> and <code>(9, 6)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> Distance = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(-2, -2)</code> and <code>(4, 2)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6666666666666666,
+        "fraction": [
+          2,
+          3
+        ],
+        "display": "2/3"
+      },
+      "explanationHtml": "<strong>2/3.</strong> Slope = (2 − (-2)) / (4 − (-2)) = 4/6 = <strong>2/3</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -2<i>x</i> + 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 3/2; <i>y</i>-intercept = 3.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">90</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">45</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"36.7\" width=\"34\" height=\"93.3\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"31.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">80</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"95.0\" width=\"34\" height=\"35.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"90.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"95.0\" width=\"34\" height=\"35.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"90.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">90</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 57.5,
+        "display": "57.5"
+      },
+      "explanationHtml": "<strong>57.5.</strong> Total = 80 + 30 + 30 + 90 = 230. Average = 230 / 4 = <strong>57.5</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"79.2\" width=\"34\" height=\"50.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"74.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">29</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"33.8\" width=\"34\" height=\"96.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">55</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"70.5\" width=\"34\" height=\"59.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">34</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"60.0\" width=\"34\" height=\"70.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"55.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10%"
+        },
+        {
+          "id": "B",
+          "label": "14%"
+        },
+        {
+          "id": "C",
+          "label": "18%"
+        },
+        {
+          "id": "D",
+          "label": "23%"
+        },
+        {
+          "id": "E",
+          "label": "29%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 29, Total = 158. 29 / 158 ≈ <strong>18%</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(3, -4)</code> and <code>(8, 8)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 13.0,
+        "display": "13"
+      },
+      "explanationHtml": "<strong>13.</strong> Distance = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(3, -1)</code> and <code>(7, -4)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -0.75,
+        "fraction": [
+          -3,
+          4
+        ],
+        "display": "-3/4"
+      },
+      "explanationHtml": "<strong>-3/4.</strong> Slope = (-4 − (-1)) / (7 − (3)) = -3/4 = <strong>-3/4</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = -2<i>x</i> + 1.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 1/2; <i>y</i>-intercept = 1.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">90</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">45</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"60.0\" width=\"34\" height=\"70.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"55.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">90</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"60.0\" width=\"34\" height=\"70.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"55.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"71.7\" width=\"34\" height=\"58.3\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"66.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">50</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 65.0,
+        "display": "65"
+      },
+      "explanationHtml": "<strong>65.</strong> Total = 60 + 90 + 60 + 50 = 260. Average = 260 / 4 = <strong>65</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"49.5\" width=\"34\" height=\"80.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"44.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">46</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"37.2\" width=\"34\" height=\"92.8\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"32.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">53</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"82.8\" width=\"34\" height=\"47.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"77.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">27</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"98.5\" width=\"34\" height=\"31.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"93.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">18</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "24%"
+        },
+        {
+          "id": "B",
+          "label": "28%"
+        },
+        {
+          "id": "C",
+          "label": "32%"
+        },
+        {
+          "id": "D",
+          "label": "37%"
+        },
+        {
+          "id": "E",
+          "label": "43%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 46, Total = 144. 46 / 144 ≈ <strong>32%</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the distance in the <i>xy</i>-plane between <code>(2, 1)</code> and <code>(10, 16)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> Distance = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>What is the slope of the line passing through <code>(2, 0)</code> and <code>(8, -3)</code>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -0.5,
+        "fraction": [
+          -1,
+          2
+        ],
+        "display": "-1/2"
+      },
+      "explanationHtml": "<strong>-1/2.</strong> Slope = (-3 − (0)) / (8 − (2)) = -3/6 = <strong>-1/2</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Line <i>ℓ</i> has equation <i>y</i> = 2<i>x</i> − 2.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The <i>x</i>-intercept of line <i>ℓ</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">The <i>y</i>-intercept of line <i>ℓ</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> <i>x</i>-intercept (set <i>y</i>=0) = 1; <i>y</i>-intercept = -2.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Quarterly Sales (in $1,000s)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Quarterly Sales (in $1,000s)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">60</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">30</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">60</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q1</text><rect x=\"102\" y=\"42.5\" width=\"34\" height=\"87.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"37.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">50</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q2</text><rect x=\"158\" y=\"95.0\" width=\"34\" height=\"35.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"90.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">20</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q3</text><rect x=\"214\" y=\"77.5\" width=\"34\" height=\"52.5\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"72.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">30</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">Q4</text></svg><p>Based on the chart above, what was the average quarterly sales (in $1,000s) across all four quarters?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 40.0,
+        "display": "40"
+      },
+      "explanationHtml": "<strong>40.</strong> Total = 60 + 50 + 20 + 30 = 160. Average = 160 / 4 = <strong>40</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<div style=\"text-align:center;font-weight:700;font-size:0.9rem;margin-bottom:6px;color:#0f172a\">Regional Active Subscribers (thousands)</div><svg viewBox=\"0 0 282 160\" class=\"q-svg\" style=\"max-width:360px\" aria-label=\"Regional Active Subscribers (thousands)\"><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"130\" x2=\"274\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><text x=\"30\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">40</text><text x=\"30\" y=\"78\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">20</text><text x=\"30\" y=\"133\" text-anchor=\"end\" font-size=\"10\" fill=\"#64748b\">0</text><rect x=\"46\" y=\"80.1\" width=\"34\" height=\"49.9\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"63.0\" y=\"75.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">19</text><text x=\"63.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">North</text><rect x=\"102\" y=\"40.8\" width=\"34\" height=\"89.2\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"119.0\" y=\"35.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">34</text><text x=\"119.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">South</text><rect x=\"158\" y=\"74.9\" width=\"34\" height=\"55.1\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"175.0\" y=\"69.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">21</text><text x=\"175.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">East</text><rect x=\"214\" y=\"25.0\" width=\"34\" height=\"105.0\" rx=\"4\" fill=\"#4f46e5\" fill-opacity=\"0.82\"/><text x=\"231.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">40</text><text x=\"231.0\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">West</text></svg><p>Approximately what percent of all subscribers across the four regions are in the North region?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9%"
+        },
+        {
+          "id": "B",
+          "label": "13%"
+        },
+        {
+          "id": "C",
+          "label": "17%"
+        },
+        {
+          "id": "D",
+          "label": "22%"
+        },
+        {
+          "id": "E",
+          "label": "28%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> North = 19, Total = 114. 19 / 114 ≈ <strong>17%</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

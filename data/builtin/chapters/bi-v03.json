@@ -1,0 +1,5531 @@
+{
+  "id": "bi-v03",
+  "numberLabel": "Verbal 3",
+  "title": "Sentence Equivalence (Select Two)",
+  "category": "Verbal",
+  "questionCount": 120,
+  "matchedAnswerCount": 120,
+  "contexts": {},
+  "questions": [
+    {
+      "number": 1,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the historian succeeded by replying in crisp, three-word memos, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "terse"
+        },
+        {
+          "id": "2",
+          "label": "onerous"
+        },
+        {
+          "id": "3",
+          "label": "loquacious"
+        },
+        {
+          "id": "4",
+          "label": "laconic"
+        },
+        {
+          "id": "5",
+          "label": "garrulous"
+        },
+        {
+          "id": "6",
+          "label": "effortless"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "laconic",
+          "terse"
+        ],
+        "display": "laconic, terse"
+      },
+      "explanationHtml": "<strong>laconic, terse.</strong> Both words mean <em>using very few words</em>, matching “replying in crisp, three-word memos.” Note the trap synonym pair <em>garrulous</em> / <em>loquacious</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 2,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the urban planner succeeded by vanishing within hours of publication, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "perennial"
+        },
+        {
+          "id": "2",
+          "label": "dogmatic"
+        },
+        {
+          "id": "3",
+          "label": "fleeting"
+        },
+        {
+          "id": "4",
+          "label": "enduring"
+        },
+        {
+          "id": "5",
+          "label": "ephemeral"
+        },
+        {
+          "id": "6",
+          "label": "open-minded"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "ephemeral",
+          "fleeting"
+        ],
+        "display": "ephemeral, fleeting"
+      },
+      "explanationHtml": "<strong>ephemeral, fleeting.</strong> Both words mean <em>lasting for a very short time</em>, matching “vanishing within hours of publication.” Note the trap synonym pair <em>enduring</em> / <em>perennial</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 3,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the biographer succeeded by cutting straight to the core flaw in the proposal, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "prolific"
+        },
+        {
+          "id": "2",
+          "label": "trenchant"
+        },
+        {
+          "id": "3",
+          "label": "banal"
+        },
+        {
+          "id": "4",
+          "label": "barren"
+        },
+        {
+          "id": "5",
+          "label": "incisive"
+        },
+        {
+          "id": "6",
+          "label": "vapid"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "trenchant",
+          "incisive"
+        ],
+        "display": "trenchant, incisive"
+      },
+      "explanationHtml": "<strong>trenchant, incisive.</strong> Both words mean <em>vigorous, sharp, and penetrating</em>, matching “cutting straight to the core flaw in the proposal.” Note the trap synonym pair <em>vapid</em> / <em>banal</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 4,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the investigative journalist succeeded by praising every remark the director uttered, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "harangue"
+        },
+        {
+          "id": "2",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "3",
+          "label": "defiant"
+        },
+        {
+          "id": "4",
+          "label": "obsequious"
+        },
+        {
+          "id": "5",
+          "label": "sycophantic"
+        },
+        {
+          "id": "6",
+          "label": "eulogy"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "obsequious",
+          "sycophantic"
+        ],
+        "display": "obsequious, sycophantic"
+      },
+      "explanationHtml": "<strong>obsequious, sycophantic.</strong> Both words mean <em>excessively eager to please or flatter</em>, matching “praising every remark the director uttered.” Note the trap synonym pair <em>defiant</em> / <em>recalcitrant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 5,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the lead engineer succeeded by donating half his royalties to rival researchers, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "retard"
+        },
+        {
+          "id": "2",
+          "label": "miserly"
+        },
+        {
+          "id": "3",
+          "label": "munificent"
+        },
+        {
+          "id": "4",
+          "label": "magnanimous"
+        },
+        {
+          "id": "5",
+          "label": "parsimonious"
+        },
+        {
+          "id": "6",
+          "label": "precipitate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "4"
+        ],
+        "words": [
+          "magnanimous",
+          "munificent"
+        ],
+        "display": "magnanimous, munificent"
+      },
+      "explanationHtml": "<strong>magnanimous, munificent.</strong> Both words mean <em>generous and forgiving</em>, matching “donating half his royalties to rival researchers.” Note the trap synonym pair <em>parsimonious</em> / <em>miserly</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 6,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the symphony conductor succeeded by hedging every promise with vague qualifiers, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vapid"
+        },
+        {
+          "id": "2",
+          "label": "trenchant"
+        },
+        {
+          "id": "3",
+          "label": "lucid"
+        },
+        {
+          "id": "4",
+          "label": "ambiguous"
+        },
+        {
+          "id": "5",
+          "label": "unequivocal"
+        },
+        {
+          "id": "6",
+          "label": "equivocal"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "equivocal",
+          "ambiguous"
+        ],
+        "display": "equivocal, ambiguous"
+      },
+      "explanationHtml": "<strong>equivocal, ambiguous.</strong> Both words mean <em>open to more than one interpretation; evasive</em>, matching “hedging every promise with vague qualifiers.” Note the trap synonym pair <em>unequivocal</em> / <em>lucid</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 7,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the marine biologist succeeded by appearing in virtually every café and transit hub, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "omnipresent"
+        },
+        {
+          "id": "2",
+          "label": "ubiquitous"
+        },
+        {
+          "id": "3",
+          "label": "scarce"
+        },
+        {
+          "id": "4",
+          "label": "sporadic"
+        },
+        {
+          "id": "5",
+          "label": "slovenly"
+        },
+        {
+          "id": "6",
+          "label": "fastidious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "ubiquitous",
+          "omnipresent"
+        ],
+        "display": "ubiquitous, omnipresent"
+      },
+      "explanationHtml": "<strong>ubiquitous, omnipresent.</strong> Both words mean <em>present or found everywhere</em>, matching “appearing in virtually every café and transit hub.” Note the trap synonym pair <em>scarce</em> / <em>sporadic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 8,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the chief economist succeeded by requiring months of manual compliance audits, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "pivotal"
+        },
+        {
+          "id": "2",
+          "label": "facile"
+        },
+        {
+          "id": "3",
+          "label": "onerous"
+        },
+        {
+          "id": "4",
+          "label": "effortless"
+        },
+        {
+          "id": "5",
+          "label": "burdensome"
+        },
+        {
+          "id": "6",
+          "label": "nugatory"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "onerous",
+          "burdensome"
+        ],
+        "display": "onerous, burdensome"
+      },
+      "explanationHtml": "<strong>onerous, burdensome.</strong> Both words mean <em>involving heavy effort or difficulty</em>, matching “requiring months of manual compliance audits.” Note the trap synonym pair <em>effortless</em> / <em>facile</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 9,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the diplomat succeeded by explaining quantum optics so any novice could follow, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "opaque"
+        },
+        {
+          "id": "2",
+          "label": "duplicity"
+        },
+        {
+          "id": "3",
+          "label": "limpid"
+        },
+        {
+          "id": "4",
+          "label": "pellucid"
+        },
+        {
+          "id": "5",
+          "label": "abstruse"
+        },
+        {
+          "id": "6",
+          "label": "candor"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "4"
+        ],
+        "words": [
+          "pellucid",
+          "limpid"
+        ],
+        "display": "pellucid, limpid"
+      },
+      "explanationHtml": "<strong>pellucid, limpid.</strong> Both words mean <em>translucently clear in style or meaning</em>, matching “explaining quantum optics so any novice could follow.” Note the trap synonym pair <em>opaque</em> / <em>abstruse</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 10,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the museum curator succeeded by skimming the 80-page contract in two minutes, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "scrupulous"
+        },
+        {
+          "id": "2",
+          "label": "meticulous"
+        },
+        {
+          "id": "3",
+          "label": "perfunctory"
+        },
+        {
+          "id": "4",
+          "label": "veteran"
+        },
+        {
+          "id": "5",
+          "label": "cursory"
+        },
+        {
+          "id": "6",
+          "label": "neophyte"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "perfunctory",
+          "cursory"
+        ],
+        "display": "perfunctory, cursory"
+      },
+      "explanationHtml": "<strong>perfunctory, cursory.</strong> Both words mean <em>carried out with minimal effort or reflection</em>, matching “skimming the 80-page contract in two minutes.” Note the trap synonym pair <em>meticulous</em> / <em>scrupulous</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 11,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the astrophysicist succeeded by refusing to adopt the new safety protocol, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "2",
+          "label": "superfluous"
+        },
+        {
+          "id": "3",
+          "label": "obstinate"
+        },
+        {
+          "id": "4",
+          "label": "indispensable"
+        },
+        {
+          "id": "5",
+          "label": "compliant"
+        },
+        {
+          "id": "6",
+          "label": "tractable"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "recalcitrant",
+          "obstinate"
+        ],
+        "display": "recalcitrant, obstinate"
+      },
+      "explanationHtml": "<strong>recalcitrant, obstinate.</strong> Both words mean <em>stubbornly uncooperative with authority</em>, matching “refusing to adopt the new safety protocol.” Note the trap synonym pair <em>compliant</em> / <em>tractable</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 12,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the literary critic succeeded by forecasting strong recovery even during the downturn, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "pellucid"
+        },
+        {
+          "id": "2",
+          "label": "morose"
+        },
+        {
+          "id": "3",
+          "label": "despondent"
+        },
+        {
+          "id": "4",
+          "label": "sanguine"
+        },
+        {
+          "id": "5",
+          "label": "optimistic"
+        },
+        {
+          "id": "6",
+          "label": "opaque"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "sanguine",
+          "optimistic"
+        ],
+        "display": "sanguine, optimistic"
+      },
+      "explanationHtml": "<strong>sanguine, optimistic.</strong> Both words mean <em>cheerfully confident despite difficulties</em>, matching “forecasting strong recovery even during the downturn.” Note the trap synonym pair <em>despondent</em> / <em>morose</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 13,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the historian succeeded by lulling half the auditorium into quiet naps, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "uninformed"
+        },
+        {
+          "id": "2",
+          "label": "riveting"
+        },
+        {
+          "id": "3",
+          "label": "somnolent"
+        },
+        {
+          "id": "4",
+          "label": "erudite"
+        },
+        {
+          "id": "5",
+          "label": "soporific"
+        },
+        {
+          "id": "6",
+          "label": "electrifying"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "soporific",
+          "somnolent"
+        ],
+        "display": "soporific, somnolent"
+      },
+      "explanationHtml": "<strong>soporific, somnolent.</strong> Both words mean <em>tending to induce drowsiness or sleep</em>, matching “lulling half the auditorium into quiet naps.” Note the trap synonym pair <em>riveting</em> / <em>electrifying</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 14,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the urban planner succeeded by calibrating every sensor to the fourth decimal place, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "voluble"
+        },
+        {
+          "id": "2",
+          "label": "reticent"
+        },
+        {
+          "id": "3",
+          "label": "fastidious"
+        },
+        {
+          "id": "4",
+          "label": "slovenly"
+        },
+        {
+          "id": "5",
+          "label": "haphazard"
+        },
+        {
+          "id": "6",
+          "label": "punctilious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "fastidious",
+          "punctilious"
+        ],
+        "display": "fastidious, punctilious"
+      },
+      "explanationHtml": "<strong>fastidious, punctilious.</strong> Both words mean <em>attentive to accuracy and minute detail</em>, matching “calibrating every sensor to the fourth decimal place.” Note the trap synonym pair <em>slovenly</em> / <em>haphazard</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 15,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the biographer succeeded by hosting lively weekly dinners for dozens of guests, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "gregarious"
+        },
+        {
+          "id": "2",
+          "label": "iconoclast"
+        },
+        {
+          "id": "3",
+          "label": "misanthropic"
+        },
+        {
+          "id": "4",
+          "label": "reclusive"
+        },
+        {
+          "id": "5",
+          "label": "convivial"
+        },
+        {
+          "id": "6",
+          "label": "traditionalist"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "5"
+        ],
+        "words": [
+          "gregarious",
+          "convivial"
+        ],
+        "display": "gregarious, convivial"
+      },
+      "explanationHtml": "<strong>gregarious, convivial.</strong> Both words mean <em>fond of company; sociable</em>, matching “hosting lively weekly dinners for dozens of guests.” Note the trap synonym pair <em>reclusive</em> / <em>misanthropic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 16,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the investigative journalist succeeded by focusing on low-cost repairs that work today, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "quixotic"
+        },
+        {
+          "id": "2",
+          "label": "prodigious"
+        },
+        {
+          "id": "3",
+          "label": "paltry"
+        },
+        {
+          "id": "4",
+          "label": "utilitarian"
+        },
+        {
+          "id": "5",
+          "label": "impractical"
+        },
+        {
+          "id": "6",
+          "label": "pragmatic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "pragmatic",
+          "utilitarian"
+        ],
+        "display": "pragmatic, utilitarian"
+      },
+      "explanationHtml": "<strong>pragmatic, utilitarian.</strong> Both words mean <em>dealing with things sensibly and realistically</em>, matching “focusing on low-cost repairs that work today.” Note the trap synonym pair <em>quixotic</em> / <em>impractical</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 17,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the lead engineer succeeded by furnishing the studio with a single desk and bare walls, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "defiant"
+        },
+        {
+          "id": "2",
+          "label": "obsequious"
+        },
+        {
+          "id": "3",
+          "label": "ornate"
+        },
+        {
+          "id": "4",
+          "label": "austere"
+        },
+        {
+          "id": "5",
+          "label": "opulent"
+        },
+        {
+          "id": "6",
+          "label": "spartan"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "austere",
+          "spartan"
+        ],
+        "display": "austere, spartan"
+      },
+      "explanationHtml": "<strong>austere, spartan.</strong> Both words mean <em>severe or strict in manner or plainness</em>, matching “furnishing the studio with a single desk and bare walls.” Note the trap synonym pair <em>ornate</em> / <em>opulent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 18,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the symphony conductor succeeded by reversing product priorities three times in one week, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "mercurial"
+        },
+        {
+          "id": "2",
+          "label": "steadfast"
+        },
+        {
+          "id": "3",
+          "label": "gregarious"
+        },
+        {
+          "id": "4",
+          "label": "reclusive"
+        },
+        {
+          "id": "5",
+          "label": "consistent"
+        },
+        {
+          "id": "6",
+          "label": "capricious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "capricious",
+          "mercurial"
+        ],
+        "display": "capricious, mercurial"
+      },
+      "explanationHtml": "<strong>capricious, mercurial.</strong> Both words mean <em>given to sudden, unaccountable changes of mood</em>, matching “reversing product priorities three times in one week.” Note the trap synonym pair <em>steadfast</em> / <em>consistent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 19,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the marine biologist succeeded by dismissing any data that conflicted with his theory, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vitriolic"
+        },
+        {
+          "id": "2",
+          "label": "open-minded"
+        },
+        {
+          "id": "3",
+          "label": "doctrinaire"
+        },
+        {
+          "id": "4",
+          "label": "laudatory"
+        },
+        {
+          "id": "5",
+          "label": "eclectic"
+        },
+        {
+          "id": "6",
+          "label": "dogmatic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "dogmatic",
+          "doctrinaire"
+        ],
+        "display": "dogmatic, doctrinaire"
+      },
+      "explanationHtml": "<strong>dogmatic, doctrinaire.</strong> Both words mean <em>inclined to lay down principles as undeniably true</em>, matching “dismissing any data that conflicted with his theory.” Note the trap synonym pair <em>open-minded</em> / <em>eclectic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 20,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the chief economist succeeded by citing primary manuscripts in four classical languages, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "ignorant"
+        },
+        {
+          "id": "2",
+          "label": "learned"
+        },
+        {
+          "id": "3",
+          "label": "deference"
+        },
+        {
+          "id": "4",
+          "label": "uninformed"
+        },
+        {
+          "id": "5",
+          "label": "erudite"
+        },
+        {
+          "id": "6",
+          "label": "contempt"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "erudite",
+          "learned"
+        ],
+        "display": "erudite, learned"
+      },
+      "explanationHtml": "<strong>erudite, learned.</strong> Both words mean <em>having or showing great scholarly knowledge</em>, matching “citing primary manuscripts in four classical languages.” Note the trap synonym pair <em>uninformed</em> / <em>ignorant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 21,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the diplomat succeeded by driving a fifteen-year-old hatchback and packing lunch, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "thrifty"
+        },
+        {
+          "id": "2",
+          "label": "extravagant"
+        },
+        {
+          "id": "3",
+          "label": "frugal"
+        },
+        {
+          "id": "4",
+          "label": "ostentatious"
+        },
+        {
+          "id": "5",
+          "label": "modest"
+        },
+        {
+          "id": "6",
+          "label": "prodigal"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "frugal",
+          "thrifty"
+        ],
+        "display": "frugal, thrifty"
+      },
+      "explanationHtml": "<strong>frugal, thrifty.</strong> Both words mean <em>sparing or economical with money</em>, matching “driving a fifteen-year-old hatchback and packing lunch.” Note the trap synonym pair <em>prodigal</em> / <em>extravagant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 22,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the museum curator succeeded by recycling the same tired plot twists from 1990s sitcoms, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "tenacious"
+        },
+        {
+          "id": "2",
+          "label": "original"
+        },
+        {
+          "id": "3",
+          "label": "innovative"
+        },
+        {
+          "id": "4",
+          "label": "hackneyed"
+        },
+        {
+          "id": "5",
+          "label": "trite"
+        },
+        {
+          "id": "6",
+          "label": "irresolute"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "hackneyed",
+          "trite"
+        ],
+        "display": "hackneyed, trite"
+      },
+      "explanationHtml": "<strong>hackneyed, trite.</strong> Both words mean <em>lacking significance through overuse</em>, matching “recycling the same tired plot twists from 1990s sitcoms.” Note the trap synonym pair <em>original</em> / <em>innovative</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 23,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the astrophysicist succeeded by signing the multi-year lease before inspecting the roof, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "prudent"
+        },
+        {
+          "id": "2",
+          "label": "rash"
+        },
+        {
+          "id": "3",
+          "label": "impetuous"
+        },
+        {
+          "id": "4",
+          "label": "circumspect"
+        },
+        {
+          "id": "5",
+          "label": "meticulous"
+        },
+        {
+          "id": "6",
+          "label": "perfunctory"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "impetuous",
+          "rash"
+        ],
+        "display": "impetuous, rash"
+      },
+      "explanationHtml": "<strong>impetuous, rash.</strong> Both words mean <em>acting quickly without thought or care</em>, matching “signing the multi-year lease before inspecting the roof.” Note the trap synonym pair <em>prudent</em> / <em>circumspect</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 24,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the literary critic succeeded by calming both sides with a thoughtful compromise, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "placating"
+        },
+        {
+          "id": "2",
+          "label": "inflaming"
+        },
+        {
+          "id": "3",
+          "label": "mollifying"
+        },
+        {
+          "id": "4",
+          "label": "exacerbating"
+        },
+        {
+          "id": "5",
+          "label": "prodigal"
+        },
+        {
+          "id": "6",
+          "label": "frugal"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "mollifying",
+          "placating"
+        ],
+        "display": "mollifying, placating"
+      },
+      "explanationHtml": "<strong>mollifying, placating.</strong> Both words mean <em>appeasing anger or anxiety</em>, matching “calming both sides with a thoughtful compromise.” Note the trap synonym pair <em>inflaming</em> / <em>exacerbating</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 25,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the historian succeeded by adding nothing beyond what earlier reports already proved, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "inconsequential"
+        },
+        {
+          "id": "2",
+          "label": "paramount"
+        },
+        {
+          "id": "3",
+          "label": "accessible"
+        },
+        {
+          "id": "4",
+          "label": "nugatory"
+        },
+        {
+          "id": "5",
+          "label": "pivotal"
+        },
+        {
+          "id": "6",
+          "label": "esoteric"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "nugatory",
+          "inconsequential"
+        ],
+        "display": "nugatory, inconsequential"
+      },
+      "explanationHtml": "<strong>nugatory, inconsequential.</strong> Both words mean <em>of no value or importance</em>, matching “adding nothing beyond what earlier reports already proved.” Note the trap synonym pair <em>pivotal</em> / <em>paramount</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 26,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the urban planner succeeded by attacking the author's integrity in harsh prose, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vitriolic"
+        },
+        {
+          "id": "2",
+          "label": "immutable"
+        },
+        {
+          "id": "3",
+          "label": "laudatory"
+        },
+        {
+          "id": "4",
+          "label": "caustic"
+        },
+        {
+          "id": "5",
+          "label": "complimentary"
+        },
+        {
+          "id": "6",
+          "label": "mutable"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "vitriolic",
+          "caustic"
+        ],
+        "display": "vitriolic, caustic"
+      },
+      "explanationHtml": "<strong>vitriolic, caustic.</strong> Both words mean <em>filled with bitter criticism or malice</em>, matching “attacking the author's integrity in harsh prose.” Note the trap synonym pair <em>laudatory</em> / <em>complimentary</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 27,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the biographer succeeded by predicting the supply bottleneck five years early, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "far-sighted"
+        },
+        {
+          "id": "2",
+          "label": "shortsighted"
+        },
+        {
+          "id": "3",
+          "label": "myopic"
+        },
+        {
+          "id": "4",
+          "label": "quell"
+        },
+        {
+          "id": "5",
+          "label": "prescient"
+        },
+        {
+          "id": "6",
+          "label": "incite"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "5"
+        ],
+        "words": [
+          "prescient",
+          "far-sighted"
+        ],
+        "display": "prescient, far-sighted"
+      },
+      "explanationHtml": "<strong>prescient, far-sighted.</strong> Both words mean <em>having knowledge of events before they take place</em>, matching “predicting the supply bottleneck five years early.” Note the trap synonym pair <em>myopic</em> / <em>shortsighted</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 28,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the investigative journalist succeeded by claiming the minor update would revolutionize civilization, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "hyperbolic"
+        },
+        {
+          "id": "2",
+          "label": "exaggerated"
+        },
+        {
+          "id": "3",
+          "label": "parsimonious"
+        },
+        {
+          "id": "4",
+          "label": "magnanimous"
+        },
+        {
+          "id": "5",
+          "label": "understated"
+        },
+        {
+          "id": "6",
+          "label": "restrained"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "hyperbolic",
+          "exaggerated"
+        ],
+        "display": "hyperbolic, exaggerated"
+      },
+      "explanationHtml": "<strong>hyperbolic, exaggerated.</strong> Both words mean <em>deliberately overstated for effect</em>, matching “claiming the minor update would revolutionize civilization.” Note the trap synonym pair <em>understated</em> / <em>restrained</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 29,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the lead engineer succeeded by rejecting any prototype with a millimeter of variance, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "lenient"
+        },
+        {
+          "id": "2",
+          "label": "exacting"
+        },
+        {
+          "id": "3",
+          "label": "pragmatic"
+        },
+        {
+          "id": "4",
+          "label": "lax"
+        },
+        {
+          "id": "5",
+          "label": "quixotic"
+        },
+        {
+          "id": "6",
+          "label": "stringent"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "exacting",
+          "stringent"
+        ],
+        "display": "exacting, stringent"
+      },
+      "explanationHtml": "<strong>exacting, stringent.</strong> Both words mean <em>making great demands on skill or attention</em>, matching “rejecting any prototype with a millimeter of variance.” Note the trap synonym pair <em>lenient</em> / <em>lax</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 30,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the symphony conductor succeeded by publishing fourteen acclaimed monographs in a decade, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "myopic"
+        },
+        {
+          "id": "2",
+          "label": "barren"
+        },
+        {
+          "id": "3",
+          "label": "unproductive"
+        },
+        {
+          "id": "4",
+          "label": "fecund"
+        },
+        {
+          "id": "5",
+          "label": "prolific"
+        },
+        {
+          "id": "6",
+          "label": "prescient"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "prolific",
+          "fecund"
+        ],
+        "display": "prolific, fecund"
+      },
+      "explanationHtml": "<strong>prolific, fecund.</strong> Both words mean <em>producing abundant works or results</em>, matching “publishing fourteen acclaimed monographs in a decade.” Note the trap synonym pair <em>barren</em> / <em>unproductive</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 31,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the marine biologist succeeded by offering only brief nods during interviews, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "reticent"
+        },
+        {
+          "id": "2",
+          "label": "voluble"
+        },
+        {
+          "id": "3",
+          "label": "taciturn"
+        },
+        {
+          "id": "4",
+          "label": "effusive"
+        },
+        {
+          "id": "5",
+          "label": "homogeneous"
+        },
+        {
+          "id": "6",
+          "label": "disparate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "reticent",
+          "taciturn"
+        ],
+        "display": "reticent, taciturn"
+      },
+      "explanationHtml": "<strong>reticent, taciturn.</strong> Both words mean <em>not revealing one's thoughts readily</em>, matching “offering only brief nods during interviews.” Note the trap synonym pair <em>voluble</em> / <em>effusive</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 32,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the chief economist succeeded by relying on obscure medieval notation known to ten specialists, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "esoteric"
+        },
+        {
+          "id": "2",
+          "label": "arcane"
+        },
+        {
+          "id": "3",
+          "label": "mainstream"
+        },
+        {
+          "id": "4",
+          "label": "panacea"
+        },
+        {
+          "id": "5",
+          "label": "placebo"
+        },
+        {
+          "id": "6",
+          "label": "accessible"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "esoteric",
+          "arcane"
+        ],
+        "display": "esoteric, arcane"
+      },
+      "explanationHtml": "<strong>esoteric, arcane.</strong> Both words mean <em>intended for or understood by only a small group</em>, matching “relying on obscure medieval notation known to ten specialists.” Note the trap synonym pair <em>accessible</em> / <em>mainstream</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 33,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the diplomat succeeded by volunteering immediately for the toughest field assignment, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "alacrity"
+        },
+        {
+          "id": "2",
+          "label": "veracity"
+        },
+        {
+          "id": "3",
+          "label": "eagerness"
+        },
+        {
+          "id": "4",
+          "label": "reluctance"
+        },
+        {
+          "id": "5",
+          "label": "hesitation"
+        },
+        {
+          "id": "6",
+          "label": "mendacity"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "alacrity",
+          "eagerness"
+        ],
+        "display": "alacrity, eagerness"
+      },
+      "explanationHtml": "<strong>alacrity, eagerness.</strong> Both words mean <em>brisk and cheerful readiness</em>, matching “volunteering immediately for the toughest field assignment.” Note the trap synonym pair <em>reluctance</em> / <em>hesitation</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 34,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the museum curator succeeded by standing out sharply from fifty years of stable readings, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "compliant"
+        },
+        {
+          "id": "2",
+          "label": "anomaly"
+        },
+        {
+          "id": "3",
+          "label": "regularity"
+        },
+        {
+          "id": "4",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "5",
+          "label": "aberration"
+        },
+        {
+          "id": "6",
+          "label": "norm"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "anomaly",
+          "aberration"
+        ],
+        "display": "anomaly, aberration"
+      },
+      "explanationHtml": "<strong>anomaly, aberration.</strong> Both words mean <em>something that deviates from what is standard</em>, matching “standing out sharply from fifty years of stable readings.” Note the trap synonym pair <em>norm</em> / <em>regularity</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 35,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the astrophysicist succeeded by adding three independent datasets to confirm the thesis, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "hackneyed"
+        },
+        {
+          "id": "2",
+          "label": "erode"
+        },
+        {
+          "id": "3",
+          "label": "buttress"
+        },
+        {
+          "id": "4",
+          "label": "original"
+        },
+        {
+          "id": "5",
+          "label": "undermine"
+        },
+        {
+          "id": "6",
+          "label": "bolster"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "bolster",
+          "buttress"
+        ],
+        "display": "bolster, buttress"
+      },
+      "explanationHtml": "<strong>bolster, buttress.</strong> Both words mean <em>support or strengthen</em>, matching “adding three independent datasets to confirm the thesis.” Note the trap synonym pair <em>undermine</em> / <em>erode</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 36,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the literary critic succeeded by admitting the forecast error openly in the shareholder letter, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "frankness"
+        },
+        {
+          "id": "2",
+          "label": "reluctance"
+        },
+        {
+          "id": "3",
+          "label": "alacrity"
+        },
+        {
+          "id": "4",
+          "label": "candor"
+        },
+        {
+          "id": "5",
+          "label": "artifice"
+        },
+        {
+          "id": "6",
+          "label": "duplicity"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "candor",
+          "frankness"
+        ],
+        "display": "candor, frankness"
+      },
+      "explanationHtml": "<strong>candor, frankness.</strong> Both words mean <em>the quality of being open and honest</em>, matching “admitting the forecast error openly in the shareholder letter.” Note the trap synonym pair <em>duplicity</em> / <em>artifice</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 37,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the historian succeeded by yielding the floor immediately to the senior jurist, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "deference"
+        },
+        {
+          "id": "2",
+          "label": "indolent"
+        },
+        {
+          "id": "3",
+          "label": "disdain"
+        },
+        {
+          "id": "4",
+          "label": "reverence"
+        },
+        {
+          "id": "5",
+          "label": "industrious"
+        },
+        {
+          "id": "6",
+          "label": "contempt"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "deference",
+          "reverence"
+        ],
+        "display": "deference, reverence"
+      },
+      "explanationHtml": "<strong>deference, reverence.</strong> Both words mean <em>humble submission and respect</em>, matching “yielding the floor immediately to the senior jurist.” Note the trap synonym pair <em>contempt</em> / <em>disdain</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 38,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the urban planner succeeded by combining incompatible methods from six unrelated fields, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "uniform"
+        },
+        {
+          "id": "2",
+          "label": "divergent"
+        },
+        {
+          "id": "3",
+          "label": "disparate"
+        },
+        {
+          "id": "4",
+          "label": "homogeneous"
+        },
+        {
+          "id": "5",
+          "label": "espouse"
+        },
+        {
+          "id": "6",
+          "label": "repudiate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "disparate",
+          "divergent"
+        ],
+        "display": "disparate, divergent"
+      },
+      "explanationHtml": "<strong>disparate, divergent.</strong> Both words mean <em>essentially different in kind</em>, matching “combining incompatible methods from six unrelated fields.” Note the trap synonym pair <em>homogeneous</em> / <em>uniform</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 39,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the biographer succeeded by sparking lively collaboration across rival labs, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "stifle"
+        },
+        {
+          "id": "2",
+          "label": "equivocal"
+        },
+        {
+          "id": "3",
+          "label": "quell"
+        },
+        {
+          "id": "4",
+          "label": "unequivocal"
+        },
+        {
+          "id": "5",
+          "label": "foster"
+        },
+        {
+          "id": "6",
+          "label": "engender"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "5",
+          "6"
+        ],
+        "words": [
+          "engender",
+          "foster"
+        ],
+        "display": "engender, foster"
+      },
+      "explanationHtml": "<strong>engender, foster.</strong> Both words mean <em>cause or give rise to a feeling or situation</em>, matching “sparking lively collaboration across rival labs.” Note the trap synonym pair <em>stifle</em> / <em>quell</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 40,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the investigative journalist succeeded by stumbling upon the lost archive while renovating a cellar, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "deliberate"
+        },
+        {
+          "id": "2",
+          "label": "ornate"
+        },
+        {
+          "id": "3",
+          "label": "serendipitous"
+        },
+        {
+          "id": "4",
+          "label": "premeditated"
+        },
+        {
+          "id": "5",
+          "label": "austere"
+        },
+        {
+          "id": "6",
+          "label": "fortuitous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "fortuitous",
+          "serendipitous"
+        ],
+        "display": "fortuitous, serendipitous"
+      },
+      "explanationHtml": "<strong>fortuitous, serendipitous.</strong> Both words mean <em>happening by lucky chance</em>, matching “stumbling upon the lost archive while renovating a cellar.” Note the trap synonym pair <em>deliberate</em> / <em>premeditated</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 41,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the lead engineer succeeded by berating the committee for forty unbroken minutes, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "hyperbolic"
+        },
+        {
+          "id": "2",
+          "label": "eulogy"
+        },
+        {
+          "id": "3",
+          "label": "diatribe"
+        },
+        {
+          "id": "4",
+          "label": "harangue"
+        },
+        {
+          "id": "5",
+          "label": "understated"
+        },
+        {
+          "id": "6",
+          "label": "panegyric"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "4"
+        ],
+        "words": [
+          "harangue",
+          "diatribe"
+        ],
+        "display": "harangue, diatribe"
+      },
+      "explanationHtml": "<strong>harangue, diatribe.</strong> Both words mean <em>a lengthy and aggressive speech</em>, matching “berating the committee for forty unbroken minutes.” Note the trap synonym pair <em>eulogy</em> / <em>panegyric</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 42,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the symphony conductor succeeded by overturning a century of classical painting conventions, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "stifle"
+        },
+        {
+          "id": "2",
+          "label": "engender"
+        },
+        {
+          "id": "3",
+          "label": "maverick"
+        },
+        {
+          "id": "4",
+          "label": "traditionalist"
+        },
+        {
+          "id": "5",
+          "label": "iconoclast"
+        },
+        {
+          "id": "6",
+          "label": "conformist"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "iconoclast",
+          "maverick"
+        ],
+        "display": "iconoclast, maverick"
+      },
+      "explanationHtml": "<strong>iconoclast, maverick.</strong> Both words mean <em>a person who attacks cherished beliefs or institutions</em>, matching “overturning a century of classical painting conventions.” Note the trap synonym pair <em>traditionalist</em> / <em>conformist</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 43,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the marine biologist succeeded by remaining fixed regardless of temperature or pressure, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "inspired"
+        },
+        {
+          "id": "2",
+          "label": "immutable"
+        },
+        {
+          "id": "3",
+          "label": "protean"
+        },
+        {
+          "id": "4",
+          "label": "invariable"
+        },
+        {
+          "id": "5",
+          "label": "mutable"
+        },
+        {
+          "id": "6",
+          "label": "pedestrian"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "immutable",
+          "invariable"
+        ],
+        "display": "immutable, invariable"
+      },
+      "explanationHtml": "<strong>immutable, invariable.</strong> Both words mean <em>unchanging over time</em>, matching “remaining fixed regardless of temperature or pressure.” Note the trap synonym pair <em>mutable</em> / <em>protean</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 44,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the chief economist succeeded by leaving every task unfinished until teammates stepped in, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "laconic"
+        },
+        {
+          "id": "2",
+          "label": "industrious"
+        },
+        {
+          "id": "3",
+          "label": "indolent"
+        },
+        {
+          "id": "4",
+          "label": "diligent"
+        },
+        {
+          "id": "5",
+          "label": "garrulous"
+        },
+        {
+          "id": "6",
+          "label": "slothful"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "indolent",
+          "slothful"
+        ],
+        "display": "indolent, slothful"
+      },
+      "explanationHtml": "<strong>indolent, slothful.</strong> Both words mean <em>wanting to avoid activity or exertion</em>, matching “leaving every task unfinished until teammates stepped in.” Note the trap synonym pair <em>industrious</em> / <em>diligent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 45,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the diplomat succeeded by charting the uncharted ice shelf in midwinter, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "sanguine"
+        },
+        {
+          "id": "2",
+          "label": "dauntless"
+        },
+        {
+          "id": "3",
+          "label": "despondent"
+        },
+        {
+          "id": "4",
+          "label": "pusillanimous"
+        },
+        {
+          "id": "5",
+          "label": "intrepid"
+        },
+        {
+          "id": "6",
+          "label": "timorous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "intrepid",
+          "dauntless"
+        ],
+        "display": "intrepid, dauntless"
+      },
+      "explanationHtml": "<strong>intrepid, dauntless.</strong> Both words mean <em>fearless and adventurous</em>, matching “charting the uncharted ice shelf in midwinter.” Note the trap synonym pair <em>timorous</em> / <em>pusillanimous</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 46,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the museum curator succeeded by cushioning coastal neighborhoods against storm surges, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "alleviate"
+        },
+        {
+          "id": "2",
+          "label": "mitigate"
+        },
+        {
+          "id": "3",
+          "label": "aggravate"
+        },
+        {
+          "id": "4",
+          "label": "prudent"
+        },
+        {
+          "id": "5",
+          "label": "intensify"
+        },
+        {
+          "id": "6",
+          "label": "impetuous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "mitigate",
+          "alleviate"
+        ],
+        "display": "mitigate, alleviate"
+      },
+      "explanationHtml": "<strong>mitigate, alleviate.</strong> Both words mean <em>make less severe or painful</em>, matching “cushioning coastal neighborhoods against storm surges.” Note the trap synonym pair <em>aggravate</em> / <em>intensify</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 47,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the astrophysicist succeeded by attending his very first parliamentary session, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "anomaly"
+        },
+        {
+          "id": "2",
+          "label": "veteran"
+        },
+        {
+          "id": "3",
+          "label": "norm"
+        },
+        {
+          "id": "4",
+          "label": "neophyte"
+        },
+        {
+          "id": "5",
+          "label": "doyen"
+        },
+        {
+          "id": "6",
+          "label": "novice"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "neophyte",
+          "novice"
+        ],
+        "display": "neophyte, novice"
+      },
+      "explanationHtml": "<strong>neophyte, novice.</strong> Both words mean <em>a person who is new to a subject or activity</em>, matching “attending his very first parliamentary session.” Note the trap synonym pair <em>veteran</em> / <em>doyen</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 48,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the literary critic succeeded by arriving in a gold-wrapped limousine with six photographers, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "unassuming"
+        },
+        {
+          "id": "2",
+          "label": "ostentatious"
+        },
+        {
+          "id": "3",
+          "label": "intrepid"
+        },
+        {
+          "id": "4",
+          "label": "modest"
+        },
+        {
+          "id": "5",
+          "label": "flamboyant"
+        },
+        {
+          "id": "6",
+          "label": "timorous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "ostentatious",
+          "flamboyant"
+        ],
+        "display": "ostentatious, flamboyant"
+      },
+      "explanationHtml": "<strong>ostentatious, flamboyant.</strong> Both words mean <em>characterized by vulgar or pretentious display</em>, matching “arriving in a gold-wrapped limousine with six photographers.” Note the trap synonym pair <em>modest</em> / <em>unassuming</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 49,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the historian succeeded by treating software automation as a magic fix for every civic ill, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "palliative"
+        },
+        {
+          "id": "2",
+          "label": "panacea"
+        },
+        {
+          "id": "3",
+          "label": "placebo"
+        },
+        {
+          "id": "4",
+          "label": "deleterious"
+        },
+        {
+          "id": "5",
+          "label": "cure-all"
+        },
+        {
+          "id": "6",
+          "label": "salubrious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "panacea",
+          "cure-all"
+        ],
+        "display": "panacea, cure-all"
+      },
+      "explanationHtml": "<strong>panacea, cure-all.</strong> Both words mean <em>a solution or remedy for all difficulties</em>, matching “treating software automation as a magic fix for every civic ill.” Note the trap synonym pair <em>placebo</em> / <em>palliative</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 50,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the urban planner succeeded by producing flat, predictable melodies anyone could hum, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "inspired"
+        },
+        {
+          "id": "2",
+          "label": "pedestrian"
+        },
+        {
+          "id": "3",
+          "label": "prosaic"
+        },
+        {
+          "id": "4",
+          "label": "visionary"
+        },
+        {
+          "id": "5",
+          "label": "ubiquitous"
+        },
+        {
+          "id": "6",
+          "label": "scarce"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "pedestrian",
+          "prosaic"
+        ],
+        "display": "pedestrian, prosaic"
+      },
+      "explanationHtml": "<strong>pedestrian, prosaic.</strong> Both words mean <em>lacking inspiration or excitement; dull</em>, matching “producing flat, predictable melodies anyone could hum.” Note the trap synonym pair <em>inspired</em> / <em>visionary</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 51,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the biographer succeeded by offering immediate refunds to calm frustrated customers, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "antagonize"
+        },
+        {
+          "id": "2",
+          "label": "appease"
+        },
+        {
+          "id": "3",
+          "label": "steadfast"
+        },
+        {
+          "id": "4",
+          "label": "placate"
+        },
+        {
+          "id": "5",
+          "label": "capricious"
+        },
+        {
+          "id": "6",
+          "label": "provoke"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "placate",
+          "appease"
+        ],
+        "display": "placate, appease"
+      },
+      "explanationHtml": "<strong>placate, appease.</strong> Both words mean <em>make someone less angry or hostile</em>, matching “offering immediate refunds to calm frustrated customers.” Note the trap synonym pair <em>antagonize</em> / <em>provoke</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 52,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the investigative journalist succeeded by triggering a rapid sell-off within minutes of the rumor, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "forestall"
+        },
+        {
+          "id": "2",
+          "label": "exacting"
+        },
+        {
+          "id": "3",
+          "label": "retard"
+        },
+        {
+          "id": "4",
+          "label": "hasten"
+        },
+        {
+          "id": "5",
+          "label": "lenient"
+        },
+        {
+          "id": "6",
+          "label": "precipitate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "precipitate",
+          "hasten"
+        ],
+        "display": "precipitate, hasten"
+      },
+      "explanationHtml": "<strong>precipitate, hasten.</strong> Both words mean <em>cause an event to happen suddenly or sooner</em>, matching “triggering a rapid sell-off within minutes of the rumor.” Note the trap synonym pair <em>retard</em> / <em>forestall</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 53,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the lead engineer succeeded by memorizing three thousand lines of verse in a single weekend, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "stupendous"
+        },
+        {
+          "id": "2",
+          "label": "fortuitous"
+        },
+        {
+          "id": "3",
+          "label": "prodigious"
+        },
+        {
+          "id": "4",
+          "label": "paltry"
+        },
+        {
+          "id": "5",
+          "label": "deliberate"
+        },
+        {
+          "id": "6",
+          "label": "meager"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "prodigious",
+          "stupendous"
+        ],
+        "display": "prodigious, stupendous"
+      },
+      "explanationHtml": "<strong>prodigious, stupendous.</strong> Both words mean <em>remarkably great in extent, size, or degree</em>, matching “memorizing three thousand lines of verse in a single weekend.” Note the trap synonym pair <em>paltry</em> / <em>meager</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 54,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the symphony conductor succeeded by restoring calm before the protest escalated, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "incite"
+        },
+        {
+          "id": "2",
+          "label": "suppress"
+        },
+        {
+          "id": "3",
+          "label": "quell"
+        },
+        {
+          "id": "4",
+          "label": "foment"
+        },
+        {
+          "id": "5",
+          "label": "placate"
+        },
+        {
+          "id": "6",
+          "label": "antagonize"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "quell",
+          "suppress"
+        ],
+        "display": "quell, suppress"
+      },
+      "explanationHtml": "<strong>quell, suppress.</strong> Both words mean <em>put an end to or subdue</em>, matching “restoring calm before the protest escalated.” Note the trap synonym pair <em>incite</em> / <em>foment</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 55,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the marine biologist succeeded by publicly disavowing the flawed manifesto he once co-authored, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "espouse"
+        },
+        {
+          "id": "2",
+          "label": "renounce"
+        },
+        {
+          "id": "3",
+          "label": "endorse"
+        },
+        {
+          "id": "4",
+          "label": "enduring"
+        },
+        {
+          "id": "5",
+          "label": "repudiate"
+        },
+        {
+          "id": "6",
+          "label": "ephemeral"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "repudiate",
+          "renounce"
+        ],
+        "display": "repudiate, renounce"
+      },
+      "explanationHtml": "<strong>repudiate, renounce.</strong> Both words mean <em>refuse to accept or be associated with</em>, matching “publicly disavowing the flawed manifesto he once co-authored.” Note the trap synonym pair <em>espouse</em> / <em>endorse</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 56,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the chief economist succeeded by thriving in the crisp, unpolluted mountain air, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "salubrious"
+        },
+        {
+          "id": "2",
+          "label": "riveting"
+        },
+        {
+          "id": "3",
+          "label": "pernicious"
+        },
+        {
+          "id": "4",
+          "label": "wholesome"
+        },
+        {
+          "id": "5",
+          "label": "deleterious"
+        },
+        {
+          "id": "6",
+          "label": "soporific"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "salubrious",
+          "wholesome"
+        ],
+        "display": "salubrious, wholesome"
+      },
+      "explanationHtml": "<strong>salubrious, wholesome.</strong> Both words mean <em>health-giving; healthy</em>, matching “thriving in the crisp, unpolluted mountain air.” Note the trap synonym pair <em>deleterious</em> / <em>pernicious</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 57,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the diplomat succeeded by sounding persuasive at first glance yet collapsing under basic math, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "sound"
+        },
+        {
+          "id": "2",
+          "label": "mollifying"
+        },
+        {
+          "id": "3",
+          "label": "specious"
+        },
+        {
+          "id": "4",
+          "label": "inflaming"
+        },
+        {
+          "id": "5",
+          "label": "fallacious"
+        },
+        {
+          "id": "6",
+          "label": "cogent"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "specious",
+          "fallacious"
+        ],
+        "display": "specious, fallacious"
+      },
+      "explanationHtml": "<strong>specious, fallacious.</strong> Both words mean <em>superficially plausible, but actually wrong</em>, matching “sounding persuasive at first glance yet collapsing under basic math.” Note the trap synonym pair <em>cogent</em> / <em>sound</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 58,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the museum curator succeeded by repeating three paragraphs that added zero new evidence, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "essential"
+        },
+        {
+          "id": "2",
+          "label": "undermine"
+        },
+        {
+          "id": "3",
+          "label": "redundant"
+        },
+        {
+          "id": "4",
+          "label": "bolster"
+        },
+        {
+          "id": "5",
+          "label": "indispensable"
+        },
+        {
+          "id": "6",
+          "label": "superfluous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "superfluous",
+          "redundant"
+        ],
+        "display": "superfluous, redundant"
+      },
+      "explanationHtml": "<strong>superfluous, redundant.</strong> Both words mean <em>unnecessary, especially through being more than enough</em>, matching “repeating three paragraphs that added zero new evidence.” Note the trap synonym pair <em>indispensable</em> / <em>essential</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 59,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the astrophysicist succeeded by pursuing the elusive vaccine through twelve failed trials, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "irresolute"
+        },
+        {
+          "id": "2",
+          "label": "tenacious"
+        },
+        {
+          "id": "3",
+          "label": "mitigate"
+        },
+        {
+          "id": "4",
+          "label": "aggravate"
+        },
+        {
+          "id": "5",
+          "label": "resolute"
+        },
+        {
+          "id": "6",
+          "label": "vacillating"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "tenacious",
+          "resolute"
+        ],
+        "display": "tenacious, resolute"
+      },
+      "explanationHtml": "<strong>tenacious, resolute.</strong> Both words mean <em>tending to keep a firm hold; persistent</em>, matching “pursuing the elusive vaccine through twelve failed trials.” Note the trap synonym pair <em>irresolute</em> / <em>vacillating</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 60,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Given how consistently the literary critic succeeded by confirming every date and quotation against original ledgers, colleagues came to view the approach as undeniably __________.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "truthfulness"
+        },
+        {
+          "id": "2",
+          "label": "cogent"
+        },
+        {
+          "id": "3",
+          "label": "mendacity"
+        },
+        {
+          "id": "4",
+          "label": "specious"
+        },
+        {
+          "id": "5",
+          "label": "veracity"
+        },
+        {
+          "id": "6",
+          "label": "falsehood"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "5"
+        ],
+        "words": [
+          "veracity",
+          "truthfulness"
+        ],
+        "display": "veracity, truthfulness"
+      },
+      "explanationHtml": "<strong>veracity, truthfulness.</strong> Both words mean <em>conformity to facts; accuracy</em>, matching “confirming every date and quotation against original ledgers.” Note the trap synonym pair <em>mendacity</em> / <em>falsehood</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 61,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for delivering rambling forty-minute monologues, the historian stood out for a distinctly __________ style evident in replying in crisp, three-word memos.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "garrulous"
+        },
+        {
+          "id": "2",
+          "label": "laconic"
+        },
+        {
+          "id": "3",
+          "label": "effortless"
+        },
+        {
+          "id": "4",
+          "label": "terse"
+        },
+        {
+          "id": "5",
+          "label": "loquacious"
+        },
+        {
+          "id": "6",
+          "label": "onerous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "laconic",
+          "terse"
+        ],
+        "display": "laconic, terse"
+      },
+      "explanationHtml": "<strong>laconic, terse.</strong> Both words mean <em>using very few words</em>, matching “replying in crisp, three-word memos.” Note the trap synonym pair <em>garrulous</em> / <em>loquacious</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 62,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for persisting across centuries of scholarship, the urban planner stood out for a distinctly __________ style evident in vanishing within hours of publication.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "open-minded"
+        },
+        {
+          "id": "2",
+          "label": "ephemeral"
+        },
+        {
+          "id": "3",
+          "label": "dogmatic"
+        },
+        {
+          "id": "4",
+          "label": "enduring"
+        },
+        {
+          "id": "5",
+          "label": "fleeting"
+        },
+        {
+          "id": "6",
+          "label": "perennial"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "ephemeral",
+          "fleeting"
+        ],
+        "display": "ephemeral, fleeting"
+      },
+      "explanationHtml": "<strong>ephemeral, fleeting.</strong> Both words mean <em>lasting for a very short time</em>, matching “vanishing within hours of publication.” Note the trap synonym pair <em>enduring</em> / <em>perennial</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 63,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for repeating tired, superficial platitudes, the biographer stood out for a distinctly __________ style evident in cutting straight to the core flaw in the proposal.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "prolific"
+        },
+        {
+          "id": "2",
+          "label": "banal"
+        },
+        {
+          "id": "3",
+          "label": "trenchant"
+        },
+        {
+          "id": "4",
+          "label": "vapid"
+        },
+        {
+          "id": "5",
+          "label": "incisive"
+        },
+        {
+          "id": "6",
+          "label": "barren"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "trenchant",
+          "incisive"
+        ],
+        "display": "trenchant, incisive"
+      },
+      "explanationHtml": "<strong>trenchant, incisive.</strong> Both words mean <em>vigorous, sharp, and penetrating</em>, matching “cutting straight to the core flaw in the proposal.” Note the trap synonym pair <em>vapid</em> / <em>banal</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 64,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for openly challenging the board's directives, the investigative journalist stood out for a distinctly __________ style evident in praising every remark the director uttered.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "harangue"
+        },
+        {
+          "id": "2",
+          "label": "eulogy"
+        },
+        {
+          "id": "3",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "4",
+          "label": "sycophantic"
+        },
+        {
+          "id": "5",
+          "label": "obsequious"
+        },
+        {
+          "id": "6",
+          "label": "defiant"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "obsequious",
+          "sycophantic"
+        ],
+        "display": "obsequious, sycophantic"
+      },
+      "explanationHtml": "<strong>obsequious, sycophantic.</strong> Both words mean <em>excessively eager to please or flatter</em>, matching “praising every remark the director uttered.” Note the trap synonym pair <em>defiant</em> / <em>recalcitrant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 65,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for refusing to share even minor travel expenses, the lead engineer stood out for a distinctly __________ style evident in donating half his royalties to rival researchers.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "munificent"
+        },
+        {
+          "id": "2",
+          "label": "miserly"
+        },
+        {
+          "id": "3",
+          "label": "parsimonious"
+        },
+        {
+          "id": "4",
+          "label": "magnanimous"
+        },
+        {
+          "id": "5",
+          "label": "retard"
+        },
+        {
+          "id": "6",
+          "label": "precipitate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "magnanimous",
+          "munificent"
+        ],
+        "display": "magnanimous, munificent"
+      },
+      "explanationHtml": "<strong>magnanimous, munificent.</strong> Both words mean <em>generous and forgiving</em>, matching “donating half his royalties to rival researchers.” Note the trap synonym pair <em>parsimonious</em> / <em>miserly</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 66,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for stating exact milestones in plain language, the symphony conductor stood out for a distinctly __________ style evident in hedging every promise with vague qualifiers.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "equivocal"
+        },
+        {
+          "id": "2",
+          "label": "lucid"
+        },
+        {
+          "id": "3",
+          "label": "ambiguous"
+        },
+        {
+          "id": "4",
+          "label": "unequivocal"
+        },
+        {
+          "id": "5",
+          "label": "trenchant"
+        },
+        {
+          "id": "6",
+          "label": "vapid"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "equivocal",
+          "ambiguous"
+        ],
+        "display": "equivocal, ambiguous"
+      },
+      "explanationHtml": "<strong>equivocal, ambiguous.</strong> Both words mean <em>open to more than one interpretation; evasive</em>, matching “hedging every promise with vague qualifiers.” Note the trap synonym pair <em>unequivocal</em> / <em>lucid</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 67,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for found only in two isolated mountain valleys, the marine biologist stood out for a distinctly __________ style evident in appearing in virtually every café and transit hub.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "omnipresent"
+        },
+        {
+          "id": "2",
+          "label": "slovenly"
+        },
+        {
+          "id": "3",
+          "label": "fastidious"
+        },
+        {
+          "id": "4",
+          "label": "scarce"
+        },
+        {
+          "id": "5",
+          "label": "sporadic"
+        },
+        {
+          "id": "6",
+          "label": "ubiquitous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "ubiquitous",
+          "omnipresent"
+        ],
+        "display": "ubiquitous, omnipresent"
+      },
+      "explanationHtml": "<strong>ubiquitous, omnipresent.</strong> Both words mean <em>present or found everywhere</em>, matching “appearing in virtually every café and transit hub.” Note the trap synonym pair <em>scarce</em> / <em>sporadic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 68,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for taking less than five minutes to complete, the chief economist stood out for a distinctly __________ style evident in requiring months of manual compliance audits.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "facile"
+        },
+        {
+          "id": "2",
+          "label": "burdensome"
+        },
+        {
+          "id": "3",
+          "label": "effortless"
+        },
+        {
+          "id": "4",
+          "label": "onerous"
+        },
+        {
+          "id": "5",
+          "label": "nugatory"
+        },
+        {
+          "id": "6",
+          "label": "pivotal"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "onerous",
+          "burdensome"
+        ],
+        "display": "onerous, burdensome"
+      },
+      "explanationHtml": "<strong>onerous, burdensome.</strong> Both words mean <em>involving heavy effort or difficulty</em>, matching “requiring months of manual compliance audits.” Note the trap synonym pair <em>effortless</em> / <em>facile</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 69,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for burying simple ideas under impenetrable jargon, the diplomat stood out for a distinctly __________ style evident in explaining quantum optics so any novice could follow.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "duplicity"
+        },
+        {
+          "id": "2",
+          "label": "pellucid"
+        },
+        {
+          "id": "3",
+          "label": "abstruse"
+        },
+        {
+          "id": "4",
+          "label": "opaque"
+        },
+        {
+          "id": "5",
+          "label": "limpid"
+        },
+        {
+          "id": "6",
+          "label": "candor"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "pellucid",
+          "limpid"
+        ],
+        "display": "pellucid, limpid"
+      },
+      "explanationHtml": "<strong>pellucid, limpid.</strong> Both words mean <em>translucently clear in style or meaning</em>, matching “explaining quantum optics so any novice could follow.” Note the trap synonym pair <em>opaque</em> / <em>abstruse</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 70,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for verifying every footnote against primary archives, the museum curator stood out for a distinctly __________ style evident in skimming the 80-page contract in two minutes.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "neophyte"
+        },
+        {
+          "id": "2",
+          "label": "meticulous"
+        },
+        {
+          "id": "3",
+          "label": "veteran"
+        },
+        {
+          "id": "4",
+          "label": "cursory"
+        },
+        {
+          "id": "5",
+          "label": "scrupulous"
+        },
+        {
+          "id": "6",
+          "label": "perfunctory"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "perfunctory",
+          "cursory"
+        ],
+        "display": "perfunctory, cursory"
+      },
+      "explanationHtml": "<strong>perfunctory, cursory.</strong> Both words mean <em>carried out with minimal effort or reflection</em>, matching “skimming the 80-page contract in two minutes.” Note the trap synonym pair <em>meticulous</em> / <em>scrupulous</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 71,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for implementing every guideline without hesitation, the astrophysicist stood out for a distinctly __________ style evident in refusing to adopt the new safety protocol.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "superfluous"
+        },
+        {
+          "id": "2",
+          "label": "tractable"
+        },
+        {
+          "id": "3",
+          "label": "obstinate"
+        },
+        {
+          "id": "4",
+          "label": "compliant"
+        },
+        {
+          "id": "5",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "6",
+          "label": "indispensable"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "recalcitrant",
+          "obstinate"
+        ],
+        "display": "recalcitrant, obstinate"
+      },
+      "explanationHtml": "<strong>recalcitrant, obstinate.</strong> Both words mean <em>stubbornly uncooperative with authority</em>, matching “refusing to adopt the new safety protocol.” Note the trap synonym pair <em>compliant</em> / <em>tractable</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 72,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for predicting imminent collapse at every setback, the literary critic stood out for a distinctly __________ style evident in forecasting strong recovery even during the downturn.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "despondent"
+        },
+        {
+          "id": "2",
+          "label": "pellucid"
+        },
+        {
+          "id": "3",
+          "label": "optimistic"
+        },
+        {
+          "id": "4",
+          "label": "sanguine"
+        },
+        {
+          "id": "5",
+          "label": "opaque"
+        },
+        {
+          "id": "6",
+          "label": "morose"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "4"
+        ],
+        "words": [
+          "sanguine",
+          "optimistic"
+        ],
+        "display": "sanguine, optimistic"
+      },
+      "explanationHtml": "<strong>sanguine, optimistic.</strong> Both words mean <em>cheerfully confident despite difficulties</em>, matching “forecasting strong recovery even during the downturn.” Note the trap synonym pair <em>despondent</em> / <em>morose</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 73,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for holding every listener spellbound from start to finish, the historian stood out for a distinctly __________ style evident in lulling half the auditorium into quiet naps.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "riveting"
+        },
+        {
+          "id": "2",
+          "label": "soporific"
+        },
+        {
+          "id": "3",
+          "label": "erudite"
+        },
+        {
+          "id": "4",
+          "label": "somnolent"
+        },
+        {
+          "id": "5",
+          "label": "uninformed"
+        },
+        {
+          "id": "6",
+          "label": "electrifying"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "soporific",
+          "somnolent"
+        ],
+        "display": "soporific, somnolent"
+      },
+      "explanationHtml": "<strong>soporific, somnolent.</strong> Both words mean <em>tending to induce drowsiness or sleep</em>, matching “lulling half the auditorium into quiet naps.” Note the trap synonym pair <em>riveting</em> / <em>electrifying</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 74,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for leaving cables tangled and notes unlabelled, the urban planner stood out for a distinctly __________ style evident in calibrating every sensor to the fourth decimal place.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "haphazard"
+        },
+        {
+          "id": "2",
+          "label": "voluble"
+        },
+        {
+          "id": "3",
+          "label": "slovenly"
+        },
+        {
+          "id": "4",
+          "label": "reticent"
+        },
+        {
+          "id": "5",
+          "label": "fastidious"
+        },
+        {
+          "id": "6",
+          "label": "punctilious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "5",
+          "6"
+        ],
+        "words": [
+          "fastidious",
+          "punctilious"
+        ],
+        "display": "fastidious, punctilious"
+      },
+      "explanationHtml": "<strong>fastidious, punctilious.</strong> Both words mean <em>attentive to accuracy and minute detail</em>, matching “calibrating every sensor to the fourth decimal place.” Note the trap synonym pair <em>slovenly</em> / <em>haphazard</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 75,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for avoiding public gatherings for decades, the biographer stood out for a distinctly __________ style evident in hosting lively weekly dinners for dozens of guests.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "gregarious"
+        },
+        {
+          "id": "2",
+          "label": "reclusive"
+        },
+        {
+          "id": "3",
+          "label": "convivial"
+        },
+        {
+          "id": "4",
+          "label": "traditionalist"
+        },
+        {
+          "id": "5",
+          "label": "iconoclast"
+        },
+        {
+          "id": "6",
+          "label": "misanthropic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "gregarious",
+          "convivial"
+        ],
+        "display": "gregarious, convivial"
+      },
+      "explanationHtml": "<strong>gregarious, convivial.</strong> Both words mean <em>fond of company; sociable</em>, matching “hosting lively weekly dinners for dozens of guests.” Note the trap synonym pair <em>reclusive</em> / <em>misanthropic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 76,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for pursuing grand schemes with zero funding, the investigative journalist stood out for a distinctly __________ style evident in focusing on low-cost repairs that work today.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "utilitarian"
+        },
+        {
+          "id": "2",
+          "label": "prodigious"
+        },
+        {
+          "id": "3",
+          "label": "quixotic"
+        },
+        {
+          "id": "4",
+          "label": "paltry"
+        },
+        {
+          "id": "5",
+          "label": "pragmatic"
+        },
+        {
+          "id": "6",
+          "label": "impractical"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "5"
+        ],
+        "words": [
+          "pragmatic",
+          "utilitarian"
+        ],
+        "display": "pragmatic, utilitarian"
+      },
+      "explanationHtml": "<strong>pragmatic, utilitarian.</strong> Both words mean <em>dealing with things sensibly and realistically</em>, matching “focusing on low-cost repairs that work today.” Note the trap synonym pair <em>quixotic</em> / <em>impractical</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 77,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for decorating every ceiling with gilded chandeliers, the lead engineer stood out for a distinctly __________ style evident in furnishing the studio with a single desk and bare walls.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "austere"
+        },
+        {
+          "id": "2",
+          "label": "spartan"
+        },
+        {
+          "id": "3",
+          "label": "ornate"
+        },
+        {
+          "id": "4",
+          "label": "opulent"
+        },
+        {
+          "id": "5",
+          "label": "obsequious"
+        },
+        {
+          "id": "6",
+          "label": "defiant"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "austere",
+          "spartan"
+        ],
+        "display": "austere, spartan"
+      },
+      "explanationHtml": "<strong>austere, spartan.</strong> Both words mean <em>severe or strict in manner or plainness</em>, matching “furnishing the studio with a single desk and bare walls.” Note the trap synonym pair <em>ornate</em> / <em>opulent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 78,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for sticking to the same five-year roadmap, the symphony conductor stood out for a distinctly __________ style evident in reversing product priorities three times in one week.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "gregarious"
+        },
+        {
+          "id": "2",
+          "label": "mercurial"
+        },
+        {
+          "id": "3",
+          "label": "consistent"
+        },
+        {
+          "id": "4",
+          "label": "steadfast"
+        },
+        {
+          "id": "5",
+          "label": "capricious"
+        },
+        {
+          "id": "6",
+          "label": "reclusive"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "capricious",
+          "mercurial"
+        ],
+        "display": "capricious, mercurial"
+      },
+      "explanationHtml": "<strong>capricious, mercurial.</strong> Both words mean <em>given to sudden, unaccountable changes of mood</em>, matching “reversing product priorities three times in one week.” Note the trap synonym pair <em>steadfast</em> / <em>consistent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 79,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for welcoming revisions whenever new evidence emerged, the marine biologist stood out for a distinctly __________ style evident in dismissing any data that conflicted with his theory.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vitriolic"
+        },
+        {
+          "id": "2",
+          "label": "open-minded"
+        },
+        {
+          "id": "3",
+          "label": "laudatory"
+        },
+        {
+          "id": "4",
+          "label": "doctrinaire"
+        },
+        {
+          "id": "5",
+          "label": "eclectic"
+        },
+        {
+          "id": "6",
+          "label": "dogmatic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "dogmatic",
+          "doctrinaire"
+        ],
+        "display": "dogmatic, doctrinaire"
+      },
+      "explanationHtml": "<strong>dogmatic, doctrinaire.</strong> Both words mean <em>inclined to lay down principles as undeniably true</em>, matching “dismissing any data that conflicted with his theory.” Note the trap synonym pair <em>open-minded</em> / <em>eclectic</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 80,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for confusing basic historical centuries, the chief economist stood out for a distinctly __________ style evident in citing primary manuscripts in four classical languages.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "contempt"
+        },
+        {
+          "id": "2",
+          "label": "erudite"
+        },
+        {
+          "id": "3",
+          "label": "ignorant"
+        },
+        {
+          "id": "4",
+          "label": "deference"
+        },
+        {
+          "id": "5",
+          "label": "learned"
+        },
+        {
+          "id": "6",
+          "label": "uninformed"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "erudite",
+          "learned"
+        ],
+        "display": "erudite, learned"
+      },
+      "explanationHtml": "<strong>erudite, learned.</strong> Both words mean <em>having or showing great scholarly knowledge</em>, matching “citing primary manuscripts in four classical languages.” Note the trap synonym pair <em>uninformed</em> / <em>ignorant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 81,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for chartering private jets for weekend errands, the diplomat stood out for a distinctly __________ style evident in driving a fifteen-year-old hatchback and packing lunch.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "prodigal"
+        },
+        {
+          "id": "2",
+          "label": "extravagant"
+        },
+        {
+          "id": "3",
+          "label": "modest"
+        },
+        {
+          "id": "4",
+          "label": "ostentatious"
+        },
+        {
+          "id": "5",
+          "label": "frugal"
+        },
+        {
+          "id": "6",
+          "label": "thrifty"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "5",
+          "6"
+        ],
+        "words": [
+          "frugal",
+          "thrifty"
+        ],
+        "display": "frugal, thrifty"
+      },
+      "explanationHtml": "<strong>frugal, thrifty.</strong> Both words mean <em>sparing or economical with money</em>, matching “driving a fifteen-year-old hatchback and packing lunch.” Note the trap synonym pair <em>prodigal</em> / <em>extravagant</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 82,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for inventing a narrative structure no critic had seen, the museum curator stood out for a distinctly __________ style evident in recycling the same tired plot twists from 1990s sitcoms.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "original"
+        },
+        {
+          "id": "2",
+          "label": "trite"
+        },
+        {
+          "id": "3",
+          "label": "hackneyed"
+        },
+        {
+          "id": "4",
+          "label": "innovative"
+        },
+        {
+          "id": "5",
+          "label": "tenacious"
+        },
+        {
+          "id": "6",
+          "label": "irresolute"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "hackneyed",
+          "trite"
+        ],
+        "display": "hackneyed, trite"
+      },
+      "explanationHtml": "<strong>hackneyed, trite.</strong> Both words mean <em>lacking significance through overuse</em>, matching “recycling the same tired plot twists from 1990s sitcoms.” Note the trap synonym pair <em>original</em> / <em>innovative</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 83,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for reviewing every clause with legal counsel first, the astrophysicist stood out for a distinctly __________ style evident in signing the multi-year lease before inspecting the roof.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "circumspect"
+        },
+        {
+          "id": "2",
+          "label": "meticulous"
+        },
+        {
+          "id": "3",
+          "label": "prudent"
+        },
+        {
+          "id": "4",
+          "label": "rash"
+        },
+        {
+          "id": "5",
+          "label": "impetuous"
+        },
+        {
+          "id": "6",
+          "label": "perfunctory"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "impetuous",
+          "rash"
+        ],
+        "display": "impetuous, rash"
+      },
+      "explanationHtml": "<strong>impetuous, rash.</strong> Both words mean <em>acting quickly without thought or care</em>, matching “signing the multi-year lease before inspecting the roof.” Note the trap synonym pair <em>prudent</em> / <em>circumspect</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 84,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for provoking fresh outrage with sarcastic remarks, the literary critic stood out for a distinctly __________ style evident in calming both sides with a thoughtful compromise.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "frugal"
+        },
+        {
+          "id": "2",
+          "label": "placating"
+        },
+        {
+          "id": "3",
+          "label": "exacerbating"
+        },
+        {
+          "id": "4",
+          "label": "inflaming"
+        },
+        {
+          "id": "5",
+          "label": "prodigal"
+        },
+        {
+          "id": "6",
+          "label": "mollifying"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "mollifying",
+          "placating"
+        ],
+        "display": "mollifying, placating"
+      },
+      "explanationHtml": "<strong>mollifying, placating.</strong> Both words mean <em>appeasing anger or anxiety</em>, matching “calming both sides with a thoughtful compromise.” Note the trap synonym pair <em>inflaming</em> / <em>exacerbating</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 85,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for reshaping the entire legal precedent, the historian stood out for a distinctly __________ style evident in adding nothing beyond what earlier reports already proved.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "inconsequential"
+        },
+        {
+          "id": "2",
+          "label": "esoteric"
+        },
+        {
+          "id": "3",
+          "label": "nugatory"
+        },
+        {
+          "id": "4",
+          "label": "accessible"
+        },
+        {
+          "id": "5",
+          "label": "pivotal"
+        },
+        {
+          "id": "6",
+          "label": "paramount"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "nugatory",
+          "inconsequential"
+        ],
+        "display": "nugatory, inconsequential"
+      },
+      "explanationHtml": "<strong>nugatory, inconsequential.</strong> Both words mean <em>of no value or importance</em>, matching “adding nothing beyond what earlier reports already proved.” Note the trap synonym pair <em>pivotal</em> / <em>paramount</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 86,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for praising the debut novel's generosity of spirit, the urban planner stood out for a distinctly __________ style evident in attacking the author's integrity in harsh prose.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vitriolic"
+        },
+        {
+          "id": "2",
+          "label": "laudatory"
+        },
+        {
+          "id": "3",
+          "label": "mutable"
+        },
+        {
+          "id": "4",
+          "label": "immutable"
+        },
+        {
+          "id": "5",
+          "label": "complimentary"
+        },
+        {
+          "id": "6",
+          "label": "caustic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "vitriolic",
+          "caustic"
+        ],
+        "display": "vitriolic, caustic"
+      },
+      "explanationHtml": "<strong>vitriolic, caustic.</strong> Both words mean <em>filled with bitter criticism or malice</em>, matching “attacking the author's integrity in harsh prose.” Note the trap synonym pair <em>laudatory</em> / <em>complimentary</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 87,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for ignoring obvious demographic trends right ahead, the biographer stood out for a distinctly __________ style evident in predicting the supply bottleneck five years early.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "prescient"
+        },
+        {
+          "id": "2",
+          "label": "shortsighted"
+        },
+        {
+          "id": "3",
+          "label": "incite"
+        },
+        {
+          "id": "4",
+          "label": "myopic"
+        },
+        {
+          "id": "5",
+          "label": "quell"
+        },
+        {
+          "id": "6",
+          "label": "far-sighted"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "prescient",
+          "far-sighted"
+        ],
+        "display": "prescient, far-sighted"
+      },
+      "explanationHtml": "<strong>prescient, far-sighted.</strong> Both words mean <em>having knowledge of events before they take place</em>, matching “predicting the supply bottleneck five years early.” Note the trap synonym pair <em>myopic</em> / <em>shortsighted</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 88,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for describing the breakthrough in modest, cautious terms, the investigative journalist stood out for a distinctly __________ style evident in claiming the minor update would revolutionize civilization.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "hyperbolic"
+        },
+        {
+          "id": "2",
+          "label": "exaggerated"
+        },
+        {
+          "id": "3",
+          "label": "restrained"
+        },
+        {
+          "id": "4",
+          "label": "magnanimous"
+        },
+        {
+          "id": "5",
+          "label": "parsimonious"
+        },
+        {
+          "id": "6",
+          "label": "understated"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "hyperbolic",
+          "exaggerated"
+        ],
+        "display": "hyperbolic, exaggerated"
+      },
+      "explanationHtml": "<strong>hyperbolic, exaggerated.</strong> Both words mean <em>deliberately overstated for effect</em>, matching “claiming the minor update would revolutionize civilization.” Note the trap synonym pair <em>understated</em> / <em>restrained</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 89,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for approving drafts without checking basic measurements, the lead engineer stood out for a distinctly __________ style evident in rejecting any prototype with a millimeter of variance.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "lenient"
+        },
+        {
+          "id": "2",
+          "label": "stringent"
+        },
+        {
+          "id": "3",
+          "label": "exacting"
+        },
+        {
+          "id": "4",
+          "label": "pragmatic"
+        },
+        {
+          "id": "5",
+          "label": "lax"
+        },
+        {
+          "id": "6",
+          "label": "quixotic"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "exacting",
+          "stringent"
+        ],
+        "display": "exacting, stringent"
+      },
+      "explanationHtml": "<strong>exacting, stringent.</strong> Both words mean <em>making great demands on skill or attention</em>, matching “rejecting any prototype with a millimeter of variance.” Note the trap synonym pair <em>lenient</em> / <em>lax</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 90,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for completing only two essays in twenty years, the symphony conductor stood out for a distinctly __________ style evident in publishing fourteen acclaimed monographs in a decade.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "barren"
+        },
+        {
+          "id": "2",
+          "label": "fecund"
+        },
+        {
+          "id": "3",
+          "label": "prescient"
+        },
+        {
+          "id": "4",
+          "label": "unproductive"
+        },
+        {
+          "id": "5",
+          "label": "myopic"
+        },
+        {
+          "id": "6",
+          "label": "prolific"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "prolific",
+          "fecund"
+        ],
+        "display": "prolific, fecund"
+      },
+      "explanationHtml": "<strong>prolific, fecund.</strong> Both words mean <em>producing abundant works or results</em>, matching “publishing fourteen acclaimed monographs in a decade.” Note the trap synonym pair <em>barren</em> / <em>unproductive</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 91,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for sharing every personal detail with strangers, the marine biologist stood out for a distinctly __________ style evident in offering only brief nods during interviews.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "taciturn"
+        },
+        {
+          "id": "2",
+          "label": "reticent"
+        },
+        {
+          "id": "3",
+          "label": "disparate"
+        },
+        {
+          "id": "4",
+          "label": "homogeneous"
+        },
+        {
+          "id": "5",
+          "label": "effusive"
+        },
+        {
+          "id": "6",
+          "label": "voluble"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "reticent",
+          "taciturn"
+        ],
+        "display": "reticent, taciturn"
+      },
+      "explanationHtml": "<strong>reticent, taciturn.</strong> Both words mean <em>not revealing one's thoughts readily</em>, matching “offering only brief nods during interviews.” Note the trap synonym pair <em>voluble</em> / <em>effusive</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 92,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for written so any high-school reader could grasp it, the chief economist stood out for a distinctly __________ style evident in relying on obscure medieval notation known to ten specialists.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "panacea"
+        },
+        {
+          "id": "2",
+          "label": "placebo"
+        },
+        {
+          "id": "3",
+          "label": "mainstream"
+        },
+        {
+          "id": "4",
+          "label": "esoteric"
+        },
+        {
+          "id": "5",
+          "label": "arcane"
+        },
+        {
+          "id": "6",
+          "label": "accessible"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "esoteric",
+          "arcane"
+        ],
+        "display": "esoteric, arcane"
+      },
+      "explanationHtml": "<strong>esoteric, arcane.</strong> Both words mean <em>intended for or understood by only a small group</em>, matching “relying on obscure medieval notation known to ten specialists.” Note the trap synonym pair <em>accessible</em> / <em>mainstream</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 93,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for delaying her response for three full weeks, the diplomat stood out for a distinctly __________ style evident in volunteering immediately for the toughest field assignment.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "reluctance"
+        },
+        {
+          "id": "2",
+          "label": "alacrity"
+        },
+        {
+          "id": "3",
+          "label": "eagerness"
+        },
+        {
+          "id": "4",
+          "label": "mendacity"
+        },
+        {
+          "id": "5",
+          "label": "veracity"
+        },
+        {
+          "id": "6",
+          "label": "hesitation"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "3"
+        ],
+        "words": [
+          "alacrity",
+          "eagerness"
+        ],
+        "display": "alacrity, eagerness"
+      },
+      "explanationHtml": "<strong>alacrity, eagerness.</strong> Both words mean <em>brisk and cheerful readiness</em>, matching “volunteering immediately for the toughest field assignment.” Note the trap synonym pair <em>reluctance</em> / <em>hesitation</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 94,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for fitting the expected seasonal curve to perfection, the museum curator stood out for a distinctly __________ style evident in standing out sharply from fifty years of stable readings.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "compliant"
+        },
+        {
+          "id": "2",
+          "label": "aberration"
+        },
+        {
+          "id": "3",
+          "label": "regularity"
+        },
+        {
+          "id": "4",
+          "label": "recalcitrant"
+        },
+        {
+          "id": "5",
+          "label": "anomaly"
+        },
+        {
+          "id": "6",
+          "label": "norm"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "anomaly",
+          "aberration"
+        ],
+        "display": "anomaly, aberration"
+      },
+      "explanationHtml": "<strong>anomaly, aberration.</strong> Both words mean <em>something that deviates from what is standard</em>, matching “standing out sharply from fifty years of stable readings.” Note the trap synonym pair <em>norm</em> / <em>regularity</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 95,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for exposing flaws that weakened the central claim, the astrophysicist stood out for a distinctly __________ style evident in adding three independent datasets to confirm the thesis.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "erode"
+        },
+        {
+          "id": "2",
+          "label": "undermine"
+        },
+        {
+          "id": "3",
+          "label": "buttress"
+        },
+        {
+          "id": "4",
+          "label": "bolster"
+        },
+        {
+          "id": "5",
+          "label": "original"
+        },
+        {
+          "id": "6",
+          "label": "hackneyed"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "4"
+        ],
+        "words": [
+          "bolster",
+          "buttress"
+        ],
+        "display": "bolster, buttress"
+      },
+      "explanationHtml": "<strong>bolster, buttress.</strong> Both words mean <em>support or strengthen</em>, matching “adding three independent datasets to confirm the thesis.” Note the trap synonym pair <em>undermine</em> / <em>erode</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 96,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for hiding losses behind misleading accounting footnotes, the literary critic stood out for a distinctly __________ style evident in admitting the forecast error openly in the shareholder letter.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "alacrity"
+        },
+        {
+          "id": "2",
+          "label": "reluctance"
+        },
+        {
+          "id": "3",
+          "label": "artifice"
+        },
+        {
+          "id": "4",
+          "label": "frankness"
+        },
+        {
+          "id": "5",
+          "label": "candor"
+        },
+        {
+          "id": "6",
+          "label": "duplicity"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "candor",
+          "frankness"
+        ],
+        "display": "candor, frankness"
+      },
+      "explanationHtml": "<strong>candor, frankness.</strong> Both words mean <em>the quality of being open and honest</em>, matching “admitting the forecast error openly in the shareholder letter.” Note the trap synonym pair <em>duplicity</em> / <em>artifice</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 97,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for interrupting the veteran scholar with mocking laughter, the historian stood out for a distinctly __________ style evident in yielding the floor immediately to the senior jurist.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "indolent"
+        },
+        {
+          "id": "2",
+          "label": "reverence"
+        },
+        {
+          "id": "3",
+          "label": "industrious"
+        },
+        {
+          "id": "4",
+          "label": "contempt"
+        },
+        {
+          "id": "5",
+          "label": "disdain"
+        },
+        {
+          "id": "6",
+          "label": "deference"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "deference",
+          "reverence"
+        ],
+        "display": "deference, reverence"
+      },
+      "explanationHtml": "<strong>deference, reverence.</strong> Both words mean <em>humble submission and respect</em>, matching “yielding the floor immediately to the senior jurist.” Note the trap synonym pair <em>contempt</em> / <em>disdain</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 98,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for following a single standardized template throughout, the urban planner stood out for a distinctly __________ style evident in combining incompatible methods from six unrelated fields.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "divergent"
+        },
+        {
+          "id": "2",
+          "label": "homogeneous"
+        },
+        {
+          "id": "3",
+          "label": "repudiate"
+        },
+        {
+          "id": "4",
+          "label": "uniform"
+        },
+        {
+          "id": "5",
+          "label": "espouse"
+        },
+        {
+          "id": "6",
+          "label": "disparate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "disparate",
+          "divergent"
+        ],
+        "display": "disparate, divergent"
+      },
+      "explanationHtml": "<strong>disparate, divergent.</strong> Both words mean <em>essentially different in kind</em>, matching “combining incompatible methods from six unrelated fields.” Note the trap synonym pair <em>homogeneous</em> / <em>uniform</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 99,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for shutting down debate before new ideas could surface, the biographer stood out for a distinctly __________ style evident in sparking lively collaboration across rival labs.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "equivocal"
+        },
+        {
+          "id": "2",
+          "label": "foster"
+        },
+        {
+          "id": "3",
+          "label": "unequivocal"
+        },
+        {
+          "id": "4",
+          "label": "stifle"
+        },
+        {
+          "id": "5",
+          "label": "engender"
+        },
+        {
+          "id": "6",
+          "label": "quell"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "5"
+        ],
+        "words": [
+          "engender",
+          "foster"
+        ],
+        "display": "engender, foster"
+      },
+      "explanationHtml": "<strong>engender, foster.</strong> Both words mean <em>cause or give rise to a feeling or situation</em>, matching “sparking lively collaboration across rival labs.” Note the trap synonym pair <em>stifle</em> / <em>quell</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 100,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for executing a meticulously planned five-year search, the investigative journalist stood out for a distinctly __________ style evident in stumbling upon the lost archive while renovating a cellar.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "premeditated"
+        },
+        {
+          "id": "2",
+          "label": "ornate"
+        },
+        {
+          "id": "3",
+          "label": "deliberate"
+        },
+        {
+          "id": "4",
+          "label": "austere"
+        },
+        {
+          "id": "5",
+          "label": "serendipitous"
+        },
+        {
+          "id": "6",
+          "label": "fortuitous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "5",
+          "6"
+        ],
+        "words": [
+          "fortuitous",
+          "serendipitous"
+        ],
+        "display": "fortuitous, serendipitous"
+      },
+      "explanationHtml": "<strong>fortuitous, serendipitous.</strong> Both words mean <em>happening by lucky chance</em>, matching “stumbling upon the lost archive while renovating a cellar.” Note the trap synonym pair <em>deliberate</em> / <em>premeditated</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 101,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for delivering a warm tribute to the retiring dean, the lead engineer stood out for a distinctly __________ style evident in berating the committee for forty unbroken minutes.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "understated"
+        },
+        {
+          "id": "2",
+          "label": "diatribe"
+        },
+        {
+          "id": "3",
+          "label": "hyperbolic"
+        },
+        {
+          "id": "4",
+          "label": "harangue"
+        },
+        {
+          "id": "5",
+          "label": "eulogy"
+        },
+        {
+          "id": "6",
+          "label": "panegyric"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "harangue",
+          "diatribe"
+        ],
+        "display": "harangue, diatribe"
+      },
+      "explanationHtml": "<strong>harangue, diatribe.</strong> Both words mean <em>a lengthy and aggressive speech</em>, matching “berating the committee for forty unbroken minutes.” Note the trap synonym pair <em>eulogy</em> / <em>panegyric</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 102,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for preserving every rule of the academy unchanged, the symphony conductor stood out for a distinctly __________ style evident in overturning a century of classical painting conventions.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "maverick"
+        },
+        {
+          "id": "2",
+          "label": "traditionalist"
+        },
+        {
+          "id": "3",
+          "label": "conformist"
+        },
+        {
+          "id": "4",
+          "label": "stifle"
+        },
+        {
+          "id": "5",
+          "label": "engender"
+        },
+        {
+          "id": "6",
+          "label": "iconoclast"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "6"
+        ],
+        "words": [
+          "iconoclast",
+          "maverick"
+        ],
+        "display": "iconoclast, maverick"
+      },
+      "explanationHtml": "<strong>iconoclast, maverick.</strong> Both words mean <em>a person who attacks cherished beliefs or institutions</em>, matching “overturning a century of classical painting conventions.” Note the trap synonym pair <em>traditionalist</em> / <em>conformist</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 103,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for shifting dramatically with every seasonal cycle, the marine biologist stood out for a distinctly __________ style evident in remaining fixed regardless of temperature or pressure.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "pedestrian"
+        },
+        {
+          "id": "2",
+          "label": "inspired"
+        },
+        {
+          "id": "3",
+          "label": "invariable"
+        },
+        {
+          "id": "4",
+          "label": "protean"
+        },
+        {
+          "id": "5",
+          "label": "immutable"
+        },
+        {
+          "id": "6",
+          "label": "mutable"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "immutable",
+          "invariable"
+        ],
+        "display": "immutable, invariable"
+      },
+      "explanationHtml": "<strong>immutable, invariable.</strong> Both words mean <em>unchanging over time</em>, matching “remaining fixed regardless of temperature or pressure.” Note the trap synonym pair <em>mutable</em> / <em>protean</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 104,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for working tirelessly before sunrise every morning, the chief economist stood out for a distinctly __________ style evident in leaving every task unfinished until teammates stepped in.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "laconic"
+        },
+        {
+          "id": "2",
+          "label": "garrulous"
+        },
+        {
+          "id": "3",
+          "label": "slothful"
+        },
+        {
+          "id": "4",
+          "label": "diligent"
+        },
+        {
+          "id": "5",
+          "label": "industrious"
+        },
+        {
+          "id": "6",
+          "label": "indolent"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "indolent",
+          "slothful"
+        ],
+        "display": "indolent, slothful"
+      },
+      "explanationHtml": "<strong>indolent, slothful.</strong> Both words mean <em>wanting to avoid activity or exertion</em>, matching “leaving every task unfinished until teammates stepped in.” Note the trap synonym pair <em>industrious</em> / <em>diligent</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 105,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for turning back at the first sign of fog, the diplomat stood out for a distinctly __________ style evident in charting the uncharted ice shelf in midwinter.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "dauntless"
+        },
+        {
+          "id": "2",
+          "label": "timorous"
+        },
+        {
+          "id": "3",
+          "label": "intrepid"
+        },
+        {
+          "id": "4",
+          "label": "despondent"
+        },
+        {
+          "id": "5",
+          "label": "sanguine"
+        },
+        {
+          "id": "6",
+          "label": "pusillanimous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "3"
+        ],
+        "words": [
+          "intrepid",
+          "dauntless"
+        ],
+        "display": "intrepid, dauntless"
+      },
+      "explanationHtml": "<strong>intrepid, dauntless.</strong> Both words mean <em>fearless and adventurous</em>, matching “charting the uncharted ice shelf in midwinter.” Note the trap synonym pair <em>timorous</em> / <em>pusillanimous</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 106,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for worsening erosion along the entire shoreline, the museum curator stood out for a distinctly __________ style evident in cushioning coastal neighborhoods against storm surges.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "intensify"
+        },
+        {
+          "id": "2",
+          "label": "mitigate"
+        },
+        {
+          "id": "3",
+          "label": "aggravate"
+        },
+        {
+          "id": "4",
+          "label": "alleviate"
+        },
+        {
+          "id": "5",
+          "label": "prudent"
+        },
+        {
+          "id": "6",
+          "label": "impetuous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "mitigate",
+          "alleviate"
+        ],
+        "display": "mitigate, alleviate"
+      },
+      "explanationHtml": "<strong>mitigate, alleviate.</strong> Both words mean <em>make less severe or painful</em>, matching “cushioning coastal neighborhoods against storm surges.” Note the trap synonym pair <em>aggravate</em> / <em>intensify</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 107,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for having chaired the committee for thirty years, the astrophysicist stood out for a distinctly __________ style evident in attending his very first parliamentary session.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "novice"
+        },
+        {
+          "id": "2",
+          "label": "neophyte"
+        },
+        {
+          "id": "3",
+          "label": "doyen"
+        },
+        {
+          "id": "4",
+          "label": "norm"
+        },
+        {
+          "id": "5",
+          "label": "veteran"
+        },
+        {
+          "id": "6",
+          "label": "anomaly"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "neophyte",
+          "novice"
+        ],
+        "display": "neophyte, novice"
+      },
+      "explanationHtml": "<strong>neophyte, novice.</strong> Both words mean <em>a person who is new to a subject or activity</em>, matching “attending his very first parliamentary session.” Note the trap synonym pair <em>veteran</em> / <em>doyen</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 108,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for slipping quietly into the back row unnoticed, the literary critic stood out for a distinctly __________ style evident in arriving in a gold-wrapped limousine with six photographers.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "flamboyant"
+        },
+        {
+          "id": "2",
+          "label": "modest"
+        },
+        {
+          "id": "3",
+          "label": "intrepid"
+        },
+        {
+          "id": "4",
+          "label": "ostentatious"
+        },
+        {
+          "id": "5",
+          "label": "unassuming"
+        },
+        {
+          "id": "6",
+          "label": "timorous"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "4"
+        ],
+        "words": [
+          "ostentatious",
+          "flamboyant"
+        ],
+        "display": "ostentatious, flamboyant"
+      },
+      "explanationHtml": "<strong>ostentatious, flamboyant.</strong> Both words mean <em>characterized by vulgar or pretentious display</em>, matching “arriving in a gold-wrapped limousine with six photographers.” Note the trap synonym pair <em>modest</em> / <em>unassuming</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 109,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for offering only temporary relief for one narrow symptom, the historian stood out for a distinctly __________ style evident in treating software automation as a magic fix for every civic ill.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "placebo"
+        },
+        {
+          "id": "2",
+          "label": "cure-all"
+        },
+        {
+          "id": "3",
+          "label": "deleterious"
+        },
+        {
+          "id": "4",
+          "label": "palliative"
+        },
+        {
+          "id": "5",
+          "label": "salubrious"
+        },
+        {
+          "id": "6",
+          "label": "panacea"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "panacea",
+          "cure-all"
+        ],
+        "display": "panacea, cure-all"
+      },
+      "explanationHtml": "<strong>panacea, cure-all.</strong> Both words mean <em>a solution or remedy for all difficulties</em>, matching “treating software automation as a magic fix for every civic ill.” Note the trap synonym pair <em>placebo</em> / <em>palliative</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 110,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for composing harmonies that astonished seasoned critics, the urban planner stood out for a distinctly __________ style evident in producing flat, predictable melodies anyone could hum.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "ubiquitous"
+        },
+        {
+          "id": "2",
+          "label": "scarce"
+        },
+        {
+          "id": "3",
+          "label": "visionary"
+        },
+        {
+          "id": "4",
+          "label": "pedestrian"
+        },
+        {
+          "id": "5",
+          "label": "prosaic"
+        },
+        {
+          "id": "6",
+          "label": "inspired"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "pedestrian",
+          "prosaic"
+        ],
+        "display": "pedestrian, prosaic"
+      },
+      "explanationHtml": "<strong>pedestrian, prosaic.</strong> Both words mean <em>lacking inspiration or excitement; dull</em>, matching “producing flat, predictable melodies anyone could hum.” Note the trap synonym pair <em>inspired</em> / <em>visionary</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 111,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for alienating loyal patrons with dismissive replies, the biographer stood out for a distinctly __________ style evident in offering immediate refunds to calm frustrated customers.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "capricious"
+        },
+        {
+          "id": "2",
+          "label": "provoke"
+        },
+        {
+          "id": "3",
+          "label": "antagonize"
+        },
+        {
+          "id": "4",
+          "label": "placate"
+        },
+        {
+          "id": "5",
+          "label": "appease"
+        },
+        {
+          "id": "6",
+          "label": "steadfast"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "5"
+        ],
+        "words": [
+          "placate",
+          "appease"
+        ],
+        "display": "placate, appease"
+      },
+      "explanationHtml": "<strong>placate, appease.</strong> Both words mean <em>make someone less angry or hostile</em>, matching “offering immediate refunds to calm frustrated customers.” Note the trap synonym pair <em>antagonize</em> / <em>provoke</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 112,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for slowing the transition over several calm years, the investigative journalist stood out for a distinctly __________ style evident in triggering a rapid sell-off within minutes of the rumor.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "forestall"
+        },
+        {
+          "id": "2",
+          "label": "hasten"
+        },
+        {
+          "id": "3",
+          "label": "lenient"
+        },
+        {
+          "id": "4",
+          "label": "retard"
+        },
+        {
+          "id": "5",
+          "label": "exacting"
+        },
+        {
+          "id": "6",
+          "label": "precipitate"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "precipitate",
+          "hasten"
+        ],
+        "display": "precipitate, hasten"
+      },
+      "explanationHtml": "<strong>precipitate, hasten.</strong> Both words mean <em>cause an event to happen suddenly or sooner</em>, matching “triggering a rapid sell-off within minutes of the rumor.” Note the trap synonym pair <em>retard</em> / <em>forestall</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 113,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for recalling barely two dates from the entire chapter, the lead engineer stood out for a distinctly __________ style evident in memorizing three thousand lines of verse in a single weekend.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "deliberate"
+        },
+        {
+          "id": "2",
+          "label": "meager"
+        },
+        {
+          "id": "3",
+          "label": "stupendous"
+        },
+        {
+          "id": "4",
+          "label": "paltry"
+        },
+        {
+          "id": "5",
+          "label": "fortuitous"
+        },
+        {
+          "id": "6",
+          "label": "prodigious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "prodigious",
+          "stupendous"
+        ],
+        "display": "prodigious, stupendous"
+      },
+      "explanationHtml": "<strong>prodigious, stupendous.</strong> Both words mean <em>remarkably great in extent, size, or degree</em>, matching “memorizing three thousand lines of verse in a single weekend.” Note the trap synonym pair <em>paltry</em> / <em>meager</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 114,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for stirring fresh unrest across the province, the symphony conductor stood out for a distinctly __________ style evident in restoring calm before the protest escalated.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "suppress"
+        },
+        {
+          "id": "2",
+          "label": "placate"
+        },
+        {
+          "id": "3",
+          "label": "antagonize"
+        },
+        {
+          "id": "4",
+          "label": "foment"
+        },
+        {
+          "id": "5",
+          "label": "quell"
+        },
+        {
+          "id": "6",
+          "label": "incite"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "5"
+        ],
+        "words": [
+          "quell",
+          "suppress"
+        ],
+        "display": "quell, suppress"
+      },
+      "explanationHtml": "<strong>quell, suppress.</strong> Both words mean <em>put an end to or subdue</em>, matching “restoring calm before the protest escalated.” Note the trap synonym pair <em>incite</em> / <em>foment</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 115,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for championing the treaty in every televised debate, the marine biologist stood out for a distinctly __________ style evident in publicly disavowing the flawed manifesto he once co-authored.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "espouse"
+        },
+        {
+          "id": "2",
+          "label": "enduring"
+        },
+        {
+          "id": "3",
+          "label": "repudiate"
+        },
+        {
+          "id": "4",
+          "label": "ephemeral"
+        },
+        {
+          "id": "5",
+          "label": "renounce"
+        },
+        {
+          "id": "6",
+          "label": "endorse"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "5"
+        ],
+        "words": [
+          "repudiate",
+          "renounce"
+        ],
+        "display": "repudiate, renounce"
+      },
+      "explanationHtml": "<strong>repudiate, renounce.</strong> Both words mean <em>refuse to accept or be associated with</em>, matching “publicly disavowing the flawed manifesto he once co-authored.” Note the trap synonym pair <em>espouse</em> / <em>endorse</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 116,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for suffering chronic illness from toxic industrial fumes, the chief economist stood out for a distinctly __________ style evident in thriving in the crisp, unpolluted mountain air.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "wholesome"
+        },
+        {
+          "id": "2",
+          "label": "salubrious"
+        },
+        {
+          "id": "3",
+          "label": "riveting"
+        },
+        {
+          "id": "4",
+          "label": "deleterious"
+        },
+        {
+          "id": "5",
+          "label": "soporific"
+        },
+        {
+          "id": "6",
+          "label": "pernicious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "1",
+          "2"
+        ],
+        "words": [
+          "salubrious",
+          "wholesome"
+        ],
+        "display": "salubrious, wholesome"
+      },
+      "explanationHtml": "<strong>salubrious, wholesome.</strong> Both words mean <em>health-giving; healthy</em>, matching “thriving in the crisp, unpolluted mountain air.” Note the trap synonym pair <em>deleterious</em> / <em>pernicious</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 117,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for standing up to rigorous peer review without a flaw, the diplomat stood out for a distinctly __________ style evident in sounding persuasive at first glance yet collapsing under basic math.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "cogent"
+        },
+        {
+          "id": "2",
+          "label": "sound"
+        },
+        {
+          "id": "3",
+          "label": "inflaming"
+        },
+        {
+          "id": "4",
+          "label": "fallacious"
+        },
+        {
+          "id": "5",
+          "label": "mollifying"
+        },
+        {
+          "id": "6",
+          "label": "specious"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "4",
+          "6"
+        ],
+        "words": [
+          "specious",
+          "fallacious"
+        ],
+        "display": "specious, fallacious"
+      },
+      "explanationHtml": "<strong>specious, fallacious.</strong> Both words mean <em>superficially plausible, but actually wrong</em>, matching “sounding persuasive at first glance yet collapsing under basic math.” Note the trap synonym pair <em>cogent</em> / <em>sound</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 118,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for providing the sole proof on which the verdict rested, the museum curator stood out for a distinctly __________ style evident in repeating three paragraphs that added zero new evidence.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "bolster"
+        },
+        {
+          "id": "2",
+          "label": "superfluous"
+        },
+        {
+          "id": "3",
+          "label": "essential"
+        },
+        {
+          "id": "4",
+          "label": "redundant"
+        },
+        {
+          "id": "5",
+          "label": "indispensable"
+        },
+        {
+          "id": "6",
+          "label": "undermine"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "4"
+        ],
+        "words": [
+          "superfluous",
+          "redundant"
+        ],
+        "display": "superfluous, redundant"
+      },
+      "explanationHtml": "<strong>superfluous, redundant.</strong> Both words mean <em>unnecessary, especially through being more than enough</em>, matching “repeating three paragraphs that added zero new evidence.” Note the trap synonym pair <em>indispensable</em> / <em>essential</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 119,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for abandoning the project after a single minor setback, the astrophysicist stood out for a distinctly __________ style evident in pursuing the elusive vaccine through twelve failed trials.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "vacillating"
+        },
+        {
+          "id": "2",
+          "label": "mitigate"
+        },
+        {
+          "id": "3",
+          "label": "tenacious"
+        },
+        {
+          "id": "4",
+          "label": "aggravate"
+        },
+        {
+          "id": "5",
+          "label": "irresolute"
+        },
+        {
+          "id": "6",
+          "label": "resolute"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "3",
+          "6"
+        ],
+        "words": [
+          "tenacious",
+          "resolute"
+        ],
+        "display": "tenacious, resolute"
+      },
+      "explanationHtml": "<strong>tenacious, resolute.</strong> Both words mean <em>tending to keep a firm hold; persistent</em>, matching “pursuing the elusive vaccine through twelve failed trials.” Note the trap synonym pair <em>irresolute</em> / <em>vacillating</em>, which carries the opposite meaning."
+    },
+    {
+      "number": 120,
+      "type": "se",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Unlike predecessors who were notorious for fabricating eyewitness accounts to sell newspapers, the literary critic stood out for a distinctly __________ style evident in confirming every date and quotation against original ledgers.</p>",
+      "choices": [
+        {
+          "id": "1",
+          "label": "cogent"
+        },
+        {
+          "id": "2",
+          "label": "veracity"
+        },
+        {
+          "id": "3",
+          "label": "falsehood"
+        },
+        {
+          "id": "4",
+          "label": "mendacity"
+        },
+        {
+          "id": "5",
+          "label": "specious"
+        },
+        {
+          "id": "6",
+          "label": "truthfulness"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "2",
+          "6"
+        ],
+        "words": [
+          "veracity",
+          "truthfulness"
+        ],
+        "display": "veracity, truthfulness"
+      },
+      "explanationHtml": "<strong>veracity, truthfulness.</strong> Both words mean <em>conformity to facts; accuracy</em>, matching “confirming every date and quotation against original ledgers.” Note the trap synonym pair <em>mendacity</em> / <em>falsehood</em>, which carries the opposite meaning."
+    }
+  ]
+}

@@ -1,0 +1,1343 @@
+{
+  "id": "bi-q14",
+  "numberLabel": "Quant 14",
+  "title": "Word Problems, Mixtures & Ages",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 4 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> 3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 18 tickets totaling $180. Student tickets cost $7 and adult tickets cost $16. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "8"
+        },
+        {
+          "id": "D",
+          "label": "10"
+        },
+        {
+          "id": "E",
+          "label": "12"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180. Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 50-liter solution is 25% salt. If 15 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.18461538461538463,
+        "fraction": [
+          12,
+          65
+        ],
+        "display": "12/65"
+      },
+      "explanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $34 plus $17 per hour. If the total bill was $170, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<strong>8.</strong> (170 − 34) / 17 = 136/17 = <strong>8 hours</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 99. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "32"
+        },
+        {
+          "id": "B",
+          "label": "33"
+        },
+        {
+          "id": "C",
+          "label": "34"
+        },
+        {
+          "id": "D",
+          "label": "35"
+        },
+        {
+          "id": "E",
+          "label": "36"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 99 / 3 = 33. Greatest integer = <strong>34</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 8 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 19 tickets totaling $320. Student tickets cost $7 and adult tickets cost $24. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "8"
+        },
+        {
+          "id": "B",
+          "label": "9"
+        },
+        {
+          "id": "C",
+          "label": "11"
+        },
+        {
+          "id": "D",
+          "label": "13"
+        },
+        {
+          "id": "E",
+          "label": "15"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320. Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 10-liter solution is 30% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.1,
+        "fraction": [
+          1,
+          10
+        ],
+        "display": "1/10"
+      },
+      "explanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $34 plus $28 per hour. If the total bill was $118, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> (118 − 34) / 28 = 84/28 = <strong>3 hours</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 81. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "26"
+        },
+        {
+          "id": "B",
+          "label": "27"
+        },
+        {
+          "id": "C",
+          "label": "28"
+        },
+        {
+          "id": "D",
+          "label": "29"
+        },
+        {
+          "id": "E",
+          "label": "30"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 81 / 3 = 27. Greatest integer = <strong>28</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 11 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 11.0,
+        "display": "11"
+      },
+      "explanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 15 tickets totaling $210. Student tickets cost $6 and adult tickets cost $18. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "8"
+        },
+        {
+          "id": "C",
+          "label": "10"
+        },
+        {
+          "id": "D",
+          "label": "12"
+        },
+        {
+          "id": "E",
+          "label": "14"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210. Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 40-liter solution is 20% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.16,
+        "fraction": [
+          4,
+          25
+        ],
+        "display": "4/25"
+      },
+      "explanationHtml": "<strong>4/25.</strong> Salt = 8 L. New total = 50 L. Fraction = <strong>4/25</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $76 plus $31 per hour. If the total bill was $262, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> (262 − 76) / 31 = 186/31 = <strong>6 hours</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 84. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "28"
+        },
+        {
+          "id": "C",
+          "label": "29"
+        },
+        {
+          "id": "D",
+          "label": "30"
+        },
+        {
+          "id": "E",
+          "label": "31"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 5 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> 3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 23 tickets totaling $295. Student tickets cost $9 and adult tickets cost $20. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "8"
+        },
+        {
+          "id": "C",
+          "label": "10"
+        },
+        {
+          "id": "D",
+          "label": "12"
+        },
+        {
+          "id": "E",
+          "label": "15"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295. Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 40-liter solution is 30% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.18461538461538463,
+        "fraction": [
+          12,
+          65
+        ],
+        "display": "12/65"
+      },
+      "explanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $30 plus $22 per hour. If the total bill was $228, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<strong>9.</strong> (228 − 30) / 22 = 198/22 = <strong>9 hours</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 108. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "35"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "37"
+        },
+        {
+          "id": "D",
+          "label": "38"
+        },
+        {
+          "id": "E",
+          "label": "39"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 17 tickets totaling $253. Student tickets cost $8 and adult tickets cost $21. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "7"
+        },
+        {
+          "id": "B",
+          "label": "8"
+        },
+        {
+          "id": "C",
+          "label": "9"
+        },
+        {
+          "id": "D",
+          "label": "11"
+        },
+        {
+          "id": "E",
+          "label": "13"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253. Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 20-liter solution is 40% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.26666666666666666,
+        "fraction": [
+          4,
+          15
+        ],
+        "display": "4/15"
+      },
+      "explanationHtml": "<strong>4/15.</strong> Salt = 8 L. New total = 30 L. Fraction = <strong>4/15</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $55 plus $17 per hour. If the total bill was $174, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 7.0,
+        "display": "7"
+      },
+      "explanationHtml": "<strong>7.</strong> (174 − 55) / 17 = 119/17 = <strong>7 hours</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 75. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "24"
+        },
+        {
+          "id": "B",
+          "label": "25"
+        },
+        {
+          "id": "C",
+          "label": "26"
+        },
+        {
+          "id": "D",
+          "label": "27"
+        },
+        {
+          "id": "E",
+          "label": "28"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 75 / 3 = 25. Greatest integer = <strong>26</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 11 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 11.0,
+        "display": "11"
+      },
+      "explanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 26 tickets totaling $377. Student tickets cost $12 and adult tickets cost $17. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "11"
+        },
+        {
+          "id": "B",
+          "label": "13"
+        },
+        {
+          "id": "C",
+          "label": "14"
+        },
+        {
+          "id": "D",
+          "label": "15"
+        },
+        {
+          "id": "E",
+          "label": "17"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377. Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 30-liter solution is 25% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.175,
+        "fraction": [
+          7,
+          40
+        ],
+        "display": "7/40"
+      },
+      "explanationHtml": "<strong>7/40.</strong> Salt = 7 L. New total = 40 L. Fraction = <strong>7/40</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $47 plus $31 per hour. If the total bill was $264, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 7.0,
+        "display": "7"
+      },
+      "explanationHtml": "<strong>7.</strong> (264 − 47) / 31 = 217/31 = <strong>7 hours</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 60. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "19"
+        },
+        {
+          "id": "B",
+          "label": "20"
+        },
+        {
+          "id": "C",
+          "label": "21"
+        },
+        {
+          "id": "D",
+          "label": "22"
+        },
+        {
+          "id": "E",
+          "label": "23"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 60 / 3 = 20. Greatest integer = <strong>21</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 6 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 16 tickets totaling $240. Student tickets cost $11 and adult tickets cost $19. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6"
+        },
+        {
+          "id": "B",
+          "label": "8"
+        },
+        {
+          "id": "C",
+          "label": "9"
+        },
+        {
+          "id": "D",
+          "label": "10"
+        },
+        {
+          "id": "E",
+          "label": "12"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240. Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 20-liter solution is 10% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.044444444444444446,
+        "fraction": [
+          2,
+          45
+        ],
+        "display": "2/45"
+      },
+      "explanationHtml": "<strong>2/45.</strong> Salt = 2 L. New total = 45 L. Fraction = <strong>2/45</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $35 plus $17 per hour. If the total bill was $154, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 7.0,
+        "display": "7"
+      },
+      "explanationHtml": "<strong>7.</strong> (154 − 35) / 17 = 119/17 = <strong>7 hours</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 33. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "11"
+        },
+        {
+          "id": "C",
+          "label": "12"
+        },
+        {
+          "id": "D",
+          "label": "13"
+        },
+        {
+          "id": "E",
+          "label": "14"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 33 / 3 = 11. Greatest integer = <strong>12</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 24 tickets totaling $350. Student tickets cost $10 and adult tickets cost $20. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9"
+        },
+        {
+          "id": "B",
+          "label": "11"
+        },
+        {
+          "id": "C",
+          "label": "12"
+        },
+        {
+          "id": "D",
+          "label": "13"
+        },
+        {
+          "id": "E",
+          "label": "15"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350. Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 40-liter solution is 30% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.24,
+        "fraction": [
+          6,
+          25
+        ],
+        "display": "6/25"
+      },
+      "explanationHtml": "<strong>6/25.</strong> Salt = 12 L. New total = 50 L. Fraction = <strong>6/25</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $51 plus $30 per hour. If the total bill was $171, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> (171 − 51) / 30 = 120/30 = <strong>4 hours</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 87. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "28"
+        },
+        {
+          "id": "B",
+          "label": "29"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "31"
+        },
+        {
+          "id": "E",
+          "label": "32"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 87 / 3 = 29. Greatest integer = <strong>30</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 8 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 22 tickets totaling $326. Student tickets cost $8 and adult tickets cost $23. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "8"
+        },
+        {
+          "id": "B",
+          "label": "10"
+        },
+        {
+          "id": "C",
+          "label": "11"
+        },
+        {
+          "id": "D",
+          "label": "12"
+        },
+        {
+          "id": "E",
+          "label": "14"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326. Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 50-liter solution is 20% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.13333333333333333,
+        "fraction": [
+          2,
+          15
+        ],
+        "display": "2/15"
+      },
+      "explanationHtml": "<strong>2/15.</strong> Salt = 10 L. New total = 75 L. Fraction = <strong>2/15</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $39 plus $14 per hour. If the total bill was $151, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<strong>8.</strong> (151 − 39) / 14 = 112/14 = <strong>8 hours</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 78. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "25"
+        },
+        {
+          "id": "B",
+          "label": "26"
+        },
+        {
+          "id": "C",
+          "label": "27"
+        },
+        {
+          "id": "D",
+          "label": "28"
+        },
+        {
+          "id": "E",
+          "label": "29"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 78 / 3 = 26. Greatest integer = <strong>27</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 24 tickets totaling $442. Student tickets cost $12 and adult tickets cost $23. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "14"
+        },
+        {
+          "id": "D",
+          "label": "16"
+        },
+        {
+          "id": "E",
+          "label": "18"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442. Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 50-liter solution is 10% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.07142857142857142,
+        "fraction": [
+          1,
+          14
+        ],
+        "display": "1/14"
+      },
+      "explanationHtml": "<strong>1/14.</strong> Salt = 5 L. New total = 70 L. Fraction = <strong>1/14</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $66 plus $23 per hour. If the total bill was $135, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> (135 − 66) / 23 = 69/23 = <strong>3 hours</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 84. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "28"
+        },
+        {
+          "id": "C",
+          "label": "29"
+        },
+        {
+          "id": "D",
+          "label": "30"
+        },
+        {
+          "id": "E",
+          "label": "31"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 7 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 7.0,
+        "display": "7"
+      },
+      "explanationHtml": "<strong>7.</strong> 3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 12 tickets totaling $194. Student tickets cost $12 and adult tickets cost $22. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "7"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194. Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 10-liter solution is 30% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.1,
+        "fraction": [
+          1,
+          10
+        ],
+        "display": "1/10"
+      },
+      "explanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $68 plus $26 per hour. If the total bill was $172, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> (172 − 68) / 26 = 104/26 = <strong>4 hours</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 108. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "35"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "37"
+        },
+        {
+          "id": "D",
+          "label": "38"
+        },
+        {
+          "id": "E",
+          "label": "39"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 6 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A theater sold 20 tickets totaling $208. Student tickets cost $8 and adult tickets cost $16. How many adult tickets were sold?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "8"
+        },
+        {
+          "id": "D",
+          "label": "10"
+        },
+        {
+          "id": "E",
+          "label": "14"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208. Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 40-liter solution is 30% salt. If 15 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.21818181818181817,
+        "fraction": [
+          12,
+          55
+        ],
+        "display": "12/55"
+      },
+      "explanationHtml": "<strong>12/55.</strong> Salt = 12 L. New total = 55 L. Fraction = <strong>12/55</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A repair technician charges a flat fee of $55 plus $33 per hour. If the total bill was $154, how many hours did the job take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> (154 − 55) / 33 = 99/33 = <strong>3 hours</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>The sum of three consecutive integers is 36. What is the greatest of the three integers?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "11"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "13"
+        },
+        {
+          "id": "D",
+          "label": "14"
+        },
+        {
+          "id": "E",
+          "label": "15"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Middle integer = 36 / 3 = 12. Greatest integer = <strong>13</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

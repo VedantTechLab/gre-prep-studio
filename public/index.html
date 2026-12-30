@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GRE Prep Studio — 1,520+ Timed Practice Bank &amp; Test Maker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR (Dashboard Mode) -->
+  <header id="dashboard-header" class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">G<span>RE</span></div>
+        <div class="brand-copy">
+          <h1 class="brand-title">GRE Prep Studio</h1>
+          <p class="brand-sub" id="brand-sub">1,520 Timed Practice Questions · Custom Test Maker</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="quick-timer-pill" title="Default time limit per question">
+          <span class="pill-label">Pace</span>
+          <div class="preset-group" id="header-timer-presets" role="group" aria-label="Default per-question timer">
+            <button type="button" class="chip-btn" data-sec="30">30s</button>
+            <button type="button" class="chip-btn active" data-sec="45">45s</button>
+            <button type="button" class="chip-btn" data-sec="60">60s</button>
+            <button type="button" class="chip-btn" data-sec="90">90s</button>
+            <button type="button" class="chip-btn" data-sec="0">Untimed</button>
+          </div>
+          <label class="custom-sec-inline">
+            <input type="number" id="header-custom-sec" min="5" max="900" value="45" aria-label="Custom seconds per question" />
+            <span>s</span>
+          </label>
+        </div>
+
+        <button type="button" id="btn-open-report" class="report-nav-btn" title="View your GRE performance report and chapter stats">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          <span>Stats &amp; Report</span>
+        </button>
+
+        <button type="button" id="btn-user-chip" class="user-chip-btn hidden" title="Switch account or sign out">
+          <span class="user-avatar" id="user-avatar">V</span>
+          <span id="user-chip-name">Account</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle light/dark theme" aria-label="Toggle color theme">
+          <span id="theme-icon" class="icon-wrap"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: CHAPTER DASHBOARD -->
+  <main id="view-dashboard" class="container">
+    <!-- Question Bank Switcher + Custom Test Maker CTA -->
+    <div class="bank-switcher-bar">
+      <div class="preset-group segmented-control" id="bank-switcher" role="group" aria-label="Choose question bank">
+        <button type="button" class="chip-btn active" data-bank="builtin">GRE Practice Bank (1,520 Qs · Instant)</button>
+        <button type="button" class="chip-btn" data-bank="book">Bring Your Own 5 lb. PDF (1,508 Qs)</button>
+      </div>
+      <button type="button" id="btn-open-testmaker" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        <span>Create Custom Test</span>
+      </button>
+    </div>
+
+    <!-- Cloud / Vercel Bring-Your-Own-PDF Banner (shown only in 5 lb. Book mode on Vercel) -->
+    <section id="pdf-upload-banner" class="pdf-banner hidden">
+      <div class="pdf-banner-copy">
+        <span class="exam-chapter-badge">100% Local in Browser</span>
+        <h3>Load Your Manhattan 5 lb. PDF to Render Questions &amp; Solutions</h3>
+        <p id="pdf-banner-status">Select your copy of the <em>Manhattan Prep 5 lb. Book (4th Edition)</em> PDF. It never leaves your browser — every diagram, formula, and explanation renders privately on your device.</p>
+      </div>
+      <div class="pdf-banner-actions">
+        <label class="btn btn-primary" for="pdf-file-input">Choose PDF File…</label>
+        <input type="file" id="pdf-file-input" accept="application/pdf" class="hidden" />
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Overall preparation statistics">
+      <div class="stat-card stat-indigo">
+        <div class="stat-head">
+          <span class="stat-label">Overall Progress</span>
+          <span class="stat-icon indigo" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="stat-solved">0 <small>/ 1,508</small></strong>
+        <div class="mini-progress"><div id="stat-solved-bar" style="width:0%"></div></div>
+      </div>
+      <div class="stat-card stat-emerald">
+        <div class="stat-head">
+          <span class="stat-label">Accuracy Rate</span>
+          <span class="stat-icon emerald" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="stat-accuracy">—</strong>
+        <span class="stat-sub" id="stat-correct-detail">Select a chapter to begin</span>
+      </div>
+      <div class="stat-card stat-amber">
+        <div class="stat-head">
+          <span class="stat-label">Within Time Limit</span>
+          <span class="stat-icon amber" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="stat-ontime">—</strong>
+        <span class="stat-sub" id="stat-avg-time">Target: 45s / question</span>
+      </div>
+      <div class="stat-card stat-rose">
+        <div class="stat-head">
+          <span class="stat-label">Bookmarked</span>
+          <span class="stat-icon rose" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="stat-flagged">0</strong>
+        <span class="stat-sub">Flagged for review</span>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filter chapters by section">
+        <button type="button" class="tab-btn active" data-cat="All">All <span class="tab-count" id="cnt-All">44</span></button>
+        <button type="button" class="tab-btn" data-cat="Quant">Quant <span class="tab-count" id="cnt-Quant">24</span></button>
+        <button type="button" class="tab-btn" data-cat="Verbal">Verbal <span class="tab-count" id="cnt-Verbal">4</span></button>
+        <button type="button" class="tab-btn" data-cat="Diagnostic">Diagnostic <span class="tab-count" id="cnt-Diagnostic">2</span></button>
+        <button type="button" class="tab-btn" data-cat="Practice Sections">Practice Sets <span class="tab-count" id="cnt-Practice">14</span></button>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="9" cy="9" r="5.8"></circle>
+          <path d="M13.5 13.5L17 17" stroke-linecap="round"></path>
+        </svg>
+        <input type="search" id="chapter-search" placeholder="Filter chapters…" aria-label="Search chapters" />
+      </div>
+    </section>
+
+    <section id="chapters-grid" class="chapters-grid" aria-live="polite"></section>
+  </main>
+
+  <!-- VIEW 2: ACTIVE ONE-BY-ONE TIMED TEST TAKER -->
+  <div id="view-exam" class="exam-shell hidden">
+    <header class="exam-topbar">
+      <div class="exam-left">
+        <button type="button" id="btn-exit-exam" class="btn btn-ghost btn-sm" title="End drill and see scorecard">
+          <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg>
+          <span>End Session</span>
+        </button>
+        <span class="divider-dot" aria-hidden="true"></span>
+        <div class="exam-title-block">
+          <span class="exam-chapter-badge" id="exam-chapter-badge">Ch. 7</span>
+          <h2 class="exam-chapter-title" id="exam-chapter-title">Arithmetic</h2>
+        </div>
+      </div>
+
+      <div class="exam-center">
+        <button type="button" id="btn-palette" class="q-counter-btn" title="Open question navigator">
+          <span id="exam-q-progress">1 / 28</span>
+          <svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8l4 4 4-4"/></svg>
+        </button>
+        <span class="q-type-pill" id="exam-q-type-pill">Quantitative Comparison</span>
+      </div>
+
+      <div class="exam-right">
+        <button type="button" id="btn-calc" class="tool-btn" title="Toggle GRE Calculator (C)">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="2"/><line x1="7" y1="6" x2="13" y2="6"/><circle cx="7.5" cy="10" r="0.8" fill="currentColor"/><circle cx="10" cy="10" r="0.8" fill="currentColor"/><circle cx="12.5" cy="10" r="0.8" fill="currentColor"/><circle cx="7.5" cy="13.5" r="0.8" fill="currentColor"/><circle cx="10" cy="13.5" r="0.8" fill="currentColor"/><circle cx="12.5" cy="13.5" r="0.8" fill="currentColor"/></svg>
+          <span>Calc</span>
+        </button>
+        <button type="button" id="btn-flag" class="tool-btn" title="Bookmark question (F)">
+          <span id="flag-label">Flag</span>
+        </button>
+
+        <div class="timer-box" id="timer-box">
+          <div class="timer-ring-wrap">
+            <svg class="timer-ring" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="ring-bg" cx="20" cy="20" r="17"></circle>
+              <circle class="ring-fg" id="timer-ring-fg" cx="20" cy="20" r="17"></circle>
+            </svg>
+          </div>
+          <div class="timer-readout">
+            <span class="timer-digits" id="timer-digits">0:45</span>
+            <span class="timer-sub" id="timer-sub">45s limit</span>
+          </div>
+          <button type="button" id="btn-pause" class="pause-btn" title="Pause / Resume timer (P)" aria-label="Pause timer">⏸</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="timer-linear-track"><div id="timer-linear-bar"></div></div>
+
+    <!-- Pause Overlay -->
+    <div id="pause-overlay" class="pause-overlay hidden">
+      <div class="pause-card">
+        <div class="pause-badge">Paused</div>
+        <h3>Timer Frozen</h3>
+        <p>The problem is hidden while paused so your per-question pacing stays accurate.</p>
+        <button type="button" id="btn-resume-overlay" class="btn btn-primary">Resume Practice</button>
+      </div>
+    </div>
+
+    <!-- Split or Single Question Workspace -->
+    <main id="exam-workspace" class="exam-workspace">
+      <!-- Left Pane: Shared Reading Passage or Data Interpretation Chart -->
+      <aside id="context-pane" class="context-pane hidden" aria-label="Reference passage or chart">
+        <div class="pane-header">
+          <span class="pane-badge" id="context-badge">Reading Passage</span>
+          <span class="pane-range" id="context-range">Questions 1–3</span>
+        </div>
+        <div class="pdf-slice-frame" id="context-slice-wrap">
+          <img id="context-img" alt="Reference passage or chart from book" />
+          <div id="context-html" class="html-passage hidden"></div>
+        </div>
+      </aside>
+
+      <!-- Right / Main Pane: Question + Interactive Answer Input + Explanation -->
+      <section class="question-pane">
+        <div class="question-card">
+          <div class="question-card-header">
+            <span class="q-num-chip" id="q-num-chip">Problem #1</span>
+            <div class="q-meta-right">
+              <span id="q-prev-attempt" class="prev-attempt-tag hidden"></span>
+              <button type="button" id="btn-zoom-q" class="tiny-btn" title="Toggle enlarged figure view">Enlarge</button>
+            </div>
+          </div>
+
+          <div class="pdf-slice-frame question-slice" id="question-slice-wrap">
+            <div id="q-loading" class="slice-skeleton">Loading problem…</div>
+            <img id="question-img" alt="GRE Practice Question" />
+            <div id="question-html" class="html-question hidden"></div>
+          </div>
+
+          <!-- Dynamic GRE Interactive Input Controls -->
+          <div id="answer-controls" class="answer-controls"></div>
+
+          <!-- Submit / Next Action Bar -->
+          <div id="submit-warn" class="submit-warn hidden">Select an answer first, or click Show Solution.</div>
+          <div class="action-bar">
+            <div class="action-left">
+              <button type="button" id="btn-prev-q" class="btn btn-ghost btn-sm">← Prev</button>
+              <span class="hotkey-hint" id="hotkey-hint">A–E or 1–5 to select · Enter to submit</span>
+            </div>
+            <div class="action-right">
+              <button type="button" id="btn-reveal" class="btn btn-secondary">Show Solution</button>
+              <button type="button" id="btn-submit" class="btn btn-primary">Submit Answer</button>
+              <button type="button" id="btn-next-q" class="btn btn-primary hidden">Next Question →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instant Explanation Card -->
+        <div id="explanation-card" class="explanation-card hidden">
+          <div class="verdict-banner" id="verdict-banner">
+            <div class="verdict-main">
+              <span class="verdict-icon" id="verdict-icon">✓</span>
+              <div>
+                <strong id="verdict-title">Correct</strong>
+                <p id="verdict-detail">Solved in 24.3s</p>
+              </div>
+            </div>
+            <div id="self-grade-controls" class="self-grade-controls hidden">
+              <span>Mark your answer:</span>
+              <button type="button" id="btn-self-correct" class="btn btn-sm btn-success">Correct</button>
+              <button type="button" id="btn-self-wrong" class="btn btn-sm btn-danger">Incorrect</button>
+            </div>
+          </div>
+          <div class="explanation-body">
+            <div class="explanation-eyebrow" id="explanation-eyebrow">Official Solution</div>
+            <div class="pdf-slice-frame explanation-slice">
+              <img id="explanation-img" alt="Official Answer Explanation" />
+              <div id="explanation-html" class="html-explanation hidden"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- VIEW 3: SESSION SCORECARD & FULL REVIEW -->
+  <main id="view-results" class="container hidden">
+    <section class="results-hero">
+      <div>
+        <span class="results-kicker" id="res-chapter-name">Chapter 7 · Arithmetic</span>
+        <h2>Session Summary</h2>
+        <p id="res-subtitle">Completed 20 questions · 45s pace</p>
+      </div>
+      <div class="results-cta">
+        <button type="button" id="btn-retry-mistakes" class="btn btn-primary">Retry Missed &amp; Overtime</button>
+        <button type="button" id="btn-restart-chapter" class="btn btn-secondary">New Session</button>
+        <button type="button" id="btn-back-home" class="btn btn-ghost">All Chapters</button>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="stat-card">
+        <span class="stat-label">Score</span>
+        <strong class="stat-value" id="res-score">0 / 0 (0%)</strong>
+        <span class="stat-sub" id="res-breakdown">0 correct · 0 wrong · 0 skipped</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Average Pace</span>
+        <strong class="stat-value" id="res-avg-time">0.0s</strong>
+        <span class="stat-sub" id="res-target-label">Target: 45s / question</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Within Time Limit</span>
+        <strong class="stat-value" id="res-ontime">0%</strong>
+        <span class="stat-sub" id="res-ontime-detail">0 solved on time</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Fastest Solve</span>
+        <strong class="stat-value" id="res-fastest">—</strong>
+        <span class="stat-sub" id="res-total-time">Total time: 0m 0s</span>
+      </div>
+    </section>
+
+    <section class="review-filter-bar">
+      <h3>Problem Review</h3>
+      <div class="preset-group segmented-control" id="review-filters">
+        <button type="button" class="chip-btn active" data-rf="all">All</button>
+        <button type="button" class="chip-btn" data-rf="wrong">Missed</button>
+        <button type="button" class="chip-btn" data-rf="overtime">Overtime</button>
+        <button type="button" class="chip-btn" data-rf="correct">Correct</button>
+        <button type="button" class="chip-btn" data-rf="flagged">Flagged</button>
+      </div>
+    </section>
+
+    <section id="review-list" class="review-list"></section>
+  </main>
+
+  <!-- VIEW 4: FULL ANALYTICS & PERFORMANCE REPORT -->
+  <main id="view-report" class="container hidden">
+    <section class="results-hero">
+      <div>
+        <span class="results-kicker">Performance Analytics</span>
+        <h2>Your GRE Prep Report</h2>
+        <p id="rep-subtitle">Comprehensive accuracy, pacing, and chapter-by-chapter breakdown</p>
+      </div>
+      <div class="results-cta">
+        <button type="button" id="btn-export-report" class="btn btn-secondary">Export CSV</button>
+        <button type="button" id="btn-close-report" class="btn btn-primary">← Back to Chapters</button>
+      </div>
+    </section>
+
+    <!-- Top Summary KPIs -->
+    <section class="stats-strip">
+      <div class="stat-card">
+        <div class="stat-head">
+          <span class="stat-label">Book Completion</span>
+          <span class="stat-icon indigo" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="rep-completion">0%</strong>
+        <span class="stat-sub" id="rep-completion-sub">0 of 1,508 solved · 0 today</span>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-head">
+          <span class="stat-label">Overall Accuracy</span>
+          <span class="stat-icon emerald" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="rep-accuracy">—</strong>
+        <span class="stat-sub" id="rep-accuracy-sub">Quant: — · Verbal: —</span>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-head">
+          <span class="stat-label">Average Solve Pace</span>
+          <span class="stat-icon amber" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="rep-pace">—</strong>
+        <span class="stat-sub" id="rep-pace-sub">On-time rate: —</span>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-head">
+          <span class="stat-label">Total Active Study Time</span>
+          <span class="stat-icon rose" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </span>
+        </div>
+        <strong class="stat-value" id="rep-study-time">0m</strong>
+        <span class="stat-sub" id="rep-mistakes-sub">0 missed/overtime to review</span>
+      </div>
+    </section>
+
+    <!-- Middle Grid: Domain Breakdown + 7-Day Activity -->
+    <section class="report-grid-2">
+      <div class="report-panel">
+        <div class="panel-head">
+          <h3>Performance by Section</h3>
+          <span class="stat-sub">Quant vs Verbal vs Practice</span>
+        </div>
+        <div id="rep-domain-bars" class="domain-bars"></div>
+      </div>
+
+      <div class="report-panel">
+        <div class="panel-head">
+          <h3>Last 7 Days Activity</h3>
+          <span class="stat-sub" id="rep-streak-label">Daily questions solved</span>
+        </div>
+        <div id="rep-activity-chart" class="activity-chart"></div>
+      </div>
+    </section>
+
+    <!-- Spotlight Grid: Weakest vs Strongest Chapters -->
+    <section class="report-grid-2">
+      <div class="report-panel">
+        <div class="panel-head">
+          <h3>Needs Focus</h3>
+          <span class="stat-sub">Lowest accuracy or slowest pace</span>
+        </div>
+        <div id="rep-weak-list" class="spotlight-list"></div>
+      </div>
+
+      <div class="report-panel">
+        <div class="panel-head">
+          <h3>Strongest Chapters</h3>
+          <span class="stat-sub">Highest accuracy &amp; speed</span>
+        </div>
+        <div id="rep-strong-list" class="spotlight-list"></div>
+      </div>
+    </section>
+
+    <!-- Full Chapter Breakdown Table -->
+    <section class="report-panel report-table-panel">
+      <div class="panel-head">
+        <h3>Chapter-by-Chapter Breakdown</h3>
+        <div class="table-controls">
+          <div class="preset-group segmented-control" id="rep-table-filter">
+            <button type="button" class="chip-btn active" data-rtf="attempted">Attempted</button>
+            <button type="button" class="chip-btn" data-rtf="all">All 44 Chapters</button>
+          </div>
+          <select id="rep-table-sort" class="select-input select-sm" aria-label="Sort chapters">
+            <option value="order">Book Order</option>
+            <option value="acc-asc">Lowest Accuracy First</option>
+            <option value="acc-desc">Highest Accuracy First</option>
+            <option value="time-desc">Slowest Pace First</option>
+            <option value="solved-desc">Most Solved First</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="report-table">
+          <thead>
+            <tr>
+              <th>Chapter</th>
+              <th>Section</th>
+              <th>Solved</th>
+              <th>Accuracy</th>
+              <th>Avg Pace</th>
+              <th>Within Limit</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="rep-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW 5: OWNER ADMIN DASHBOARD (ALL USER EMAILS & PROGRESS) -->
+  <main id="view-admin" class="container hidden">
+    <section class="results-hero">
+      <div>
+        <span class="results-kicker">Owner Dashboard</span>
+        <h2>Users &amp; Email Repository</h2>
+        <p id="admin-subtitle">Live list of everyone who signed in and their GRE practice progress</p>
+      </div>
+      <div class="results-cta">
+        <button type="button" id="btn-admin-refresh" class="btn btn-secondary">Refresh</button>
+        <button type="button" id="btn-admin-export" class="btn btn-primary">Export Emails CSV</button>
+        <button type="button" id="btn-admin-close" class="btn btn-ghost">← Back to Chapters</button>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="stat-card">
+        <span class="stat-label">Total Emails Collected</span>
+        <strong class="stat-value" id="adm-total-users">0</strong>
+        <span class="stat-sub" id="adm-active-today">0 active today</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Total Questions Solved</span>
+        <strong class="stat-value" id="adm-total-solved">0</strong>
+        <span class="stat-sub">Across all registered users</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Community Avg Accuracy</span>
+        <strong class="stat-value" id="adm-avg-acc">—</strong>
+        <span class="stat-sub">Across all graded answers</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Avg Solve Pace</span>
+        <strong class="stat-value" id="adm-avg-pace">—</strong>
+        <span class="stat-sub">Seconds per problem</span>
+      </div>
+    </section>
+
+    <section class="report-panel">
+      <div class="panel-head">
+        <h3>Registered Users</h3>
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.8"></circle>
+            <path d="M13.5 13.5L17 17" stroke-linecap="round"></path>
+          </svg>
+          <input type="search" id="admin-user-search" placeholder="Search name or email…" aria-label="Search users" />
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="report-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Joined</th>
+              <th>Last Active</th>
+              <th>Solved</th>
+              <th>Accuracy</th>
+              <th>Avg Pace</th>
+              <th>On-Time</th>
+            </tr>
+          </thead>
+          <tbody id="admin-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- PASSWORDLESS NAME + EMAIL SIGN-IN GATE -->
+  <div id="auth-overlay" class="auth-overlay hidden">
+    <form id="auth-form" class="auth-card">
+      <div class="brand" style="justify-content:center; margin-bottom:14px;">
+        <div class="brand-mark" aria-hidden="true">G<span>RE</span></div>
+      </div>
+      <h2>GRE Prep Studio</h2>
+      <p class="auth-sub">Practice 1,520+ timed GRE Quant &amp; Verbal questions with a custom test maker, 45s pacing, and analytics — no password required.</p>
+      <div class="auth-fields">
+        <label class="field-group">
+          <span class="field-label">Your Name</span>
+          <input type="text" id="auth-name" class="text-input" placeholder="e.g. Alex Sharma" autocomplete="name" required />
+        </label>
+        <label class="field-group">
+          <span class="field-label">Email Address</span>
+          <input type="email" id="auth-email" class="text-input" placeholder="you@example.com" autocomplete="email" required />
+        </label>
+      </div>
+      <p id="auth-error" class="auth-error hidden"></p>
+      <button type="submit" id="auth-submit-btn" class="btn btn-primary auth-submit">Start Practicing Free →</button>
+    </form>
+  </div>
+
+  <!-- MODAL: CUSTOM GRE TEST MAKER -->
+  <dialog id="testmaker-dialog" class="modal-dialog" style="max-width:650px;">
+    <form id="testmaker-form" class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="exam-chapter-badge">Custom Test Maker</span>
+          <h3>Build Your Own Timed GRE Test</h3>
+        </div>
+        <button type="button" id="tm-close" class="icon-btn icon-btn-sm" aria-label="Close test maker">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="field-group">
+          <label class="field-label">Quick Presets</label>
+          <div class="preset-group" id="tm-presets">
+            <button type="button" class="btn btn-sm btn-secondary" data-preset="mixed20">Mixed Mini-Mock (20 Qs)</button>
+            <button type="button" class="btn btn-sm btn-secondary" data-preset="quant27">Quant Section (27 Qs)</button>
+            <button type="button" class="btn btn-sm btn-secondary" data-preset="verbal27">Verbal Section (27 Qs)</button>
+            <button type="button" class="btn btn-sm btn-secondary" data-preset="sprint10">45s Speed Sprint (10 Qs)</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="tm-topic-head">
+            <label class="field-label">Select Chapters / Topics</label>
+            <div class="tm-topic-links">
+              <button type="button" class="link-btn" id="tm-sel-all">All</button>
+              <button type="button" class="link-btn" id="tm-sel-quant">Quant Only</button>
+              <button type="button" class="link-btn" id="tm-sel-verbal">Verbal Only</button>
+              <button type="button" class="link-btn" id="tm-sel-clear">Clear</button>
+            </div>
+          </div>
+          <div id="tm-chapter-list" class="tm-chapter-list"></div>
+        </div>
+
+        <div class="field-row-2">
+          <div class="field-group">
+            <label class="field-label" for="tm-count">Number of Questions</label>
+            <input type="number" id="tm-count" class="text-input" min="1" max="100" value="20" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="tm-time-sec">Time Limit Per Question (sec)</label>
+            <input type="number" id="tm-time-sec" class="text-input" min="0" max="600" value="45" />
+          </div>
+        </div>
+
+        <div class="field-row-2">
+          <div class="field-group">
+            <label class="field-label" for="tm-qtype">Question Format Filter</label>
+            <select id="tm-qtype" class="select-input">
+              <option value="all">All Question Formats</option>
+              <option value="qc">Quantitative Comparison Only</option>
+              <option value="single_choice">Multiple Choice Only</option>
+              <option value="numeric_all">Numeric &amp; Fraction Entry Only</option>
+              <option value="tc_se">Text Completion &amp; Sentence Equivalence</option>
+              <option value="rc">Reading Comprehension Only</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="tm-feedback">Feedback Mode</label>
+            <select id="tm-feedback" class="select-input">
+              <option value="instant">Instant Solution After Each Question</option>
+              <option value="end">Exam Sprint (Full Review at End)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span class="stat-sub" id="tm-summary">Select topics to assemble your custom test</span>
+        <div class="modal-footer-right">
+          <button type="button" id="tm-cancel" class="btn btn-ghost">Cancel</button>
+          <button type="submit" id="tm-start-btn" class="btn btn-primary">Generate &amp; Start Test →</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- MODAL: ADMIN PASSCODE PROMPT -->
+  <dialog id="admin-auth-dialog" class="modal-dialog" style="max-width:400px;">
+    <form id="admin-auth-form" class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="exam-chapter-badge">Owner Access</span>
+          <h3>Admin Dashboard</h3>
+        </div>
+        <button type="button" id="admin-auth-close" class="icon-btn icon-btn-sm" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <label class="field-group">
+          <span class="field-label">Admin Passcode</span>
+          <input type="password" id="admin-passcode" class="text-input" placeholder="Enter admin passcode" required />
+        </label>
+        <p id="admin-auth-error" class="auth-error hidden"></p>
+      </div>
+      <div class="modal-footer">
+        <span class="stat-sub">Owner access only</span>
+        <button type="submit" class="btn btn-primary">Unlock →</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- MODAL: LAUNCH CHAPTER CONFIGURATION -->
+  <dialog id="setup-dialog" class="modal-dialog">
+    <form method="dialog" id="setup-form" class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="exam-chapter-badge" id="modal-ch-badge">Ch. 7</span>
+          <h3 id="modal-ch-title">Arithmetic</h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn icon-btn-sm" aria-label="Close setup">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="field-group">
+          <label class="field-label">Time Limit Per Question</label>
+          <div class="timer-picker-row">
+            <div class="preset-group segmented-control" id="modal-timer-presets">
+              <button type="button" class="chip-btn" data-sec="30">30s</button>
+              <button type="button" class="chip-btn active" data-sec="45">45s</button>
+              <button type="button" class="chip-btn" data-sec="60">60s</button>
+              <button type="button" class="chip-btn" data-sec="75">75s</button>
+              <button type="button" class="chip-btn" data-sec="90">90s</button>
+              <button type="button" class="chip-btn" data-sec="120">120s</button>
+              <button type="button" class="chip-btn" data-sec="0">Untimed</button>
+            </div>
+            <label class="custom-sec-box">
+              <input type="number" id="modal-time-sec" min="0" max="900" value="45" />
+              <span>sec</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-row-2">
+          <div class="field-group">
+            <label class="field-label" for="modal-timeout-mode">At 0:00</label>
+            <select id="modal-timeout-mode" class="select-input">
+              <option value="strict">Lock &amp; auto-submit (Strict pace)</option>
+              <option value="overtime">Count overtime (+0:01)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="modal-feedback-mode">Solutions</label>
+            <select id="modal-feedback-mode" class="select-input">
+              <option value="instant">Show solution after each question</option>
+              <option value="end">Continuous sprint (review at end)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label">Question Pool</label>
+          <div class="preset-group segmented-control" id="modal-filter-presets">
+            <button type="button" class="chip-btn active" data-qf="all">All (<span id="qf-cnt-all">0</span>)</button>
+            <button type="button" class="chip-btn" data-qf="unsolved">Unsolved (<span id="qf-cnt-unsolved">0</span>)</button>
+            <button type="button" class="chip-btn" data-qf="mistakes">Missed (<span id="qf-cnt-mistakes">0</span>)</button>
+            <button type="button" class="chip-btn" data-qf="flagged">Flagged (<span id="qf-cnt-flagged">0</span>)</button>
+            <button type="button" class="chip-btn" data-qf="range">Range</button>
+          </div>
+
+          <div id="range-inputs" class="range-inputs hidden">
+            <label>From <input type="number" id="range-from" min="1" value="1" /></label>
+            <label>To <input type="number" id="range-to" min="1" value="20" /></label>
+          </div>
+
+          <div class="options-row">
+            <label class="checkbox-inline">
+              <input type="checkbox" id="modal-limit-20" />
+              <span>Limit to 20 questions</span>
+            </label>
+            <label class="checkbox-inline">
+              <input type="checkbox" id="modal-shuffle" />
+              <span>Shuffle order</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="btn-reset-chapter" class="btn btn-ghost btn-sm danger-text">Reset History</button>
+        <div class="modal-footer-right">
+          <button type="button" id="modal-cancel" class="btn btn-ghost">Cancel</button>
+          <button type="submit" id="modal-start-btn" class="btn btn-primary">Start Practice →</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- MODAL: QUESTION NAVIGATOR PALETTE -->
+  <dialog id="palette-dialog" class="modal-dialog palette-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Jump to Problem</h3>
+        <button type="button" id="palette-close" class="icon-btn icon-btn-sm" aria-label="Close navigator">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="palette-grid" class="palette-grid"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- FLOATING ETS-STYLE GRE CALCULATOR -->
+  <aside id="calc-widget" class="calc-widget hidden" aria-label="GRE On-Screen Calculator">
+    <div class="calc-header" id="calc-drag-handle">
+      <span>Calculator</span>
+      <button type="button" id="calc-close" class="calc-close-btn" aria-label="Close calculator">✕</button>
+    </div>
+    <div class="calc-display-wrap">
+      <span id="calc-mem-indicator" class="calc-mem-ind"></span>
+      <input type="text" id="calc-display" class="calc-display" value="0" readonly aria-label="Calculator display" />
+    </div>
+    <div class="calc-keys" id="calc-keys">
+      <button type="button" data-ck="MR">MR</button>
+      <button type="button" data-ck="MC">MC</button>
+      <button type="button" data-ck="M+">M+</button>
+      <button type="button" data-ck="(">(</button>
+      <button type="button" data-ck=")">)</button>
+
+      <button type="button" data-ck="7">7</button>
+      <button type="button" data-ck="8">8</button>
+      <button type="button" data-ck="9">9</button>
+      <button type="button" data-ck="/" class="op">÷</button>
+      <button type="button" data-ck="C" class="danger">C</button>
+
+      <button type="button" data-ck="4">4</button>
+      <button type="button" data-ck="5">5</button>
+      <button type="button" data-ck="6">6</button>
+      <button type="button" data-ck="*" class="op">×</button>
+      <button type="button" data-ck="CE" class="danger">CE</button>
+
+      <button type="button" data-ck="1">1</button>
+      <button type="button" data-ck="2">2</button>
+      <button type="button" data-ck="3">3</button>
+      <button type="button" data-ck="-" class="op">−</button>
+      <button type="button" data-ck="sqrt" class="op">√</button>
+
+      <button type="button" data-ck="±">±</button>
+      <button type="button" data-ck="0">0</button>
+      <button type="button" data-ck=".">.</button>
+      <button type="button" data-ck="+" class="op">+</button>
+      <button type="button" data-ck="=" class="eq">=</button>
+    </div>
+    <button type="button" id="calc-transfer" class="calc-transfer-btn">Transfer to Answer</button>
+  </aside>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

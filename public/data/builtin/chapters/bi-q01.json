@@ -1,0 +1,1551 @@
+{
+  "id": "bi-q01",
+  "numberLabel": "Quant 1",
+  "title": "Arithmetic & Order of Operations",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">59 − (19 − 9)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">59 − 19 − 9</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 59 − (10) = <strong>49</strong>. Quantity B = 40 − 9 = <strong>31</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>28 − 3(5 − 12) + 4<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 65.0,
+        "display": "65"
+      },
+      "explanationHtml": "<strong>65.</strong> Parentheses first: (5 − 12) = -7. Multiply: −3(-7) = 21. Exponent: 4<sup>2</sup> = 16. Total = 28 + 21 + 16 = <strong>65</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −108 to 110, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 219.0,
+        "display": "219"
+      },
+      "explanationHtml": "<strong>219.</strong> All integers from −108 to +108 cancel out to 0. Only 109, 110 remain, summing to <strong>219</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">101</span><span class=\"mden\">4</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "4"
+        },
+        {
+          "id": "D",
+          "label": "5"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 101 / 4 = <strong>25.25</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 20% off orders of 6 or more. Both sell the item for $4.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 80% = <strong>$19.20</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 3 inches are needed to cover a square floor measuring 4 feet by 4 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "16"
+        },
+        {
+          "id": "B",
+          "label": "128"
+        },
+        {
+          "id": "C",
+          "label": "256"
+        },
+        {
+          "id": "D",
+          "label": "257"
+        },
+        {
+          "id": "E",
+          "label": "512"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">32 − (29 − 5)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">32 − 29 − 5</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 32 − (24) = <strong>8</strong>. Quantity B = 3 − 5 = <strong>-2</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>17 − 6(6 − 14) + 4<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 81.0,
+        "display": "81"
+      },
+      "explanationHtml": "<strong>81.</strong> Parentheses first: (6 − 14) = -8. Multiply: −6(-8) = 48. Exponent: 4<sup>2</sup> = 16. Total = 17 + 48 + 16 = <strong>81</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −95 to 96, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 96.0,
+        "display": "96"
+      },
+      "explanationHtml": "<strong>96.</strong> All integers from −95 to +95 cancel out to 0. Only 96 remain, summing to <strong>96</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">156</span><span class=\"mden\">5</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "8"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 156 / 5 = <strong>31.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 25% off orders of 6 or more. Both sell the item for $4.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 75% = <strong>$18.00</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 12 inches are needed to cover a square floor measuring 4 feet by 4 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "8"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "17"
+        },
+        {
+          "id": "E",
+          "label": "32"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/12 = 4 tiles fit. Total = 4<sup>2</sup> = <strong>16</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">30 − (17 − 5)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">30 − 17 − 5</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 30 − (12) = <strong>18</strong>. Quantity B = 13 − 5 = <strong>8</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>11 − 4(3 − 11) + 2<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 47.0,
+        "display": "47"
+      },
+      "explanationHtml": "<strong>47.</strong> Parentheses first: (3 − 11) = -8. Multiply: −4(-8) = 32. Exponent: 2<sup>2</sup> = 4. Total = 11 + 32 + 4 = <strong>47</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −182 to 183, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 183.0,
+        "display": "183"
+      },
+      "explanationHtml": "<strong>183.</strong> All integers from −182 to +182 cancel out to 0. Only 183 remain, summing to <strong>183</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">90</span><span class=\"mden\">4</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "7"
+        },
+        {
+          "id": "D",
+          "label": "8"
+        },
+        {
+          "id": "E",
+          "label": "10"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 90 / 4 = <strong>22.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 4, get 1 free.” Store B offers 15% off orders of 5 or more. Both sell the item for $5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 5 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 5 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 85% = <strong>$21.25</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 6 inches are needed to cover a square floor measuring 5 feet by 5 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "25"
+        },
+        {
+          "id": "C",
+          "label": "50"
+        },
+        {
+          "id": "D",
+          "label": "100"
+        },
+        {
+          "id": "E",
+          "label": "200"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 5 ft = 60 in. Along each edge, 60/6 = 10 tiles fit. Total = 10<sup>2</sup> = <strong>100</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">31 − (35 − 5)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 − 35 − 5</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 31 − (30) = <strong>1</strong>. Quantity B = -4 − 5 = <strong>-9</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>28 − 3(2 − 10) + 3<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 61.0,
+        "display": "61"
+      },
+      "explanationHtml": "<strong>61.</strong> Parentheses first: (2 − 10) = -8. Multiply: −3(-8) = 24. Exponent: 3<sup>2</sup> = 9. Total = 28 + 24 + 9 = <strong>61</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −250 to 253, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 756.0,
+        "display": "756"
+      },
+      "explanationHtml": "<strong>756.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252, 253 remain, summing to <strong>756</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">181</span><span class=\"mden\">5</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "8"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 181 / 5 = <strong>36.20</strong>. Tens digit = 3, tenths digit = 2; sum = 3 + 2 = <strong>5</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 20% off orders of 6 or more. Both sell the item for $3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $3 = <strong>$15.00</strong>. Store B: 6 × $3 × 80% = <strong>$14.40</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 6 inches are needed to cover a square floor measuring 9 feet by 9 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "18"
+        },
+        {
+          "id": "B",
+          "label": "81"
+        },
+        {
+          "id": "C",
+          "label": "162"
+        },
+        {
+          "id": "D",
+          "label": "324"
+        },
+        {
+          "id": "E",
+          "label": "648"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/6 = 18 tiles fit. Total = 18<sup>2</sup> = <strong>324</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">64 − (22 − 16)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">64 − 22 − 16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 64 − (6) = <strong>58</strong>. Quantity B = 42 − 16 = <strong>26</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>29 − 4(8 − 10) + 4<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 53.0,
+        "display": "53"
+      },
+      "explanationHtml": "<strong>53.</strong> Parentheses first: (8 − 10) = -2. Multiply: −4(-2) = 8. Exponent: 4<sup>2</sup> = 16. Total = 29 + 8 + 16 = <strong>53</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −141 to 143, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 285.0,
+        "display": "285"
+      },
+      "explanationHtml": "<strong>285.</strong> All integers from −141 to +141 cancel out to 0. Only 142, 143 remain, summing to <strong>285</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">430</span><span class=\"mden\">20</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "7"
+        },
+        {
+          "id": "D",
+          "label": "8"
+        },
+        {
+          "id": "E",
+          "label": "10"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 430 / 20 = <strong>21.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 4, get 1 free.” Store B offers 25% off orders of 5 or more. Both sell the item for $3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 5 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 5 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 4 × $3 = <strong>$12.00</strong>. Store B: 5 × $3 × 75% = <strong>$11.25</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 3 inches are needed to cover a square floor measuring 9 feet by 9 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "36"
+        },
+        {
+          "id": "B",
+          "label": "81"
+        },
+        {
+          "id": "C",
+          "label": "648"
+        },
+        {
+          "id": "D",
+          "label": "1296"
+        },
+        {
+          "id": "E",
+          "label": "2592"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 9 ft = 108 in. Along each edge, 108/3 = 36 tiles fit. Total = 36<sup>2</sup> = <strong>1296</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">40 − (19 − 6)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">40 − 19 − 6</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 40 − (13) = <strong>27</strong>. Quantity B = 21 − 6 = <strong>15</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>26 − 3(6 − 9) + 4<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 51.0,
+        "display": "51"
+      },
+      "explanationHtml": "<strong>51.</strong> Parentheses first: (6 − 9) = -3. Multiply: −3(-3) = 9. Exponent: 4<sup>2</sup> = 16. Total = 26 + 9 + 16 = <strong>51</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −168 to 170, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 339.0,
+        "display": "339"
+      },
+      "explanationHtml": "<strong>339.</strong> All integers from −168 to +168 cancel out to 0. Only 169, 170 remain, summing to <strong>339</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">390</span><span class=\"mden\">20</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "7"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 390 / 20 = <strong>19.50</strong>. Tens digit = 1, tenths digit = 5; sum = 1 + 5 = <strong>6</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 20% off orders of 6 or more. Both sell the item for $5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 80% = <strong>$24.00</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 12 inches are needed to cover a square floor measuring 9 feet by 9 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9"
+        },
+        {
+          "id": "B",
+          "label": "40"
+        },
+        {
+          "id": "C",
+          "label": "81"
+        },
+        {
+          "id": "D",
+          "label": "82"
+        },
+        {
+          "id": "E",
+          "label": "162"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 9 ft = 108 in. Along each edge, 108/12 = 9 tiles fit. Total = 9<sup>2</sup> = <strong>81</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">44 − (18 − 8)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">44 − 18 − 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 44 − (10) = <strong>34</strong>. Quantity B = 26 − 8 = <strong>18</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>15 − 3(4 − 14) + 4<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 61.0,
+        "display": "61"
+      },
+      "explanationHtml": "<strong>61.</strong> Parentheses first: (4 − 14) = -10. Multiply: −3(-10) = 30. Exponent: 4<sup>2</sup> = 16. Total = 15 + 30 + 16 = <strong>61</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −134 to 136, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 271.0,
+        "display": "271"
+      },
+      "explanationHtml": "<strong>271.</strong> All integers from −134 to +134 cancel out to 0. Only 135, 136 remain, summing to <strong>271</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">131</span><span class=\"mden\">5</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "4"
+        },
+        {
+          "id": "D",
+          "label": "5"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 131 / 5 = <strong>26.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 4, get 1 free.” Store B offers 25% off orders of 5 or more. Both sell the item for $5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 5 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 5 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 4 × $5 = <strong>$20.00</strong>. Store B: 5 × $5 × 75% = <strong>$18.75</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 3 inches are needed to cover a square floor measuring 4 feet by 4 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "16"
+        },
+        {
+          "id": "B",
+          "label": "128"
+        },
+        {
+          "id": "C",
+          "label": "256"
+        },
+        {
+          "id": "D",
+          "label": "257"
+        },
+        {
+          "id": "E",
+          "label": "512"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 4 ft = 48 in. Along each edge, 48/3 = 16 tiles fit. Total = 16<sup>2</sup> = <strong>256</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">81 − (29 − 11)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">81 − 29 − 11</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 81 − (18) = <strong>63</strong>. Quantity B = 52 − 11 = <strong>41</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>26 − 2(5 − 9) + 3<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 43.0,
+        "display": "43"
+      },
+      "explanationHtml": "<strong>43.</strong> Parentheses first: (5 − 9) = -4. Multiply: −2(-4) = 8. Exponent: 3<sup>2</sup> = 9. Total = 26 + 8 + 9 = <strong>43</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −250 to 252, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 503.0,
+        "display": "503"
+      },
+      "explanationHtml": "<strong>503.</strong> All integers from −250 to +250 cancel out to 0. Only 251, 252 remain, summing to <strong>503</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">470</span><span class=\"mden\">20</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "7"
+        },
+        {
+          "id": "D",
+          "label": "8"
+        },
+        {
+          "id": "E",
+          "label": "10"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 470 / 20 = <strong>23.50</strong>. Tens digit = 2, tenths digit = 5; sum = 2 + 5 = <strong>7</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 15% off orders of 6 or more. Both sell the item for $4.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Store A: 5 × $4 = <strong>$20.00</strong>. Store B: 6 × $4 × 85% = <strong>$20.40</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 8 inches are needed to cover a square floor measuring 10 feet by 10 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "15"
+        },
+        {
+          "id": "B",
+          "label": "100"
+        },
+        {
+          "id": "C",
+          "label": "112"
+        },
+        {
+          "id": "D",
+          "label": "225"
+        },
+        {
+          "id": "E",
+          "label": "450"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 10 ft = 120 in. Along each edge, 120/8 = 15 tiles fit. Total = 15<sup>2</sup> = <strong>225</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">38 − (25 − 18)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">38 − 25 − 18</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 38 − (7) = <strong>31</strong>. Quantity B = 13 − 18 = <strong>-5</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>20 − 4(2 − 15) + 3<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 81.0,
+        "display": "81"
+      },
+      "explanationHtml": "<strong>81.</strong> Parentheses first: (2 − 15) = -13. Multiply: −4(-13) = 52. Exponent: 3<sup>2</sup> = 9. Total = 20 + 52 + 9 = <strong>81</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −152 to 155, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 462.0,
+        "display": "462"
+      },
+      "explanationHtml": "<strong>462.</strong> All integers from −152 to +152 cancel out to 0. Only 153, 154, 155 remain, summing to <strong>462</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">81</span><span class=\"mden\">5</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "3"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "6"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 81 / 5 = <strong>16.20</strong>. Tens digit = 1, tenths digit = 2; sum = 1 + 2 = <strong>3</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 5, get 1 free.” Store B offers 25% off orders of 6 or more. Both sell the item for $5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 6 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 6 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Store A: 5 × $5 = <strong>$25.00</strong>. Store B: 6 × $5 × 75% = <strong>$22.50</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 3 inches are needed to cover a square floor measuring 6 feet by 6 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "24"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "288"
+        },
+        {
+          "id": "D",
+          "label": "576"
+        },
+        {
+          "id": "E",
+          "label": "1152"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 6 ft = 72 in. Along each edge, 72/3 = 24 tiles fit. Total = 24<sup>2</sup> = <strong>576</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">29 − (27 − 7)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">29 − 27 − 7</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = 29 − (20) = <strong>9</strong>. Quantity B = 2 − 7 = <strong>-5</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Evaluate <code>21 − 2(3 − 12) + 2<sup>2</sup></code>.</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 43.0,
+        "display": "43"
+      },
+      "explanationHtml": "<strong>43.</strong> Parentheses first: (3 − 12) = -9. Multiply: −2(-9) = 18. Exponent: 2<sup>2</sup> = 4. Total = 21 + 18 + 4 = <strong>43</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>What is the sum of all integers from −99 to 101, inclusive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 201.0,
+        "display": "201"
+      },
+      "explanationHtml": "<strong>201.</strong> All integers from −99 to +99 cancel out to 0. Only 100, 101 remain, summing to <strong>201</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the tens digit and the tenths digit of <span class=\"mfrac\"><span class=\"mnum\">136</span><span class=\"mden\">5</span></span>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "4"
+        },
+        {
+          "id": "D",
+          "label": "5"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> 136 / 5 = <strong>27.20</strong>. Tens digit = 2, tenths digit = 2; sum = 2 + 2 = <strong>4</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Store A offers “buy 3, get 1 free.” Store B offers 25% off orders of 4 or more. Both sell the item for $5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Cost of 4 items at Store A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Cost of 4 items at Store B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Store A: 3 × $5 = <strong>$15.00</strong>. Store B: 4 × $5 × 75% = <strong>$15.00</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>How many square tiles of side 6 inches are needed to cover a square floor measuring 7 feet by 7 feet? (1 foot = 12 inches)</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14"
+        },
+        {
+          "id": "B",
+          "label": "49"
+        },
+        {
+          "id": "C",
+          "label": "98"
+        },
+        {
+          "id": "D",
+          "label": "196"
+        },
+        {
+          "id": "E",
+          "label": "392"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> 7 ft = 84 in. Along each edge, 84/6 = 14 tiles fit. Total = 14<sup>2</sup> = <strong>196</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

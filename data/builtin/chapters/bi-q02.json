@@ -1,0 +1,1703 @@
+{
+  "id": "bi-q02",
+  "numberLabel": "Quant 2",
+  "title": "Fractions, Decimals & Repeating Decimals",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">9</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">8</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> + <span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">7</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.9642857142857143,
+        "fraction": [
+          27,
+          28
+        ],
+        "display": "27/28"
+      },
+      "explanationHtml": "<strong>27/28.</strong> Common denominator 28: (7 + 20) / 28 = <strong>27/28</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.074 × 4000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.74 × 400 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>296</strong>. Quantity B = <strong>295</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 60-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "22"
+        },
+        {
+          "id": "B",
+          "label": "26"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "34"
+        },
+        {
+          "id": "E",
+          "label": "47"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 60 × (13/30) = <strong>26 km</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>13</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.13</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.1313… = 13/99 &gt; 13/100 = 0.13. Quantity A is greater.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">10</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">8</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×8 = 40 vs 2×10 = 20. Thus 1/2 vs 1/4.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">4</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.8333333333333334,
+        "fraction": [
+          5,
+          6
+        ],
+        "display": "5/6"
+      },
+      "explanationHtml": "<strong>5/6.</strong> Common denominator 12: (4 + 6) / 12 = <strong>5/6</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.56 × 400</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">5.6 × 40 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>224</strong>. Quantity B = <strong>224</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 48-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "12"
+        },
+        {
+          "id": "B",
+          "label": "16"
+        },
+        {
+          "id": "C",
+          "label": "20"
+        },
+        {
+          "id": "D",
+          "label": "31"
+        },
+        {
+          "id": "E",
+          "label": "40"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/4 = 13/20. Remaining fraction = 7/20. Remaining distance = 48 × (7/20) = <strong>16 km</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>62</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.62</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">10</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">11</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×11 = 55 vs 4×10 = 40. Thus 1/2 vs 4/11.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.9166666666666666,
+        "fraction": [
+          11,
+          12
+        ],
+        "display": "11/12"
+      },
+      "explanationHtml": "<strong>11/12.</strong> Common denominator 12: (8 + 3) / 12 = <strong>11/12</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.54 × 500</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">5.4 × 50 + 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Quantity A = <strong>270</strong>. Quantity B = <strong>271</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> of a 120-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "56"
+        },
+        {
+          "id": "B",
+          "label": "60"
+        },
+        {
+          "id": "C",
+          "label": "61"
+        },
+        {
+          "id": "D",
+          "label": "64"
+        },
+        {
+          "id": "E",
+          "label": "90"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/4 + 1/4 = 1/2. Remaining fraction = 1/2. Remaining distance = 120 × (1/2) = <strong>60 km</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>62</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.62</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.6262… = 62/99 &gt; 62/100 = 0.62. Quantity A is greater.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">11</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">6</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 5×11 = 55. Thus 1/11 vs 5/6.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> + <span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">6</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.2333333333333334,
+        "fraction": [
+          37,
+          30
+        ],
+        "display": "37/30"
+      },
+      "explanationHtml": "<strong>37/30.</strong> Common denominator 30: (12 + 25) / 30 = <strong>37/30</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.039 × 2000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.39 × 200</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>78</strong>. Quantity B = <strong>78</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 72-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "31"
+        },
+        {
+          "id": "C",
+          "label": "35"
+        },
+        {
+          "id": "D",
+          "label": "40"
+        },
+        {
+          "id": "E",
+          "label": "57"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>31</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.31</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">10</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">11</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 3×11 = 33 vs 2×10 = 20. Thus 3/10 vs 2/11.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">4</span></span> + <span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">5</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.55,
+        "fraction": [
+          31,
+          20
+        ],
+        "display": "31/20"
+      },
+      "explanationHtml": "<strong>31/20.</strong> Common denominator 20: (15 + 16) / 20 = <strong>31/20</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">4 × 80</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">40 × 8 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>320</strong>. Quantity B = <strong>319</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 72-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "31"
+        },
+        {
+          "id": "C",
+          "label": "35"
+        },
+        {
+          "id": "D",
+          "label": "40"
+        },
+        {
+          "id": "E",
+          "label": "57"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>23</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.23</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.2323… = 23/99 &gt; 23/100 = 0.23. Quantity A is greater.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">6</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">6</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 3×6 = 18 vs 2×6 = 12. Thus 1/2 vs 1/3.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">5</span></span> + <span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">6</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.4666666666666666,
+        "fraction": [
+          22,
+          15
+        ],
+        "display": "22/15"
+      },
+      "explanationHtml": "<strong>22/15.</strong> Common denominator 30: (24 + 20) / 30 = <strong>22/15</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.17 × 200</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1.7 × 20</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>34</strong>. Quantity B = <strong>34</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 48-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "8"
+        },
+        {
+          "id": "B",
+          "label": "12"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "35"
+        },
+        {
+          "id": "E",
+          "label": "42"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 48 × (4/15) = <strong>12 km</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>57</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.57</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.5757… = 57/99 &gt; 57/100 = 0.57. Quantity A is greater.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">11</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">9</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 3×9 = 27 vs 3×11 = 33. Thus 3/11 vs 1/3.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">4</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.0833333333333333,
+        "fraction": [
+          13,
+          12
+        ],
+        "display": "13/12"
+      },
+      "explanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.028 × 2000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.28 × 200 + 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Quantity A = <strong>56</strong>. Quantity B = <strong>57</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 90-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "35"
+        },
+        {
+          "id": "B",
+          "label": "39"
+        },
+        {
+          "id": "C",
+          "label": "43"
+        },
+        {
+          "id": "D",
+          "label": "51"
+        },
+        {
+          "id": "E",
+          "label": "71"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 90 × (13/30) = <strong>39 km</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>31</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.31</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.3131… = 31/99 &gt; 31/100 = 0.31. Quantity A is greater.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">9</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">8</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 5×8 = 40 vs 5×9 = 45. Thus 5/9 vs 5/8.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">8</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.2916666666666667,
+        "fraction": [
+          31,
+          24
+        ],
+        "display": "31/24"
+      },
+      "explanationHtml": "<strong>31/24.</strong> Common denominator 24: (16 + 15) / 24 = <strong>31/24</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.058 × 4000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.58 × 400 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>232</strong>. Quantity B = <strong>232</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of a 36-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "11"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "19"
+        },
+        {
+          "id": "D",
+          "label": "21"
+        },
+        {
+          "id": "E",
+          "label": "29"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 36 × (5/12) = <strong>15 km</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>21</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.21</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.2121… = 21/99 &gt; 21/100 = 0.21. Quantity A is greater.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">7</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">7</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 4×7 = 28 vs 3×7 = 21. Thus 4/7 vs 3/7.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">4</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.0833333333333333,
+        "fraction": [
+          13,
+          12
+        ],
+        "display": "13/12"
+      },
+      "explanationHtml": "<strong>13/12.</strong> Common denominator 12: (4 + 9) / 12 = <strong>13/12</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.038 × 2000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.38 × 200 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>76</strong>. Quantity B = <strong>75</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of a 48-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "16"
+        },
+        {
+          "id": "B",
+          "label": "20"
+        },
+        {
+          "id": "C",
+          "label": "24"
+        },
+        {
+          "id": "D",
+          "label": "28"
+        },
+        {
+          "id": "E",
+          "label": "38"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/4 = 7/12. Remaining fraction = 5/12. Remaining distance = 48 × (5/12) = <strong>20 km</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>42</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.42</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.4242… = 42/99 &gt; 42/100 = 0.42. Quantity A is greater.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">8</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">6</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 1×6 = 6 vs 4×8 = 32. Thus 1/8 vs 2/3.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">4</span></span> + <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.9,
+        "fraction": [
+          9,
+          10
+        ],
+        "display": "9/10"
+      },
+      "explanationHtml": "<strong>9/10.</strong> Common denominator 20: (10 + 8) / 20 = <strong>9/10</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">1.5 × 50</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 × 5</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>75</strong>. Quantity B = <strong>75</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 72-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "31"
+        },
+        {
+          "id": "C",
+          "label": "35"
+        },
+        {
+          "id": "D",
+          "label": "40"
+        },
+        {
+          "id": "E",
+          "label": "57"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/6 = 17/30. Remaining fraction = 13/30. Remaining distance = 72 × (13/30) = <strong>31 km</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>74</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.74</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">7</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">10</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Cross-multiply: 5×10 = 50 vs 3×7 = 21. Thus 5/7 vs 3/10.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">4</span></span> + <span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">7</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.4642857142857142,
+        "fraction": [
+          41,
+          28
+        ],
+        "display": "41/28"
+      },
+      "explanationHtml": "<strong>41/28.</strong> Common denominator 28: (21 + 20) / 28 = <strong>41/28</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.043 × 4000</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.43 × 400 − 1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Quantity A = <strong>172</strong>. Quantity B = <strong>171</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of a 90-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "26"
+        },
+        {
+          "id": "B",
+          "label": "30"
+        },
+        {
+          "id": "C",
+          "label": "34"
+        },
+        {
+          "id": "D",
+          "label": "60"
+        },
+        {
+          "id": "E",
+          "label": "75"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 1/3 + 1/3 = 2/3. Remaining fraction = 1/3. Remaining distance = 90 × (1/3) = <strong>30 km</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>76</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.76</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.7676… = 76/99 &gt; 76/100 = 0.76. Quantity A is greater.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">6</span></span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><span class=\"mfrac\"><span class=\"mnum\">5</span><span class=\"mden\">7</span></span></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Cross-multiply: 4×7 = 28 vs 5×6 = 30. Thus 2/3 vs 5/7.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Compute <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">3</span></span> + <span class=\"mfrac\"><span class=\"mnum\">7</span><span class=\"mden\">8</span></span>. <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.5416666666666667,
+        "fraction": [
+          37,
+          24
+        ],
+        "display": "37/24"
+      },
+      "explanationHtml": "<strong>37/24.</strong> Common denominator 24: (16 + 21) / 24 = <strong>37/24</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">7.4 × 50</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">74 × 5</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Quantity A = <strong>370</strong>. Quantity B = <strong>370</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A runner completes <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span> of a 120-kilometer trail on Day 1 and <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span> of the entire trail on Day 2. How many kilometers remain?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "28"
+        },
+        {
+          "id": "B",
+          "label": "32"
+        },
+        {
+          "id": "C",
+          "label": "36"
+        },
+        {
+          "id": "D",
+          "label": "88"
+        },
+        {
+          "id": "E",
+          "label": "104"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Completed fraction = 2/5 + 1/3 = 11/15. Remaining fraction = 4/15. Remaining distance = 120 × (4/15) = <strong>32 km</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A bar over digits indicates they repeat indefinitely.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">0.<span style='text-decoration:overline'>74</span></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">0.74</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> 0.7474… = 74/99 &gt; 74/100 = 0.74. Quantity A is greater.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

@@ -1,0 +1,1655 @@
+{
+  "id": "bi-q13",
+  "numberLabel": "Quant 13",
+  "title": "Standard Deviation & Normal Distribution",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 15 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (15) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 5. If every value in the dataset is multiplied by 4, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 5 = <strong>20</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 112 and standard deviation 6. A score of 124 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1.5"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "2.5"
+        },
+        {
+          "id": "D",
+          "label": "3"
+        },
+        {
+          "id": "E",
+          "label": "6"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (124 − 112) / 6 = 12/6 = <strong>2</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 65 and standard deviation 6:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 59 and 71</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {5, 5, 5, 15, 15, 15} and Set Y = {5, 7, 9, 11, 13, 15}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 36 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (36) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 6. If every value in the dataset is multiplied by 4, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "24"
+      },
+      "explanationHtml": "<strong>24.</strong> Multiplying every data point by 4 scales the standard deviation by |4|: 4 × 6 = <strong>24</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 101 and standard deviation 9. A score of 110 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (110 − 101) / 9 = 9/9 = <strong>1</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 78 and standard deviation 9:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 69 and 87</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {8, 8, 8, 23, 23, 23} and Set Y = {8, 11, 14, 17, 20, 23}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 22 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (22) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 5. If every value in the dataset is multiplied by 5, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 25.0,
+        "display": "25"
+      },
+      "explanationHtml": "<strong>25.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 5 = <strong>25</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 76 and standard deviation 7. A score of 83 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (83 − 76) / 7 = 7/7 = <strong>1</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 78 and standard deviation 6:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 72 and 84</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {11, 11, 11, 31, 31, 31} and Set Y = {11, 15, 19, 23, 27, 31}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 6 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (6) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 5. If every value in the dataset is multiplied by 2, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 5 = <strong>10</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 110 and standard deviation 6. A score of 128 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2.5"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "3.5"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "6"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (128 − 110) / 6 = 18/6 = <strong>3</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 60 and standard deviation 9:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 51 and 69</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {14, 14, 14, 39, 39, 39} and Set Y = {14, 19, 24, 29, 34, 39}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 25 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (25) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 4. If every value in the dataset is multiplied by 3, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 116 and standard deviation 12. A score of 140 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1.5"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "2.5"
+        },
+        {
+          "id": "D",
+          "label": "3"
+        },
+        {
+          "id": "E",
+          "label": "12"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (140 − 116) / 12 = 24/12 = <strong>2</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 54 and standard deviation 9:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 45 and 63</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {17, 17, 17, 27, 27, 27} and Set Y = {17, 19, 21, 23, 25, 27}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 38 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (38) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 4. If every value in the dataset is multiplied by 3, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 3 scales the standard deviation by |3|: 3 × 4 = <strong>12</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 89 and standard deviation 11. A score of 111 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1.5"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "2.5"
+        },
+        {
+          "id": "D",
+          "label": "3"
+        },
+        {
+          "id": "E",
+          "label": "11"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (111 − 89) / 11 = 22/11 = <strong>2</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 66 and standard deviation 6:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 60 and 72</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {20, 20, 20, 35, 35, 35} and Set Y = {20, 23, 26, 29, 32, 35}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 11 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (11) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 9. If every value in the dataset is multiplied by 5, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 45.0,
+        "display": "45"
+      },
+      "explanationHtml": "<strong>45.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 9 = <strong>45</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 107 and standard deviation 5. A score of 122 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2.5"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "3.5"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "5"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (122 − 107) / 5 = 15/5 = <strong>3</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 84 and standard deviation 10:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 74 and 94</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {23, 23, 23, 43, 43, 43} and Set Y = {23, 27, 31, 35, 39, 43}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 27 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (27) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 9. If every value in the dataset is multiplied by 2, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 85 and standard deviation 11. A score of 96 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "11"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (96 − 85) / 11 = 11/11 = <strong>1</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 71 and standard deviation 5:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 66 and 76</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {26, 26, 26, 51, 51, 51} and Set Y = {26, 31, 36, 41, 46, 51}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 21 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (21) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 6. If every value in the dataset is multiplied by 2, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 6 = <strong>12</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 70 and standard deviation 4. A score of 74 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (74 − 70) / 4 = 4/4 = <strong>1</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 74 and standard deviation 8:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 66 and 82</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {29, 29, 29, 39, 39, 39} and Set Y = {29, 31, 33, 35, 37, 39}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 33 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (33) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 8. If every value in the dataset is multiplied by 5, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 40.0,
+        "display": "40"
+      },
+      "explanationHtml": "<strong>40.</strong> Multiplying every data point by 5 scales the standard deviation by |5|: 5 × 8 = <strong>40</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 64 and standard deviation 11. A score of 75 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "11"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (75 − 64) / 11 = 11/11 = <strong>1</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 58 and standard deviation 6:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 52 and 64</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {32, 32, 32, 47, 47, 47} and Set Y = {32, 35, 38, 41, 44, 47}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 32 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (32) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 8. If every value in the dataset is multiplied by 2, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 16.0,
+        "display": "16"
+      },
+      "explanationHtml": "<strong>16.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 8 = <strong>16</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 98 and standard deviation 9. A score of 125 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2.5"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "3.5"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (125 − 98) / 9 = 27/9 = <strong>3</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 80 and standard deviation 10:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 70 and 90</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {35, 35, 35, 55, 55, 55} and Set Y = {35, 39, 43, 47, 51, 55}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set A = {4, 8, 12, 16, 20}. Set B is formed by adding 19 to every element of Set A.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Adding a constant (19) shifts all values equally without changing spread, so both sets have the exact same standard deviation.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A dataset has a standard deviation of 9. If every value in the dataset is multiplied by 2, what is the new standard deviation?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> Multiplying every data point by 2 scales the standard deviation by |2|: 2 × 9 = <strong>18</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A normal distribution has mean 80 and standard deviation 9. A score of 89 is how many standard deviations above the mean?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0.5"
+        },
+        {
+          "id": "B",
+          "label": "1"
+        },
+        {
+          "id": "C",
+          "label": "1.5"
+        },
+        {
+          "id": "D",
+          "label": "2"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>z</i> = (89 − 80) / 9 = 9/9 = <strong>1</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a normal distribution with mean 53 and standard deviation 5:</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Percent of values between 48 and 58</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65%</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> By the Empirical Rule, approximately <strong>68%</strong> of values lie within ±1 standard deviation of the mean, which is greater than 65%.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Set X = {38, 38, 38, 63, 63, 63} and Set Y = {38, 43, 48, 53, 58, 63}.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Standard deviation of Set X</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Standard deviation of Set Y</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Both sets share the same mean and range, but Set X's values lie at the extreme ends, giving a strictly larger standard deviation than Set Y.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

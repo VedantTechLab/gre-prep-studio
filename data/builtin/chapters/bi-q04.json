@@ -1,0 +1,1247 @@
+{
+  "id": "bi-q04",
+  "numberLabel": "Quant 4",
+  "title": "Ratios & Proportions",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 65 applicants, the ratio of domestic to international applicants is 2 : 3. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "13"
+        },
+        {
+          "id": "C",
+          "label": "14"
+        },
+        {
+          "id": "D",
+          "label": "26"
+        },
+        {
+          "id": "E",
+          "label": "39"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 65 / (2+3) = 13. Difference = (3 − 2) × 13 = <strong>13</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 45 members with a ratio of sophomores to juniors of 3 : 2. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<strong>9.</strong> Sophomores = 27, juniors = 18. Need 27 − 18 = <strong>9</strong> more juniors.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 4 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $88 is divided among three labs in the ratio 1 : 3 : 4. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 33.0,
+        "display": "$33"
+      },
+      "explanationHtml": "<strong>$33.</strong> Total parts = 8. One part = $11. Second lab receives 3 × $11 = <strong>$33</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 3 parts gravel to 1 parts cement. If 9 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Ratio = 1/3. Cement = 9 × (1/3) = <strong>3 kg</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 63 applicants, the ratio of domestic to international applicants is 3 : 4. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "9"
+        },
+        {
+          "id": "C",
+          "label": "18"
+        },
+        {
+          "id": "D",
+          "label": "27"
+        },
+        {
+          "id": "E",
+          "label": "36"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (3+4) = 9. Difference = (4 − 3) × 9 = <strong>9</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 72 members with a ratio of sophomores to juniors of 5 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> Sophomores = 45, juniors = 27. Need 45 − 27 = <strong>18</strong> more juniors.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 2 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 2) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 6. Compare 3 vs 6.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $48 is divided among three labs in the ratio 1 : 3 : 4. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "$18"
+      },
+      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $6. Second lab receives 3 × $6 = <strong>$18</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 4 parts gravel to 3 parts cement. If 20 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<strong>15.</strong> Ratio = 3/4. Cement = 20 × (3/4) = <strong>15 kg</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 112 applicants, the ratio of domestic to international applicants is 3 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14"
+        },
+        {
+          "id": "B",
+          "label": "28"
+        },
+        {
+          "id": "C",
+          "label": "29"
+        },
+        {
+          "id": "D",
+          "label": "42"
+        },
+        {
+          "id": "E",
+          "label": "70"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 112 / (3+5) = 14. Difference = (5 − 3) × 14 = <strong>28</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 60 members with a ratio of sophomores to juniors of 3 : 2. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Sophomores = 36, juniors = 24. Need 36 − 24 = <strong>12</strong> more juniors.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 2 : 3 and <i>b</i> : <i>c</i> = 2 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 2) = 6: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 6 : 9. Compare 4 vs 9.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $72 is divided among three labs in the ratio 1 : 2 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "$18"
+      },
+      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 2 parts gravel to 4 parts cement. If 8 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 16.0,
+        "display": "16"
+      },
+      "explanationHtml": "<strong>16.</strong> Ratio = 4/2. Cement = 8 × (4/2) = <strong>16 kg</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 25 applicants, the ratio of domestic to international applicants is 2 : 3. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "10"
+        },
+        {
+          "id": "E",
+          "label": "15"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 25 / (2+3) = 5. Difference = (3 − 2) × 5 = <strong>5</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 32 members with a ratio of sophomores to juniors of 5 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<strong>8.</strong> Sophomores = 20, juniors = 12. Need 20 − 12 = <strong>8</strong> more juniors.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 4 : 5 and <i>b</i> : <i>c</i> = 2 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(5, 2) = 10: <i>a</i> : <i>b</i> : <i>c</i> = 8 : 10 : 15. Compare 8 vs 15.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $60 is divided among three labs in the ratio 3 : 4 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "$20"
+      },
+      "explanationHtml": "<strong>$20.</strong> Total parts = 12. One part = $5. Second lab receives 4 × $5 = <strong>$20</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 4 parts gravel to 1 parts cement. If 16 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 120 applicants, the ratio of domestic to international applicants is 5 : 7. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "20"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "50"
+        },
+        {
+          "id": "E",
+          "label": "70"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 120 / (5+7) = 10. Difference = (7 − 5) × 10 = <strong>20</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 28 members with a ratio of sophomores to juniors of 5 : 2. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Sophomores = 20, juniors = 8. Need 20 − 8 = <strong>12</strong> more juniors.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 3 : 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(4, 3) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 9 : 12 : 20. Compare 9 vs 20.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $40 is divided among three labs in the ratio 2 : 3 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "$12"
+      },
+      "explanationHtml": "<strong>$12.</strong> Total parts = 10. One part = $4. Second lab receives 3 × $4 = <strong>$12</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 2 parts gravel to 1 parts cement. If 8 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 63 applicants, the ratio of domestic to international applicants is 4 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "7"
+        },
+        {
+          "id": "C",
+          "label": "14"
+        },
+        {
+          "id": "D",
+          "label": "28"
+        },
+        {
+          "id": "E",
+          "label": "35"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (4+5) = 7. Difference = (5 − 4) × 7 = <strong>7</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 88 members with a ratio of sophomores to juniors of 7 : 4. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "24"
+      },
+      "explanationHtml": "<strong>24.</strong> Sophomores = 56, juniors = 32. Need 56 − 32 = <strong>24</strong> more juniors.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 5 : 2.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(4, 5) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 15 : 20 : 8. Compare 15 vs 8.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $104 is divided among three labs in the ratio 1 : 2 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 26.0,
+        "display": "$26"
+      },
+      "explanationHtml": "<strong>$26.</strong> Total parts = 8. One part = $13. Second lab receives 2 × $13 = <strong>$26</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 2 parts gravel to 1 parts cement. If 8 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Ratio = 1/2. Cement = 8 × (1/2) = <strong>4 kg</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 35 applicants, the ratio of domestic to international applicants is 2 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "20"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 35 / (2+5) = 5. Difference = (5 − 2) × 5 = <strong>15</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 63 members with a ratio of sophomores to juniors of 4 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 5 : 3 and <i>b</i> : <i>c</i> = 4 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(3, 4) = 12: <i>a</i> : <i>b</i> : <i>c</i> = 20 : 12 : 9. Compare 20 vs 9.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $104 is divided among three labs in the ratio 1 : 3 : 4. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 39.0,
+        "display": "$39"
+      },
+      "explanationHtml": "<strong>$39.</strong> Total parts = 8. One part = $13. Second lab receives 3 × $13 = <strong>$39</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 3 parts gravel to 4 parts cement. If 21 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 28.0,
+        "display": "28"
+      },
+      "explanationHtml": "<strong>28.</strong> Ratio = 4/3. Cement = 21 × (4/3) = <strong>28 kg</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 135 applicants, the ratio of domestic to international applicants is 4 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "60"
+        },
+        {
+          "id": "E",
+          "label": "75"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 135 / (4+5) = 15. Difference = (5 − 4) × 15 = <strong>15</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 96 members with a ratio of sophomores to juniors of 5 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "24"
+      },
+      "explanationHtml": "<strong>24.</strong> Sophomores = 60, juniors = 36. Need 60 − 36 = <strong>24</strong> more juniors.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 4 : 5 and <i>b</i> : <i>c</i> = 5 : 2.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 5) = 5: <i>a</i> : <i>b</i> : <i>c</i> = 4 : 5 : 2. Compare 4 vs 2.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $72 is divided among three labs in the ratio 3 : 4 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "$24"
+      },
+      "explanationHtml": "<strong>$24.</strong> Total parts = 12. One part = $6. Second lab receives 4 × $6 = <strong>$24</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 2 parts gravel to 1 parts cement. If 12 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Ratio = 1/2. Cement = 12 × (1/2) = <strong>6 kg</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 45 applicants, the ratio of domestic to international applicants is 4 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "10"
+        },
+        {
+          "id": "D",
+          "label": "20"
+        },
+        {
+          "id": "E",
+          "label": "25"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 45 / (4+5) = 5. Difference = (5 − 4) × 5 = <strong>5</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 24 members with a ratio of sophomores to juniors of 5 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Sophomores = 15, juniors = 9. Need 15 − 9 = <strong>6</strong> more juniors.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 4 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $90 is divided among three labs in the ratio 2 : 3 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 27.0,
+        "display": "$27"
+      },
+      "explanationHtml": "<strong>$27.</strong> Total parts = 10. One part = $9. Second lab receives 3 × $9 = <strong>$27</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 5 parts gravel to 1 parts cement. If 20 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Ratio = 1/5. Cement = 20 × (1/5) = <strong>4 kg</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 77 applicants, the ratio of domestic to international applicants is 2 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "22"
+        },
+        {
+          "id": "B",
+          "label": "33"
+        },
+        {
+          "id": "C",
+          "label": "34"
+        },
+        {
+          "id": "D",
+          "label": "44"
+        },
+        {
+          "id": "E",
+          "label": "55"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 77 / (2+5) = 11. Difference = (5 − 2) × 11 = <strong>33</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 55 members with a ratio of sophomores to juniors of 3 : 2. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 11.0,
+        "display": "11"
+      },
+      "explanationHtml": "<strong>11.</strong> Sophomores = 33, juniors = 22. Need 33 − 22 = <strong>11</strong> more juniors.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 4 : 5 and <i>b</i> : <i>c</i> = 4 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Scale <i>b</i> to LCM(5, 4) = 20: <i>a</i> : <i>b</i> : <i>c</i> = 16 : 20 : 15. Compare 16 vs 15.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $72 is divided among three labs in the ratio 1 : 2 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "$18"
+      },
+      "explanationHtml": "<strong>$18.</strong> Total parts = 8. One part = $9. Second lab receives 2 × $9 = <strong>$18</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 4 parts gravel to 2 parts cement. If 28 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 14.0,
+        "display": "14"
+      },
+      "explanationHtml": "<strong>14.</strong> Ratio = 2/4. Cement = 28 × (2/4) = <strong>14 kg</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 63 applicants, the ratio of domestic to international applicants is 2 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "18"
+        },
+        {
+          "id": "B",
+          "label": "27"
+        },
+        {
+          "id": "C",
+          "label": "28"
+        },
+        {
+          "id": "D",
+          "label": "36"
+        },
+        {
+          "id": "E",
+          "label": "45"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 63 / (2+5) = 9. Difference = (5 − 2) × 9 = <strong>27</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 80 members with a ratio of sophomores to juniors of 5 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> Sophomores = 50, juniors = 30. Need 50 − 30 = <strong>20</strong> more juniors.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 3 : 4 and <i>b</i> : <i>c</i> = 4 : 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Scale <i>b</i> to LCM(4, 4) = 4: <i>a</i> : <i>b</i> : <i>c</i> = 3 : 4 : 3. Compare 3 vs 3.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $56 is divided among three labs in the ratio 1 : 3 : 4. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "$21"
+      },
+      "explanationHtml": "<strong>$21.</strong> Total parts = 8. One part = $7. Second lab receives 3 × $7 = <strong>$21</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 4 parts gravel to 1 parts cement. If 16 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Ratio = 1/4. Cement = 16 × (1/4) = <strong>4 kg</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a group of 120 applicants, the ratio of domestic to international applicants is 3 : 5. How many more international applicants than domestic applicants are there?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "15"
+        },
+        {
+          "id": "B",
+          "label": "30"
+        },
+        {
+          "id": "C",
+          "label": "31"
+        },
+        {
+          "id": "D",
+          "label": "45"
+        },
+        {
+          "id": "E",
+          "label": "75"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Multiplier = 120 / (3+5) = 15. Difference = (5 − 3) × 15 = <strong>30</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A club has 63 members with a ratio of sophomores to juniors of 4 : 3. How many juniors must join so the ratio becomes 1 : 1?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<strong>9.</strong> Sophomores = 36, juniors = 27. Need 36 − 27 = <strong>9</strong> more juniors.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i>, <i>b</i>, and <i>c</i> are positive. <i>a</i> : <i>b</i> = 2 : 3 and <i>b</i> : <i>c</i> = 3 : 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>c</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Scale <i>b</i> to LCM(3, 3) = 3: <i>a</i> : <i>b</i> : <i>c</i> = 2 : 3 : 5. Compare 2 vs 5.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A grant of $80 is divided among three labs in the ratio 2 : 3 : 5. How many dollars does the second lab receive?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "$24"
+      },
+      "explanationHtml": "<strong>$24.</strong> Total parts = 10. One part = $8. Second lab receives 3 × $8 = <strong>$24</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A concrete mix uses 5 parts gravel to 3 parts cement. If 20 kg of gravel are used, how many kg of cement are required?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 12.0,
+        "display": "12"
+      },
+      "explanationHtml": "<strong>12.</strong> Ratio = 3/5. Cement = 20 × (3/5) = <strong>12 kg</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

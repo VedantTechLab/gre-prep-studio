@@ -1,0 +1,1635 @@
+{
+  "id": "bi-q03",
+  "numberLabel": "Quant 3",
+  "title": "Percents & Percent Change",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 10% and then reduced by 10%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 25% of <i>n</i> is 65, what is 50% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 130.0,
+        "display": "130"
+      },
+      "explanationHtml": "<strong>130.</strong> 25% of <i>n</i> = 65 → <i>n</i> = 260. Then 50% of 260 = <strong>130</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 400 to 560. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "34%"
+        },
+        {
+          "id": "B",
+          "label": "37%"
+        },
+        {
+          "id": "C",
+          "label": "40%"
+        },
+        {
+          "id": "D",
+          "label": "44%"
+        },
+        {
+          "id": "E",
+          "label": "50%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (560 − 400) / 400 = 160/400 = <strong>40%</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A retailer buys an item for $180, marks it up by 60%, and then discounts it by 20%. What is the final sale price?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$220.00"
+        },
+        {
+          "id": "B",
+          "label": "$226.40"
+        },
+        {
+          "id": "C",
+          "label": "$230.40"
+        },
+        {
+          "id": "D",
+          "label": "$234.40"
+        },
+        {
+          "id": "E",
+          "label": "$288.00"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> $180 × 1.6 × 0.8 = <strong>$230.40</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 50% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">75% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 20% in Quarter 1 and then rises by 10% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "28%"
+        },
+        {
+          "id": "B",
+          "label": "30%"
+        },
+        {
+          "id": "C",
+          "label": "32%"
+        },
+        {
+          "id": "D",
+          "label": "33%"
+        },
+        {
+          "id": "E",
+          "label": "37%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 30% and then reduced by 30%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 25% of <i>n</i> is 95, what is 75% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 285.0,
+        "display": "285"
+      },
+      "explanationHtml": "<strong>285.</strong> 25% of <i>n</i> = 95 → <i>n</i> = 380. Then 75% of 380 = <strong>285</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 125 to 170. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30%"
+        },
+        {
+          "id": "B",
+          "label": "33%"
+        },
+        {
+          "id": "C",
+          "label": "36%"
+        },
+        {
+          "id": "D",
+          "label": "40%"
+        },
+        {
+          "id": "E",
+          "label": "46%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (170 − 125) / 125 = 45/125 = <strong>36%</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A retailer buys an item for $60, marks it up by 25%, and then discounts it by 10%. What is the final sale price?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$63.50"
+        },
+        {
+          "id": "B",
+          "label": "$67.50"
+        },
+        {
+          "id": "C",
+          "label": "$68.50"
+        },
+        {
+          "id": "D",
+          "label": "$71.50"
+        },
+        {
+          "id": "E",
+          "label": "$75.00"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> $60 × 1.25 × 0.9 = <strong>$67.50</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 20% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">60% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 60% of 120 = <strong>72</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 30% in Quarter 1 and then rises by 10% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "38%"
+        },
+        {
+          "id": "B",
+          "label": "39%"
+        },
+        {
+          "id": "C",
+          "label": "40%"
+        },
+        {
+          "id": "D",
+          "label": "43%"
+        },
+        {
+          "id": "E",
+          "label": "48%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 10% and then reduced by 10%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 25% of <i>n</i> is 70, what is 75% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 210.0,
+        "display": "210"
+      },
+      "explanationHtml": "<strong>210.</strong> 25% of <i>n</i> = 70 → <i>n</i> = 280. Then 75% of 280 = <strong>210</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 125 to 150. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14%"
+        },
+        {
+          "id": "B",
+          "label": "17%"
+        },
+        {
+          "id": "C",
+          "label": "20%"
+        },
+        {
+          "id": "D",
+          "label": "24%"
+        },
+        {
+          "id": "E",
+          "label": "30%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (150 − 125) / 125 = 25/125 = <strong>20%</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A retailer buys an item for $220, marks it up by 25%, and then discounts it by 10%. What is the final sale price?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$235.00"
+        },
+        {
+          "id": "B",
+          "label": "$243.50"
+        },
+        {
+          "id": "C",
+          "label": "$247.50"
+        },
+        {
+          "id": "D",
+          "label": "$251.50"
+        },
+        {
+          "id": "E",
+          "label": "$275.00"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> $220 × 1.25 × 0.9 = <strong>$247.50</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 50% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">75% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 75% of 150 = <strong>112.5</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 25% in Quarter 1 and then rises by 25% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "48%"
+        },
+        {
+          "id": "B",
+          "label": "50%"
+        },
+        {
+          "id": "C",
+          "label": "52.2%"
+        },
+        {
+          "id": "D",
+          "label": "56.2%"
+        },
+        {
+          "id": "E",
+          "label": "61.2%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 15% and then reduced by 15%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 40% of <i>n</i> is 88, what is 75% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 165.0,
+        "display": "165"
+      },
+      "explanationHtml": "<strong>165.</strong> 40% of <i>n</i> = 88 → <i>n</i> = 220. Then 75% of 220 = <strong>165</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 350 to 420. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14%"
+        },
+        {
+          "id": "B",
+          "label": "17%"
+        },
+        {
+          "id": "C",
+          "label": "20%"
+        },
+        {
+          "id": "D",
+          "label": "24%"
+        },
+        {
+          "id": "E",
+          "label": "30%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (420 − 350) / 350 = 70/350 = <strong>20%</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $120, marks it up by 25%, and then discounts the marked-up price by 10%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 135.0,
+        "display": "$135"
+      },
+      "explanationHtml": "<strong>$135.</strong> Marked up: $120 × 1.25 = $150. After 10% off: $150 × 0.9 = <strong>$135</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 60% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">75% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 75% of 160 = <strong>120</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 20% in Quarter 1 and then rises by 20% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "38%"
+        },
+        {
+          "id": "B",
+          "label": "40%"
+        },
+        {
+          "id": "C",
+          "label": "44%"
+        },
+        {
+          "id": "D",
+          "label": "45%"
+        },
+        {
+          "id": "E",
+          "label": "49%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.2 = 144, a net increase of <strong>44%</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 30% and then reduced by 30%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +30% → 130; −30% → 91, which is always less than 100.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 35% of <i>n</i> is 28, what is 75% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 60.0,
+        "display": "60"
+      },
+      "explanationHtml": "<strong>60.</strong> 35% of <i>n</i> = 28 → <i>n</i> = 80. Then 75% of 80 = <strong>60</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 450 to 522. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10%"
+        },
+        {
+          "id": "B",
+          "label": "13%"
+        },
+        {
+          "id": "C",
+          "label": "16%"
+        },
+        {
+          "id": "D",
+          "label": "20%"
+        },
+        {
+          "id": "E",
+          "label": "26%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (522 − 450) / 450 = 72/450 = <strong>16%</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $160, marks it up by 25%, and then discounts the marked-up price by 25%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 150.0,
+        "display": "$150"
+      },
+      "explanationHtml": "<strong>$150.</strong> Marked up: $160 × 1.25 = $200. After 25% off: $200 × 0.75 = <strong>$150</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 20% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">75% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 75% of 120 = <strong>90</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 25% in Quarter 1 and then rises by 25% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "48%"
+        },
+        {
+          "id": "B",
+          "label": "50%"
+        },
+        {
+          "id": "C",
+          "label": "52.2%"
+        },
+        {
+          "id": "D",
+          "label": "56.2%"
+        },
+        {
+          "id": "E",
+          "label": "61.2%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.25 = 156.2, a net increase of <strong>56.2%</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 15% and then reduced by 15%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +15% → 115; −15% → 97.75, which is always less than 100.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 20% of <i>n</i> is 16, what is 50% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 40.0,
+        "display": "40"
+      },
+      "explanationHtml": "<strong>40.</strong> 20% of <i>n</i> = 16 → <i>n</i> = 80. Then 50% of 80 = <strong>40</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 375 to 540. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "38%"
+        },
+        {
+          "id": "B",
+          "label": "41%"
+        },
+        {
+          "id": "C",
+          "label": "44%"
+        },
+        {
+          "id": "D",
+          "label": "48%"
+        },
+        {
+          "id": "E",
+          "label": "54%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (540 − 375) / 375 = 165/375 = <strong>44%</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A retailer buys an item for $80, marks it up by 80%, and then discounts it by 20%. What is the final sale price?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$111.20"
+        },
+        {
+          "id": "B",
+          "label": "$115.20"
+        },
+        {
+          "id": "C",
+          "label": "$119.20"
+        },
+        {
+          "id": "D",
+          "label": "$140.00"
+        },
+        {
+          "id": "E",
+          "label": "$144.00"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> $80 × 1.8 × 0.8 = <strong>$115.20</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 20% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">80% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 80% of 120 = <strong>96</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 30% in Quarter 1 and then rises by 10% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "38%"
+        },
+        {
+          "id": "B",
+          "label": "39%"
+        },
+        {
+          "id": "C",
+          "label": "40%"
+        },
+        {
+          "id": "D",
+          "label": "43%"
+        },
+        {
+          "id": "E",
+          "label": "48%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.3 × 1.1 = 143, a net increase of <strong>43%</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 10% and then reduced by 10%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 25% of <i>n</i> is 30, what is 120% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 144.0,
+        "display": "144"
+      },
+      "explanationHtml": "<strong>144.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 120% of 120 = <strong>144</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 350 to 476. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30%"
+        },
+        {
+          "id": "B",
+          "label": "33%"
+        },
+        {
+          "id": "C",
+          "label": "36%"
+        },
+        {
+          "id": "D",
+          "label": "40%"
+        },
+        {
+          "id": "E",
+          "label": "46%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (476 − 350) / 350 = 126/350 = <strong>36%</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $60, marks it up by 80%, and then discounts the marked-up price by 25%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 81.0,
+        "display": "$81"
+      },
+      "explanationHtml": "<strong>$81.</strong> Marked up: $60 × 1.8 = $108. After 25% off: $108 × 0.75 = <strong>$81</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 60% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">80% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 80% of 160 = <strong>128</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 25% in Quarter 1 and then rises by 20% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "43%"
+        },
+        {
+          "id": "B",
+          "label": "45%"
+        },
+        {
+          "id": "C",
+          "label": "46%"
+        },
+        {
+          "id": "D",
+          "label": "50%"
+        },
+        {
+          "id": "E",
+          "label": "55%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.25 × 1.2 = 150, a net increase of <strong>50%</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 40% and then reduced by 40%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +40% → 140; −40% → 84, which is always less than 100.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 15% of <i>n</i> is 48, what is 80% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 256.0,
+        "display": "256"
+      },
+      "explanationHtml": "<strong>256.</strong> 15% of <i>n</i> = 48 → <i>n</i> = 320. Then 80% of 320 = <strong>256</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 350 to 406. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10%"
+        },
+        {
+          "id": "B",
+          "label": "13%"
+        },
+        {
+          "id": "C",
+          "label": "16%"
+        },
+        {
+          "id": "D",
+          "label": "20%"
+        },
+        {
+          "id": "E",
+          "label": "26%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (406 − 350) / 350 = 56/350 = <strong>16%</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $200, marks it up by 50%, and then discounts the marked-up price by 20%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 240.0,
+        "display": "$240"
+      },
+      "explanationHtml": "<strong>$240.</strong> Marked up: $200 × 1.5 = $300. After 20% off: $300 × 0.8 = <strong>$240</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 60% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 160. Quantity B = 65% of 160 = <strong>104</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 10% in Quarter 1 and then rises by 25% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "33%"
+        },
+        {
+          "id": "B",
+          "label": "33.5%"
+        },
+        {
+          "id": "C",
+          "label": "35%"
+        },
+        {
+          "id": "D",
+          "label": "37.5%"
+        },
+        {
+          "id": "E",
+          "label": "42.5%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.1 × 1.25 = 137.5, a net increase of <strong>37.5%</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 10% and then reduced by 10%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +10% → 110; −10% → 99, which is always less than 100.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 45% of <i>n</i> is 63, what is 80% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 112.0,
+        "display": "112"
+      },
+      "explanationHtml": "<strong>112.</strong> 45% of <i>n</i> = 63 → <i>n</i> = 140. Then 80% of 140 = <strong>112</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 200 to 272. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30%"
+        },
+        {
+          "id": "B",
+          "label": "33%"
+        },
+        {
+          "id": "C",
+          "label": "36%"
+        },
+        {
+          "id": "D",
+          "label": "40%"
+        },
+        {
+          "id": "E",
+          "label": "46%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (272 − 200) / 200 = 72/200 = <strong>36%</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $80, marks it up by 75%, and then discounts the marked-up price by 10%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 126.0,
+        "display": "$126"
+      },
+      "explanationHtml": "<strong>$126.</strong> Marked up: $80 × 1.75 = $140. After 10% off: $140 × 0.9 = <strong>$126</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 20% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">65% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Let <i>y</i> = 100, so <i>x</i> = 120. Quantity B = 65% of 120 = <strong>78</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 20% in Quarter 1 and then rises by 25% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "43%"
+        },
+        {
+          "id": "B",
+          "label": "45%"
+        },
+        {
+          "id": "C",
+          "label": "46%"
+        },
+        {
+          "id": "D",
+          "label": "50%"
+        },
+        {
+          "id": "E",
+          "label": "55%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Start at 100: 100 × 1.2 × 1.25 = 150, a net increase of <strong>50%</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">An item's price is raised by 25% and then reduced by 25%.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Final price of the item</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Original price of the item</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Start at 100: +25% → 125; −25% → 93.75, which is always less than 100.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 25% of <i>n</i> is 30, what is 50% of <i>n</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 60.0,
+        "display": "60"
+      },
+      "explanationHtml": "<strong>60.</strong> 25% of <i>n</i> = 30 → <i>n</i> = 120. Then 50% of 120 = <strong>60</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Annual subscriptions rose from 175 to 245. What was the percent increase?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "34%"
+        },
+        {
+          "id": "B",
+          "label": "37%"
+        },
+        {
+          "id": "C",
+          "label": "40%"
+        },
+        {
+          "id": "D",
+          "label": "44%"
+        },
+        {
+          "id": "E",
+          "label": "50%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Percent increase = (245 − 175) / 175 = 70/175 = <strong>40%</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A retailer buys a coat for $220, marks it up by 50%, and then discounts the marked-up price by 10%. What is the final sale price, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 297.0,
+        "display": "$297"
+      },
+      "explanationHtml": "<strong>$297.</strong> Marked up: $220 × 1.5 = $330. After 10% off: $330 × 0.9 = <strong>$297</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>x</i> is 50% greater than <i>y</i>, and <i>y</i> &gt; 0.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>y</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">80% of <i>x</i></div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Let <i>y</i> = 100, so <i>x</i> = 150. Quantity B = 80% of 150 = <strong>120</strong> vs Quantity A = <strong>100</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A stock rises by 20% in Quarter 1 and then rises by 10% in Quarter 2. What is the net percent increase over both quarters?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "28%"
+        },
+        {
+          "id": "B",
+          "label": "30%"
+        },
+        {
+          "id": "C",
+          "label": "32%"
+        },
+        {
+          "id": "D",
+          "label": "33%"
+        },
+        {
+          "id": "E",
+          "label": "37%"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Start at 100: 100 × 1.2 × 1.1 = 132, a net increase of <strong>32%</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

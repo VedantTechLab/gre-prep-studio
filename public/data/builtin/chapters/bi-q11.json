@@ -1,0 +1,1907 @@
+{
+  "id": "bi-q11",
+  "numberLabel": "Quant 11",
+  "title": "Number Properties",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 1.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x + 2y + 1"
+        },
+        {
+          "id": "B",
+          "label": "2x + y"
+        },
+        {
+          "id": "C",
+          "label": "x^2 + 2y"
+        },
+        {
+          "id": "D",
+          "label": "xy + 2"
+        },
+        {
+          "id": "E",
+          "label": "(x + 1)(y + 1)"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>1</sup><i>q</i><sup>2</sup><i>r</i><sup>3</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>2</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 3 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">3!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×4, which is strictly greater than 1×2×…×3 = 3!. Quantity A is greater.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −2</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">4</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −2, |<i>a</i>| &gt; 2, so <i>a</i><sup>2</sup> &gt; 4. Quantity A is greater.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x + 4y + 1"
+        },
+        {
+          "id": "B",
+          "label": "xy + 4"
+        },
+        {
+          "id": "C",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "D",
+          "label": "4x + y"
+        },
+        {
+          "id": "E",
+          "label": "x^2 + 4y"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>3</sup><i>q</i><sup>2</sup><i>r</i><sup>1</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>2</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 4 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">4!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×5, which is strictly greater than 1×2×…×4 = 4!. Quantity A is greater.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −3</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">9</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −3, |<i>a</i>| &gt; 3, so <i>a</i><sup>2</sup> &gt; 9. Quantity A is greater.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "6x + y"
+        },
+        {
+          "id": "B",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "C",
+          "label": "xy + 6"
+        },
+        {
+          "id": "D",
+          "label": "x + 6y + 1"
+        },
+        {
+          "id": "E",
+          "label": "x^2 + 6y"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>3</sup><i>q</i><sup>4</sup><i>r</i><sup>5</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>4</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 5 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">5!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×6, which is strictly greater than 1×2×…×5 = 5!. Quantity A is greater.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −4</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −4, |<i>a</i>| &gt; 4, so <i>a</i><sup>2</sup> &gt; 16. Quantity A is greater.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 7.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x + 8y + 1"
+        },
+        {
+          "id": "B",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "C",
+          "label": "xy + 8"
+        },
+        {
+          "id": "D",
+          "label": "8x + y"
+        },
+        {
+          "id": "E",
+          "label": "x^2 + 8y"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>5</sup><i>q</i><sup>2</sup><i>r</i><sup>3</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>2</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 6 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">6!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×7, which is strictly greater than 1×2×…×6 = 6!. Quantity A is greater.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −5</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">25</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −5, |<i>a</i>| &gt; 5, so <i>a</i><sup>2</sup> &gt; 25. Quantity A is greater.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 9.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "xy + 10"
+        },
+        {
+          "id": "B",
+          "label": "10x + y"
+        },
+        {
+          "id": "C",
+          "label": "x^2 + 10y"
+        },
+        {
+          "id": "D",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "E",
+          "label": "x + 10y + 1"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>5</sup><i>q</i><sup>2</sup><i>r</i><sup>7</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>2</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 7 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×8, which is strictly greater than 1×2×…×7 = 7!. Quantity A is greater.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −6</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">36</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −6, |<i>a</i>| &gt; 6, so <i>a</i><sup>2</sup> &gt; 36. Quantity A is greater.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 11.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x + 12y + 1"
+        },
+        {
+          "id": "B",
+          "label": "x^2 + 12y"
+        },
+        {
+          "id": "C",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "D",
+          "label": "12x + y"
+        },
+        {
+          "id": "E",
+          "label": "xy + 12"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>3</sup><i>q</i><sup>6</sup><i>r</i><sup>5</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>6</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 8 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">8!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×9, which is strictly greater than 1×2×…×8 = 8!. Quantity A is greater.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −7</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">49</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −7, |<i>a</i>| &gt; 7, so <i>a</i><sup>2</sup> &gt; 49. Quantity A is greater.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 13.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "xy + 14"
+        },
+        {
+          "id": "B",
+          "label": "x + 14y + 1"
+        },
+        {
+          "id": "C",
+          "label": "x^2 + 14y"
+        },
+        {
+          "id": "D",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "E",
+          "label": "14x + y"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>5</sup><i>q</i><sup>4</sup><i>r</i><sup>3</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>4</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 9 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">9!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×10, which is strictly greater than 1×2×…×9 = 9!. Quantity A is greater.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −8</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">64</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −8, |<i>a</i>| &gt; 8, so <i>a</i><sup>2</sup> &gt; 64. Quantity A is greater.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 15.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "16x + y"
+        },
+        {
+          "id": "B",
+          "label": "x^2 + 16y"
+        },
+        {
+          "id": "C",
+          "label": "x + 16y + 1"
+        },
+        {
+          "id": "D",
+          "label": "xy + 16"
+        },
+        {
+          "id": "E",
+          "label": "(x + 1)(y + 1)"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>7</sup><i>q</i><sup>2</sup><i>r</i><sup>5</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>2</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 10 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">10!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×11, which is strictly greater than 1×2×…×10 = 10!. Quantity A is greater.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −9</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">81</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −9, |<i>a</i>| &gt; 9, so <i>a</i><sup>2</sup> &gt; 81. Quantity A is greater.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 17.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x^2 + 18y"
+        },
+        {
+          "id": "B",
+          "label": "xy + 18"
+        },
+        {
+          "id": "C",
+          "label": "x + 18y + 1"
+        },
+        {
+          "id": "D",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "E",
+          "label": "18x + y"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>1</sup><i>q</i><sup>4</sup><i>r</i><sup>5</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>4</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 11 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">11!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×12, which is strictly greater than 1×2×…×11 = 11!. Quantity A is greater.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −10</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">100</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −10, |<i>a</i>| &gt; 10, so <i>a</i><sup>2</sup> &gt; 100. Quantity A is greater.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 19.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "B",
+          "label": "20x + y"
+        },
+        {
+          "id": "C",
+          "label": "x + 20y + 1"
+        },
+        {
+          "id": "D",
+          "label": "x^2 + 20y"
+        },
+        {
+          "id": "E",
+          "label": "xy + 20"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>3</sup><i>q</i><sup>4</sup><i>r</i><sup>7</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>4</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 12 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">12!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×13, which is strictly greater than 1×2×…×12 = 12!. Quantity A is greater.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −11</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">121</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −11, |<i>a</i>| &gt; 11, so <i>a</i><sup>2</sup> &gt; 121. Quantity A is greater.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 21.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "x^2 + 22y"
+        },
+        {
+          "id": "B",
+          "label": "xy + 22"
+        },
+        {
+          "id": "C",
+          "label": "22x + y"
+        },
+        {
+          "id": "D",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "E",
+          "label": "x + 22y + 1"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>5</sup><i>q</i><sup>6</sup><i>r</i><sup>7</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>6</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 13 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">13!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×14, which is strictly greater than 1×2×…×13 = 13!. Quantity A is greater.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −12</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">144</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −12, |<i>a</i>| &gt; 12, so <i>a</i><sup>2</sup> &gt; 144. Quantity A is greater.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>n</i> is an odd integer greater than 23.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Remainder when <i>n</i><sup>2</sup> is divided by 4</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">1</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Any odd integer can be written 2<i>k</i> + 1; (2<i>k</i> + 1)<sup>2</sup> = 4<i>k</i><sup>2</sup> + 4<i>k</i> + 1, which always leaves remainder <strong>1</strong> when divided by 4.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <i>x</i> is an odd integer and <i>y</i> is an even integer, which of the following MUST be odd?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "24x + y"
+        },
+        {
+          "id": "B",
+          "label": "xy + 24"
+        },
+        {
+          "id": "C",
+          "label": "(x + 1)(y + 1)"
+        },
+        {
+          "id": "D",
+          "label": "x^2 + 24y"
+        },
+        {
+          "id": "E",
+          "label": "x + 24y + 1"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> Odd<sup>2</sup> = odd, and even × even = even. Odd + even = <strong>odd</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "multi_choice",
+      "promptHtml": "<p>If <code><i>p</i><sup>7</sup><i>q</i><sup>4</sup><i>r</i><sup>3</sup> &gt; 0</code>, which of the following MUST be true? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "pq > 0"
+        },
+        {
+          "id": "B",
+          "label": "pr > 0"
+        },
+        {
+          "id": "C",
+          "label": "q ≠ 0"
+        },
+        {
+          "id": "D",
+          "label": "p + r > 0"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Since the product is positive, <i>q</i> ≠ 0 and <i>q</i><sup>4</sup> &gt; 0. Odd powers preserve sign, so <i>p</i> and <i>r</i> share the same sign (<i>pr</i> &gt; 0).",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>k</i> ≥ 2 is an integer.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">The product of 14 consecutive integers starting at <i>k</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">14!</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>k</i> ≥ 2, the product is at least 2×3×…×15, which is strictly greater than 1×2×…×14 = 14!. Quantity A is greater.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><i>a</i> &lt; −13</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>a</i><sup>2</sup></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">169</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Since <i>a</i> &lt; −13, |<i>a</i>| &gt; 13, so <i>a</i><sup>2</sup> &gt; 169. Quantity A is greater.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

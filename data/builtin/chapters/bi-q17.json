@@ -1,0 +1,1511 @@
+{
+  "id": "bi-q17",
+  "numberLabel": "Quant 17",
+  "title": "Geometry: Triangles, Circles & Solids",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">3</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">4</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 3</text></svg>A circle of radius 3 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">10</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">60°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 60°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 60.0,
+        "display": "60"
+      },
+      "explanationHtml": "<strong>60.</strong> 2<i>y</i> + 60 = 180 → 2<i>y</i> = 120 → <i>y</i> = <strong>60</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a 12-sided polygon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "900°"
+        },
+        {
+          "id": "B",
+          "label": "1620°"
+        },
+        {
+          "id": "C",
+          "label": "1800°"
+        },
+        {
+          "id": "D",
+          "label": "1980°"
+        },
+        {
+          "id": "E",
+          "label": "2160°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (12 − 2) × 180° = <strong>1800°</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 7, 5, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">12</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 7 + 5 = 12. Quantity B is always greater.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 3 and height 7. Cylinder B has radius 5 and height 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 125π.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">12</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">16</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 6</text></svg>A circle of radius 6 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">33</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">70°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 70°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 55.0,
+        "display": "55"
+      },
+      "explanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a hexagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "360°"
+        },
+        {
+          "id": "B",
+          "label": "540°"
+        },
+        {
+          "id": "C",
+          "label": "720°"
+        },
+        {
+          "id": "D",
+          "label": "900°"
+        },
+        {
+          "id": "E",
+          "label": "1080°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 11, 13, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">24</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 13 = 24. Quantity B is always greater.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 2 and height 3. Cylinder B has radius 2 and height 4.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 12π vs V<sub>B</sub> = 16π.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">7</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">24</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 25.0,
+        "display": "25"
+      },
+      "explanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 6</text></svg>A circle of radius 6 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">29</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 29.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">30°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 30°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 75.0,
+        "display": "75"
+      },
+      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a heptagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "450°"
+        },
+        {
+          "id": "B",
+          "label": "720°"
+        },
+        {
+          "id": "C",
+          "label": "900°"
+        },
+        {
+          "id": "D",
+          "label": "1080°"
+        },
+        {
+          "id": "E",
+          "label": "1260°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 11, 5, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 5 = 16. Quantity B is always greater.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 2 and height 7. Cylinder B has radius 2 and height 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 28π vs V<sub>B</sub> = 20π.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">9</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">12</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<strong>15.</strong> By the Pythagorean theorem: <i>x</i> = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = <strong>15</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 3</text></svg>A circle of radius 3 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">10</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">30°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 30°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 75.0,
+        "display": "75"
+      },
+      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a octagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "540°"
+        },
+        {
+          "id": "B",
+          "label": "900°"
+        },
+        {
+          "id": "C",
+          "label": "1080°"
+        },
+        {
+          "id": "D",
+          "label": "1260°"
+        },
+        {
+          "id": "E",
+          "label": "1440°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (8 − 2) × 180° = <strong>1080°</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 11, 11, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">22</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 11 = 22. Quantity B is always greater.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 5 and height 5. Cylinder B has radius 5 and height 3.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 125π vs V<sub>B</sub> = 75π.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">8</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">15</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> By the Pythagorean theorem: <i>x</i> = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = <strong>17</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 5</text></svg>A circle of radius 5 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">19</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">70°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 70°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 55.0,
+        "display": "55"
+      },
+      "explanationHtml": "<strong>55.</strong> 2<i>y</i> + 70 = 180 → 2<i>y</i> = 110 → <i>y</i> = <strong>55</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a pentagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "270°"
+        },
+        {
+          "id": "B",
+          "label": "360°"
+        },
+        {
+          "id": "C",
+          "label": "540°"
+        },
+        {
+          "id": "D",
+          "label": "720°"
+        },
+        {
+          "id": "E",
+          "label": "900°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (5 − 2) × 180° = <strong>540°</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 12, 14, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">26</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 14 = 26. Quantity B is always greater.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 3 and height 6. Cylinder B has radius 2 and height 6.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 54π vs V<sub>B</sub> = 24π.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">5</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">12</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 13.0,
+        "display": "13"
+      },
+      "explanationHtml": "<strong>13.</strong> By the Pythagorean theorem: <i>x</i> = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = <strong>13</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 7</text></svg>A circle of radius 7 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">44</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">50°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 50°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 65.0,
+        "display": "65"
+      },
+      "explanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a heptagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "450°"
+        },
+        {
+          "id": "B",
+          "label": "720°"
+        },
+        {
+          "id": "C",
+          "label": "900°"
+        },
+        {
+          "id": "D",
+          "label": "1080°"
+        },
+        {
+          "id": "E",
+          "label": "1260°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 5, 11, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">16</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 5 + 11 = 16. Quantity B is always greater.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 5 and height 6. Cylinder B has radius 4 and height 5.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 150π vs V<sub>B</sub> = 80π.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">6</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">8</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 10.0,
+        "display": "10"
+      },
+      "explanationHtml": "<strong>10.</strong> By the Pythagorean theorem: <i>x</i> = √(6<sup>2</sup> + 8<sup>2</sup>) = √100 = <strong>10</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 6</text></svg>A circle of radius 6 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">33</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 144; circle area = 36π ≈ 113.10. Shaded area ≈ <strong>30.90</strong> vs 33.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">100°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 100°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 40.0,
+        "display": "40"
+      },
+      "explanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a heptagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "450°"
+        },
+        {
+          "id": "B",
+          "label": "720°"
+        },
+        {
+          "id": "C",
+          "label": "900°"
+        },
+        {
+          "id": "D",
+          "label": "1080°"
+        },
+        {
+          "id": "E",
+          "label": "1260°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 12, 8, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">20</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 12 + 8 = 20. Quantity B is always greater.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 3 and height 7. Cylinder B has radius 4 and height 8.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 63π vs V<sub>B</sub> = 128π.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">3</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">4</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.0,
+        "display": "5"
+      },
+      "explanationHtml": "<strong>5.</strong> By the Pythagorean theorem: <i>x</i> = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = <strong>5</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 7</text></svg>A circle of radius 7 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">44</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 196; circle area = 49π ≈ 153.94. Shaded area ≈ <strong>42.06</strong> vs 44.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">30°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 30°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 75.0,
+        "display": "75"
+      },
+      "explanationHtml": "<strong>75.</strong> 2<i>y</i> + 30 = 180 → 2<i>y</i> = 150 → <i>y</i> = <strong>75</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a heptagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "450°"
+        },
+        {
+          "id": "B",
+          "label": "720°"
+        },
+        {
+          "id": "C",
+          "label": "900°"
+        },
+        {
+          "id": "D",
+          "label": "1080°"
+        },
+        {
+          "id": "E",
+          "label": "1260°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (7 − 2) × 180° = <strong>900°</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 11, 14, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">25</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 11 + 14 = 25. Quantity B is always greater.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 2 and height 6. Cylinder B has radius 3 and height 7.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 24π vs V<sub>B</sub> = 63π.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">12</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">16</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 20.0,
+        "display": "20"
+      },
+      "explanationHtml": "<strong>20.</strong> By the Pythagorean theorem: <i>x</i> = √(12<sup>2</sup> + 16<sup>2</sup>) = √400 = <strong>20</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 3</text></svg>A circle of radius 3 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">10</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Square area = 36; circle area = 9π ≈ 28.27. Shaded area ≈ <strong>7.73</strong> vs 10.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">50°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 50°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 65.0,
+        "display": "65"
+      },
+      "explanationHtml": "<strong>65.</strong> 2<i>y</i> + 50 = 180 → 2<i>y</i> = 130 → <i>y</i> = <strong>65</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a hexagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "360°"
+        },
+        {
+          "id": "B",
+          "label": "540°"
+        },
+        {
+          "id": "C",
+          "label": "720°"
+        },
+        {
+          "id": "D",
+          "label": "900°"
+        },
+        {
+          "id": "E",
+          "label": "1080°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (6 − 2) × 180° = <strong>720°</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 6, 6, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">12</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 6 + 6 = 12. Quantity B is always greater.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 5 and height 7. Cylinder B has radius 2 and height 7.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> V<sub>A</sub> = 175π vs V<sub>B</sub> = 28π.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 240 145\" class=\"q-svg\" aria-label=\"Right triangle\"><polygon points=\"42,120 196,120 42,26\" fill=\"rgba(79,70,229,0.07)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"42\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"16\" y=\"78\" font-size=\"14\" fill=\"#0f172a\">7</text><text x=\"114\" y=\"139\" font-size=\"14\" fill=\"#0f172a\">24</text><text x=\"128\" y=\"64\" font-size=\"14\" font-style=\"italic\" fill=\"#4f46e5\">x</text></svg><p>In the right triangle above, what is the length of hypotenuse <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 25.0,
+        "display": "25"
+      },
+      "explanationHtml": "<strong>25.</strong> By the Pythagorean theorem: <i>x</i> = √(7<sup>2</sup> + 24<sup>2</sup>) = √625 = <strong>25</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\"><svg viewBox=\"0 0 180 180\" class=\"q-svg\" aria-label=\"Circle inscribed in square\"><rect x=\"24\" y=\"24\" width=\"132\" height=\"132\" fill=\"rgba(79,70,229,0.09)\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#4f46e5\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"90\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"114\" y=\"83\" font-size=\"13\" fill=\"#4f46e5\" font-style=\"italic\">r = 5</text></svg>A circle of radius 5 is inscribed in the square.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Area of the shaded corners</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">19</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> Square area = 100; circle area = 25π ≈ 78.54. Shaded area ≈ <strong>21.46</strong> vs 19.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<svg viewBox=\"0 0 220 150\" class=\"q-svg\" aria-label=\"Isosceles triangle\"><polygon points=\"110,18 35,130 185,130\" fill=\"rgba(16,185,129,0.08)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"67\" y1=\"70\" x2=\"77\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"78\" x2=\"153\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"97\" y=\"47\" font-size=\"13\" fill=\"#4f46e5\">100°</text><text x=\"53\" y=\"122\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y°</text></svg><p>In the isosceles triangle above with vertex angle 100°, what is the value of <i>y</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 40.0,
+        "display": "40"
+      },
+      "explanationHtml": "<strong>40.</strong> 2<i>y</i> + 100 = 180 → 2<i>y</i> = 80 → <i>y</i> = <strong>40</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>What is the sum of the interior angles of a decagon, in degrees?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "720°"
+        },
+        {
+          "id": "B",
+          "label": "1260°"
+        },
+        {
+          "id": "C",
+          "label": "1440°"
+        },
+        {
+          "id": "D",
+          "label": "1620°"
+        },
+        {
+          "id": "E",
+          "label": "1800°"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Sum = (10 − 2) × 180° = <strong>1440°</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">A triangle has side lengths 9, 5, and <i>s</i>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>s</i></div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">14</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> By the Triangle Inequality, <i>s</i> &lt; 9 + 5 = 14. Quantity B is always greater.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">Cylinder A has radius 4 and height 3. Cylinder B has radius 4 and height 6.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Volume of Cylinder A</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">Volume of Cylinder B</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> V<sub>A</sub> = 48π vs V<sub>B</sub> = 96π.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

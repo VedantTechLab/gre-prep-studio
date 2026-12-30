@@ -1,0 +1,13 @@
+# Never commit copyrighted PDF, extracted book chapter text, local macOS binary, caches, or local user DB
+book.pdf
+bin/
+.cache/
+data/chapters/
+data/manifest.json
+public/data/chapters/
+public/data/manifest.json
+data/users_db.json
+data/user_progress.json
+.DS_Store
+__pycache__/
+*.pyc

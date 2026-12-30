@@ -1,0 +1,3251 @@
+{
+  "id": "bi-v01",
+  "numberLabel": "Verbal 1",
+  "title": "Text Completions (1 Blank)",
+  "category": "Verbal",
+  "questionCount": 120,
+  "matchedAnswerCount": 120,
+  "contexts": {},
+  "questions": [
+    {
+      "number": 1,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the historian was once criticized for delivering rambling forty-minute monologues, recent accounts emphasize a far more __________ approach characterized by replying in crisp, three-word memos.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "immutable",
+            "intrepid",
+            "laconic",
+            "alacrity",
+            "garrulous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "laconic"
+        ],
+        "display": "laconic"
+      },
+      "explanationHtml": "<strong>laconic.</strong> The sentence clue (“replying in crisp, three-word memos”) directly supports <em>laconic</em> (using very few words) and contrasts with <em>garrulous</em>."
+    },
+    {
+      "number": 2,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the enduring attitude of peers who excelled at persisting across centuries of scholarship, the literary critic earned respect for being __________, consistently vanishing within hours of publication.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "perennial",
+            "ephemeral",
+            "superfluous",
+            "equivocal",
+            "frugal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ephemeral"
+        ],
+        "display": "ephemeral"
+      },
+      "explanationHtml": "<strong>ephemeral.</strong> The sentence clue (“vanishing within hours of publication”) directly supports <em>ephemeral</em> (lasting for a very short time) and contrasts with <em>enduring</em>."
+    },
+    {
+      "number": 3,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the astrophysicist was once criticized for repeating tired, superficial platitudes, recent accounts emphasize a far more __________ approach characterized by cutting straight to the core flaw in the proposal.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "perfunctory",
+            "trenchant",
+            "vapid",
+            "intrepid",
+            "reticent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "trenchant"
+        ],
+        "display": "trenchant"
+      },
+      "explanationHtml": "<strong>trenchant.</strong> The sentence clue (“cutting straight to the core flaw in the proposal”) directly supports <em>trenchant</em> (vigorous, sharp, and penetrating) and contrasts with <em>vapid</em>."
+    },
+    {
+      "number": 4,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the defiant attitude of peers who excelled at openly challenging the board's directives, the museum curator earned respect for being __________, consistently praising every remark the director uttered.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "obsequious",
+            "recalcitrant",
+            "pragmatic",
+            "nugatory",
+            "candor"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "obsequious"
+        ],
+        "display": "obsequious"
+      },
+      "explanationHtml": "<strong>obsequious.</strong> The sentence clue (“praising every remark the director uttered”) directly supports <em>obsequious</em> (excessively eager to please or flatter) and contrasts with <em>defiant</em>."
+    },
+    {
+      "number": 5,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the diplomat was once criticized for refusing to share even minor travel expenses, recent accounts emphasize a far more __________ approach characterized by donating half his royalties to rival researchers.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "specious",
+            "precipitate",
+            "parsimonious",
+            "magnanimous",
+            "immutable"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "magnanimous"
+        ],
+        "display": "magnanimous"
+      },
+      "explanationHtml": "<strong>magnanimous.</strong> The sentence clue (“donating half his royalties to rival researchers”) directly supports <em>magnanimous</em> (generous and forgiving) and contrasts with <em>parsimonious</em>."
+    },
+    {
+      "number": 6,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the unequivocal attitude of peers who excelled at stating exact milestones in plain language, the chief economist earned respect for being __________, consistently hedging every promise with vague qualifiers.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "lucid",
+            "equivocal",
+            "intrepid",
+            "recalcitrant",
+            "precipitate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "equivocal"
+        ],
+        "display": "equivocal"
+      },
+      "explanationHtml": "<strong>equivocal.</strong> The sentence clue (“hedging every promise with vague qualifiers”) directly supports <em>equivocal</em> (open to more than one interpretation; evasive) and contrasts with <em>unequivocal</em>."
+    },
+    {
+      "number": 7,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the marine biologist was once criticized for found only in two isolated mountain valleys, recent accounts emphasize a far more __________ approach characterized by appearing in virtually every café and transit hub.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "superfluous",
+            "mitigate",
+            "scarce",
+            "ubiquitous",
+            "trenchant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ubiquitous"
+        ],
+        "display": "ubiquitous"
+      },
+      "explanationHtml": "<strong>ubiquitous.</strong> The sentence clue (“appearing in virtually every café and transit hub”) directly supports <em>ubiquitous</em> (present or found everywhere) and contrasts with <em>scarce</em>."
+    },
+    {
+      "number": 8,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the effortless attitude of peers who excelled at taking less than five minutes to complete, the symphony conductor earned respect for being __________, consistently requiring months of manual compliance audits.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "capricious",
+            "ephemeral",
+            "facile",
+            "iconoclast",
+            "onerous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "onerous"
+        ],
+        "display": "onerous"
+      },
+      "explanationHtml": "<strong>onerous.</strong> The sentence clue (“requiring months of manual compliance audits”) directly supports <em>onerous</em> (involving heavy effort or difficulty) and contrasts with <em>effortless</em>."
+    },
+    {
+      "number": 9,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the lead engineer was once criticized for burying simple ideas under impenetrable jargon, recent accounts emphasize a far more __________ approach characterized by explaining quantum optics so any novice could follow.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "indolent",
+            "pellucid",
+            "neophyte",
+            "engender",
+            "opaque"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pellucid"
+        ],
+        "display": "pellucid"
+      },
+      "explanationHtml": "<strong>pellucid.</strong> The sentence clue (“explaining quantum optics so any novice could follow”) directly supports <em>pellucid</em> (translucently clear in style or meaning) and contrasts with <em>opaque</em>."
+    },
+    {
+      "number": 10,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the meticulous attitude of peers who excelled at verifying every footnote against primary archives, the investigative journalist earned respect for being __________, consistently skimming the 80-page contract in two minutes.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "perfunctory",
+            "exacting",
+            "pragmatic",
+            "scrupulous",
+            "prodigious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "perfunctory"
+        ],
+        "display": "perfunctory"
+      },
+      "explanationHtml": "<strong>perfunctory.</strong> The sentence clue (“skimming the 80-page contract in two minutes”) directly supports <em>perfunctory</em> (carried out with minimal effort or reflection) and contrasts with <em>meticulous</em>."
+    },
+    {
+      "number": 11,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the biographer was once criticized for implementing every guideline without hesitation, recent accounts emphasize a far more __________ approach characterized by refusing to adopt the new safety protocol.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "ephemeral",
+            "pellucid",
+            "recalcitrant",
+            "compliant",
+            "impetuous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "recalcitrant"
+        ],
+        "display": "recalcitrant"
+      },
+      "explanationHtml": "<strong>recalcitrant.</strong> The sentence clue (“refusing to adopt the new safety protocol”) directly supports <em>recalcitrant</em> (stubbornly uncooperative with authority) and contrasts with <em>compliant</em>."
+    },
+    {
+      "number": 12,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the despondent attitude of peers who excelled at predicting imminent collapse at every setback, the urban planner earned respect for being __________, consistently forecasting strong recovery even during the downturn.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "immutable",
+            "morose",
+            "sanguine",
+            "candor",
+            "engender"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "sanguine"
+        ],
+        "display": "sanguine"
+      },
+      "explanationHtml": "<strong>sanguine.</strong> The sentence clue (“forecasting strong recovery even during the downturn”) directly supports <em>sanguine</em> (cheerfully confident despite difficulties) and contrasts with <em>despondent</em>."
+    },
+    {
+      "number": 13,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the historian was once criticized for holding every listener spellbound from start to finish, recent accounts emphasize a far more __________ approach characterized by lulling half the auditorium into quiet naps.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "riveting",
+            "engender",
+            "fastidious",
+            "soporific",
+            "candor"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "soporific"
+        ],
+        "display": "soporific"
+      },
+      "explanationHtml": "<strong>soporific.</strong> The sentence clue (“lulling half the auditorium into quiet naps”) directly supports <em>soporific</em> (tending to induce drowsiness or sleep) and contrasts with <em>riveting</em>."
+    },
+    {
+      "number": 14,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the slovenly attitude of peers who excelled at leaving cables tangled and notes unlabelled, the literary critic earned respect for being __________, consistently calibrating every sensor to the fourth decimal place.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "haphazard",
+            "mollifying",
+            "pedestrian",
+            "bolster",
+            "fastidious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fastidious"
+        ],
+        "display": "fastidious"
+      },
+      "explanationHtml": "<strong>fastidious.</strong> The sentence clue (“calibrating every sensor to the fourth decimal place”) directly supports <em>fastidious</em> (attentive to accuracy and minute detail) and contrasts with <em>slovenly</em>."
+    },
+    {
+      "number": 15,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the astrophysicist was once criticized for avoiding public gatherings for decades, recent accounts emphasize a far more __________ approach characterized by hosting lively weekly dinners for dozens of guests.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "pragmatic",
+            "reclusive",
+            "gregarious",
+            "engender",
+            "frugal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "gregarious"
+        ],
+        "display": "gregarious"
+      },
+      "explanationHtml": "<strong>gregarious.</strong> The sentence clue (“hosting lively weekly dinners for dozens of guests”) directly supports <em>gregarious</em> (fond of company; sociable) and contrasts with <em>reclusive</em>."
+    },
+    {
+      "number": 16,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the quixotic attitude of peers who excelled at pursuing grand schemes with zero funding, the museum curator earned respect for being __________, consistently focusing on low-cost repairs that work today.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "harangue",
+            "exacting",
+            "intrepid",
+            "impractical",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pragmatic"
+        ],
+        "display": "pragmatic"
+      },
+      "explanationHtml": "<strong>pragmatic.</strong> The sentence clue (“focusing on low-cost repairs that work today”) directly supports <em>pragmatic</em> (dealing with things sensibly and realistically) and contrasts with <em>quixotic</em>."
+    },
+    {
+      "number": 17,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the diplomat was once criticized for decorating every ceiling with gilded chandeliers, recent accounts emphasize a far more __________ approach characterized by furnishing the studio with a single desk and bare walls.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prodigious",
+            "austere",
+            "erudite",
+            "ornate",
+            "deference"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "austere"
+        ],
+        "display": "austere"
+      },
+      "explanationHtml": "<strong>austere.</strong> The sentence clue (“furnishing the studio with a single desk and bare walls”) directly supports <em>austere</em> (severe or strict in manner or plainness) and contrasts with <em>ornate</em>."
+    },
+    {
+      "number": 18,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the steadfast attitude of peers who excelled at sticking to the same five-year roadmap, the chief economist earned respect for being __________, consistently reversing product priorities three times in one week.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fastidious",
+            "ubiquitous",
+            "ephemeral",
+            "consistent",
+            "capricious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "capricious"
+        ],
+        "display": "capricious"
+      },
+      "explanationHtml": "<strong>capricious.</strong> The sentence clue (“reversing product priorities three times in one week”) directly supports <em>capricious</em> (given to sudden, unaccountable changes of mood) and contrasts with <em>steadfast</em>."
+    },
+    {
+      "number": 19,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the marine biologist was once criticized for welcoming revisions whenever new evidence emerged, recent accounts emphasize a far more __________ approach characterized by dismissing any data that conflicted with his theory.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "dogmatic",
+            "sanguine",
+            "prodigious",
+            "mollifying",
+            "open-minded"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "dogmatic"
+        ],
+        "display": "dogmatic"
+      },
+      "explanationHtml": "<strong>dogmatic.</strong> The sentence clue (“dismissing any data that conflicted with his theory”) directly supports <em>dogmatic</em> (inclined to lay down principles as undeniably true) and contrasts with <em>open-minded</em>."
+    },
+    {
+      "number": 20,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the uninformed attitude of peers who excelled at confusing basic historical centuries, the symphony conductor earned respect for being __________, consistently citing primary manuscripts in four classical languages.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "ignorant",
+            "hackneyed",
+            "erudite",
+            "intrepid",
+            "mollifying"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "erudite"
+        ],
+        "display": "erudite"
+      },
+      "explanationHtml": "<strong>erudite.</strong> The sentence clue (“citing primary manuscripts in four classical languages”) directly supports <em>erudite</em> (having or showing great scholarly knowledge) and contrasts with <em>uninformed</em>."
+    },
+    {
+      "number": 21,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the lead engineer was once criticized for chartering private jets for weekend errands, recent accounts emphasize a far more __________ approach characterized by driving a fifteen-year-old hatchback and packing lunch.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "immutable",
+            "specious",
+            "prodigal",
+            "frugal",
+            "esoteric"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "frugal"
+        ],
+        "display": "frugal"
+      },
+      "explanationHtml": "<strong>frugal.</strong> The sentence clue (“driving a fifteen-year-old hatchback and packing lunch”) directly supports <em>frugal</em> (sparing or economical with money) and contrasts with <em>prodigal</em>."
+    },
+    {
+      "number": 22,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the original attitude of peers who excelled at inventing a narrative structure no critic had seen, the investigative journalist earned respect for being __________, consistently recycling the same tired plot twists from 1990s sitcoms.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fortuitous",
+            "pedestrian",
+            "innovative",
+            "hackneyed",
+            "engender"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hackneyed"
+        ],
+        "display": "hackneyed"
+      },
+      "explanationHtml": "<strong>hackneyed.</strong> The sentence clue (“recycling the same tired plot twists from 1990s sitcoms”) directly supports <em>hackneyed</em> (lacking significance through overuse) and contrasts with <em>original</em>."
+    },
+    {
+      "number": 23,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the biographer was once criticized for reviewing every clause with legal counsel first, recent accounts emphasize a far more __________ approach characterized by signing the multi-year lease before inspecting the roof.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prudent",
+            "exacting",
+            "obsequious",
+            "impetuous",
+            "alacrity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "impetuous"
+        ],
+        "display": "impetuous"
+      },
+      "explanationHtml": "<strong>impetuous.</strong> The sentence clue (“signing the multi-year lease before inspecting the roof”) directly supports <em>impetuous</em> (acting quickly without thought or care) and contrasts with <em>prudent</em>."
+    },
+    {
+      "number": 24,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the inflaming attitude of peers who excelled at provoking fresh outrage with sarcastic remarks, the urban planner earned respect for being __________, consistently calming both sides with a thoughtful compromise.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "exacerbating",
+            "candor",
+            "mollifying",
+            "tenacious",
+            "capricious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mollifying"
+        ],
+        "display": "mollifying"
+      },
+      "explanationHtml": "<strong>mollifying.</strong> The sentence clue (“calming both sides with a thoughtful compromise”) directly supports <em>mollifying</em> (appeasing anger or anxiety) and contrasts with <em>inflaming</em>."
+    },
+    {
+      "number": 25,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the historian was once criticized for reshaping the entire legal precedent, recent accounts emphasize a far more __________ approach characterized by adding nothing beyond what earlier reports already proved.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "esoteric",
+            "pedestrian",
+            "pivotal",
+            "nugatory",
+            "mollifying"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "nugatory"
+        ],
+        "display": "nugatory"
+      },
+      "explanationHtml": "<strong>nugatory.</strong> The sentence clue (“adding nothing beyond what earlier reports already proved”) directly supports <em>nugatory</em> (of no value or importance) and contrasts with <em>pivotal</em>."
+    },
+    {
+      "number": 26,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the laudatory attitude of peers who excelled at praising the debut novel's generosity of spirit, the literary critic earned respect for being __________, consistently attacking the author's integrity in harsh prose.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "alacrity",
+            "vitriolic",
+            "esoteric",
+            "fortuitous",
+            "complimentary"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "vitriolic"
+        ],
+        "display": "vitriolic"
+      },
+      "explanationHtml": "<strong>vitriolic.</strong> The sentence clue (“attacking the author's integrity in harsh prose”) directly supports <em>vitriolic</em> (filled with bitter criticism or malice) and contrasts with <em>laudatory</em>."
+    },
+    {
+      "number": 27,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the astrophysicist was once criticized for ignoring obvious demographic trends right ahead, recent accounts emphasize a far more __________ approach characterized by predicting the supply bottleneck five years early.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prescient",
+            "reticent",
+            "onerous",
+            "erudite",
+            "myopic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prescient"
+        ],
+        "display": "prescient"
+      },
+      "explanationHtml": "<strong>prescient.</strong> The sentence clue (“predicting the supply bottleneck five years early”) directly supports <em>prescient</em> (having knowledge of events before they take place) and contrasts with <em>myopic</em>."
+    },
+    {
+      "number": 28,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the understated attitude of peers who excelled at describing the breakthrough in modest, cautious terms, the museum curator earned respect for being __________, consistently claiming the minor update would revolutionize civilization.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "hyperbolic",
+            "vitriolic",
+            "recalcitrant",
+            "quell",
+            "restrained"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hyperbolic"
+        ],
+        "display": "hyperbolic"
+      },
+      "explanationHtml": "<strong>hyperbolic.</strong> The sentence clue (“claiming the minor update would revolutionize civilization”) directly supports <em>hyperbolic</em> (deliberately overstated for effect) and contrasts with <em>understated</em>."
+    },
+    {
+      "number": 29,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the diplomat was once criticized for approving drafts without checking basic measurements, recent accounts emphasize a far more __________ approach characterized by rejecting any prototype with a millimeter of variance.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "esoteric",
+            "exacting",
+            "immutable",
+            "lenient",
+            "prodigious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "exacting"
+        ],
+        "display": "exacting"
+      },
+      "explanationHtml": "<strong>exacting.</strong> The sentence clue (“rejecting any prototype with a millimeter of variance”) directly supports <em>exacting</em> (making great demands on skill or attention) and contrasts with <em>lenient</em>."
+    },
+    {
+      "number": 30,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the barren attitude of peers who excelled at completing only two essays in twenty years, the chief economist earned respect for being __________, consistently publishing fourteen acclaimed monographs in a decade.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "unproductive",
+            "frugal",
+            "prolific",
+            "tenacious",
+            "ephemeral"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prolific"
+        ],
+        "display": "prolific"
+      },
+      "explanationHtml": "<strong>prolific.</strong> The sentence clue (“publishing fourteen acclaimed monographs in a decade”) directly supports <em>prolific</em> (producing abundant works or results) and contrasts with <em>barren</em>."
+    },
+    {
+      "number": 31,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the marine biologist was once criticized for sharing every personal detail with strangers, recent accounts emphasize a far more __________ approach characterized by offering only brief nods during interviews.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "sanguine",
+            "deference",
+            "reticent",
+            "voluble",
+            "recalcitrant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "reticent"
+        ],
+        "display": "reticent"
+      },
+      "explanationHtml": "<strong>reticent.</strong> The sentence clue (“offering only brief nods during interviews”) directly supports <em>reticent</em> (not revealing one's thoughts readily) and contrasts with <em>voluble</em>."
+    },
+    {
+      "number": 32,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the accessible attitude of peers who excelled at written so any high-school reader could grasp it, the symphony conductor earned respect for being __________, consistently relying on obscure medieval notation known to ten specialists.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "mainstream",
+            "esoteric",
+            "magnanimous",
+            "quell",
+            "engender"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "esoteric"
+        ],
+        "display": "esoteric"
+      },
+      "explanationHtml": "<strong>esoteric.</strong> The sentence clue (“relying on obscure medieval notation known to ten specialists”) directly supports <em>esoteric</em> (intended for or understood by only a small group) and contrasts with <em>accessible</em>."
+    },
+    {
+      "number": 33,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the lead engineer was once criticized for delaying her response for three full weeks, recent accounts emphasize a far more __________ approach characterized by volunteering immediately for the toughest field assignment.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "reluctance",
+            "anomaly",
+            "intrepid",
+            "repudiate",
+            "alacrity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "alacrity"
+        ],
+        "display": "alacrity"
+      },
+      "explanationHtml": "<strong>alacrity.</strong> The sentence clue (“volunteering immediately for the toughest field assignment”) directly supports <em>alacrity</em> (brisk and cheerful readiness) and contrasts with <em>reluctance</em>."
+    },
+    {
+      "number": 34,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the norm attitude of peers who excelled at fitting the expected seasonal curve to perfection, the investigative journalist earned respect for being __________, consistently standing out sharply from fifty years of stable readings.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "pellucid",
+            "repudiate",
+            "regularity",
+            "anomaly",
+            "fortuitous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "anomaly"
+        ],
+        "display": "anomaly"
+      },
+      "explanationHtml": "<strong>anomaly.</strong> The sentence clue (“standing out sharply from fifty years of stable readings”) directly supports <em>anomaly</em> (something that deviates from what is standard) and contrasts with <em>norm</em>."
+    },
+    {
+      "number": 35,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the biographer was once criticized for exposing flaws that weakened the central claim, recent accounts emphasize a far more __________ approach characterized by adding three independent datasets to confirm the thesis.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "bolster",
+            "harangue",
+            "undermine",
+            "iconoclast",
+            "reticent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "bolster"
+        ],
+        "display": "bolster"
+      },
+      "explanationHtml": "<strong>bolster.</strong> The sentence clue (“adding three independent datasets to confirm the thesis”) directly supports <em>bolster</em> (support or strengthen) and contrasts with <em>undermine</em>."
+    },
+    {
+      "number": 36,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the duplicity attitude of peers who excelled at hiding losses behind misleading accounting footnotes, the urban planner earned respect for being __________, consistently admitting the forecast error openly in the shareholder letter.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "nugatory",
+            "esoteric",
+            "artifice",
+            "candor",
+            "frugal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "candor"
+        ],
+        "display": "candor"
+      },
+      "explanationHtml": "<strong>candor.</strong> The sentence clue (“admitting the forecast error openly in the shareholder letter”) directly supports <em>candor</em> (the quality of being open and honest) and contrasts with <em>duplicity</em>."
+    },
+    {
+      "number": 37,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the historian was once criticized for interrupting the veteran scholar with mocking laughter, recent accounts emphasize a far more __________ approach characterized by yielding the floor immediately to the senior jurist.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prolific",
+            "pellucid",
+            "contempt",
+            "impetuous",
+            "deference"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "deference"
+        ],
+        "display": "deference"
+      },
+      "explanationHtml": "<strong>deference.</strong> The sentence clue (“yielding the floor immediately to the senior jurist”) directly supports <em>deference</em> (humble submission and respect) and contrasts with <em>contempt</em>."
+    },
+    {
+      "number": 38,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the homogeneous attitude of peers who excelled at following a single standardized template throughout, the literary critic earned respect for being __________, consistently combining incompatible methods from six unrelated fields.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "disparate",
+            "recalcitrant",
+            "dogmatic",
+            "uniform",
+            "sanguine"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "disparate"
+        ],
+        "display": "disparate"
+      },
+      "explanationHtml": "<strong>disparate.</strong> The sentence clue (“combining incompatible methods from six unrelated fields”) directly supports <em>disparate</em> (essentially different in kind) and contrasts with <em>homogeneous</em>."
+    },
+    {
+      "number": 39,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the astrophysicist was once criticized for shutting down debate before new ideas could surface, recent accounts emphasize a far more __________ approach characterized by sparking lively collaboration across rival labs.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "stifle",
+            "hackneyed",
+            "engender",
+            "mollifying",
+            "prolific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "engender"
+        ],
+        "display": "engender"
+      },
+      "explanationHtml": "<strong>engender.</strong> The sentence clue (“sparking lively collaboration across rival labs”) directly supports <em>engender</em> (cause or give rise to a feeling or situation) and contrasts with <em>stifle</em>."
+    },
+    {
+      "number": 40,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the deliberate attitude of peers who excelled at executing a meticulously planned five-year search, the museum curator earned respect for being __________, consistently stumbling upon the lost archive while renovating a cellar.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fortuitous",
+            "premeditated",
+            "dogmatic",
+            "austere",
+            "deference"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fortuitous"
+        ],
+        "display": "fortuitous"
+      },
+      "explanationHtml": "<strong>fortuitous.</strong> The sentence clue (“stumbling upon the lost archive while renovating a cellar”) directly supports <em>fortuitous</em> (happening by lucky chance) and contrasts with <em>deliberate</em>."
+    },
+    {
+      "number": 41,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the diplomat was once criticized for delivering a warm tribute to the retiring dean, recent accounts emphasize a far more __________ approach characterized by berating the committee for forty unbroken minutes.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "quell",
+            "harangue",
+            "veracity",
+            "prolific",
+            "eulogy"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "harangue"
+        ],
+        "display": "harangue"
+      },
+      "explanationHtml": "<strong>harangue.</strong> The sentence clue (“berating the committee for forty unbroken minutes”) directly supports <em>harangue</em> (a lengthy and aggressive speech) and contrasts with <em>eulogy</em>."
+    },
+    {
+      "number": 42,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the traditionalist attitude of peers who excelled at preserving every rule of the academy unchanged, the chief economist earned respect for being __________, consistently overturning a century of classical painting conventions.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "iconoclast",
+            "sanguine",
+            "conformist",
+            "onerous",
+            "bolster"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "iconoclast"
+        ],
+        "display": "iconoclast"
+      },
+      "explanationHtml": "<strong>iconoclast.</strong> The sentence clue (“overturning a century of classical painting conventions”) directly supports <em>iconoclast</em> (a person who attacks cherished beliefs or institutions) and contrasts with <em>traditionalist</em>."
+    },
+    {
+      "number": 43,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the marine biologist was once criticized for shifting dramatically with every seasonal cycle, recent accounts emphasize a far more __________ approach characterized by remaining fixed regardless of temperature or pressure.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "mutable",
+            "capricious",
+            "perfunctory",
+            "immutable",
+            "pedestrian"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "immutable"
+        ],
+        "display": "immutable"
+      },
+      "explanationHtml": "<strong>immutable.</strong> The sentence clue (“remaining fixed regardless of temperature or pressure”) directly supports <em>immutable</em> (unchanging over time) and contrasts with <em>mutable</em>."
+    },
+    {
+      "number": 44,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the industrious attitude of peers who excelled at working tirelessly before sunrise every morning, the symphony conductor earned respect for being __________, consistently leaving every task unfinished until teammates stepped in.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "bolster",
+            "dogmatic",
+            "tenacious",
+            "diligent",
+            "indolent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "indolent"
+        ],
+        "display": "indolent"
+      },
+      "explanationHtml": "<strong>indolent.</strong> The sentence clue (“leaving every task unfinished until teammates stepped in”) directly supports <em>indolent</em> (wanting to avoid activity or exertion) and contrasts with <em>industrious</em>."
+    },
+    {
+      "number": 45,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the lead engineer was once criticized for turning back at the first sign of fog, recent accounts emphasize a far more __________ approach characterized by charting the uncharted ice shelf in midwinter.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "repudiate",
+            "frugal",
+            "timorous",
+            "bolster",
+            "intrepid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "intrepid"
+        ],
+        "display": "intrepid"
+      },
+      "explanationHtml": "<strong>intrepid.</strong> The sentence clue (“charting the uncharted ice shelf in midwinter”) directly supports <em>intrepid</em> (fearless and adventurous) and contrasts with <em>timorous</em>."
+    },
+    {
+      "number": 46,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the aggravate attitude of peers who excelled at worsening erosion along the entire shoreline, the investigative journalist earned respect for being __________, consistently cushioning coastal neighborhoods against storm surges.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "neophyte",
+            "repudiate",
+            "hackneyed",
+            "intensify",
+            "mitigate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mitigate"
+        ],
+        "display": "mitigate"
+      },
+      "explanationHtml": "<strong>mitigate.</strong> The sentence clue (“cushioning coastal neighborhoods against storm surges”) directly supports <em>mitigate</em> (make less severe or painful) and contrasts with <em>aggravate</em>."
+    },
+    {
+      "number": 47,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the biographer was once criticized for having chaired the committee for thirty years, recent accounts emphasize a far more __________ approach characterized by attending his very first parliamentary session.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "neophyte",
+            "veteran",
+            "laconic",
+            "veracity",
+            "bolster"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "neophyte"
+        ],
+        "display": "neophyte"
+      },
+      "explanationHtml": "<strong>neophyte.</strong> The sentence clue (“attending his very first parliamentary session”) directly supports <em>neophyte</em> (a person who is new to a subject or activity) and contrasts with <em>veteran</em>."
+    },
+    {
+      "number": 48,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the modest attitude of peers who excelled at slipping quietly into the back row unnoticed, the urban planner earned respect for being __________, consistently arriving in a gold-wrapped limousine with six photographers.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "iconoclast",
+            "unassuming",
+            "ostentatious",
+            "alacrity",
+            "prescient"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ostentatious"
+        ],
+        "display": "ostentatious"
+      },
+      "explanationHtml": "<strong>ostentatious.</strong> The sentence clue (“arriving in a gold-wrapped limousine with six photographers”) directly supports <em>ostentatious</em> (characterized by vulgar or pretentious display) and contrasts with <em>modest</em>."
+    },
+    {
+      "number": 49,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the historian was once criticized for offering only temporary relief for one narrow symptom, recent accounts emphasize a far more __________ approach characterized by treating software automation as a magic fix for every civic ill.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "onerous",
+            "pedestrian",
+            "neophyte",
+            "placebo",
+            "panacea"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "panacea"
+        ],
+        "display": "panacea"
+      },
+      "explanationHtml": "<strong>panacea.</strong> The sentence clue (“treating software automation as a magic fix for every civic ill”) directly supports <em>panacea</em> (a solution or remedy for all difficulties) and contrasts with <em>placebo</em>."
+    },
+    {
+      "number": 50,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the inspired attitude of peers who excelled at composing harmonies that astonished seasoned critics, the literary critic earned respect for being __________, consistently producing flat, predictable melodies anyone could hum.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "visionary",
+            "austere",
+            "pedestrian",
+            "equivocal",
+            "perfunctory"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pedestrian"
+        ],
+        "display": "pedestrian"
+      },
+      "explanationHtml": "<strong>pedestrian.</strong> The sentence clue (“producing flat, predictable melodies anyone could hum”) directly supports <em>pedestrian</em> (lacking inspiration or excitement; dull) and contrasts with <em>inspired</em>."
+    },
+    {
+      "number": 51,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the astrophysicist was once criticized for alienating loyal patrons with dismissive replies, recent accounts emphasize a far more __________ approach characterized by offering immediate refunds to calm frustrated customers.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "equivocal",
+            "antagonize",
+            "pellucid",
+            "specious",
+            "placate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "placate"
+        ],
+        "display": "placate"
+      },
+      "explanationHtml": "<strong>placate.</strong> The sentence clue (“offering immediate refunds to calm frustrated customers”) directly supports <em>placate</em> (make someone less angry or hostile) and contrasts with <em>antagonize</em>."
+    },
+    {
+      "number": 52,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the retard attitude of peers who excelled at slowing the transition over several calm years, the museum curator earned respect for being __________, consistently triggering a rapid sell-off within minutes of the rumor.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "forestall",
+            "precipitate",
+            "austere",
+            "pragmatic",
+            "onerous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "precipitate"
+        ],
+        "display": "precipitate"
+      },
+      "explanationHtml": "<strong>precipitate.</strong> The sentence clue (“triggering a rapid sell-off within minutes of the rumor”) directly supports <em>precipitate</em> (cause an event to happen suddenly or sooner) and contrasts with <em>retard</em>."
+    },
+    {
+      "number": 53,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the diplomat was once criticized for recalling barely two dates from the entire chapter, recent accounts emphasize a far more __________ approach characterized by memorizing three thousand lines of verse in a single weekend.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "pedestrian",
+            "neophyte",
+            "prodigious",
+            "disparate",
+            "paltry"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prodigious"
+        ],
+        "display": "prodigious"
+      },
+      "explanationHtml": "<strong>prodigious.</strong> The sentence clue (“memorizing three thousand lines of verse in a single weekend”) directly supports <em>prodigious</em> (remarkably great in extent, size, or degree) and contrasts with <em>paltry</em>."
+    },
+    {
+      "number": 54,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the incite attitude of peers who excelled at stirring fresh unrest across the province, the chief economist earned respect for being __________, consistently restoring calm before the protest escalated.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "superfluous",
+            "foment",
+            "quell",
+            "soporific",
+            "precipitate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "quell"
+        ],
+        "display": "quell"
+      },
+      "explanationHtml": "<strong>quell.</strong> The sentence clue (“restoring calm before the protest escalated”) directly supports <em>quell</em> (put an end to or subdue) and contrasts with <em>incite</em>."
+    },
+    {
+      "number": 55,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the marine biologist was once criticized for championing the treaty in every televised debate, recent accounts emphasize a far more __________ approach characterized by publicly disavowing the flawed manifesto he once co-authored.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "mitigate",
+            "obsequious",
+            "espouse",
+            "immutable",
+            "repudiate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "repudiate"
+        ],
+        "display": "repudiate"
+      },
+      "explanationHtml": "<strong>repudiate.</strong> The sentence clue (“publicly disavowing the flawed manifesto he once co-authored”) directly supports <em>repudiate</em> (refuse to accept or be associated with) and contrasts with <em>espouse</em>."
+    },
+    {
+      "number": 56,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the deleterious attitude of peers who excelled at suffering chronic illness from toxic industrial fumes, the symphony conductor earned respect for being __________, consistently thriving in the crisp, unpolluted mountain air.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "salubrious",
+            "erudite",
+            "pernicious",
+            "tenacious",
+            "recalcitrant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "salubrious"
+        ],
+        "display": "salubrious"
+      },
+      "explanationHtml": "<strong>salubrious.</strong> The sentence clue (“thriving in the crisp, unpolluted mountain air”) directly supports <em>salubrious</em> (health-giving; healthy) and contrasts with <em>deleterious</em>."
+    },
+    {
+      "number": 57,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the lead engineer was once criticized for standing up to rigorous peer review without a flaw, recent accounts emphasize a far more __________ approach characterized by sounding persuasive at first glance yet collapsing under basic math.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "placate",
+            "specious",
+            "indolent",
+            "hyperbolic",
+            "cogent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "specious"
+        ],
+        "display": "specious"
+      },
+      "explanationHtml": "<strong>specious.</strong> The sentence clue (“sounding persuasive at first glance yet collapsing under basic math”) directly supports <em>specious</em> (superficially plausible, but actually wrong) and contrasts with <em>cogent</em>."
+    },
+    {
+      "number": 58,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the indispensable attitude of peers who excelled at providing the sole proof on which the verdict rested, the investigative journalist earned respect for being __________, consistently repeating three paragraphs that added zero new evidence.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "bolster",
+            "panacea",
+            "essential",
+            "superfluous",
+            "dogmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "superfluous"
+        ],
+        "display": "superfluous"
+      },
+      "explanationHtml": "<strong>superfluous.</strong> The sentence clue (“repeating three paragraphs that added zero new evidence”) directly supports <em>superfluous</em> (unnecessary, especially through being more than enough) and contrasts with <em>indispensable</em>."
+    },
+    {
+      "number": 59,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Although the biographer was once criticized for abandoning the project after a single minor setback, recent accounts emphasize a far more __________ approach characterized by pursuing the elusive vaccine through twelve failed trials.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "nugatory",
+            "irresolute",
+            "gregarious",
+            "engender",
+            "tenacious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "tenacious"
+        ],
+        "display": "tenacious"
+      },
+      "explanationHtml": "<strong>tenacious.</strong> The sentence clue (“pursuing the elusive vaccine through twelve failed trials”) directly supports <em>tenacious</em> (tending to keep a firm hold; persistent) and contrasts with <em>irresolute</em>."
+    },
+    {
+      "number": 60,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Far from displaying the mendacity attitude of peers who excelled at fabricating eyewitness accounts to sell newspapers, the urban planner earned respect for being __________, consistently confirming every date and quotation against original ledgers.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "exacting",
+            "quell",
+            "veracity",
+            "falsehood",
+            "erudite"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "veracity"
+        ],
+        "display": "veracity"
+      },
+      "explanationHtml": "<strong>veracity.</strong> The sentence clue (“confirming every date and quotation against original ledgers”) directly supports <em>veracity</em> (conformity to facts; accuracy) and contrasts with <em>mendacity</em>."
+    },
+    {
+      "number": 61,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the historian insisted on replying in crisp, three-word memos, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed garrulous.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "exacting",
+            "loquacious",
+            "laconic",
+            "immutable",
+            "alacrity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "laconic"
+        ],
+        "display": "laconic"
+      },
+      "explanationHtml": "<strong>laconic.</strong> The sentence clue (“replying in crisp, three-word memos”) directly supports <em>laconic</em> (using very few words) and contrasts with <em>garrulous</em>."
+    },
+    {
+      "number": 62,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the literary critic to remain enduring; instead, by vanishing within hours of publication, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "salubrious",
+            "candor",
+            "perennial",
+            "ephemeral",
+            "specious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ephemeral"
+        ],
+        "display": "ephemeral"
+      },
+      "explanationHtml": "<strong>ephemeral.</strong> The sentence clue (“vanishing within hours of publication”) directly supports <em>ephemeral</em> (lasting for a very short time) and contrasts with <em>enduring</em>."
+    },
+    {
+      "number": 63,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the astrophysicist insisted on cutting straight to the core flaw in the proposal, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed vapid.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "quell",
+            "trenchant",
+            "banal",
+            "salubrious",
+            "capricious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "trenchant"
+        ],
+        "display": "trenchant"
+      },
+      "explanationHtml": "<strong>trenchant.</strong> The sentence clue (“cutting straight to the core flaw in the proposal”) directly supports <em>trenchant</em> (vigorous, sharp, and penetrating) and contrasts with <em>vapid</em>."
+    },
+    {
+      "number": 64,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the museum curator to remain defiant; instead, by praising every remark the director uttered, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fastidious",
+            "recalcitrant",
+            "fortuitous",
+            "obsequious",
+            "placate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "obsequious"
+        ],
+        "display": "obsequious"
+      },
+      "explanationHtml": "<strong>obsequious.</strong> The sentence clue (“praising every remark the director uttered”) directly supports <em>obsequious</em> (excessively eager to please or flatter) and contrasts with <em>defiant</em>."
+    },
+    {
+      "number": 65,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the diplomat insisted on donating half his royalties to rival researchers, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed parsimonious.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "quell",
+            "placate",
+            "obsequious",
+            "magnanimous",
+            "miserly"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "magnanimous"
+        ],
+        "display": "magnanimous"
+      },
+      "explanationHtml": "<strong>magnanimous.</strong> The sentence clue (“donating half his royalties to rival researchers”) directly supports <em>magnanimous</em> (generous and forgiving) and contrasts with <em>parsimonious</em>."
+    },
+    {
+      "number": 66,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the chief economist to remain unequivocal; instead, by hedging every promise with vague qualifiers, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "mitigate",
+            "laconic",
+            "lucid",
+            "equivocal",
+            "hyperbolic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "equivocal"
+        ],
+        "display": "equivocal"
+      },
+      "explanationHtml": "<strong>equivocal.</strong> The sentence clue (“hedging every promise with vague qualifiers”) directly supports <em>equivocal</em> (open to more than one interpretation; evasive) and contrasts with <em>unequivocal</em>."
+    },
+    {
+      "number": 67,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the marine biologist insisted on appearing in virtually every café and transit hub, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed scarce.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "pragmatic",
+            "ubiquitous",
+            "sporadic",
+            "veracity",
+            "ostentatious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ubiquitous"
+        ],
+        "display": "ubiquitous"
+      },
+      "explanationHtml": "<strong>ubiquitous.</strong> The sentence clue (“appearing in virtually every café and transit hub”) directly supports <em>ubiquitous</em> (present or found everywhere) and contrasts with <em>scarce</em>."
+    },
+    {
+      "number": 68,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the symphony conductor to remain effortless; instead, by requiring months of manual compliance audits, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "facile",
+            "ephemeral",
+            "prodigious",
+            "onerous",
+            "tenacious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "onerous"
+        ],
+        "display": "onerous"
+      },
+      "explanationHtml": "<strong>onerous.</strong> The sentence clue (“requiring months of manual compliance audits”) directly supports <em>onerous</em> (involving heavy effort or difficulty) and contrasts with <em>effortless</em>."
+    },
+    {
+      "number": 69,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the lead engineer insisted on explaining quantum optics so any novice could follow, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed opaque.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fastidious",
+            "capricious",
+            "impetuous",
+            "pellucid",
+            "abstruse"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pellucid"
+        ],
+        "display": "pellucid"
+      },
+      "explanationHtml": "<strong>pellucid.</strong> The sentence clue (“explaining quantum optics so any novice could follow”) directly supports <em>pellucid</em> (translucently clear in style or meaning) and contrasts with <em>opaque</em>."
+    },
+    {
+      "number": 70,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the investigative journalist to remain meticulous; instead, by skimming the 80-page contract in two minutes, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "perfunctory",
+            "scrupulous",
+            "ephemeral",
+            "repudiate",
+            "onerous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "perfunctory"
+        ],
+        "display": "perfunctory"
+      },
+      "explanationHtml": "<strong>perfunctory.</strong> The sentence clue (“skimming the 80-page contract in two minutes”) directly supports <em>perfunctory</em> (carried out with minimal effort or reflection) and contrasts with <em>meticulous</em>."
+    },
+    {
+      "number": 71,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the biographer insisted on refusing to adopt the new safety protocol, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed compliant.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "recalcitrant",
+            "fortuitous",
+            "iconoclast",
+            "tractable",
+            "pellucid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "recalcitrant"
+        ],
+        "display": "recalcitrant"
+      },
+      "explanationHtml": "<strong>recalcitrant.</strong> The sentence clue (“refusing to adopt the new safety protocol”) directly supports <em>recalcitrant</em> (stubbornly uncooperative with authority) and contrasts with <em>compliant</em>."
+    },
+    {
+      "number": 72,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the urban planner to remain despondent; instead, by forecasting strong recovery even during the downturn, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "morose",
+            "tenacious",
+            "reticent",
+            "equivocal",
+            "sanguine"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "sanguine"
+        ],
+        "display": "sanguine"
+      },
+      "explanationHtml": "<strong>sanguine.</strong> The sentence clue (“forecasting strong recovery even during the downturn”) directly supports <em>sanguine</em> (cheerfully confident despite difficulties) and contrasts with <em>despondent</em>."
+    },
+    {
+      "number": 73,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the historian insisted on lulling half the auditorium into quiet naps, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed riveting.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prodigious",
+            "quell",
+            "veracity",
+            "soporific",
+            "electrifying"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "soporific"
+        ],
+        "display": "soporific"
+      },
+      "explanationHtml": "<strong>soporific.</strong> The sentence clue (“lulling half the auditorium into quiet naps”) directly supports <em>soporific</em> (tending to induce drowsiness or sleep) and contrasts with <em>riveting</em>."
+    },
+    {
+      "number": 74,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the literary critic to remain slovenly; instead, by calibrating every sensor to the fourth decimal place, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "disparate",
+            "haphazard",
+            "fastidious",
+            "intrepid",
+            "anomaly"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fastidious"
+        ],
+        "display": "fastidious"
+      },
+      "explanationHtml": "<strong>fastidious.</strong> The sentence clue (“calibrating every sensor to the fourth decimal place”) directly supports <em>fastidious</em> (attentive to accuracy and minute detail) and contrasts with <em>slovenly</em>."
+    },
+    {
+      "number": 75,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the astrophysicist insisted on hosting lively weekly dinners for dozens of guests, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed reclusive.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "gregarious",
+            "misanthropic",
+            "capricious",
+            "hyperbolic",
+            "intrepid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "gregarious"
+        ],
+        "display": "gregarious"
+      },
+      "explanationHtml": "<strong>gregarious.</strong> The sentence clue (“hosting lively weekly dinners for dozens of guests”) directly supports <em>gregarious</em> (fond of company; sociable) and contrasts with <em>reclusive</em>."
+    },
+    {
+      "number": 76,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the museum curator to remain quixotic; instead, by focusing on low-cost repairs that work today, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "impractical",
+            "engender",
+            "pragmatic",
+            "deference",
+            "austere"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pragmatic"
+        ],
+        "display": "pragmatic"
+      },
+      "explanationHtml": "<strong>pragmatic.</strong> The sentence clue (“focusing on low-cost repairs that work today”) directly supports <em>pragmatic</em> (dealing with things sensibly and realistically) and contrasts with <em>quixotic</em>."
+    },
+    {
+      "number": 77,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the diplomat insisted on furnishing the studio with a single desk and bare walls, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed ornate.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "austere",
+            "deference",
+            "engender",
+            "opulent",
+            "fortuitous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "austere"
+        ],
+        "display": "austere"
+      },
+      "explanationHtml": "<strong>austere.</strong> The sentence clue (“furnishing the studio with a single desk and bare walls”) directly supports <em>austere</em> (severe or strict in manner or plainness) and contrasts with <em>ornate</em>."
+    },
+    {
+      "number": 78,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the chief economist to remain steadfast; instead, by reversing product priorities three times in one week, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "candor",
+            "precipitate",
+            "indolent",
+            "capricious",
+            "consistent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "capricious"
+        ],
+        "display": "capricious"
+      },
+      "explanationHtml": "<strong>capricious.</strong> The sentence clue (“reversing product priorities three times in one week”) directly supports <em>capricious</em> (given to sudden, unaccountable changes of mood) and contrasts with <em>steadfast</em>."
+    },
+    {
+      "number": 79,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the marine biologist insisted on dismissing any data that conflicted with his theory, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed open-minded.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "laconic",
+            "dogmatic",
+            "trenchant",
+            "eclectic",
+            "ostentatious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "dogmatic"
+        ],
+        "display": "dogmatic"
+      },
+      "explanationHtml": "<strong>dogmatic.</strong> The sentence clue (“dismissing any data that conflicted with his theory”) directly supports <em>dogmatic</em> (inclined to lay down principles as undeniably true) and contrasts with <em>open-minded</em>."
+    },
+    {
+      "number": 80,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the symphony conductor to remain uninformed; instead, by citing primary manuscripts in four classical languages, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "nugatory",
+            "ignorant",
+            "specious",
+            "pellucid",
+            "erudite"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "erudite"
+        ],
+        "display": "erudite"
+      },
+      "explanationHtml": "<strong>erudite.</strong> The sentence clue (“citing primary manuscripts in four classical languages”) directly supports <em>erudite</em> (having or showing great scholarly knowledge) and contrasts with <em>uninformed</em>."
+    },
+    {
+      "number": 81,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the lead engineer insisted on driving a fifteen-year-old hatchback and packing lunch, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed prodigal.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "laconic",
+            "veracity",
+            "frugal",
+            "hackneyed",
+            "extravagant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "frugal"
+        ],
+        "display": "frugal"
+      },
+      "explanationHtml": "<strong>frugal.</strong> The sentence clue (“driving a fifteen-year-old hatchback and packing lunch”) directly supports <em>frugal</em> (sparing or economical with money) and contrasts with <em>prodigal</em>."
+    },
+    {
+      "number": 82,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the investigative journalist to remain original; instead, by recycling the same tired plot twists from 1990s sitcoms, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "onerous",
+            "pedestrian",
+            "hackneyed",
+            "superfluous",
+            "innovative"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hackneyed"
+        ],
+        "display": "hackneyed"
+      },
+      "explanationHtml": "<strong>hackneyed.</strong> The sentence clue (“recycling the same tired plot twists from 1990s sitcoms”) directly supports <em>hackneyed</em> (lacking significance through overuse) and contrasts with <em>original</em>."
+    },
+    {
+      "number": 83,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the biographer insisted on signing the multi-year lease before inspecting the roof, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed prudent.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "indolent",
+            "prescient",
+            "exacting",
+            "impetuous",
+            "circumspect"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "impetuous"
+        ],
+        "display": "impetuous"
+      },
+      "explanationHtml": "<strong>impetuous.</strong> The sentence clue (“signing the multi-year lease before inspecting the roof”) directly supports <em>impetuous</em> (acting quickly without thought or care) and contrasts with <em>prudent</em>."
+    },
+    {
+      "number": 84,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the urban planner to remain inflaming; instead, by calming both sides with a thoughtful compromise, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "iconoclast",
+            "placate",
+            "exacerbating",
+            "soporific",
+            "mollifying"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mollifying"
+        ],
+        "display": "mollifying"
+      },
+      "explanationHtml": "<strong>mollifying.</strong> The sentence clue (“calming both sides with a thoughtful compromise”) directly supports <em>mollifying</em> (appeasing anger or anxiety) and contrasts with <em>inflaming</em>."
+    },
+    {
+      "number": 85,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the historian insisted on adding nothing beyond what earlier reports already proved, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed pivotal.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "nugatory",
+            "trenchant",
+            "hackneyed",
+            "laconic",
+            "paramount"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "nugatory"
+        ],
+        "display": "nugatory"
+      },
+      "explanationHtml": "<strong>nugatory.</strong> The sentence clue (“adding nothing beyond what earlier reports already proved”) directly supports <em>nugatory</em> (of no value or importance) and contrasts with <em>pivotal</em>."
+    },
+    {
+      "number": 86,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the literary critic to remain laudatory; instead, by attacking the author's integrity in harsh prose, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "complimentary",
+            "onerous",
+            "vitriolic",
+            "mollifying",
+            "obsequious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "vitriolic"
+        ],
+        "display": "vitriolic"
+      },
+      "explanationHtml": "<strong>vitriolic.</strong> The sentence clue (“attacking the author's integrity in harsh prose”) directly supports <em>vitriolic</em> (filled with bitter criticism or malice) and contrasts with <em>laudatory</em>."
+    },
+    {
+      "number": 87,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the astrophysicist insisted on predicting the supply bottleneck five years early, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed myopic.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "iconoclast",
+            "pragmatic",
+            "prescient",
+            "fortuitous",
+            "shortsighted"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prescient"
+        ],
+        "display": "prescient"
+      },
+      "explanationHtml": "<strong>prescient.</strong> The sentence clue (“predicting the supply bottleneck five years early”) directly supports <em>prescient</em> (having knowledge of events before they take place) and contrasts with <em>myopic</em>."
+    },
+    {
+      "number": 88,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the museum curator to remain understated; instead, by claiming the minor update would revolutionize civilization, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "restrained",
+            "recalcitrant",
+            "specious",
+            "hyperbolic",
+            "sanguine"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hyperbolic"
+        ],
+        "display": "hyperbolic"
+      },
+      "explanationHtml": "<strong>hyperbolic.</strong> The sentence clue (“claiming the minor update would revolutionize civilization”) directly supports <em>hyperbolic</em> (deliberately overstated for effect) and contrasts with <em>understated</em>."
+    },
+    {
+      "number": 89,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the diplomat insisted on rejecting any prototype with a millimeter of variance, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed lenient.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "exacting",
+            "ubiquitous",
+            "esoteric",
+            "lax",
+            "dogmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "exacting"
+        ],
+        "display": "exacting"
+      },
+      "explanationHtml": "<strong>exacting.</strong> The sentence clue (“rejecting any prototype with a millimeter of variance”) directly supports <em>exacting</em> (making great demands on skill or attention) and contrasts with <em>lenient</em>."
+    },
+    {
+      "number": 90,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the chief economist to remain barren; instead, by publishing fourteen acclaimed monographs in a decade, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prolific",
+            "placate",
+            "unproductive",
+            "hyperbolic",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prolific"
+        ],
+        "display": "prolific"
+      },
+      "explanationHtml": "<strong>prolific.</strong> The sentence clue (“publishing fourteen acclaimed monographs in a decade”) directly supports <em>prolific</em> (producing abundant works or results) and contrasts with <em>barren</em>."
+    },
+    {
+      "number": 91,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the marine biologist insisted on offering only brief nods during interviews, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed voluble.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "effusive",
+            "reticent",
+            "vitriolic",
+            "esoteric",
+            "equivocal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "reticent"
+        ],
+        "display": "reticent"
+      },
+      "explanationHtml": "<strong>reticent.</strong> The sentence clue (“offering only brief nods during interviews”) directly supports <em>reticent</em> (not revealing one's thoughts readily) and contrasts with <em>voluble</em>."
+    },
+    {
+      "number": 92,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the symphony conductor to remain accessible; instead, by relying on obscure medieval notation known to ten specialists, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "harangue",
+            "mainstream",
+            "nugatory",
+            "salubrious",
+            "esoteric"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "esoteric"
+        ],
+        "display": "esoteric"
+      },
+      "explanationHtml": "<strong>esoteric.</strong> The sentence clue (“relying on obscure medieval notation known to ten specialists”) directly supports <em>esoteric</em> (intended for or understood by only a small group) and contrasts with <em>accessible</em>."
+    },
+    {
+      "number": 93,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the lead engineer insisted on volunteering immediately for the toughest field assignment, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed reluctance.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "precipitate",
+            "hackneyed",
+            "alacrity",
+            "hesitation",
+            "anomaly"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "alacrity"
+        ],
+        "display": "alacrity"
+      },
+      "explanationHtml": "<strong>alacrity.</strong> The sentence clue (“volunteering immediately for the toughest field assignment”) directly supports <em>alacrity</em> (brisk and cheerful readiness) and contrasts with <em>reluctance</em>."
+    },
+    {
+      "number": 94,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the investigative journalist to remain norm; instead, by standing out sharply from fifty years of stable readings, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "anomaly",
+            "perfunctory",
+            "regularity",
+            "erudite",
+            "prolific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "anomaly"
+        ],
+        "display": "anomaly"
+      },
+      "explanationHtml": "<strong>anomaly.</strong> The sentence clue (“standing out sharply from fifty years of stable readings”) directly supports <em>anomaly</em> (something that deviates from what is standard) and contrasts with <em>norm</em>."
+    },
+    {
+      "number": 95,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the biographer insisted on adding three independent datasets to confirm the thesis, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed undermine.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "trenchant",
+            "ostentatious",
+            "bolster",
+            "erode",
+            "gregarious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "bolster"
+        ],
+        "display": "bolster"
+      },
+      "explanationHtml": "<strong>bolster.</strong> The sentence clue (“adding three independent datasets to confirm the thesis”) directly supports <em>bolster</em> (support or strengthen) and contrasts with <em>undermine</em>."
+    },
+    {
+      "number": 96,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the urban planner to remain duplicity; instead, by admitting the forecast error openly in the shareholder letter, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "superfluous",
+            "candor",
+            "iconoclast",
+            "disparate",
+            "artifice"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "candor"
+        ],
+        "display": "candor"
+      },
+      "explanationHtml": "<strong>candor.</strong> The sentence clue (“admitting the forecast error openly in the shareholder letter”) directly supports <em>candor</em> (the quality of being open and honest) and contrasts with <em>duplicity</em>."
+    },
+    {
+      "number": 97,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the historian insisted on yielding the floor immediately to the senior jurist, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed contempt.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "disdain",
+            "austere",
+            "sanguine",
+            "vitriolic",
+            "deference"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "deference"
+        ],
+        "display": "deference"
+      },
+      "explanationHtml": "<strong>deference.</strong> The sentence clue (“yielding the floor immediately to the senior jurist”) directly supports <em>deference</em> (humble submission and respect) and contrasts with <em>contempt</em>."
+    },
+    {
+      "number": 98,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the literary critic to remain homogeneous; instead, by combining incompatible methods from six unrelated fields, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "uniform",
+            "superfluous",
+            "mitigate",
+            "disparate",
+            "prolific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "disparate"
+        ],
+        "display": "disparate"
+      },
+      "explanationHtml": "<strong>disparate.</strong> The sentence clue (“combining incompatible methods from six unrelated fields”) directly supports <em>disparate</em> (essentially different in kind) and contrasts with <em>homogeneous</em>."
+    },
+    {
+      "number": 99,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the astrophysicist insisted on sparking lively collaboration across rival labs, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed stifle.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "harangue",
+            "quell",
+            "disparate",
+            "nugatory",
+            "engender"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "engender"
+        ],
+        "display": "engender"
+      },
+      "explanationHtml": "<strong>engender.</strong> The sentence clue (“sparking lively collaboration across rival labs”) directly supports <em>engender</em> (cause or give rise to a feeling or situation) and contrasts with <em>stifle</em>."
+    },
+    {
+      "number": 100,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the museum curator to remain deliberate; instead, by stumbling upon the lost archive while renovating a cellar, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "fortuitous",
+            "soporific",
+            "pragmatic",
+            "austere",
+            "premeditated"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fortuitous"
+        ],
+        "display": "fortuitous"
+      },
+      "explanationHtml": "<strong>fortuitous.</strong> The sentence clue (“stumbling upon the lost archive while renovating a cellar”) directly supports <em>fortuitous</em> (happening by lucky chance) and contrasts with <em>deliberate</em>."
+    },
+    {
+      "number": 101,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the diplomat insisted on berating the committee for forty unbroken minutes, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed eulogy.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "panegyric",
+            "harangue",
+            "repudiate",
+            "superfluous",
+            "gregarious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "harangue"
+        ],
+        "display": "harangue"
+      },
+      "explanationHtml": "<strong>harangue.</strong> The sentence clue (“berating the committee for forty unbroken minutes”) directly supports <em>harangue</em> (a lengthy and aggressive speech) and contrasts with <em>eulogy</em>."
+    },
+    {
+      "number": 102,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the chief economist to remain traditionalist; instead, by overturning a century of classical painting conventions, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "conformist",
+            "obsequious",
+            "iconoclast",
+            "alacrity",
+            "bolster"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "iconoclast"
+        ],
+        "display": "iconoclast"
+      },
+      "explanationHtml": "<strong>iconoclast.</strong> The sentence clue (“overturning a century of classical painting conventions”) directly supports <em>iconoclast</em> (a person who attacks cherished beliefs or institutions) and contrasts with <em>traditionalist</em>."
+    },
+    {
+      "number": 103,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the marine biologist insisted on remaining fixed regardless of temperature or pressure, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed mutable.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "protean",
+            "immutable",
+            "superfluous",
+            "ephemeral",
+            "alacrity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "immutable"
+        ],
+        "display": "immutable"
+      },
+      "explanationHtml": "<strong>immutable.</strong> The sentence clue (“remaining fixed regardless of temperature or pressure”) directly supports <em>immutable</em> (unchanging over time) and contrasts with <em>mutable</em>."
+    },
+    {
+      "number": 104,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the symphony conductor to remain industrious; instead, by leaving every task unfinished until teammates stepped in, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "neophyte",
+            "diligent",
+            "prolific",
+            "immutable",
+            "indolent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "indolent"
+        ],
+        "display": "indolent"
+      },
+      "explanationHtml": "<strong>indolent.</strong> The sentence clue (“leaving every task unfinished until teammates stepped in”) directly supports <em>indolent</em> (wanting to avoid activity or exertion) and contrasts with <em>industrious</em>."
+    },
+    {
+      "number": 105,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the lead engineer insisted on charting the uncharted ice shelf in midwinter, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed timorous.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "obsequious",
+            "capricious",
+            "pusillanimous",
+            "superfluous",
+            "intrepid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "intrepid"
+        ],
+        "display": "intrepid"
+      },
+      "explanationHtml": "<strong>intrepid.</strong> The sentence clue (“charting the uncharted ice shelf in midwinter”) directly supports <em>intrepid</em> (fearless and adventurous) and contrasts with <em>timorous</em>."
+    },
+    {
+      "number": 106,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the investigative journalist to remain aggravate; instead, by cushioning coastal neighborhoods against storm surges, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "intensify",
+            "capricious",
+            "reticent",
+            "iconoclast",
+            "mitigate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mitigate"
+        ],
+        "display": "mitigate"
+      },
+      "explanationHtml": "<strong>mitigate.</strong> The sentence clue (“cushioning coastal neighborhoods against storm surges”) directly supports <em>mitigate</em> (make less severe or painful) and contrasts with <em>aggravate</em>."
+    },
+    {
+      "number": 107,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the biographer insisted on attending his very first parliamentary session, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed veteran.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "indolent",
+            "doyen",
+            "gregarious",
+            "harangue",
+            "neophyte"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "neophyte"
+        ],
+        "display": "neophyte"
+      },
+      "explanationHtml": "<strong>neophyte.</strong> The sentence clue (“attending his very first parliamentary session”) directly supports <em>neophyte</em> (a person who is new to a subject or activity) and contrasts with <em>veteran</em>."
+    },
+    {
+      "number": 108,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the urban planner to remain modest; instead, by arriving in a gold-wrapped limousine with six photographers, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "ostentatious",
+            "ubiquitous",
+            "capricious",
+            "prolific",
+            "unassuming"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ostentatious"
+        ],
+        "display": "ostentatious"
+      },
+      "explanationHtml": "<strong>ostentatious.</strong> The sentence clue (“arriving in a gold-wrapped limousine with six photographers”) directly supports <em>ostentatious</em> (characterized by vulgar or pretentious display) and contrasts with <em>modest</em>."
+    },
+    {
+      "number": 109,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the historian insisted on treating software automation as a magic fix for every civic ill, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed placebo.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "panacea",
+            "neophyte",
+            "placate",
+            "palliative",
+            "ostentatious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "panacea"
+        ],
+        "display": "panacea"
+      },
+      "explanationHtml": "<strong>panacea.</strong> The sentence clue (“treating software automation as a magic fix for every civic ill”) directly supports <em>panacea</em> (a solution or remedy for all difficulties) and contrasts with <em>placebo</em>."
+    },
+    {
+      "number": 110,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the literary critic to remain inspired; instead, by producing flat, predictable melodies anyone could hum, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "ostentatious",
+            "visionary",
+            "quell",
+            "pedestrian",
+            "salubrious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pedestrian"
+        ],
+        "display": "pedestrian"
+      },
+      "explanationHtml": "<strong>pedestrian.</strong> The sentence clue (“producing flat, predictable melodies anyone could hum”) directly supports <em>pedestrian</em> (lacking inspiration or excitement; dull) and contrasts with <em>inspired</em>."
+    },
+    {
+      "number": 111,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the astrophysicist insisted on offering immediate refunds to calm frustrated customers, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed antagonize.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prodigious",
+            "superfluous",
+            "placate",
+            "specious",
+            "provoke"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "placate"
+        ],
+        "display": "placate"
+      },
+      "explanationHtml": "<strong>placate.</strong> The sentence clue (“offering immediate refunds to calm frustrated customers”) directly supports <em>placate</em> (make someone less angry or hostile) and contrasts with <em>antagonize</em>."
+    },
+    {
+      "number": 112,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the museum curator to remain retard; instead, by triggering a rapid sell-off within minutes of the rumor, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "indolent",
+            "precipitate",
+            "mollifying",
+            "pellucid",
+            "forestall"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "precipitate"
+        ],
+        "display": "precipitate"
+      },
+      "explanationHtml": "<strong>precipitate.</strong> The sentence clue (“triggering a rapid sell-off within minutes of the rumor”) directly supports <em>precipitate</em> (cause an event to happen suddenly or sooner) and contrasts with <em>retard</em>."
+    },
+    {
+      "number": 113,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the diplomat insisted on memorizing three thousand lines of verse in a single weekend, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed paltry.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "reticent",
+            "impetuous",
+            "prodigious",
+            "meager",
+            "dogmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prodigious"
+        ],
+        "display": "prodigious"
+      },
+      "explanationHtml": "<strong>prodigious.</strong> The sentence clue (“memorizing three thousand lines of verse in a single weekend”) directly supports <em>prodigious</em> (remarkably great in extent, size, or degree) and contrasts with <em>paltry</em>."
+    },
+    {
+      "number": 114,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the chief economist to remain incite; instead, by restoring calm before the protest escalated, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "prodigious",
+            "quell",
+            "foment",
+            "ephemeral",
+            "sanguine"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "quell"
+        ],
+        "display": "quell"
+      },
+      "explanationHtml": "<strong>quell.</strong> The sentence clue (“restoring calm before the protest escalated”) directly supports <em>quell</em> (put an end to or subdue) and contrasts with <em>incite</em>."
+    },
+    {
+      "number": 115,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the marine biologist insisted on publicly disavowing the flawed manifesto he once co-authored, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed espouse.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "deference",
+            "endorse",
+            "nugatory",
+            "pragmatic",
+            "repudiate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "repudiate"
+        ],
+        "display": "repudiate"
+      },
+      "explanationHtml": "<strong>repudiate.</strong> The sentence clue (“publicly disavowing the flawed manifesto he once co-authored”) directly supports <em>repudiate</em> (refuse to accept or be associated with) and contrasts with <em>espouse</em>."
+    },
+    {
+      "number": 116,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the symphony conductor to remain deleterious; instead, by thriving in the crisp, unpolluted mountain air, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "pernicious",
+            "soporific",
+            "fastidious",
+            "salubrious",
+            "nugatory"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "salubrious"
+        ],
+        "display": "salubrious"
+      },
+      "explanationHtml": "<strong>salubrious.</strong> The sentence clue (“thriving in the crisp, unpolluted mountain air”) directly supports <em>salubrious</em> (health-giving; healthy) and contrasts with <em>deleterious</em>."
+    },
+    {
+      "number": 117,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the lead engineer insisted on sounding persuasive at first glance yet collapsing under basic math, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed cogent.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "sound",
+            "specious",
+            "placate",
+            "onerous",
+            "exacting"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "specious"
+        ],
+        "display": "specious"
+      },
+      "explanationHtml": "<strong>specious.</strong> The sentence clue (“sounding persuasive at first glance yet collapsing under basic math”) directly supports <em>specious</em> (superficially plausible, but actually wrong) and contrasts with <em>cogent</em>."
+    },
+    {
+      "number": 118,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the investigative journalist to remain indispensable; instead, by repeating three paragraphs that added zero new evidence, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "dogmatic",
+            "obsequious",
+            "essential",
+            "superfluous",
+            "trenchant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "superfluous"
+        ],
+        "display": "superfluous"
+      },
+      "explanationHtml": "<strong>superfluous.</strong> The sentence clue (“repeating three paragraphs that added zero new evidence”) directly supports <em>superfluous</em> (unnecessary, especially through being more than enough) and contrasts with <em>indispensable</em>."
+    },
+    {
+      "number": 119,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because the biographer insisted on pursuing the elusive vaccine through twelve failed trials, observers unanimously described the resulting work as __________, a sharp departure from earlier efforts that seemed irresolute.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "vacillating",
+            "sanguine",
+            "engender",
+            "tenacious",
+            "ubiquitous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "tenacious"
+        ],
+        "display": "tenacious"
+      },
+      "explanationHtml": "<strong>tenacious.</strong> The sentence clue (“pursuing the elusive vaccine through twelve failed trials”) directly supports <em>tenacious</em> (tending to keep a firm hold; persistent) and contrasts with <em>irresolute</em>."
+    },
+    {
+      "number": 120,
+      "type": "tc_1",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Critics initially expected the urban planner to remain mendacity; instead, by confirming every date and quotation against original ledgers, the project proved unexpectedly __________.</p>",
+      "blanks": [
+        {
+          "label": "Blank",
+          "options": [
+            "veracity",
+            "pedestrian",
+            "trenchant",
+            "falsehood",
+            "bolster"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "veracity"
+        ],
+        "display": "veracity"
+      },
+      "explanationHtml": "<strong>veracity.</strong> The sentence clue (“confirming every date and quotation against original ledgers”) directly supports <em>veracity</em> (conformity to facts; accuracy) and contrasts with <em>mendacity</em>."
+    }
+  ]
+}

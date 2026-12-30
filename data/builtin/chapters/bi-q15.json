@@ -1,0 +1,1335 @@
+{
+  "id": "bi-q15",
+  "numberLabel": "Quant 15",
+  "title": "Rates, Work & Combined Speed",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 6 hours and Machine B can complete it in 12 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 702 miles apart and drive directly toward each other at 65 mph and 52 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "6"
+        },
+        {
+          "id": "C",
+          "label": "7"
+        },
+        {
+          "id": "D",
+          "label": "8"
+        },
+        {
+          "id": "E",
+          "label": "10.8"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 65 + 52 = 117 mph. Time = 702 / 117 = <strong>6 hours</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 24 mph and returns along the exact same route at 40 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "29"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "32"
+        },
+        {
+          "id": "E",
+          "label": "34"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 52 mph. 1 hour(s) later, a car follows at 60 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.5,
+        "fraction": [
+          13,
+          2
+        ],
+        "display": "13/2"
+      },
+      "explanationHtml": "<strong>13/2.</strong> Time = 52 / (60 − 52) = <strong>13/2 hours</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 5 identical workers can paint a warehouse in 12 hours, how many hours will 10 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Total work = 5 × 12 = 60 worker-hours. With 10 workers: 60 / 10 = <strong>6 hours</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 6 hours and Machine B can complete it in 3 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
+      },
+      "explanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 420 miles apart and drive directly toward each other at 51 mph and 54 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "8.2"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 51 + 54 = 105 mph. Time = 420 / 105 = <strong>4 hours</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 40 mph and returns along the exact same route at 60 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "45"
+        },
+        {
+          "id": "B",
+          "label": "48"
+        },
+        {
+          "id": "C",
+          "label": "49"
+        },
+        {
+          "id": "D",
+          "label": "50"
+        },
+        {
+          "id": "E",
+          "label": "52"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(40)(60) / (40+60) = <strong>48 mph</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A truck leaves at 45 mph. 1 hour(s) later, a car follows the same route at 60 mph. In how many hours will the car catch the truck?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Head start = 45 mi. Relative speed = 15 mph. Time = 45/15 = <strong>3 hours</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 3 identical workers can paint a warehouse in 8 hours, how many hours will 6 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 12 hours and Machine B can complete it in 4 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Combined rate = 1/12 + 1/4 = 16/48. Time = 48/16 = <strong>3 hours</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 306 miles apart and drive directly toward each other at 42 mph and 60 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2"
+        },
+        {
+          "id": "B",
+          "label": "3"
+        },
+        {
+          "id": "C",
+          "label": "4"
+        },
+        {
+          "id": "D",
+          "label": "5"
+        },
+        {
+          "id": "E",
+          "label": "7.3"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 42 + 60 = 102 mph. Time = 306 / 102 = <strong>3 hours</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 24 mph and returns along the exact same route at 40 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "29"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "32"
+        },
+        {
+          "id": "E",
+          "label": "34"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 39 mph. 3 hour(s) later, a car follows at 72 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.5454545454545454,
+        "fraction": [
+          39,
+          11
+        ],
+        "display": "39/11"
+      },
+      "explanationHtml": "<strong>39/11.</strong> Time = 117 / (72 − 39) = <strong>39/11 hours</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 9 hours, how many hours will 6 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 6 hours and Machine B can complete it in 3 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
+      },
+      "explanationHtml": "<strong>2.</strong> Combined rate = 1/6 + 1/3 = 9/18. Time = 18/9 = <strong>2 hours</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 550 miles apart and drive directly toward each other at 64 mph and 46 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "7"
+        },
+        {
+          "id": "E",
+          "label": "8.6"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 64 + 46 = 110 mph. Time = 550 / 110 = <strong>5 hours</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 30 mph and returns along the exact same route at 60 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "35"
+        },
+        {
+          "id": "B",
+          "label": "37"
+        },
+        {
+          "id": "C",
+          "label": "40"
+        },
+        {
+          "id": "D",
+          "label": "44"
+        },
+        {
+          "id": "E",
+          "label": "45"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(30)(60) / (30+60) = <strong>40 mph</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 44 mph. 2 hour(s) later, a car follows at 64 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.4,
+        "fraction": [
+          22,
+          5
+        ],
+        "display": "22/5"
+      },
+      "explanationHtml": "<strong>22/5.</strong> Time = 88 / (64 − 44) = <strong>22/5 hours</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 6 hours, how many hours will 8 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 8 hours and Machine B can complete it in 24 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 670 miles apart and drive directly toward each other at 59 mph and 75 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "7"
+        },
+        {
+          "id": "E",
+          "label": "11.4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 59 + 75 = 134 mph. Time = 670 / 134 = <strong>5 hours</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 10 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "12"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "19"
+        },
+        {
+          "id": "E",
+          "label": "20"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 53 mph. 1 hour(s) later, a car follows at 64 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.818181818181818,
+        "fraction": [
+          53,
+          11
+        ],
+        "display": "53/11"
+      },
+      "explanationHtml": "<strong>53/11.</strong> Time = 53 / (64 − 53) = <strong>53/11 hours</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 6 hours, how many hours will 8 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 6 hours and Machine B can complete it in 12 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 226 miles apart and drive directly toward each other at 42 mph and 71 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "3"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "5.4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 42 + 71 = 113 mph. Time = 226 / 113 = <strong>2 hours</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 10 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "12"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "19"
+        },
+        {
+          "id": "E",
+          "label": "20"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A truck leaves at 44 mph. 3 hour(s) later, a car follows the same route at 66 mph. In how many hours will the car catch the truck?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Head start = 132 mi. Relative speed = 22 mph. Time = 132/22 = <strong>6 hours</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 6 hours, how many hours will 8 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 8 hours and Machine B can complete it in 24 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 230 miles apart and drive directly toward each other at 59 mph and 56 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "3"
+        },
+        {
+          "id": "D",
+          "label": "3.9"
+        },
+        {
+          "id": "E",
+          "label": "4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 59 + 56 = 115 mph. Time = 230 / 115 = <strong>2 hours</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 24 mph and returns along the exact same route at 40 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "29"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "32"
+        },
+        {
+          "id": "E",
+          "label": "34"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 40 mph. 1 hour(s) later, a car follows at 64 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.6666666666666667,
+        "fraction": [
+          5,
+          3
+        ],
+        "display": "5/3"
+      },
+      "explanationHtml": "<strong>5/3.</strong> Time = 40 / (64 − 40) = <strong>5/3 hours</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 9 hours, how many hours will 6 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 8 hours and Machine B can complete it in 24 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Combined rate = 1/8 + 1/24 = 32/192. Time = 192/32 = <strong>6 hours</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 605 miles apart and drive directly toward each other at 51 mph and 70 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "4"
+        },
+        {
+          "id": "B",
+          "label": "5"
+        },
+        {
+          "id": "C",
+          "label": "6"
+        },
+        {
+          "id": "D",
+          "label": "7"
+        },
+        {
+          "id": "E",
+          "label": "11.9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 51 + 70 = 121 mph. Time = 605 / 121 = <strong>5 hours</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 24 mph and returns along the exact same route at 40 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "29"
+        },
+        {
+          "id": "C",
+          "label": "30"
+        },
+        {
+          "id": "D",
+          "label": "32"
+        },
+        {
+          "id": "E",
+          "label": "34"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(24)(40) / (24+40) = <strong>30 mph</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 38 mph. 2 hour(s) later, a car follows at 67 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.6206896551724137,
+        "fraction": [
+          76,
+          29
+        ],
+        "display": "76/29"
+      },
+      "explanationHtml": "<strong>76/29.</strong> Time = 76 / (67 − 38) = <strong>76/29 hours</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 9 hours, how many hours will 6 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Total work = 4 × 9 = 36 worker-hours. With 6 workers: 36 / 6 = <strong>6 hours</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 10 hours and Machine B can complete it in 15 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Combined rate = 1/10 + 1/15 = 25/150. Time = 150/25 = <strong>6 hours</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 440 miles apart and drive directly toward each other at 57 mph and 53 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "7.7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 57 + 53 = 110 mph. Time = 440 / 110 = <strong>4 hours</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 10 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "12"
+        },
+        {
+          "id": "B",
+          "label": "15"
+        },
+        {
+          "id": "C",
+          "label": "16"
+        },
+        {
+          "id": "D",
+          "label": "19"
+        },
+        {
+          "id": "E",
+          "label": "20"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Harmonic mean = 2(10)(30) / (10+30) = <strong>15 mph</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 55 mph. 1 hour(s) later, a car follows at 65 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 5.5,
+        "fraction": [
+          11,
+          2
+        ],
+        "display": "11/2"
+      },
+      "explanationHtml": "<strong>11/2.</strong> Time = 55 / (65 − 55) = <strong>11/2 hours</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 6 hours, how many hours will 8 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 9 hours and Machine B can complete it in 18 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> Combined rate = 1/9 + 1/18 = 27/162. Time = 162/27 = <strong>6 hours</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 424 miles apart and drive directly toward each other at 61 mph and 45 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 61 + 45 = 106 mph. Time = 424 / 106 = <strong>4 hours</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 20 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "21"
+        },
+        {
+          "id": "B",
+          "label": "23"
+        },
+        {
+          "id": "C",
+          "label": "24"
+        },
+        {
+          "id": "D",
+          "label": "25"
+        },
+        {
+          "id": "E",
+          "label": "28"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 35 mph. 3 hour(s) later, a car follows at 82 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.234042553191489,
+        "fraction": [
+          105,
+          47
+        ],
+        "display": "105/47"
+      },
+      "explanationHtml": "<strong>105/47.</strong> Time = 105 / (82 − 35) = <strong>105/47 hours</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 4 identical workers can paint a warehouse in 6 hours, how many hours will 8 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> Total work = 4 × 6 = 24 worker-hours. With 8 workers: 24 / 8 = <strong>3 hours</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 6 hours and Machine B can complete it in 12 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Combined rate = 1/6 + 1/12 = 18/72. Time = 72/18 = <strong>4 hours</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 460 miles apart and drive directly toward each other at 62 mph and 53 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "3"
+        },
+        {
+          "id": "B",
+          "label": "4"
+        },
+        {
+          "id": "C",
+          "label": "5"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "7.4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 62 + 53 = 115 mph. Time = 460 / 115 = <strong>4 hours</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 20 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "21"
+        },
+        {
+          "id": "B",
+          "label": "23"
+        },
+        {
+          "id": "C",
+          "label": "24"
+        },
+        {
+          "id": "D",
+          "label": "25"
+        },
+        {
+          "id": "E",
+          "label": "28"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 42 mph. 1 hour(s) later, a car follows at 71 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.4482758620689655,
+        "fraction": [
+          42,
+          29
+        ],
+        "display": "42/29"
+      },
+      "explanationHtml": "<strong>42/29.</strong> Time = 42 / (71 − 42) = <strong>42/29 hours</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 6 identical workers can paint a warehouse in 10 hours, how many hours will 15 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Total work = 6 × 10 = 60 worker-hours. With 15 workers: 60 / 15 = <strong>4 hours</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Machine A can complete a batch in 20 hours and Machine B can complete it in 5 hours. Working together, how many hours will they take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Combined rate = 1/20 + 1/5 = 25/100. Time = 100/25 = <strong>4 hours</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>Two cars start 188 miles apart and drive directly toward each other at 48 mph and 46 mph. After how many hours will they meet?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1"
+        },
+        {
+          "id": "B",
+          "label": "2"
+        },
+        {
+          "id": "C",
+          "label": "3"
+        },
+        {
+          "id": "D",
+          "label": "3.9"
+        },
+        {
+          "id": "E",
+          "label": "4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> Combined speed = 48 + 46 = 94 mph. Time = 188 / 94 = <strong>2 hours</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A driver travels from City A to City B at 20 mph and returns along the exact same route at 30 mph. What is the average speed for the entire round trip, in mph?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "21"
+        },
+        {
+          "id": "B",
+          "label": "23"
+        },
+        {
+          "id": "C",
+          "label": "24"
+        },
+        {
+          "id": "D",
+          "label": "25"
+        },
+        {
+          "id": "E",
+          "label": "28"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> Harmonic mean = 2(20)(30) / (20+30) = <strong>24 mph</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A truck leaves at 37 mph. 1 hour(s) later, a car follows at 76 mph. How many hours until the car catches up? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.9487179487179487,
+        "fraction": [
+          37,
+          39
+        ],
+        "display": "37/39"
+      },
+      "explanationHtml": "<strong>37/39.</strong> Time = 37 / (76 − 37) = <strong>37/39 hours</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If 3 identical workers can paint a warehouse in 8 hours, how many hours will 6 such workers take?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 4.0,
+        "display": "4"
+      },
+      "explanationHtml": "<strong>4.</strong> Total work = 3 × 8 = 24 worker-hours. With 6 workers: 24 / 6 = <strong>4 hours</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

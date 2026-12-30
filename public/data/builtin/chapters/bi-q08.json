@@ -1,0 +1,1295 @@
+{
+  "id": "bi-q08",
+  "numberLabel": "Quant 8",
+  "title": "Functions, Formulas & Sequences",
+  "category": "Quant",
+  "questionCount": 60,
+  "matchedAnswerCount": 60,
+  "contexts": {},
+  "questions": [
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 5<i>x</i> + 1</code>, what is <code><i>f</i>(1)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -2.0,
+        "display": "-2"
+      },
+      "explanationHtml": "<strong>-2.</strong> Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>.",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 10 and each subsequent term increases by 3. What is the 18th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "58"
+        },
+        {
+          "id": "B",
+          "label": "61"
+        },
+        {
+          "id": "C",
+          "label": "62"
+        },
+        {
+          "id": "D",
+          "label": "64"
+        },
+        {
+          "id": "E",
+          "label": "180"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>.",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 4</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -28.0,
+        "display": "-28"
+      },
+      "explanationHtml": "<strong>-28.</strong> Terms: 2, 0, -4, -12, -28. So <i>a</i><sub>5</sub> = <strong>-28</strong>.",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(6))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "21"
+        },
+        {
+          "id": "B",
+          "label": "23"
+        },
+        {
+          "id": "C",
+          "label": "72"
+        },
+        {
+          "id": "D",
+          "label": "98"
+        },
+        {
+          "id": "E",
+          "label": "103"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 3 = 21. Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>.",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>9 ★ 5</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 71.0,
+        "display": "71"
+      },
+      "explanationHtml": "<strong>71.</strong> 9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>.",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 1<i>x</i> + 6</code>, what is <code><i>f</i>(3)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "21"
+      },
+      "explanationHtml": "<strong>21.</strong> Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>.",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 8. What is the 9th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "27"
+        },
+        {
+          "id": "B",
+          "label": "59"
+        },
+        {
+          "id": "C",
+          "label": "67"
+        },
+        {
+          "id": "D",
+          "label": "68"
+        },
+        {
+          "id": "E",
+          "label": "75"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>.",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 4</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 83.0,
+        "display": "83"
+      },
+      "explanationHtml": "<strong>83.</strong> Terms: 3, 5, 11, 29, 83. So <i>a</i><sub>5</sub> = <strong>83</strong>.",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 3</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "13"
+        },
+        {
+          "id": "B",
+          "label": "19"
+        },
+        {
+          "id": "C",
+          "label": "55"
+        },
+        {
+          "id": "D",
+          "label": "73"
+        },
+        {
+          "id": "E",
+          "label": "77"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>.",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>7 ★ 2</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 45.0,
+        "display": "45"
+      },
+      "explanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 3<i>x</i><sup>2</sup> − 3<i>x</i> + 3</code>, what is <code><i>f</i>(-3)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 39.0,
+        "display": "39"
+      },
+      "explanationHtml": "<strong>39.</strong> Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>.",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 4 and each subsequent term increases by 7. What is the 19th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "76"
+        },
+        {
+          "id": "B",
+          "label": "123"
+        },
+        {
+          "id": "C",
+          "label": "130"
+        },
+        {
+          "id": "D",
+          "label": "131"
+        },
+        {
+          "id": "E",
+          "label": "137"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>.",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 33.0,
+        "display": "33"
+      },
+      "explanationHtml": "<strong>33.</strong> Terms: 3, 5, 9, 17, 33. So <i>a</i><sub>5</sub> = <strong>33</strong>.",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 2</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(3))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "14"
+        },
+        {
+          "id": "C",
+          "label": "42"
+        },
+        {
+          "id": "D",
+          "label": "54"
+        },
+        {
+          "id": "E",
+          "label": "58"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 4(3) + 2 = 14. Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>.",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>4 ★ 5</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<strong>6.</strong> 4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>.",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 4<i>x</i> + 3</code>, what is <code><i>f</i>(-4)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 83.0,
+        "display": "83"
+      },
+      "explanationHtml": "<strong>83.</strong> Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>.",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 7. What is the 11th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "33"
+        },
+        {
+          "id": "B",
+          "label": "66"
+        },
+        {
+          "id": "C",
+          "label": "73"
+        },
+        {
+          "id": "D",
+          "label": "74"
+        },
+        {
+          "id": "E",
+          "label": "80"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>.",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 5</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 365.0,
+        "display": "365"
+      },
+      "explanationHtml": "<strong>365.</strong> Terms: 5, 14, 41, 122, 365. So <i>a</i><sub>5</sub> = <strong>365</strong>.",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 5</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "18"
+        },
+        {
+          "id": "B",
+          "label": "20"
+        },
+        {
+          "id": "C",
+          "label": "63"
+        },
+        {
+          "id": "D",
+          "label": "85"
+        },
+        {
+          "id": "E",
+          "label": "90"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 3(5) + 3 = 18. Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>.",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 4</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 1.0,
+        "display": "1"
+      },
+      "explanationHtml": "<strong>1.</strong> 3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>.",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 2<i>x</i> + 2</code>, what is <code><i>f</i>(0)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
+      },
+      "explanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>.",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 12 and each subsequent term increases by 8. What is the 20th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "156"
+        },
+        {
+          "id": "B",
+          "label": "164"
+        },
+        {
+          "id": "C",
+          "label": "165"
+        },
+        {
+          "id": "D",
+          "label": "172"
+        },
+        {
+          "id": "E",
+          "label": "240"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>.",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
+      },
+      "explanationHtml": "<strong>2.</strong> Terms: 2, 2, 2, 2, 2. So <i>a</i><sub>5</sub> = <strong>2</strong>.",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 1</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(6))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "20"
+        },
+        {
+          "id": "B",
+          "label": "23"
+        },
+        {
+          "id": "C",
+          "label": "71"
+        },
+        {
+          "id": "D",
+          "label": "79"
+        },
+        {
+          "id": "E",
+          "label": "83"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 2 = 20. Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>.",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>7 ★ 2</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 45.0,
+        "display": "45"
+      },
+      "explanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 4<i>x</i> + 8</code>, what is <code><i>f</i>(-2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 24.0,
+        "display": "24"
+      },
+      "explanationHtml": "<strong>24.</strong> Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>.",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 9 and each subsequent term increases by 9. What is the 20th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "171"
+        },
+        {
+          "id": "B",
+          "label": "179"
+        },
+        {
+          "id": "C",
+          "label": "180"
+        },
+        {
+          "id": "D",
+          "label": "181"
+        },
+        {
+          "id": "E",
+          "label": "189"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>.",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 123.0,
+        "display": "123"
+      },
+      "explanationHtml": "<strong>123.</strong> Terms: 3, 6, 15, 42, 123. So <i>a</i><sub>5</sub> = <strong>123</strong>.",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 4</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "21"
+        },
+        {
+          "id": "B",
+          "label": "22"
+        },
+        {
+          "id": "C",
+          "label": "86"
+        },
+        {
+          "id": "D",
+          "label": "106"
+        },
+        {
+          "id": "E",
+          "label": "111"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 4(5) + 2 = 22. Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>.",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 12</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -15.0,
+        "display": "-15"
+      },
+      "explanationHtml": "<strong>-15.</strong> 3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>.",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 4<i>x</i> + 2</code>, what is <code><i>f</i>(2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
+      },
+      "explanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>.",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 8 and each subsequent term increases by 8. What is the 13th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "96"
+        },
+        {
+          "id": "B",
+          "label": "103"
+        },
+        {
+          "id": "C",
+          "label": "104"
+        },
+        {
+          "id": "D",
+          "label": "105"
+        },
+        {
+          "id": "E",
+          "label": "112"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>.",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -13.0,
+        "display": "-13"
+      },
+      "explanationHtml": "<strong>-13.</strong> Terms: 2, 1, -1, -5, -13. So <i>a</i><sub>5</sub> = <strong>-13</strong>.",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 6</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "10"
+        },
+        {
+          "id": "B",
+          "label": "22"
+        },
+        {
+          "id": "C",
+          "label": "34"
+        },
+        {
+          "id": "D",
+          "label": "35"
+        },
+        {
+          "id": "E",
+          "label": "38"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> First compute <i>g</i>(4) = 2(4) + 2 = 10. Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>.",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 2</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 32.0,
+        "display": "32"
+      },
+      "explanationHtml": "<strong>32.</strong> 6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>.",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 3<i>x</i> + 4</code>, what is <code><i>f</i>(2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>.",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 11 and each subsequent term increases by 3. What is the 12th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "41"
+        },
+        {
+          "id": "B",
+          "label": "44"
+        },
+        {
+          "id": "C",
+          "label": "45"
+        },
+        {
+          "id": "D",
+          "label": "47"
+        },
+        {
+          "id": "E",
+          "label": "132"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> <i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>.",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> Terms: 2, 3, 5, 9, 17. So <i>a</i><sub>5</sub> = <strong>17</strong>.",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 4</code>, what is <code><i>f</i>(<i>g</i>(3))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "8"
+        },
+        {
+          "id": "B",
+          "label": "10"
+        },
+        {
+          "id": "C",
+          "label": "20"
+        },
+        {
+          "id": "D",
+          "label": "43"
+        },
+        {
+          "id": "E",
+          "label": "48"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 2(3) + 4 = 10. Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>.",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 6</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -3.0,
+        "display": "-3"
+      },
+      "explanationHtml": "<strong>-3.</strong> 3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>.",
+      "number": 40,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 2<i>x</i> + 1</code>, what is <code><i>f</i>(2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<strong>17.</strong> Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>.",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 8 and each subsequent term increases by 8. What is the 18th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "136"
+        },
+        {
+          "id": "B",
+          "label": "143"
+        },
+        {
+          "id": "C",
+          "label": "144"
+        },
+        {
+          "id": "D",
+          "label": "145"
+        },
+        {
+          "id": "E",
+          "label": "152"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>.",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 244.0,
+        "display": "244"
+      },
+      "explanationHtml": "<strong>244.</strong> Terms: 4, 10, 28, 82, 244. So <i>a</i><sub>5</sub> = <strong>244</strong>.",
+      "number": 43,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 3<i>x</i> − 1</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "13"
+        },
+        {
+          "id": "B",
+          "label": "14"
+        },
+        {
+          "id": "C",
+          "label": "31"
+        },
+        {
+          "id": "D",
+          "label": "38"
+        },
+        {
+          "id": "E",
+          "label": "41"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 2(5) + 3 = 13. Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>.",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 3</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 30.0,
+        "display": "30"
+      },
+      "explanationHtml": "<strong>30.</strong> 6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>.",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 1<i>x</i> + 1</code>, what is <code><i>f</i>(-2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 19.0,
+        "display": "19"
+      },
+      "explanationHtml": "<strong>19.</strong> Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>.",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 5. What is the 18th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "54"
+        },
+        {
+          "id": "B",
+          "label": "83"
+        },
+        {
+          "id": "C",
+          "label": "88"
+        },
+        {
+          "id": "D",
+          "label": "89"
+        },
+        {
+          "id": "E",
+          "label": "93"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>.",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 163.0,
+        "display": "163"
+      },
+      "explanationHtml": "<strong>163.</strong> Terms: 3, 7, 19, 55, 163. So <i>a</i><sub>5</sub> = <strong>163</strong>.",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i> − 6</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "2"
+        },
+        {
+          "id": "B",
+          "label": "11"
+        },
+        {
+          "id": "C",
+          "label": "19"
+        },
+        {
+          "id": "D",
+          "label": "32"
+        },
+        {
+          "id": "E",
+          "label": "34"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>.",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>5 ★ 11</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 3.0,
+        "display": "3"
+      },
+      "explanationHtml": "<strong>3.</strong> 5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>.",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 3<i>x</i> + 8</code>, what is <code><i>f</i>(2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>.",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 6 and each subsequent term increases by 9. What is the 10th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "60"
+        },
+        {
+          "id": "B",
+          "label": "78"
+        },
+        {
+          "id": "C",
+          "label": "87"
+        },
+        {
+          "id": "D",
+          "label": "88"
+        },
+        {
+          "id": "E",
+          "label": "96"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>.",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 49.0,
+        "display": "49"
+      },
+      "explanationHtml": "<strong>49.</strong> Terms: 4, 7, 13, 25, 49. So <i>a</i><sub>5</sub> = <strong>49</strong>.",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 5</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "9"
+        },
+        {
+          "id": "B",
+          "label": "13"
+        },
+        {
+          "id": "C",
+          "label": "23"
+        },
+        {
+          "id": "D",
+          "label": "45"
+        },
+        {
+          "id": "E",
+          "label": "49"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 2(4) + 5 = 13. Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>.",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>4 ★ 10</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": -4.0,
+        "display": "-4"
+      },
+      "explanationHtml": "<strong>-4.</strong> 4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>.",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 4<i>x</i> + 1</code>, what is <code><i>f</i>(-2)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 29.0,
+        "display": "29"
+      },
+      "explanationHtml": "<strong>29.</strong> Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>.",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 7. What is the 15th term?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "45"
+        },
+        {
+          "id": "B",
+          "label": "94"
+        },
+        {
+          "id": "C",
+          "label": "101"
+        },
+        {
+          "id": "D",
+          "label": "102"
+        },
+        {
+          "id": "E",
+          "label": "108"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> <i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>.",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 19.0,
+        "display": "19"
+      },
+      "explanationHtml": "<strong>19.</strong> Terms: 4, 5, 7, 11, 19. So <i>a</i><sub>5</sub> = <strong>19</strong>.",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i> − 5</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 1</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "5"
+        },
+        {
+          "id": "B",
+          "label": "16"
+        },
+        {
+          "id": "C",
+          "label": "27"
+        },
+        {
+          "id": "D",
+          "label": "28"
+        },
+        {
+          "id": "E",
+          "label": "29"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> First compute <i>g</i>(5) = 3(5) + 1 = 16. Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>.",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html"
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 9</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 18.0,
+        "display": "18"
+      },
+      "explanationHtml": "<strong>18.</strong> 6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>.",
+      "number": 60,
+      "contextId": null,
+      "renderMode": "html"
+    }
+  ]
+}

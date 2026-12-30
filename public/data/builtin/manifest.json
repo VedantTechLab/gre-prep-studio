@@ -1,0 +1,290 @@
+{
+  "bookTitle": "GRE Prep Studio — 1,520 Original Practice Questions",
+  "totalSections": 22,
+  "totalQuestions": 1520,
+  "totalMatchedAnswers": 1520,
+  "sections": [
+    {
+      "id": "bi-q01",
+      "numberLabel": "Quant 1",
+      "title": "Arithmetic & Order of Operations",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 20,
+        "numeric": 20,
+        "single_choice": 20
+      }
+    },
+    {
+      "id": "bi-q02",
+      "numberLabel": "Quant 2",
+      "title": "Fractions, Decimals & Repeating Decimals",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 36,
+        "fraction": 12,
+        "single_choice": 12
+      }
+    },
+    {
+      "id": "bi-q03",
+      "numberLabel": "Quant 3",
+      "title": "Percents & Percent Change",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 20,
+        "numeric": 16,
+        "single_choice": 24
+      }
+    },
+    {
+      "id": "bi-q04",
+      "numberLabel": "Quant 4",
+      "title": "Ratios & Proportions",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "single_choice": 12,
+        "numeric": 36,
+        "qc": 12
+      }
+    },
+    {
+      "id": "bi-q05",
+      "numberLabel": "Quant 5",
+      "title": "Linear Equations & Systems",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "single_choice": 12,
+        "qc": 24
+      }
+    },
+    {
+      "id": "bi-q06",
+      "numberLabel": "Quant 6",
+      "title": "Quadratics & Factoring",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "single_choice": 12,
+        "qc": 24
+      }
+    },
+    {
+      "id": "bi-q07",
+      "numberLabel": "Quant 7",
+      "title": "Inequalities & Absolute Values",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 36,
+        "single_choice": 12,
+        "numeric": 12
+      }
+    },
+    {
+      "id": "bi-q08",
+      "numberLabel": "Quant 8",
+      "title": "Functions, Formulas & Sequences",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 36,
+        "single_choice": 24
+      }
+    },
+    {
+      "id": "bi-q09",
+      "numberLabel": "Quant 9",
+      "title": "Exponents & Roots",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 36,
+        "single_choice": 12,
+        "numeric": 12
+      }
+    },
+    {
+      "id": "bi-q10",
+      "numberLabel": "Quant 10",
+      "title": "Divisibility, Primes & Remainders",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "single_choice": 24,
+        "qc": 12
+      }
+    },
+    {
+      "id": "bi-q11",
+      "numberLabel": "Quant 11",
+      "title": "Number Properties",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 36,
+        "single_choice": 12,
+        "multi_choice": 12
+      }
+    },
+    {
+      "id": "bi-q12",
+      "numberLabel": "Quant 12",
+      "title": "Averages, Weighted Averages & Median",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "single_choice": 12,
+        "qc": 24,
+        "numeric": 24
+      }
+    },
+    {
+      "id": "bi-q13",
+      "numberLabel": "Quant 13",
+      "title": "Standard Deviation & Normal Distribution",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "qc": 36,
+        "numeric": 12,
+        "single_choice": 12
+      }
+    },
+    {
+      "id": "bi-q14",
+      "numberLabel": "Quant 14",
+      "title": "Word Problems, Mixtures & Ages",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "single_choice": 24,
+        "fraction": 12
+      }
+    },
+    {
+      "id": "bi-q15",
+      "numberLabel": "Quant 15",
+      "title": "Rates, Work & Combined Speed",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 26,
+        "single_choice": 24,
+        "fraction": 10
+      }
+    },
+    {
+      "id": "bi-q16",
+      "numberLabel": "Quant 16",
+      "title": "Probability, Combinatorics & Sets",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "fraction": 12,
+        "single_choice": 12,
+        "qc": 12
+      }
+    },
+    {
+      "id": "bi-q17",
+      "numberLabel": "Quant 17",
+      "title": "Geometry: Triangles, Circles & Solids",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 20,
+        "qc": 30,
+        "single_choice": 10
+      }
+    },
+    {
+      "id": "bi-q18",
+      "numberLabel": "Quant 18",
+      "title": "Coordinate Geometry & Data Interpretation",
+      "category": "Quant",
+      "questionCount": 60,
+      "matchedAnswerCount": 60,
+      "typeCounts": {
+        "numeric": 24,
+        "fraction": 12,
+        "qc": 12,
+        "single_choice": 12
+      }
+    },
+    {
+      "id": "bi-v01",
+      "numberLabel": "Verbal 1",
+      "title": "Text Completions (1 Blank)",
+      "category": "Verbal",
+      "questionCount": 120,
+      "matchedAnswerCount": 120,
+      "typeCounts": {
+        "tc_1": 120
+      }
+    },
+    {
+      "id": "bi-v02",
+      "numberLabel": "Verbal 2",
+      "title": "Text Completions (2 & 3 Blanks)",
+      "category": "Verbal",
+      "questionCount": 100,
+      "matchedAnswerCount": 100,
+      "typeCounts": {
+        "tc_2": 60,
+        "tc_3": 40
+      }
+    },
+    {
+      "id": "bi-v03",
+      "numberLabel": "Verbal 3",
+      "title": "Sentence Equivalence (Select Two)",
+      "category": "Verbal",
+      "questionCount": 120,
+      "matchedAnswerCount": 120,
+      "typeCounts": {
+        "se": 120
+      }
+    },
+    {
+      "id": "bi-v04",
+      "numberLabel": "Verbal 4",
+      "title": "Reading Comprehension & Logic",
+      "category": "Verbal",
+      "questionCount": 100,
+      "matchedAnswerCount": 100,
+      "typeCounts": {
+        "single_choice": 50,
+        "multi_choice": 25,
+        "select_sentence": 25
+      }
+    }
+  ]
+}

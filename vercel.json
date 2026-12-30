@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/api/manifest", "destination": "/data/manifest.json" },
+    { "source": "/api/chapter/:id", "destination": "/data/chapters/:id.json" },
+    { "source": "/api/builtin/manifest", "destination": "/data/builtin/manifest.json" },
+    { "source": "/api/builtin/chapter/:id", "destination": "/data/builtin/chapters/:id.json" }
+  ]
+}

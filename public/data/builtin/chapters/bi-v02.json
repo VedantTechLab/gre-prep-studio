@@ -1,0 +1,3771 @@
+{
+  "id": "bi-v02",
+  "numberLabel": "Verbal 2",
+  "title": "Text Completions (2 & 3 Blanks)",
+  "category": "Verbal",
+  "questionCount": 100,
+  "matchedAnswerCount": 100,
+  "contexts": {},
+  "questions": [
+    {
+      "number": 1,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often replying in crisp, three-word memos—internal correspondence reveals a surprisingly (ii) __________ streak marked by calibrating every sensor to the fourth decimal place.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "obsequious",
+            "garrulous",
+            "laconic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "hackneyed",
+            "fastidious",
+            "slovenly"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "laconic",
+          "fastidious"
+        ],
+        "display": "laconic, fastidious"
+      },
+      "explanationHtml": "<strong>laconic, fastidious.</strong> Blank (i) requires <em>laconic</em> (using very few words), while Blank (ii) matches “calibrating every sensor to the fourth decimal place” → <em>fastidious</em> (attentive to accuracy and minute detail)."
+    },
+    {
+      "number": 2,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than enduring, they were startled when its final chapter turned unexpectedly (ii) __________, driving a fifteen-year-old hatchback and packing lunch.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ephemeral",
+            "enduring",
+            "anomaly"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prodigal",
+            "perfunctory",
+            "frugal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ephemeral",
+          "frugal"
+        ],
+        "display": "ephemeral, frugal"
+      },
+      "explanationHtml": "<strong>ephemeral, frugal.</strong> Blank (i) requires <em>ephemeral</em> (lasting for a very short time), while Blank (ii) matches “driving a fifteen-year-old hatchback and packing lunch” → <em>frugal</em> (sparing or economical with money)."
+    },
+    {
+      "number": 3,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often cutting straight to the core flaw in the proposal—internal correspondence reveals a surprisingly (ii) __________ streak marked by claiming the minor update would revolutionize civilization.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "esoteric",
+            "vapid",
+            "trenchant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "hyperbolic",
+            "recalcitrant",
+            "understated"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "trenchant",
+          "hyperbolic"
+        ],
+        "display": "trenchant, hyperbolic"
+      },
+      "explanationHtml": "<strong>trenchant, hyperbolic.</strong> Blank (i) requires <em>trenchant</em> (vigorous, sharp, and penetrating), while Blank (ii) matches “claiming the minor update would revolutionize civilization” → <em>hyperbolic</em> (deliberately overstated for effect)."
+    },
+    {
+      "number": 4,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than defiant, they were startled when its final chapter turned unexpectedly (ii) __________, adding three independent datasets to confirm the thesis.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "obsequious",
+            "iconoclast",
+            "defiant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "undermine",
+            "pellucid",
+            "bolster"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "obsequious",
+          "bolster"
+        ],
+        "display": "obsequious, bolster"
+      },
+      "explanationHtml": "<strong>obsequious, bolster.</strong> Blank (i) requires <em>obsequious</em> (excessively eager to please or flatter), while Blank (ii) matches “adding three independent datasets to confirm the thesis” → <em>bolster</em> (support or strengthen)."
+    },
+    {
+      "number": 5,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often donating half his royalties to rival researchers—internal correspondence reveals a surprisingly (ii) __________ streak marked by overturning a century of classical painting conventions.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "parsimonious",
+            "magnanimous",
+            "obsequious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "iconoclast",
+            "traditionalist",
+            "hackneyed"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "magnanimous",
+          "iconoclast"
+        ],
+        "display": "magnanimous, iconoclast"
+      },
+      "explanationHtml": "<strong>magnanimous, iconoclast.</strong> Blank (i) requires <em>magnanimous</em> (generous and forgiving), while Blank (ii) matches “overturning a century of classical painting conventions” → <em>iconoclast</em> (a person who attacks cherished beliefs or institutions)."
+    },
+    {
+      "number": 6,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than unequivocal, they were startled when its final chapter turned unexpectedly (ii) __________, treating software automation as a magic fix for every civic ill.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "salubrious",
+            "unequivocal",
+            "equivocal"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prodigious",
+            "placebo",
+            "panacea"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "equivocal",
+          "panacea"
+        ],
+        "display": "equivocal, panacea"
+      },
+      "explanationHtml": "<strong>equivocal, panacea.</strong> Blank (i) requires <em>equivocal</em> (open to more than one interpretation; evasive), while Blank (ii) matches “treating software automation as a magic fix for every civic ill” → <em>panacea</em> (a solution or remedy for all difficulties)."
+    },
+    {
+      "number": 7,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often appearing in virtually every café and transit hub—internal correspondence reveals a surprisingly (ii) __________ streak marked by thriving in the crisp, unpolluted mountain air.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "trenchant",
+            "scarce",
+            "ubiquitous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "salubrious",
+            "deleterious",
+            "superfluous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ubiquitous",
+          "salubrious"
+        ],
+        "display": "ubiquitous, salubrious"
+      },
+      "explanationHtml": "<strong>ubiquitous, salubrious.</strong> Blank (i) requires <em>ubiquitous</em> (present or found everywhere), while Blank (ii) matches “thriving in the crisp, unpolluted mountain air” → <em>salubrious</em> (health-giving; healthy)."
+    },
+    {
+      "number": 8,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than effortless, they were startled when its final chapter turned unexpectedly (ii) __________, cutting straight to the core flaw in the proposal.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "austere",
+            "effortless",
+            "onerous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "magnanimous",
+            "trenchant",
+            "vapid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "onerous",
+          "trenchant"
+        ],
+        "display": "onerous, trenchant"
+      },
+      "explanationHtml": "<strong>onerous, trenchant.</strong> Blank (i) requires <em>onerous</em> (involving heavy effort or difficulty), while Blank (ii) matches “cutting straight to the core flaw in the proposal” → <em>trenchant</em> (vigorous, sharp, and penetrating)."
+    },
+    {
+      "number": 9,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often explaining quantum optics so any novice could follow—internal correspondence reveals a surprisingly (ii) __________ streak marked by skimming the 80-page contract in two minutes.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deference",
+            "pellucid",
+            "opaque"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "iconoclast",
+            "meticulous",
+            "perfunctory"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pellucid",
+          "perfunctory"
+        ],
+        "display": "pellucid, perfunctory"
+      },
+      "explanationHtml": "<strong>pellucid, perfunctory.</strong> Blank (i) requires <em>pellucid</em> (translucently clear in style or meaning), while Blank (ii) matches “skimming the 80-page contract in two minutes” → <em>perfunctory</em> (carried out with minimal effort or reflection)."
+    },
+    {
+      "number": 10,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than meticulous, they were startled when its final chapter turned unexpectedly (ii) __________, furnishing the studio with a single desk and bare walls.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "meticulous",
+            "perfunctory",
+            "tenacious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "fastidious",
+            "ornate",
+            "austere"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "perfunctory",
+          "austere"
+        ],
+        "display": "perfunctory, austere"
+      },
+      "explanationHtml": "<strong>perfunctory, austere.</strong> Blank (i) requires <em>perfunctory</em> (carried out with minimal effort or reflection), while Blank (ii) matches “furnishing the studio with a single desk and bare walls” → <em>austere</em> (severe or strict in manner or plainness)."
+    },
+    {
+      "number": 11,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often refusing to adopt the new safety protocol—internal correspondence reveals a surprisingly (ii) __________ streak marked by calming both sides with a thoughtful compromise.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "frugal",
+            "compliant",
+            "recalcitrant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "mollifying",
+            "fortuitous",
+            "inflaming"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "recalcitrant",
+          "mollifying"
+        ],
+        "display": "recalcitrant, mollifying"
+      },
+      "explanationHtml": "<strong>recalcitrant, mollifying.</strong> Blank (i) requires <em>recalcitrant</em> (stubbornly uncooperative with authority), while Blank (ii) matches “calming both sides with a thoughtful compromise” → <em>mollifying</em> (appeasing anger or anxiety)."
+    },
+    {
+      "number": 12,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than despondent, they were startled when its final chapter turned unexpectedly (ii) __________, offering only brief nods during interviews.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "despondent",
+            "perfunctory",
+            "sanguine"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "voluble",
+            "reticent",
+            "trenchant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "sanguine",
+          "reticent"
+        ],
+        "display": "sanguine, reticent"
+      },
+      "explanationHtml": "<strong>sanguine, reticent.</strong> Blank (i) requires <em>sanguine</em> (cheerfully confident despite difficulties), while Blank (ii) matches “offering only brief nods during interviews” → <em>reticent</em> (not revealing one's thoughts readily)."
+    },
+    {
+      "number": 13,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often lulling half the auditorium into quiet naps—internal correspondence reveals a surprisingly (ii) __________ streak marked by combining incompatible methods from six unrelated fields.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "soporific",
+            "deference",
+            "riveting"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "homogeneous",
+            "pragmatic",
+            "disparate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "soporific",
+          "disparate"
+        ],
+        "display": "soporific, disparate"
+      },
+      "explanationHtml": "<strong>soporific, disparate.</strong> Blank (i) requires <em>soporific</em> (tending to induce drowsiness or sleep), while Blank (ii) matches “combining incompatible methods from six unrelated fields” → <em>disparate</em> (essentially different in kind)."
+    },
+    {
+      "number": 14,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than slovenly, they were startled when its final chapter turned unexpectedly (ii) __________, charting the uncharted ice shelf in midwinter.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "equivocal",
+            "fastidious",
+            "slovenly"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "intrepid",
+            "timorous",
+            "hyperbolic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fastidious",
+          "intrepid"
+        ],
+        "display": "fastidious, intrepid"
+      },
+      "explanationHtml": "<strong>fastidious, intrepid.</strong> Blank (i) requires <em>fastidious</em> (attentive to accuracy and minute detail), while Blank (ii) matches “charting the uncharted ice shelf in midwinter” → <em>intrepid</em> (fearless and adventurous)."
+    },
+    {
+      "number": 15,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often hosting lively weekly dinners for dozens of guests—internal correspondence reveals a surprisingly (ii) __________ streak marked by triggering a rapid sell-off within minutes of the rumor.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "gregarious",
+            "reclusive",
+            "erudite"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "retard",
+            "precipitate",
+            "impetuous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "gregarious",
+          "precipitate"
+        ],
+        "display": "gregarious, precipitate"
+      },
+      "explanationHtml": "<strong>gregarious, precipitate.</strong> Blank (i) requires <em>gregarious</em> (fond of company; sociable), while Blank (ii) matches “triggering a rapid sell-off within minutes of the rumor” → <em>precipitate</em> (cause an event to happen suddenly or sooner)."
+    },
+    {
+      "number": 16,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than quixotic, they were startled when its final chapter turned unexpectedly (ii) __________, pursuing the elusive vaccine through twelve failed trials.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "austere",
+            "quixotic",
+            "pragmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "irresolute",
+            "tenacious",
+            "candor"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pragmatic",
+          "tenacious"
+        ],
+        "display": "pragmatic, tenacious"
+      },
+      "explanationHtml": "<strong>pragmatic, tenacious.</strong> Blank (i) requires <em>pragmatic</em> (dealing with things sensibly and realistically), while Blank (ii) matches “pursuing the elusive vaccine through twelve failed trials” → <em>tenacious</em> (tending to keep a firm hold; persistent)."
+    },
+    {
+      "number": 17,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often furnishing the studio with a single desk and bare walls—internal correspondence reveals a surprisingly (ii) __________ streak marked by hedging every promise with vague qualifiers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ornate",
+            "fortuitous",
+            "austere"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "unequivocal",
+            "equivocal",
+            "panacea"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "austere",
+          "equivocal"
+        ],
+        "display": "austere, equivocal"
+      },
+      "explanationHtml": "<strong>austere, equivocal.</strong> Blank (i) requires <em>austere</em> (severe or strict in manner or plainness), while Blank (ii) matches “hedging every promise with vague qualifiers” → <em>equivocal</em> (open to more than one interpretation; evasive)."
+    },
+    {
+      "number": 18,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than steadfast, they were startled when its final chapter turned unexpectedly (ii) __________, lulling half the auditorium into quiet naps.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "capricious",
+            "esoteric",
+            "steadfast"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "pragmatic",
+            "soporific",
+            "riveting"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "capricious",
+          "soporific"
+        ],
+        "display": "capricious, soporific"
+      },
+      "explanationHtml": "<strong>capricious, soporific.</strong> Blank (i) requires <em>capricious</em> (given to sudden, unaccountable changes of mood), while Blank (ii) matches “lulling half the auditorium into quiet naps” → <em>soporific</em> (tending to induce drowsiness or sleep)."
+    },
+    {
+      "number": 19,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often dismissing any data that conflicted with his theory—internal correspondence reveals a surprisingly (ii) __________ streak marked by citing primary manuscripts in four classical languages.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "open-minded",
+            "dogmatic",
+            "ephemeral"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "uninformed",
+            "ostentatious",
+            "erudite"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "dogmatic",
+          "erudite"
+        ],
+        "display": "dogmatic, erudite"
+      },
+      "explanationHtml": "<strong>dogmatic, erudite.</strong> Blank (i) requires <em>dogmatic</em> (inclined to lay down principles as undeniably true), while Blank (ii) matches “citing primary manuscripts in four classical languages” → <em>erudite</em> (having or showing great scholarly knowledge)."
+    },
+    {
+      "number": 20,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than uninformed, they were startled when its final chapter turned unexpectedly (ii) __________, predicting the supply bottleneck five years early.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "fortuitous",
+            "erudite",
+            "uninformed"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "myopic",
+            "prescient",
+            "precipitate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "erudite",
+          "prescient"
+        ],
+        "display": "erudite, prescient"
+      },
+      "explanationHtml": "<strong>erudite, prescient.</strong> Blank (i) requires <em>erudite</em> (having or showing great scholarly knowledge), while Blank (ii) matches “predicting the supply bottleneck five years early” → <em>prescient</em> (having knowledge of events before they take place)."
+    },
+    {
+      "number": 21,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often driving a fifteen-year-old hatchback and packing lunch—internal correspondence reveals a surprisingly (ii) __________ streak marked by standing out sharply from fifty years of stable readings.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prodigal",
+            "engender",
+            "frugal"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "norm",
+            "vitriolic",
+            "anomaly"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "frugal",
+          "anomaly"
+        ],
+        "display": "frugal, anomaly"
+      },
+      "explanationHtml": "<strong>frugal, anomaly.</strong> Blank (i) requires <em>frugal</em> (sparing or economical with money), while Blank (ii) matches “standing out sharply from fifty years of stable readings” → <em>anomaly</em> (something that deviates from what is standard)."
+    },
+    {
+      "number": 22,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than original, they were startled when its final chapter turned unexpectedly (ii) __________, berating the committee for forty unbroken minutes.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "original",
+            "intrepid",
+            "hackneyed"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "harangue",
+            "eulogy",
+            "perfunctory"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hackneyed",
+          "harangue"
+        ],
+        "display": "hackneyed, harangue"
+      },
+      "explanationHtml": "<strong>hackneyed, harangue.</strong> Blank (i) requires <em>hackneyed</em> (lacking significance through overuse), while Blank (ii) matches “berating the committee for forty unbroken minutes” → <em>harangue</em> (a lengthy and aggressive speech)."
+    },
+    {
+      "number": 23,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often signing the multi-year lease before inspecting the roof—internal correspondence reveals a surprisingly (ii) __________ streak marked by arriving in a gold-wrapped limousine with six photographers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prudent",
+            "impetuous",
+            "erudite"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "indolent",
+            "modest",
+            "ostentatious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "impetuous",
+          "ostentatious"
+        ],
+        "display": "impetuous, ostentatious"
+      },
+      "explanationHtml": "<strong>impetuous, ostentatious.</strong> Blank (i) requires <em>impetuous</em> (acting quickly without thought or care), while Blank (ii) matches “arriving in a gold-wrapped limousine with six photographers” → <em>ostentatious</em> (characterized by vulgar or pretentious display)."
+    },
+    {
+      "number": 24,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than inflaming, they were startled when its final chapter turned unexpectedly (ii) __________, publicly disavowing the flawed manifesto he once co-authored.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ostentatious",
+            "mollifying",
+            "inflaming"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "repudiate",
+            "espouse",
+            "fortuitous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mollifying",
+          "repudiate"
+        ],
+        "display": "mollifying, repudiate"
+      },
+      "explanationHtml": "<strong>mollifying, repudiate.</strong> Blank (i) requires <em>mollifying</em> (appeasing anger or anxiety), while Blank (ii) matches “publicly disavowing the flawed manifesto he once co-authored” → <em>repudiate</em> (refuse to accept or be associated with)."
+    },
+    {
+      "number": 25,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often adding nothing beyond what earlier reports already proved—internal correspondence reveals a surprisingly (ii) __________ streak marked by vanishing within hours of publication.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "obsequious",
+            "nugatory",
+            "pivotal"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ephemeral",
+            "enduring",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "nugatory",
+          "ephemeral"
+        ],
+        "display": "nugatory, ephemeral"
+      },
+      "explanationHtml": "<strong>nugatory, ephemeral.</strong> Blank (i) requires <em>nugatory</em> (of no value or importance), while Blank (ii) matches “vanishing within hours of publication” → <em>ephemeral</em> (lasting for a very short time)."
+    },
+    {
+      "number": 26,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than laudatory, they were startled when its final chapter turned unexpectedly (ii) __________, explaining quantum optics so any novice could follow.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "vitriolic",
+            "impetuous",
+            "laudatory"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "opaque",
+            "prolific",
+            "pellucid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "vitriolic",
+          "pellucid"
+        ],
+        "display": "vitriolic, pellucid"
+      },
+      "explanationHtml": "<strong>vitriolic, pellucid.</strong> Blank (i) requires <em>vitriolic</em> (filled with bitter criticism or malice), while Blank (ii) matches “explaining quantum optics so any novice could follow” → <em>pellucid</em> (translucently clear in style or meaning)."
+    },
+    {
+      "number": 27,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often predicting the supply bottleneck five years early—internal correspondence reveals a surprisingly (ii) __________ streak marked by focusing on low-cost repairs that work today.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prescient",
+            "myopic",
+            "esoteric"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "vitriolic",
+            "quixotic",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prescient",
+          "pragmatic"
+        ],
+        "display": "prescient, pragmatic"
+      },
+      "explanationHtml": "<strong>prescient, pragmatic.</strong> Blank (i) requires <em>prescient</em> (having knowledge of events before they take place), while Blank (ii) matches “focusing on low-cost repairs that work today” → <em>pragmatic</em> (dealing with things sensibly and realistically)."
+    },
+    {
+      "number": 28,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than understated, they were startled when its final chapter turned unexpectedly (ii) __________, signing the multi-year lease before inspecting the roof.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "hyperbolic",
+            "understated",
+            "recalcitrant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "impetuous",
+            "indolent",
+            "prudent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hyperbolic",
+          "impetuous"
+        ],
+        "display": "hyperbolic, impetuous"
+      },
+      "explanationHtml": "<strong>hyperbolic, impetuous.</strong> Blank (i) requires <em>hyperbolic</em> (deliberately overstated for effect), while Blank (ii) matches “signing the multi-year lease before inspecting the roof” → <em>impetuous</em> (acting quickly without thought or care)."
+    },
+    {
+      "number": 29,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often rejecting any prototype with a millimeter of variance—internal correspondence reveals a surprisingly (ii) __________ streak marked by publishing fourteen acclaimed monographs in a decade.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "trenchant",
+            "lenient",
+            "exacting"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "engender",
+            "barren",
+            "prolific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "exacting",
+          "prolific"
+        ],
+        "display": "exacting, prolific"
+      },
+      "explanationHtml": "<strong>exacting, prolific.</strong> Blank (i) requires <em>exacting</em> (making great demands on skill or attention), while Blank (ii) matches “publishing fourteen acclaimed monographs in a decade” → <em>prolific</em> (producing abundant works or results)."
+    },
+    {
+      "number": 30,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than barren, they were startled when its final chapter turned unexpectedly (ii) __________, yielding the floor immediately to the senior jurist.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "nugatory",
+            "barren",
+            "prolific"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "nugatory",
+            "deference",
+            "contempt"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prolific",
+          "deference"
+        ],
+        "display": "prolific, deference"
+      },
+      "explanationHtml": "<strong>prolific, deference.</strong> Blank (i) requires <em>prolific</em> (producing abundant works or results), while Blank (ii) matches “yielding the floor immediately to the senior jurist” → <em>deference</em> (humble submission and respect)."
+    },
+    {
+      "number": 31,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often offering only brief nods during interviews—internal correspondence reveals a surprisingly (ii) __________ streak marked by leaving every task unfinished until teammates stepped in.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "voluble",
+            "indolent",
+            "reticent"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "perfunctory",
+            "industrious",
+            "indolent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "reticent",
+          "indolent"
+        ],
+        "display": "reticent, indolent"
+      },
+      "explanationHtml": "<strong>reticent, indolent.</strong> Blank (i) requires <em>reticent</em> (not revealing one's thoughts readily), while Blank (ii) matches “leaving every task unfinished until teammates stepped in” → <em>indolent</em> (wanting to avoid activity or exertion)."
+    },
+    {
+      "number": 32,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than accessible, they were startled when its final chapter turned unexpectedly (ii) __________, offering immediate refunds to calm frustrated customers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "accessible",
+            "ubiquitous",
+            "esoteric"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "placate",
+            "antagonize",
+            "esoteric"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "esoteric",
+          "placate"
+        ],
+        "display": "esoteric, placate"
+      },
+      "explanationHtml": "<strong>esoteric, placate.</strong> Blank (i) requires <em>esoteric</em> (intended for or understood by only a small group), while Blank (ii) matches “offering immediate refunds to calm frustrated customers” → <em>placate</em> (make someone less angry or hostile)."
+    },
+    {
+      "number": 33,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often volunteering immediately for the toughest field assignment—internal correspondence reveals a surprisingly (ii) __________ streak marked by repeating three paragraphs that added zero new evidence.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "mollifying",
+            "alacrity",
+            "reluctance"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "superfluous",
+            "pellucid",
+            "indispensable"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "alacrity",
+          "superfluous"
+        ],
+        "display": "alacrity, superfluous"
+      },
+      "explanationHtml": "<strong>alacrity, superfluous.</strong> Blank (i) requires <em>alacrity</em> (brisk and cheerful readiness), while Blank (ii) matches “repeating three paragraphs that added zero new evidence” → <em>superfluous</em> (unnecessary, especially through being more than enough)."
+    },
+    {
+      "number": 34,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than norm, they were startled when its final chapter turned unexpectedly (ii) __________, donating half his royalties to rival researchers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "anomaly",
+            "norm",
+            "prodigious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "magnanimous",
+            "prescient",
+            "parsimonious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "anomaly",
+          "magnanimous"
+        ],
+        "display": "anomaly, magnanimous"
+      },
+      "explanationHtml": "<strong>anomaly, magnanimous.</strong> Blank (i) requires <em>anomaly</em> (something that deviates from what is standard), while Blank (ii) matches “donating half his royalties to rival researchers” → <em>magnanimous</em> (generous and forgiving)."
+    },
+    {
+      "number": 35,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often adding three independent datasets to confirm the thesis—internal correspondence reveals a surprisingly (ii) __________ streak marked by forecasting strong recovery even during the downturn.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "undermine",
+            "bolster",
+            "dogmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "sanguine",
+            "mitigate",
+            "despondent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "bolster",
+          "sanguine"
+        ],
+        "display": "bolster, sanguine"
+      },
+      "explanationHtml": "<strong>bolster, sanguine.</strong> Blank (i) requires <em>bolster</em> (support or strengthen), while Blank (ii) matches “forecasting strong recovery even during the downturn” → <em>sanguine</em> (cheerfully confident despite difficulties)."
+    },
+    {
+      "number": 36,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than duplicity, they were startled when its final chapter turned unexpectedly (ii) __________, dismissing any data that conflicted with his theory.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "candor",
+            "superfluous",
+            "duplicity"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "open-minded",
+            "prodigious",
+            "dogmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "candor",
+          "dogmatic"
+        ],
+        "display": "candor, dogmatic"
+      },
+      "explanationHtml": "<strong>candor, dogmatic.</strong> Blank (i) requires <em>candor</em> (the quality of being open and honest), while Blank (ii) matches “dismissing any data that conflicted with his theory” → <em>dogmatic</em> (inclined to lay down principles as undeniably true)."
+    },
+    {
+      "number": 37,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often yielding the floor immediately to the senior jurist—internal correspondence reveals a surprisingly (ii) __________ streak marked by attacking the author's integrity in harsh prose.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deference",
+            "laconic",
+            "contempt"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "vitriolic",
+            "laudatory",
+            "veracity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "deference",
+          "vitriolic"
+        ],
+        "display": "deference, vitriolic"
+      },
+      "explanationHtml": "<strong>deference, vitriolic.</strong> Blank (i) requires <em>deference</em> (humble submission and respect), while Blank (ii) matches “attacking the author's integrity in harsh prose” → <em>vitriolic</em> (filled with bitter criticism or malice)."
+    },
+    {
+      "number": 38,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than homogeneous, they were startled when its final chapter turned unexpectedly (ii) __________, volunteering immediately for the toughest field assignment.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ostentatious",
+            "homogeneous",
+            "disparate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "alacrity",
+            "impetuous",
+            "reluctance"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "disparate",
+          "alacrity"
+        ],
+        "display": "disparate, alacrity"
+      },
+      "explanationHtml": "<strong>disparate, alacrity.</strong> Blank (i) requires <em>disparate</em> (essentially different in kind), while Blank (ii) matches “volunteering immediately for the toughest field assignment” → <em>alacrity</em> (brisk and cheerful readiness)."
+    },
+    {
+      "number": 39,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often sparking lively collaboration across rival labs—internal correspondence reveals a surprisingly (ii) __________ streak marked by stumbling upon the lost archive while renovating a cellar.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "intrepid",
+            "stifle",
+            "engender"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "fortuitous",
+            "precipitate",
+            "deliberate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "engender",
+          "fortuitous"
+        ],
+        "display": "engender, fortuitous"
+      },
+      "explanationHtml": "<strong>engender, fortuitous.</strong> Blank (i) requires <em>engender</em> (cause or give rise to a feeling or situation), while Blank (ii) matches “stumbling upon the lost archive while renovating a cellar” → <em>fortuitous</em> (happening by lucky chance)."
+    },
+    {
+      "number": 40,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than deliberate, they were startled when its final chapter turned unexpectedly (ii) __________, attending his very first parliamentary session.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deliberate",
+            "fortuitous",
+            "prescient"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "erudite",
+            "veteran",
+            "neophyte"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fortuitous",
+          "neophyte"
+        ],
+        "display": "fortuitous, neophyte"
+      },
+      "explanationHtml": "<strong>fortuitous, neophyte.</strong> Blank (i) requires <em>fortuitous</em> (happening by lucky chance), while Blank (ii) matches “attending his very first parliamentary session” → <em>neophyte</em> (a person who is new to a subject or activity)."
+    },
+    {
+      "number": 41,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often berating the committee for forty unbroken minutes—internal correspondence reveals a surprisingly (ii) __________ streak marked by restoring calm before the protest escalated.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "gregarious",
+            "harangue",
+            "eulogy"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "incite",
+            "alacrity",
+            "quell"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "harangue",
+          "quell"
+        ],
+        "display": "harangue, quell"
+      },
+      "explanationHtml": "<strong>harangue, quell.</strong> Blank (i) requires <em>harangue</em> (a lengthy and aggressive speech), while Blank (ii) matches “restoring calm before the protest escalated” → <em>quell</em> (put an end to or subdue)."
+    },
+    {
+      "number": 42,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than traditionalist, they were startled when its final chapter turned unexpectedly (ii) __________, replying in crisp, three-word memos.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "precipitate",
+            "traditionalist",
+            "iconoclast"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "laconic",
+            "harangue",
+            "garrulous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "iconoclast",
+          "laconic"
+        ],
+        "display": "iconoclast, laconic"
+      },
+      "explanationHtml": "<strong>iconoclast, laconic.</strong> Blank (i) requires <em>iconoclast</em> (a person who attacks cherished beliefs or institutions), while Blank (ii) matches “replying in crisp, three-word memos” → <em>laconic</em> (using very few words)."
+    },
+    {
+      "number": 43,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often remaining fixed regardless of temperature or pressure—internal correspondence reveals a surprisingly (ii) __________ streak marked by requiring months of manual compliance audits.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "neophyte",
+            "immutable",
+            "mutable"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "recalcitrant",
+            "effortless",
+            "onerous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "immutable",
+          "onerous"
+        ],
+        "display": "immutable, onerous"
+      },
+      "explanationHtml": "<strong>immutable, onerous.</strong> Blank (i) requires <em>immutable</em> (unchanging over time), while Blank (ii) matches “requiring months of manual compliance audits” → <em>onerous</em> (involving heavy effort or difficulty)."
+    },
+    {
+      "number": 44,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than industrious, they were startled when its final chapter turned unexpectedly (ii) __________, hosting lively weekly dinners for dozens of guests.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "equivocal",
+            "indolent",
+            "industrious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "gregarious",
+            "reclusive",
+            "precipitate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "indolent",
+          "gregarious"
+        ],
+        "display": "indolent, gregarious"
+      },
+      "explanationHtml": "<strong>indolent, gregarious.</strong> Blank (i) requires <em>indolent</em> (wanting to avoid activity or exertion), while Blank (ii) matches “hosting lively weekly dinners for dozens of guests” → <em>gregarious</em> (fond of company; sociable)."
+    },
+    {
+      "number": 45,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often charting the uncharted ice shelf in midwinter—internal correspondence reveals a surprisingly (ii) __________ streak marked by recycling the same tired plot twists from 1990s sitcoms.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "timorous",
+            "intrepid",
+            "vitriolic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "pragmatic",
+            "hackneyed",
+            "original"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "intrepid",
+          "hackneyed"
+        ],
+        "display": "intrepid, hackneyed"
+      },
+      "explanationHtml": "<strong>intrepid, hackneyed.</strong> Blank (i) requires <em>intrepid</em> (fearless and adventurous), while Blank (ii) matches “recycling the same tired plot twists from 1990s sitcoms” → <em>hackneyed</em> (lacking significance through overuse)."
+    },
+    {
+      "number": 46,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than aggravate, they were startled when its final chapter turned unexpectedly (ii) __________, rejecting any prototype with a millimeter of variance.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "aggravate",
+            "mitigate",
+            "equivocal"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "precipitate",
+            "exacting",
+            "lenient"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mitigate",
+          "exacting"
+        ],
+        "display": "mitigate, exacting"
+      },
+      "explanationHtml": "<strong>mitigate, exacting.</strong> Blank (i) requires <em>mitigate</em> (make less severe or painful), while Blank (ii) matches “rejecting any prototype with a millimeter of variance” → <em>exacting</em> (making great demands on skill or attention)."
+    },
+    {
+      "number": 47,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often attending his very first parliamentary session—internal correspondence reveals a surprisingly (ii) __________ streak marked by admitting the forecast error openly in the shareholder letter.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "neophyte",
+            "veteran",
+            "pedestrian"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prescient",
+            "candor",
+            "duplicity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "neophyte",
+          "candor"
+        ],
+        "display": "neophyte, candor"
+      },
+      "explanationHtml": "<strong>neophyte, candor.</strong> Blank (i) requires <em>neophyte</em> (a person who is new to a subject or activity), while Blank (ii) matches “admitting the forecast error openly in the shareholder letter” → <em>candor</em> (the quality of being open and honest)."
+    },
+    {
+      "number": 48,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than modest, they were startled when its final chapter turned unexpectedly (ii) __________, remaining fixed regardless of temperature or pressure.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ostentatious",
+            "ubiquitous",
+            "modest"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "immutable",
+            "equivocal",
+            "mutable"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ostentatious",
+          "immutable"
+        ],
+        "display": "ostentatious, immutable"
+      },
+      "explanationHtml": "<strong>ostentatious, immutable.</strong> Blank (i) requires <em>ostentatious</em> (characterized by vulgar or pretentious display), while Blank (ii) matches “remaining fixed regardless of temperature or pressure” → <em>immutable</em> (unchanging over time)."
+    },
+    {
+      "number": 49,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often treating software automation as a magic fix for every civic ill—internal correspondence reveals a surprisingly (ii) __________ streak marked by producing flat, predictable melodies anyone could hum.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "placebo",
+            "esoteric",
+            "panacea"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "inspired",
+            "hyperbolic",
+            "pedestrian"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "panacea",
+          "pedestrian"
+        ],
+        "display": "panacea, pedestrian"
+      },
+      "explanationHtml": "<strong>panacea, pedestrian.</strong> Blank (i) requires <em>panacea</em> (a solution or remedy for all difficulties), while Blank (ii) matches “producing flat, predictable melodies anyone could hum” → <em>pedestrian</em> (lacking inspiration or excitement; dull)."
+    },
+    {
+      "number": 50,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than inspired, they were startled when its final chapter turned unexpectedly (ii) __________, sounding persuasive at first glance yet collapsing under basic math.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "pedestrian",
+            "inspired",
+            "superfluous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "bolster",
+            "cogent",
+            "specious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pedestrian",
+          "specious"
+        ],
+        "display": "pedestrian, specious"
+      },
+      "explanationHtml": "<strong>pedestrian, specious.</strong> Blank (i) requires <em>pedestrian</em> (lacking inspiration or excitement; dull), while Blank (ii) matches “sounding persuasive at first glance yet collapsing under basic math” → <em>specious</em> (superficially plausible, but actually wrong)."
+    },
+    {
+      "number": 51,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often offering immediate refunds to calm frustrated customers—internal correspondence reveals a surprisingly (ii) __________ streak marked by praising every remark the director uttered.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "placate",
+            "disparate",
+            "antagonize"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "defiant",
+            "laconic",
+            "obsequious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "placate",
+          "obsequious"
+        ],
+        "display": "placate, obsequious"
+      },
+      "explanationHtml": "<strong>placate, obsequious.</strong> Blank (i) requires <em>placate</em> (make someone less angry or hostile), while Blank (ii) matches “praising every remark the director uttered” → <em>obsequious</em> (excessively eager to please or flatter)."
+    },
+    {
+      "number": 52,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than retard, they were startled when its final chapter turned unexpectedly (ii) __________, refusing to adopt the new safety protocol.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "precipitate",
+            "prescient",
+            "retard"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "panacea",
+            "compliant",
+            "recalcitrant"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "precipitate",
+          "recalcitrant"
+        ],
+        "display": "precipitate, recalcitrant"
+      },
+      "explanationHtml": "<strong>precipitate, recalcitrant.</strong> Blank (i) requires <em>precipitate</em> (cause an event to happen suddenly or sooner), while Blank (ii) matches “refusing to adopt the new safety protocol” → <em>recalcitrant</em> (stubbornly uncooperative with authority)."
+    },
+    {
+      "number": 53,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often memorizing three thousand lines of verse in a single weekend—internal correspondence reveals a surprisingly (ii) __________ streak marked by reversing product priorities three times in one week.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prodigious",
+            "paltry",
+            "dogmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prodigious",
+            "capricious",
+            "steadfast"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "prodigious",
+          "capricious"
+        ],
+        "display": "prodigious, capricious"
+      },
+      "explanationHtml": "<strong>prodigious, capricious.</strong> Blank (i) requires <em>prodigious</em> (remarkably great in extent, size, or degree), while Blank (ii) matches “reversing product priorities three times in one week” → <em>capricious</em> (given to sudden, unaccountable changes of mood)."
+    },
+    {
+      "number": 54,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than incite, they were startled when its final chapter turned unexpectedly (ii) __________, adding nothing beyond what earlier reports already proved.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "incite",
+            "dogmatic",
+            "quell"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "obsequious",
+            "nugatory",
+            "pivotal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "quell",
+          "nugatory"
+        ],
+        "display": "quell, nugatory"
+      },
+      "explanationHtml": "<strong>quell, nugatory.</strong> Blank (i) requires <em>quell</em> (put an end to or subdue), while Blank (ii) matches “adding nothing beyond what earlier reports already proved” → <em>nugatory</em> (of no value or importance)."
+    },
+    {
+      "number": 55,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often publicly disavowing the flawed manifesto he once co-authored—internal correspondence reveals a surprisingly (ii) __________ streak marked by relying on obscure medieval notation known to ten specialists.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "espouse",
+            "esoteric",
+            "repudiate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "esoteric",
+            "accessible",
+            "onerous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "repudiate",
+          "esoteric"
+        ],
+        "display": "repudiate, esoteric"
+      },
+      "explanationHtml": "<strong>repudiate, esoteric.</strong> Blank (i) requires <em>repudiate</em> (refuse to accept or be associated with), while Blank (ii) matches “relying on obscure medieval notation known to ten specialists” → <em>esoteric</em> (intended for or understood by only a small group)."
+    },
+    {
+      "number": 56,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than deleterious, they were startled when its final chapter turned unexpectedly (ii) __________, sparking lively collaboration across rival labs.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "equivocal",
+            "salubrious",
+            "deleterious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "stifle",
+            "engender",
+            "exacting"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "salubrious",
+          "engender"
+        ],
+        "display": "salubrious, engender"
+      },
+      "explanationHtml": "<strong>salubrious, engender.</strong> Blank (i) requires <em>salubrious</em> (health-giving; healthy), while Blank (ii) matches “sparking lively collaboration across rival labs” → <em>engender</em> (cause or give rise to a feeling or situation)."
+    },
+    {
+      "number": 57,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the historian's public persona appeared remarkably (i) __________—often sounding persuasive at first glance yet collapsing under basic math—internal correspondence reveals a surprisingly (ii) __________ streak marked by cushioning coastal neighborhoods against storm surges.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "specious",
+            "reticent",
+            "cogent"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "aggravate",
+            "dogmatic",
+            "mitigate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "specious",
+          "mitigate"
+        ],
+        "display": "specious, mitigate"
+      },
+      "explanationHtml": "<strong>specious, mitigate.</strong> Blank (i) requires <em>specious</em> (superficially plausible, but actually wrong), while Blank (ii) matches “cushioning coastal neighborhoods against storm surges” → <em>mitigate</em> (make less severe or painful)."
+    },
+    {
+      "number": 58,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than indispensable, they were startled when its final chapter turned unexpectedly (ii) __________, memorizing three thousand lines of verse in a single weekend.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "indispensable",
+            "indolent",
+            "superfluous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "paltry",
+            "prodigious",
+            "tenacious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "superfluous",
+          "prodigious"
+        ],
+        "display": "superfluous, prodigious"
+      },
+      "explanationHtml": "<strong>superfluous, prodigious.</strong> Blank (i) requires <em>superfluous</em> (unnecessary, especially through being more than enough), while Blank (ii) matches “memorizing three thousand lines of verse in a single weekend” → <em>prodigious</em> (remarkably great in extent, size, or degree)."
+    },
+    {
+      "number": 59,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>While the marine biologist's public persona appeared remarkably (i) __________—often pursuing the elusive vaccine through twelve failed trials—internal correspondence reveals a surprisingly (ii) __________ streak marked by confirming every date and quotation against original ledgers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "recalcitrant",
+            "irresolute",
+            "tenacious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "neophyte",
+            "veracity",
+            "mendacity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "tenacious",
+          "veracity"
+        ],
+        "display": "tenacious, veracity"
+      },
+      "explanationHtml": "<strong>tenacious, veracity.</strong> Blank (i) requires <em>tenacious</em> (tending to keep a firm hold; persistent), while Blank (ii) matches “confirming every date and quotation against original ledgers” → <em>veracity</em> (conformity to facts; accuracy)."
+    },
+    {
+      "number": 60,
+      "type": "tc_2",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Because early reviewers found the treatise (i) __________ rather than mendacity, they were startled when its final chapter turned unexpectedly (ii) __________, appearing in virtually every café and transit hub.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "mendacity",
+            "veracity",
+            "tenacious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "laconic",
+            "ubiquitous",
+            "scarce"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "veracity",
+          "ubiquitous"
+        ],
+        "display": "veracity, ubiquitous"
+      },
+      "explanationHtml": "<strong>veracity, ubiquitous.</strong> Blank (i) requires <em>veracity</em> (conformity to facts; accuracy), while Blank (ii) matches “appearing in virtually every café and transit hub” → <em>ubiquitous</em> (present or found everywhere)."
+    },
+    {
+      "number": 61,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to garrulous methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily calming both sides with a thoughtful compromise.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "nugatory",
+            "laconic",
+            "garrulous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "sanguine",
+            "despondent",
+            "bolster"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "mollifying",
+            "recalcitrant",
+            "inflaming"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "laconic",
+          "despondent",
+          "mollifying"
+        ],
+        "display": "laconic, despondent, mollifying"
+      },
+      "explanationHtml": "<strong>laconic, despondent, mollifying.</strong> Blank (i) contrasts with “garrulous” → <em>laconic</em> (using very few words). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>despondent</em>”), and Blank (iii) aligns with “calming both sides with a thoughtful compromise” → <em>mollifying</em> (appeasing anger or anxiety)."
+    },
+    {
+      "number": 62,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to defiant methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily offering only brief nods during interviews.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deference",
+            "defiant",
+            "obsequious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "superfluous",
+            "austere",
+            "ornate"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "reticent",
+            "voluble",
+            "neophyte"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "obsequious",
+          "ornate",
+          "reticent"
+        ],
+        "display": "obsequious, ornate, reticent"
+      },
+      "explanationHtml": "<strong>obsequious, ornate, reticent.</strong> Blank (i) contrasts with “defiant” → <em>obsequious</em> (excessively eager to please or flatter). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>ornate</em>”), and Blank (iii) aligns with “offering only brief nods during interviews” → <em>reticent</em> (not revealing one's thoughts readily)."
+    },
+    {
+      "number": 63,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to scarce methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily combining incompatible methods from six unrelated fields.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "scarce",
+            "ubiquitous",
+            "fortuitous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "original",
+            "hackneyed",
+            "ostentatious"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "homogeneous",
+            "disparate",
+            "mitigate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ubiquitous",
+          "original",
+          "disparate"
+        ],
+        "display": "ubiquitous, original, disparate"
+      },
+      "explanationHtml": "<strong>ubiquitous, original, disparate.</strong> Blank (i) contrasts with “scarce” → <em>ubiquitous</em> (present or found everywhere). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>original</em>”), and Blank (iii) aligns with “combining incompatible methods from six unrelated fields” → <em>disparate</em> (essentially different in kind)."
+    },
+    {
+      "number": 64,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to meticulous methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily charting the uncharted ice shelf in midwinter.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "meticulous",
+            "perfunctory",
+            "superfluous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "capricious",
+            "myopic",
+            "prescient"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "intrepid",
+            "timorous",
+            "alacrity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "perfunctory",
+          "myopic",
+          "intrepid"
+        ],
+        "display": "perfunctory, myopic, intrepid"
+      },
+      "explanationHtml": "<strong>perfunctory, myopic, intrepid.</strong> Blank (i) contrasts with “meticulous” → <em>perfunctory</em> (carried out with minimal effort or reflection). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>myopic</em>”), and Blank (iii) aligns with “charting the uncharted ice shelf in midwinter” → <em>intrepid</em> (fearless and adventurous)."
+    },
+    {
+      "number": 65,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to riveting methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily triggering a rapid sell-off within minutes of the rumor.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "soporific",
+            "veracity",
+            "riveting"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "esoteric",
+            "accessible",
+            "trenchant"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "retard",
+            "dogmatic",
+            "precipitate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "soporific",
+          "accessible",
+          "precipitate"
+        ],
+        "display": "soporific, accessible, precipitate"
+      },
+      "explanationHtml": "<strong>soporific, accessible, precipitate.</strong> Blank (i) contrasts with “riveting” → <em>soporific</em> (tending to induce drowsiness or sleep). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>accessible</em>”), and Blank (iii) aligns with “triggering a rapid sell-off within minutes of the rumor” → <em>precipitate</em> (cause an event to happen suddenly or sooner)."
+    },
+    {
+      "number": 66,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to quixotic methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily pursuing the elusive vaccine through twelve failed trials.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "mitigate",
+            "quixotic",
+            "pragmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "deference",
+            "pedestrian",
+            "contempt"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "superfluous",
+            "tenacious",
+            "irresolute"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pragmatic",
+          "contempt",
+          "tenacious"
+        ],
+        "display": "pragmatic, contempt, tenacious"
+      },
+      "explanationHtml": "<strong>pragmatic, contempt, tenacious.</strong> Blank (i) contrasts with “quixotic” → <em>pragmatic</em> (dealing with things sensibly and realistically). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>contempt</em>”), and Blank (iii) aligns with “pursuing the elusive vaccine through twelve failed trials” → <em>tenacious</em> (tending to keep a firm hold; persistent)."
+    },
+    {
+      "number": 67,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to open-minded methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily hedging every promise with vague qualifiers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "intrepid",
+            "open-minded",
+            "dogmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "iconoclast",
+            "specious",
+            "traditionalist"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "impetuous",
+            "equivocal",
+            "unequivocal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "dogmatic",
+          "traditionalist",
+          "equivocal"
+        ],
+        "display": "dogmatic, traditionalist, equivocal"
+      },
+      "explanationHtml": "<strong>dogmatic, traditionalist, equivocal.</strong> Blank (i) contrasts with “open-minded” → <em>dogmatic</em> (inclined to lay down principles as undeniably true). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>traditionalist</em>”), and Blank (iii) aligns with “hedging every promise with vague qualifiers” → <em>equivocal</em> (open to more than one interpretation; evasive)."
+    },
+    {
+      "number": 68,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to original methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily lulling half the auditorium into quiet naps.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "bolster",
+            "original",
+            "hackneyed"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "veteran",
+            "candor",
+            "neophyte"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "riveting",
+            "reticent",
+            "soporific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hackneyed",
+          "veteran",
+          "soporific"
+        ],
+        "display": "hackneyed, veteran, soporific"
+      },
+      "explanationHtml": "<strong>hackneyed, veteran, soporific.</strong> Blank (i) contrasts with “original” → <em>hackneyed</em> (lacking significance through overuse). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>veteran</em>”), and Blank (iii) aligns with “lulling half the auditorium into quiet naps” → <em>soporific</em> (tending to induce drowsiness or sleep)."
+    },
+    {
+      "number": 69,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to pivotal methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily citing primary manuscripts in four classical languages.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "pivotal",
+            "nugatory",
+            "trenchant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "retard",
+            "candor",
+            "precipitate"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "uninformed",
+            "exacting",
+            "erudite"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "nugatory",
+          "retard",
+          "erudite"
+        ],
+        "display": "nugatory, retard, erudite"
+      },
+      "explanationHtml": "<strong>nugatory, retard, erudite.</strong> Blank (i) contrasts with “pivotal” → <em>nugatory</em> (of no value or importance). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>retard</em>”), and Blank (iii) aligns with “citing primary manuscripts in four classical languages” → <em>erudite</em> (having or showing great scholarly knowledge)."
+    },
+    {
+      "number": 70,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to understated methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily predicting the supply bottleneck five years early.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "hyperbolic",
+            "understated",
+            "candor"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "equivocal",
+            "cogent",
+            "specious"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "prescient",
+            "prolific",
+            "myopic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hyperbolic",
+          "cogent",
+          "prescient"
+        ],
+        "display": "hyperbolic, cogent, prescient"
+      },
+      "explanationHtml": "<strong>hyperbolic, cogent, prescient.</strong> Blank (i) contrasts with “understated” → <em>hyperbolic</em> (deliberately overstated for effect). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>cogent</em>”), and Blank (iii) aligns with “predicting the supply bottleneck five years early” → <em>prescient</em> (having knowledge of events before they take place)."
+    },
+    {
+      "number": 71,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to voluble methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily standing out sharply from fifty years of stable readings.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "voluble",
+            "salubrious",
+            "reticent"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "enduring",
+            "ephemeral",
+            "disparate"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "norm",
+            "anomaly",
+            "hyperbolic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "reticent",
+          "enduring",
+          "anomaly"
+        ],
+        "display": "reticent, enduring, anomaly"
+      },
+      "explanationHtml": "<strong>reticent, enduring, anomaly.</strong> Blank (i) contrasts with “voluble” → <em>reticent</em> (not revealing one's thoughts readily). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>enduring</em>”), and Blank (iii) aligns with “standing out sharply from fifty years of stable readings” → <em>anomaly</em> (something that deviates from what is standard)."
+    },
+    {
+      "number": 72,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to norm methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily berating the committee for forty unbroken minutes.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "ephemeral",
+            "anomaly",
+            "norm"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ubiquitous",
+            "scarce",
+            "specious"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "eulogy",
+            "recalcitrant",
+            "harangue"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "anomaly",
+          "scarce",
+          "harangue"
+        ],
+        "display": "anomaly, scarce, harangue"
+      },
+      "explanationHtml": "<strong>anomaly, scarce, harangue.</strong> Blank (i) contrasts with “norm” → <em>anomaly</em> (something that deviates from what is standard). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>scarce</em>”), and Blank (iii) aligns with “berating the committee for forty unbroken minutes” → <em>harangue</em> (a lengthy and aggressive speech)."
+    },
+    {
+      "number": 73,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to contempt methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily arriving in a gold-wrapped limousine with six photographers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "contempt",
+            "specious",
+            "deference"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "sanguine",
+            "despondent",
+            "austere"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "ostentatious",
+            "soporific",
+            "modest"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "deference",
+          "despondent",
+          "ostentatious"
+        ],
+        "display": "deference, despondent, ostentatious"
+      },
+      "explanationHtml": "<strong>deference, despondent, ostentatious.</strong> Blank (i) contrasts with “contempt” → <em>deference</em> (humble submission and respect). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>despondent</em>”), and Blank (iii) aligns with “arriving in a gold-wrapped limousine with six photographers” → <em>ostentatious</em> (characterized by vulgar or pretentious display)."
+    },
+    {
+      "number": 74,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to deliberate methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily publicly disavowing the flawed manifesto he once co-authored.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deliberate",
+            "gregarious",
+            "fortuitous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ornate",
+            "frugal",
+            "austere"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "repudiate",
+            "espouse",
+            "perfunctory"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fortuitous",
+          "ornate",
+          "repudiate"
+        ],
+        "display": "fortuitous, ornate, repudiate"
+      },
+      "explanationHtml": "<strong>fortuitous, ornate, repudiate.</strong> Blank (i) contrasts with “deliberate” → <em>fortuitous</em> (happening by lucky chance). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>ornate</em>”), and Blank (iii) aligns with “publicly disavowing the flawed manifesto he once co-authored” → <em>repudiate</em> (refuse to accept or be associated with)."
+    },
+    {
+      "number": 75,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to mutable methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily vanishing within hours of publication.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "immutable",
+            "mutable",
+            "quell"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "original",
+            "harangue",
+            "hackneyed"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "tenacious",
+            "ephemeral",
+            "enduring"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "immutable",
+          "original",
+          "ephemeral"
+        ],
+        "display": "immutable, original, ephemeral"
+      },
+      "explanationHtml": "<strong>immutable, original, ephemeral.</strong> Blank (i) contrasts with “mutable” → <em>immutable</em> (unchanging over time). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>original</em>”), and Blank (iii) aligns with “vanishing within hours of publication” → <em>ephemeral</em> (lasting for a very short time)."
+    },
+    {
+      "number": 76,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to aggravate methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily explaining quantum optics so any novice could follow.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "equivocal",
+            "mitigate",
+            "aggravate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prescient",
+            "fastidious",
+            "myopic"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "pellucid",
+            "opaque",
+            "prolific"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mitigate",
+          "myopic",
+          "pellucid"
+        ],
+        "display": "mitigate, myopic, pellucid"
+      },
+      "explanationHtml": "<strong>mitigate, myopic, pellucid.</strong> Blank (i) contrasts with “aggravate” → <em>mitigate</em> (make less severe or painful). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>myopic</em>”), and Blank (iii) aligns with “explaining quantum optics so any novice could follow” → <em>pellucid</em> (translucently clear in style or meaning)."
+    },
+    {
+      "number": 77,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to placebo methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily focusing on low-cost repairs that work today.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "recalcitrant",
+            "panacea",
+            "placebo"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "accessible",
+            "pedestrian",
+            "esoteric"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "superfluous",
+            "quixotic",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "panacea",
+          "accessible",
+          "pragmatic"
+        ],
+        "display": "panacea, accessible, pragmatic"
+      },
+      "explanationHtml": "<strong>panacea, accessible, pragmatic.</strong> Blank (i) contrasts with “placebo” → <em>panacea</em> (a solution or remedy for all difficulties). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>accessible</em>”), and Blank (iii) aligns with “focusing on low-cost repairs that work today” → <em>pragmatic</em> (dealing with things sensibly and realistically)."
+    },
+    {
+      "number": 78,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to retard methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily signing the multi-year lease before inspecting the roof.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "precipitate",
+            "prodigious",
+            "retard"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "contempt",
+            "onerous",
+            "deference"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "prudent",
+            "impetuous",
+            "hyperbolic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "precipitate",
+          "contempt",
+          "impetuous"
+        ],
+        "display": "precipitate, contempt, impetuous"
+      },
+      "explanationHtml": "<strong>precipitate, contempt, impetuous.</strong> Blank (i) contrasts with “retard” → <em>precipitate</em> (cause an event to happen suddenly or sooner). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>contempt</em>”), and Blank (iii) aligns with “signing the multi-year lease before inspecting the roof” → <em>impetuous</em> (acting quickly without thought or care)."
+    },
+    {
+      "number": 79,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to espouse methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily publishing fourteen acclaimed monographs in a decade.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "repudiate",
+            "candor",
+            "espouse"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "iconoclast",
+            "indolent",
+            "traditionalist"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "prolific",
+            "repudiate",
+            "barren"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "repudiate",
+          "traditionalist",
+          "prolific"
+        ],
+        "display": "repudiate, traditionalist, prolific"
+      },
+      "explanationHtml": "<strong>repudiate, traditionalist, prolific.</strong> Blank (i) contrasts with “espouse” → <em>repudiate</em> (refuse to accept or be associated with). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>traditionalist</em>”), and Blank (iii) aligns with “publishing fourteen acclaimed monographs in a decade” → <em>prolific</em> (producing abundant works or results)."
+    },
+    {
+      "number": 80,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to indispensable methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily yielding the floor immediately to the senior jurist.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "superfluous",
+            "perfunctory",
+            "indispensable"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "veteran",
+            "laconic",
+            "neophyte"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "precipitate",
+            "contempt",
+            "deference"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "superfluous",
+          "veteran",
+          "deference"
+        ],
+        "display": "superfluous, veteran, deference"
+      },
+      "explanationHtml": "<strong>superfluous, veteran, deference.</strong> Blank (i) contrasts with “indispensable” → <em>superfluous</em> (unnecessary, especially through being more than enough). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>veteran</em>”), and Blank (iii) aligns with “yielding the floor immediately to the senior jurist” → <em>deference</em> (humble submission and respect)."
+    },
+    {
+      "number": 81,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to garrulous methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily leaving every task unfinished until teammates stepped in.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "garrulous",
+            "laconic",
+            "iconoclast"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "precipitate",
+            "gregarious",
+            "retard"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "equivocal",
+            "indolent",
+            "industrious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "laconic",
+          "retard",
+          "indolent"
+        ],
+        "display": "laconic, retard, indolent"
+      },
+      "explanationHtml": "<strong>laconic, retard, indolent.</strong> Blank (i) contrasts with “garrulous” → <em>laconic</em> (using very few words). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>retard</em>”), and Blank (iii) aligns with “leaving every task unfinished until teammates stepped in” → <em>indolent</em> (wanting to avoid activity or exertion)."
+    },
+    {
+      "number": 82,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to defiant methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily offering immediate refunds to calm frustrated customers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "obsequious",
+            "fortuitous",
+            "defiant"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "specious",
+            "cogent",
+            "alacrity"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "bolster",
+            "placate",
+            "antagonize"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "obsequious",
+          "cogent",
+          "placate"
+        ],
+        "display": "obsequious, cogent, placate"
+      },
+      "explanationHtml": "<strong>obsequious, cogent, placate.</strong> Blank (i) contrasts with “defiant” → <em>obsequious</em> (excessively eager to please or flatter). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>cogent</em>”), and Blank (iii) aligns with “offering immediate refunds to calm frustrated customers” → <em>placate</em> (make someone less angry or hostile)."
+    },
+    {
+      "number": 83,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to scarce methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily repeating three paragraphs that added zero new evidence.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "scarce",
+            "intrepid",
+            "ubiquitous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "enduring",
+            "ephemeral",
+            "harangue"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "indispensable",
+            "superfluous",
+            "impetuous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "ubiquitous",
+          "enduring",
+          "superfluous"
+        ],
+        "display": "ubiquitous, enduring, superfluous"
+      },
+      "explanationHtml": "<strong>ubiquitous, enduring, superfluous.</strong> Blank (i) contrasts with “scarce” → <em>ubiquitous</em> (present or found everywhere). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>enduring</em>”), and Blank (iii) aligns with “repeating three paragraphs that added zero new evidence” → <em>superfluous</em> (unnecessary, especially through being more than enough)."
+    },
+    {
+      "number": 84,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to meticulous methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily donating half his royalties to rival researchers.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "perfunctory",
+            "prescient",
+            "meticulous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "scarce",
+            "ubiquitous",
+            "recalcitrant"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "magnanimous",
+            "quell",
+            "parsimonious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "perfunctory",
+          "scarce",
+          "magnanimous"
+        ],
+        "display": "perfunctory, scarce, magnanimous"
+      },
+      "explanationHtml": "<strong>perfunctory, scarce, magnanimous.</strong> Blank (i) contrasts with “meticulous” → <em>perfunctory</em> (carried out with minimal effort or reflection). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>scarce</em>”), and Blank (iii) aligns with “donating half his royalties to rival researchers” → <em>magnanimous</em> (generous and forgiving)."
+    },
+    {
+      "number": 85,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to riveting methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily forecasting strong recovery even during the downturn.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prolific",
+            "riveting",
+            "soporific"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "candor",
+            "sanguine",
+            "despondent"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "despondent",
+            "placate",
+            "sanguine"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "soporific",
+          "despondent",
+          "sanguine"
+        ],
+        "display": "soporific, despondent, sanguine"
+      },
+      "explanationHtml": "<strong>soporific, despondent, sanguine.</strong> Blank (i) contrasts with “riveting” → <em>soporific</em> (tending to induce drowsiness or sleep). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>despondent</em>”), and Blank (iii) aligns with “forecasting strong recovery even during the downturn” → <em>sanguine</em> (cheerfully confident despite difficulties)."
+    },
+    {
+      "number": 86,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to quixotic methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily dismissing any data that conflicted with his theory.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "quixotic",
+            "pragmatic",
+            "neophyte"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "deference",
+            "ornate",
+            "austere"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "dogmatic",
+            "open-minded",
+            "capricious"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "pragmatic",
+          "ornate",
+          "dogmatic"
+        ],
+        "display": "pragmatic, ornate, dogmatic"
+      },
+      "explanationHtml": "<strong>pragmatic, ornate, dogmatic.</strong> Blank (i) contrasts with “quixotic” → <em>pragmatic</em> (dealing with things sensibly and realistically). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>ornate</em>”), and Blank (iii) aligns with “dismissing any data that conflicted with his theory” → <em>dogmatic</em> (inclined to lay down principles as undeniably true)."
+    },
+    {
+      "number": 87,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to open-minded methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily attacking the author's integrity in harsh prose.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "open-minded",
+            "dogmatic",
+            "panacea"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "pellucid",
+            "original",
+            "hackneyed"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "laudatory",
+            "repudiate",
+            "vitriolic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "dogmatic",
+          "original",
+          "vitriolic"
+        ],
+        "display": "dogmatic, original, vitriolic"
+      },
+      "explanationHtml": "<strong>dogmatic, original, vitriolic.</strong> Blank (i) contrasts with “open-minded” → <em>dogmatic</em> (inclined to lay down principles as undeniably true). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>original</em>”), and Blank (iii) aligns with “attacking the author's integrity in harsh prose” → <em>vitriolic</em> (filled with bitter criticism or malice)."
+    },
+    {
+      "number": 88,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to original methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily volunteering immediately for the toughest field assignment.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "original",
+            "exacting",
+            "hackneyed"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "obsequious",
+            "prescient",
+            "myopic"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "reluctance",
+            "alacrity",
+            "pellucid"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hackneyed",
+          "myopic",
+          "alacrity"
+        ],
+        "display": "hackneyed, myopic, alacrity"
+      },
+      "explanationHtml": "<strong>hackneyed, myopic, alacrity.</strong> Blank (i) contrasts with “original” → <em>hackneyed</em> (lacking significance through overuse). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>myopic</em>”), and Blank (iii) aligns with “volunteering immediately for the toughest field assignment” → <em>alacrity</em> (brisk and cheerful readiness)."
+    },
+    {
+      "number": 89,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to pivotal methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily stumbling upon the lost archive while renovating a cellar.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "pivotal",
+            "onerous",
+            "nugatory"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "esoteric",
+            "accessible",
+            "harangue"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "fortuitous",
+            "mollifying",
+            "deliberate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "nugatory",
+          "accessible",
+          "fortuitous"
+        ],
+        "display": "nugatory, accessible, fortuitous"
+      },
+      "explanationHtml": "<strong>nugatory, accessible, fortuitous.</strong> Blank (i) contrasts with “pivotal” → <em>nugatory</em> (of no value or importance). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>accessible</em>”), and Blank (iii) aligns with “stumbling upon the lost archive while renovating a cellar” → <em>fortuitous</em> (happening by lucky chance)."
+    },
+    {
+      "number": 90,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to understated methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily attending his very first parliamentary session.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "hyperbolic",
+            "understated",
+            "perfunctory"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "deference",
+            "prodigious",
+            "contempt"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "veteran",
+            "neophyte",
+            "mitigate"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "hyperbolic",
+          "contempt",
+          "neophyte"
+        ],
+        "display": "hyperbolic, contempt, neophyte"
+      },
+      "explanationHtml": "<strong>hyperbolic, contempt, neophyte.</strong> Blank (i) contrasts with “understated” → <em>hyperbolic</em> (deliberately overstated for effect). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>contempt</em>”), and Blank (iii) aligns with “attending his very first parliamentary session” → <em>neophyte</em> (a person who is new to a subject or activity)."
+    },
+    {
+      "number": 91,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to voluble methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily restoring calm before the protest escalated.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "reticent",
+            "voluble",
+            "specious"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "traditionalist",
+            "iconoclast",
+            "sanguine"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "quell",
+            "candor",
+            "incite"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "reticent",
+          "traditionalist",
+          "quell"
+        ],
+        "display": "reticent, traditionalist, quell"
+      },
+      "explanationHtml": "<strong>reticent, traditionalist, quell.</strong> Blank (i) contrasts with “voluble” → <em>reticent</em> (not revealing one's thoughts readily). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>traditionalist</em>”), and Blank (iii) aligns with “restoring calm before the protest escalated” → <em>quell</em> (put an end to or subdue)."
+    },
+    {
+      "number": 92,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to norm methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily replying in crisp, three-word memos.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "norm",
+            "anomaly",
+            "superfluous"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "neophyte",
+            "veteran",
+            "prodigious"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "equivocal",
+            "laconic",
+            "garrulous"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "anomaly",
+          "veteran",
+          "laconic"
+        ],
+        "display": "anomaly, veteran, laconic"
+      },
+      "explanationHtml": "<strong>anomaly, veteran, laconic.</strong> Blank (i) contrasts with “norm” → <em>anomaly</em> (something that deviates from what is standard). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>veteran</em>”), and Blank (iii) aligns with “replying in crisp, three-word memos” → <em>laconic</em> (using very few words)."
+    },
+    {
+      "number": 93,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to contempt methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily requiring months of manual compliance audits.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "deference",
+            "disparate",
+            "contempt"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "retard",
+            "precipitate",
+            "magnanimous"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "effortless",
+            "onerous",
+            "equivocal"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "deference",
+          "retard",
+          "onerous"
+        ],
+        "display": "deference, retard, onerous"
+      },
+      "explanationHtml": "<strong>deference, retard, onerous.</strong> Blank (i) contrasts with “contempt” → <em>deference</em> (humble submission and respect). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>retard</em>”), and Blank (iii) aligns with “requiring months of manual compliance audits” → <em>onerous</em> (involving heavy effort or difficulty)."
+    },
+    {
+      "number": 94,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to deliberate methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily hosting lively weekly dinners for dozens of guests.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "prodigious",
+            "fortuitous",
+            "deliberate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ubiquitous",
+            "specious",
+            "cogent"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "reclusive",
+            "gregarious",
+            "reticent"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "fortuitous",
+          "cogent",
+          "gregarious"
+        ],
+        "display": "fortuitous, cogent, gregarious"
+      },
+      "explanationHtml": "<strong>fortuitous, cogent, gregarious.</strong> Blank (i) contrasts with “deliberate” → <em>fortuitous</em> (happening by lucky chance). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>cogent</em>”), and Blank (iii) aligns with “hosting lively weekly dinners for dozens of guests” → <em>gregarious</em> (fond of company; sociable)."
+    },
+    {
+      "number": 95,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to mutable methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily recycling the same tired plot twists from 1990s sitcoms.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "immutable",
+            "reticent",
+            "mutable"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ephemeral",
+            "hackneyed",
+            "enduring"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "reticent",
+            "hackneyed",
+            "original"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "immutable",
+          "enduring",
+          "hackneyed"
+        ],
+        "display": "immutable, enduring, hackneyed"
+      },
+      "explanationHtml": "<strong>immutable, enduring, hackneyed.</strong> Blank (i) contrasts with “mutable” → <em>immutable</em> (unchanging over time). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>enduring</em>”), and Blank (iii) aligns with “recycling the same tired plot twists from 1990s sitcoms” → <em>hackneyed</em> (lacking significance through overuse)."
+    },
+    {
+      "number": 96,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to aggravate methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily rejecting any prototype with a millimeter of variance.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "perfunctory",
+            "mitigate",
+            "aggravate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "scarce",
+            "ubiquitous",
+            "indolent"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "erudite",
+            "exacting",
+            "lenient"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "mitigate",
+          "scarce",
+          "exacting"
+        ],
+        "display": "mitigate, scarce, exacting"
+      },
+      "explanationHtml": "<strong>mitigate, scarce, exacting.</strong> Blank (i) contrasts with “aggravate” → <em>mitigate</em> (make less severe or painful). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>scarce</em>”), and Blank (iii) aligns with “rejecting any prototype with a millimeter of variance” → <em>exacting</em> (making great demands on skill or attention)."
+    },
+    {
+      "number": 97,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to placebo methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily admitting the forecast error openly in the shareholder letter.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "panacea",
+            "placebo",
+            "bolster"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "sanguine",
+            "specious",
+            "despondent"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "candor",
+            "superfluous",
+            "duplicity"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "panacea",
+          "despondent",
+          "candor"
+        ],
+        "display": "panacea, despondent, candor"
+      },
+      "explanationHtml": "<strong>panacea, despondent, candor.</strong> Blank (i) contrasts with “placebo” → <em>panacea</em> (a solution or remedy for all difficulties). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>despondent</em>”), and Blank (iii) aligns with “admitting the forecast error openly in the shareholder letter” → <em>candor</em> (the quality of being open and honest)."
+    },
+    {
+      "number": 98,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the lead engineer's proposal was dismissed as (i) __________ by critics accustomed to retard methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily remaining fixed regardless of temperature or pressure.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "precipitate",
+            "specious",
+            "retard"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "ornate",
+            "reticent",
+            "austere"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "mutable",
+            "dogmatic",
+            "immutable"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "precipitate",
+          "ornate",
+          "immutable"
+        ],
+        "display": "precipitate, ornate, immutable"
+      },
+      "explanationHtml": "<strong>precipitate, ornate, immutable.</strong> Blank (i) contrasts with “retard” → <em>precipitate</em> (cause an event to happen suddenly or sooner). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>ornate</em>”), and Blank (iii) aligns with “remaining fixed regardless of temperature or pressure” → <em>immutable</em> (unchanging over time)."
+    },
+    {
+      "number": 99,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the diplomat's proposal was dismissed as (i) __________ by critics accustomed to espouse methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily producing flat, predictable melodies anyone could hum.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "precipitate",
+            "espouse",
+            "repudiate"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "original",
+            "hackneyed",
+            "candor"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "pedestrian",
+            "inspired",
+            "iconoclast"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "repudiate",
+          "original",
+          "pedestrian"
+        ],
+        "display": "repudiate, original, pedestrian"
+      },
+      "explanationHtml": "<strong>repudiate, original, pedestrian.</strong> Blank (i) contrasts with “espouse” → <em>repudiate</em> (refuse to accept or be associated with). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>original</em>”), and Blank (iii) aligns with “producing flat, predictable melodies anyone could hum” → <em>pedestrian</em> (lacking inspiration or excitement; dull)."
+    },
+    {
+      "number": 100,
+      "type": "tc_3",
+      "contextId": null,
+      "renderMode": "html",
+      "promptHtml": "<p>Initially, the historian's proposal was dismissed as (i) __________ by critics accustomed to indispensable methods; yet rather than growing (ii) __________ under pressure, the team remained (iii) __________, steadily sounding persuasive at first glance yet collapsing under basic math.</p>",
+      "blanks": [
+        {
+          "label": "Blank (i)",
+          "options": [
+            "indispensable",
+            "superfluous",
+            "pragmatic"
+          ]
+        },
+        {
+          "label": "Blank (ii)",
+          "options": [
+            "prescient",
+            "myopic",
+            "neophyte"
+          ]
+        },
+        {
+          "label": "Blank (iii)",
+          "options": [
+            "specious",
+            "cogent",
+            "pragmatic"
+          ]
+        }
+      ],
+      "answer": {
+        "kind": "blanks",
+        "answers": [
+          "superfluous",
+          "myopic",
+          "specious"
+        ],
+        "display": "superfluous, myopic, specious"
+      },
+      "explanationHtml": "<strong>superfluous, myopic, specious.</strong> Blank (i) contrasts with “indispensable” → <em>superfluous</em> (unnecessary, especially through being more than enough). Blank (ii) sets up a negative reaction avoided (“rather than growing <em>myopic</em>”), and Blank (iii) aligns with “sounding persuasive at first glance yet collapsing under basic math” → <em>specious</em> (superficially plausible, but actually wrong)."
+    }
+  ]
+}

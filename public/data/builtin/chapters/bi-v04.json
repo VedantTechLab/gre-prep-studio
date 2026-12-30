@@ -1,0 +1,3012 @@
+{
+  "id": "bi-v04",
+  "numberLabel": "Verbal 4",
+  "title": "Reading Comprehension & Logic",
+  "category": "Verbal",
+  "questionCount": 100,
+  "matchedAnswerCount": 100,
+  "contexts": {
+    "bi-rc-p1": {
+      "id": "bi-rc-p1",
+      "kind": "passage",
+      "label": "Passage 1: Urban Pollinator Corridors",
+      "qFrom": 1,
+      "qTo": 4,
+      "html": "<p>For decades, ecologists viewed dense cities as biological deserts where concrete inevitably displaced native insects. Recent surveys across London, Singapore, and Chicago challenge that assumption: solitary bees and hoverflies frequently reach higher nesting densities in residential gardens and green roofs than in adjacent monoculture farmland. Industrial farms often bloom briefly and uniformly while relying on routine pesticides, whereas city neighborhoods provide a staggered mosaic of flowers from spring through autumn. Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.</p>",
+      "text": "For decades, ecologists viewed dense cities as biological deserts where concrete inevitably displaced native insects. Recent surveys across London, Singapore, and Chicago challenge that assumption: solitary bees and hoverflies frequently reach higher nesting densities in residential gardens and green roofs than in adjacent monoculture farmland. Industrial farms often bloom briefly and uniformly while relying on routine pesticides, whereas city neighborhoods provide a staggered mosaic of flowers from spring through autumn. Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores."
+    },
+    "bi-rc-p2": {
+      "id": "bi-rc-p2",
+      "kind": "passage",
+      "label": "Passage 2: Pamphlets and Early Print Culture",
+      "qFrom": 5,
+      "qTo": 8,
+      "html": "<p>Historians have long credited fifteenth-century movable type with democratizing European literacy almost overnight. Estate inventories, however, indicate that bound printed volumes remained far too expensive for urban artisans for nearly a century after Gutenberg. What truly broadened public reading was the sixteenth-century surge of cheap, unbound vernacular pamphlets sold by itinerant peddlers. Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.</p>",
+      "text": "Historians have long credited fifteenth-century movable type with democratizing European literacy almost overnight. Estate inventories, however, indicate that bound printed volumes remained far too expensive for urban artisans for nearly a century after Gutenberg. What truly broadened public reading was the sixteenth-century surge of cheap, unbound vernacular pamphlets sold by itinerant peddlers. Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest."
+    },
+    "bi-rc-p3": {
+      "id": "bi-rc-p3",
+      "kind": "passage",
+      "label": "Passage 3: Digital Payments and Spending Salience",
+      "qFrom": 9,
+      "qTo": 12,
+      "html": "<p>Behavioral economists have repeatedly documented that shoppers spend more freely with credit cards than with cash, attributing the gap to a reduced psychological “pain of paying.” Recent field trials with real-time mobile banking alerts, however, suggest that digital currency itself is not the culprit. Consumers who received instant push notifications showing both the purchase amount and their remaining monthly budget reduced discretionary spending almost as sharply as cash-only shoppers. Immediate feedback, rather than physical bills alone, appears to govern spending restraint.</p>",
+      "text": "Behavioral economists have repeatedly documented that shoppers spend more freely with credit cards than with cash, attributing the gap to a reduced psychological “pain of paying.” Recent field trials with real-time mobile banking alerts, however, suggest that digital currency itself is not the culprit. Consumers who received instant push notifications showing both the purchase amount and their remaining monthly budget reduced discretionary spending almost as sharply as cash-only shoppers. Immediate feedback, rather than physical bills alone, appears to govern spending restraint."
+    },
+    "bi-rc-p4": {
+      "id": "bi-rc-p4",
+      "kind": "passage",
+      "label": "Passage 4: Rooftop Solar and Evening Peak Demand",
+      "qFrom": 13,
+      "qTo": 16,
+      "html": "<p>To ease strain on its electrical grid, a coastal city plans to subsidize residential rooftop solar panels by 30 percent. Critics observe that residential electricity demand peaks between 6:00 p.m. and 9:00 p.m., after solar generation drops sharply at sunset, and conclude that the subsidy cannot curb evening grid strain without paired home batteries. Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.</p>",
+      "text": "To ease strain on its electrical grid, a coastal city plans to subsidize residential rooftop solar panels by 30 percent. Critics observe that residential electricity demand peaks between 6:00 p.m. and 9:00 p.m., after solar generation drops sharply at sunset, and conclude that the subsidy cannot curb evening grid strain without paired home batteries. Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage."
+    },
+    "bi-rc-p5": {
+      "id": "bi-rc-p5",
+      "kind": "passage",
+      "label": "Passage 5: Deep-Sea Hydrothermal Ecosystems",
+      "qFrom": 17,
+      "qTo": 20,
+      "html": "<p>Until the late 1970s, biologists assumed that all complex food webs ultimately depended on sunlight and photosynthesis. The discovery of dense communities of tube worms and clams thriving around pitch-black Pacific hydrothermal vents overturned that paradigm. These ecosystems rely on chemosynthetic bacteria that oxidize hydrogen sulfide escaping from Earth's crust to fix carbon into organic nutrients. Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.</p>",
+      "text": "Until the late 1970s, biologists assumed that all complex food webs ultimately depended on sunlight and photosynthesis. The discovery of dense communities of tube worms and clams thriving around pitch-black Pacific hydrothermal vents overturned that paradigm. These ecosystems rely on chemosynthetic bacteria that oxidize hydrogen sulfide escaping from Earth's crust to fix carbon into organic nutrients. Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life."
+    },
+    "bi-rc-p6": {
+      "id": "bi-rc-p6",
+      "kind": "passage",
+      "label": "Passage 6: Medieval Guilds and Innovation",
+      "qFrom": 21,
+      "qTo": 24,
+      "html": "<p>Classical economic histories often portrayed medieval craft guilds as rigid monopolies that stifled technological change to protect entrenched masters. Newer archival studies of northern Italian textile and glassmaking cities complicate this verdict. By enforcing apprenticeship standards and hosting regular workshops where journeymen migrated between towns, guilds inadvertently created dense networks for sharing tacit technical know-how. Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.</p>",
+      "text": "Classical economic histories often portrayed medieval craft guilds as rigid monopolies that stifled technological change to protect entrenched masters. Newer archival studies of northern Italian textile and glassmaking cities complicate this verdict. By enforcing apprenticeship standards and hosting regular workshops where journeymen migrated between towns, guilds inadvertently created dense networks for sharing tacit technical know-how. Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics."
+    },
+    "bi-rc-p7": {
+      "id": "bi-rc-p7",
+      "kind": "passage",
+      "label": "Passage 7: Bilingualism and Executive Attention",
+      "qFrom": 25,
+      "qTo": 28,
+      "html": "<p>Early twentieth-century educators worried that raising children with two languages would cause linguistic confusion and academic delay. Decades of cognitive research have thoroughly refuted that concern, demonstrating that bilingual children match monolingual peers in conceptual milestones. More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.</p>",
+      "text": "Early twentieth-century educators worried that raising children with two languages would cause linguistic confusion and academic delay. Decades of cognitive research have thoroughly refuted that concern, demonstrating that bilingual children match monolingual peers in conceptual milestones. More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected."
+    },
+    "bi-rc-p8": {
+      "id": "bi-rc-p8",
+      "kind": "passage",
+      "label": "Passage 8: Ancient Roman Marine Concrete",
+      "qFrom": 29,
+      "qTo": 32,
+      "html": "<p>Modern Portland-cement seawalls frequently crack within decades as saltwater corrodes their steel reinforcement, whereas Roman harbor piers built two millennia ago have grown stronger under relentless waves. Mineralogical analysis shows that Roman builders mixed volcanic ash with quicklime and seawater, triggering chemical reactions that form interlocking crystals of aluminum tobermorite. Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.</p>",
+      "text": "Modern Portland-cement seawalls frequently crack within decades as saltwater corrodes their steel reinforcement, whereas Roman harbor piers built two millennia ago have grown stronger under relentless waves. Mineralogical analysis shows that Roman builders mixed volcanic ash with quicklime and seawater, triggering chemical reactions that form interlocking crystals of aluminum tobermorite. Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks."
+    },
+    "bi-rc-p9": {
+      "id": "bi-rc-p9",
+      "kind": "passage",
+      "label": "Passage 9: Open-Plan Offices and Collaboration",
+      "qFrom": 33,
+      "qTo": 36,
+      "html": "<p>Corporations widely adopted open-plan office layouts on the premise that removing physical walls would spark spontaneous face-to-face collaboration. Yet empirical studies tracking employee interactions with wearable sociometric badges revealed the opposite pattern: after transitioning to open floor plans, face-to-face conversation dropped by roughly 70 percent while email and instant messaging surged. Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.</p>",
+      "text": "Corporations widely adopted open-plan office layouts on the premise that removing physical walls would spark spontaneous face-to-face collaboration. Yet empirical studies tracking employee interactions with wearable sociometric badges revealed the opposite pattern: after transitioning to open floor plans, face-to-face conversation dropped by roughly 70 percent while email and instant messaging surged. Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away."
+    },
+    "bi-rc-p10": {
+      "id": "bi-rc-p10",
+      "kind": "passage",
+      "label": "Passage 10: Mycorrhizal Networks in Forests",
+      "qFrom": 37,
+      "qTo": 40,
+      "html": "<p>Beneath temperate forest floors, microscopic fungal filaments link the roots of neighboring trees into intricate mycorrhizal networks. Isotope-tracing experiments confirm that carbon, phosphorus, and chemical stress signals can move between trees through these fungal conduits. Popular science writers have dubbed the phenomenon the “wood wide web,” portraying forests as altruistic cooperatives. Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.</p>",
+      "text": "Beneath temperate forest floors, microscopic fungal filaments link the roots of neighboring trees into intricate mycorrhizal networks. Isotope-tracing experiments confirm that carbon, phosphorus, and chemical stress signals can move between trees through these fungal conduits. Popular science writers have dubbed the phenomenon the “wood wide web,” portraying forests as altruistic cooperatives. Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings."
+    },
+    "bi-rc-p11": {
+      "id": "bi-rc-p11",
+      "kind": "passage",
+      "label": "Passage 11: Algorithmic Pricing and Market Volatility",
+      "qFrom": 41,
+      "qTo": 44,
+      "html": "<p>Automated dynamic pricing software allows airlines and online retailers to adjust prices in real time as inventory fluctuates. Proponents argue that rapid repricing matches supply to demand more efficiently than static seasonal catalogs. Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.</p>",
+      "text": "Automated dynamic pricing software allows airlines and online retailers to adjust prices in real time as inventory fluctuates. Proponents argue that rapid repricing matches supply to demand more efficiently than static seasonal catalogs. Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement."
+    },
+    "bi-rc-p12": {
+      "id": "bi-rc-p12",
+      "kind": "passage",
+      "label": "Passage 12: Circadian Rhythms and Artificial Blue Light",
+      "qFrom": 45,
+      "qTo": 48,
+      "html": "<p>Human circadian clocks evolved over millennia under a sharp contrast between bright daytime sun and firelit darkness at night. Evening exposure to short-wavelength blue light emitted by LED screens suppresses melatonin secretion more strongly than warmer light of identical brightness, delaying sleep onset. However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.</p>",
+      "text": "Human circadian clocks evolved over millennia under a sharp contrast between bright daytime sun and firelit darkness at night. Evening exposure to short-wavelength blue light emitted by LED screens suppresses melatonin secretion more strongly than warmer light of identical brightness, delaying sleep onset. However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone."
+    },
+    "bi-rc-p13": {
+      "id": "bi-rc-p13",
+      "kind": "passage",
+      "label": "Passage 13: The Little Ice Age and Agricultural Adaptation",
+      "qFrom": 49,
+      "qTo": 52,
+      "html": "<p>Between roughly 1300 and 1850, cooling temperatures across the North Atlantic—known as the Little Ice Age—shortened growing seasons and caused periodic crop failures. Earlier historians framed the era exclusively as a story of demographic catastrophe. Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.</p>",
+      "text": "Between roughly 1300 and 1850, cooling temperatures across the North Atlantic—known as the Little Ice Age—shortened growing seasons and caused periodic crop failures. Earlier historians framed the era exclusively as a story of demographic catastrophe. Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls."
+    },
+    "bi-rc-p14": {
+      "id": "bi-rc-p14",
+      "kind": "passage",
+      "label": "Passage 14: Museum Restorations and Authenticity",
+      "qFrom": 53,
+      "qTo": 56,
+      "html": "<p>When art conservators remove centuries of yellowed varnish from Renaissance oil paintings, viewers are often shocked by the vivid, almost electric pigments revealed underneath. Defenders of aggressive cleaning argue that restoration returns the canvas closer to the artist's original palette. Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.</p>",
+      "text": "When art conservators remove centuries of yellowed varnish from Renaissance oil paintings, viewers are often shocked by the vivid, almost electric pigments revealed underneath. Defenders of aggressive cleaning argue that restoration returns the canvas closer to the artist's original palette. Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered."
+    },
+    "bi-rc-p15": {
+      "id": "bi-rc-p15",
+      "kind": "passage",
+      "label": "Passage 15: Vertical Farming Energy Economics",
+      "qFrom": 57,
+      "qTo": 60,
+      "html": "<p>Indoor vertical farms stack hydroponic trays beneath LED arrays inside climate-controlled warehouses, using up to 95 percent less water than open-field agriculture and eliminating agricultural runoff. Despite these hydrological advantages, vertical farms face steep electricity costs because artificial lighting must replace free sunlight. Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.</p>",
+      "text": "Indoor vertical farms stack hydroponic trays beneath LED arrays inside climate-controlled warehouses, using up to 95 percent less water than open-field agriculture and eliminating agricultural runoff. Despite these hydrological advantages, vertical farms face steep electricity costs because artificial lighting must replace free sunlight. Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors."
+    },
+    "bi-rc-p16": {
+      "id": "bi-rc-p16",
+      "kind": "passage",
+      "label": "Passage 16: Microplastics in Alpine Snow",
+      "qFrom": 61,
+      "qTo": 64,
+      "html": "<p>Scientists once assumed that microplastic pollution was confined primarily to coastal gyres and densely populated river basins. Yet core samples extracted from remote Alpine glaciers and Arctic snowpacks have revealed thousands of synthetic textile fibers per liter of meltwater. Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.</p>",
+      "text": "Scientists once assumed that microplastic pollution was confined primarily to coastal gyres and densely populated river basins. Yet core samples extracted from remote Alpine glaciers and Arctic snowpacks have revealed thousands of synthetic textile fibers per liter of meltwater. Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall."
+    },
+    "bi-rc-p17": {
+      "id": "bi-rc-p17",
+      "kind": "passage",
+      "label": "Passage 17: Spaced Repetition vs. Massed Practice",
+      "qFrom": 65,
+      "qTo": 68,
+      "html": "<p>Students preparing for high-stakes exams overwhelmingly favor “cramming”—repeating material intensively in a single long session—because rapid familiarity creates a strong illusion of mastery. Cognitive psychologists, however, consistently find that spacing study sessions across days produces far stronger long-term retention. Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.</p>",
+      "text": "Students preparing for high-stakes exams overwhelmingly favor “cramming”—repeating material intensively in a single long session—because rapid familiarity creates a strong illusion of mastery. Cognitive psychologists, however, consistently find that spacing study sessions across days produces far stronger long-term retention. Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment."
+    },
+    "bi-rc-p18": {
+      "id": "bi-rc-p18",
+      "kind": "passage",
+      "label": "Passage 18: Acoustic Architecture of Ancient Greek Theaters",
+      "qFrom": 69,
+      "qTo": 72,
+      "html": "<p>Visitors to the fourth-century BCE theater at Epidaurus marvel that an actor's whisper on the stone stage carries clearly to spectators seated sixty meters away. Rather than relying on hidden bronze resonators as folklore once claimed, acoustic measurements point to the stepped limestone seating rows themselves. Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.</p>",
+      "text": "Visitors to the fourth-century BCE theater at Epidaurus marvel that an actor's whisper on the stone stage carries clearly to spectators seated sixty meters away. Rather than relying on hidden bronze resonators as folklore once claimed, acoustic measurements point to the stepped limestone seating rows themselves. Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience."
+    },
+    "bi-rc-p19": {
+      "id": "bi-rc-p19",
+      "kind": "passage",
+      "label": "Passage 19: Jevons Paradox in Energy Efficiency",
+      "qFrom": 73,
+      "qTo": 76,
+      "html": "<p>Intuition suggests that making engines or appliances more energy-efficient should automatically reduce total fuel consumption. In 1865, economist William Stanley Jevons observed the opposite after James Watt's steam engine dramatically lowered the coal required per unit of work: because steam power became cheaper, factories expanded rapidly and Britain's aggregate coal consumption soared. Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.</p>",
+      "text": "Intuition suggests that making engines or appliances more energy-efficient should automatically reduce total fuel consumption. In 1865, economist William Stanley Jevons observed the opposite after James Watt's steam engine dramatically lowered the coal required per unit of work: because steam power became cheaper, factories expanded rapidly and Britain's aggregate coal consumption soared. Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing."
+    },
+    "bi-rc-p20": {
+      "id": "bi-rc-p20",
+      "kind": "passage",
+      "label": "Passage 20: Coral Bleaching and Symbiotic Algae",
+      "qFrom": 77,
+      "qTo": 80,
+      "html": "<p>Reef-building corals depend on microscopic photosynthetic algae living inside their tissues for up to 90 percent of their energy. When ocean heatwaves push water temperatures just one or two degrees Celsius above seasonal maxima, stressed algae produce toxic reactive oxygen molecules, prompting corals to expel them and turn ghostly white. Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.</p>",
+      "text": "Reef-building corals depend on microscopic photosynthetic algae living inside their tissues for up to 90 percent of their energy. When ocean heatwaves push water temperatures just one or two degrees Celsius above seasonal maxima, stressed algae produce toxic reactive oxygen molecules, prompting corals to expel them and turn ghostly white. Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease."
+    },
+    "bi-rc-p21": {
+      "id": "bi-rc-p21",
+      "kind": "passage",
+      "label": "Passage 21: Silent Film Musical Accompaniment",
+      "qFrom": 81,
+      "qTo": 84,
+      "html": "<p>The label “silent cinema” is something of a historical misnomer: early twentieth-century theaters were rarely quiet. Even modest neighborhood nickelodeons employed live pianists, while grand metropolitan picture palaces boasted full orchestras and customized pipe organs that synchronized sound effects with on-screen action. Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.</p>",
+      "text": "The label “silent cinema” is something of a historical misnomer: early twentieth-century theaters were rarely quiet. Even modest neighborhood nickelodeons employed live pianists, while grand metropolitan picture palaces boasted full orchestras and customized pipe organs that synchronized sound effects with on-screen action. Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived."
+    },
+    "bi-rc-p22": {
+      "id": "bi-rc-p22",
+      "kind": "passage",
+      "label": "Passage 22: Congestion Pricing in Metropolitan Centers",
+      "qFrom": 85,
+      "qTo": 88,
+      "html": "<p>Municipalities struggling with gridlock have long relied on widening highways, yet traffic engineers consistently observe “induced demand”: extra lanes attract new drivers until congestion returns to prior levels within a few years. By contrast, cities such as Stockholm and Singapore introduced peak-hour congestion charges for vehicles entering central districts, cutting downtown traffic by 20 percent while dedicating toll revenues to expanded bus and rail networks. Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.</p>",
+      "text": "Municipalities struggling with gridlock have long relied on widening highways, yet traffic engineers consistently observe “induced demand”: extra lanes attract new drivers until congestion returns to prior levels within a few years. By contrast, cities such as Stockholm and Singapore introduced peak-hour congestion charges for vehicles entering central districts, cutting downtown traffic by 20 percent while dedicating toll revenues to expanded bus and rail networks. Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times."
+    },
+    "bi-rc-p23": {
+      "id": "bi-rc-p23",
+      "kind": "passage",
+      "label": "Passage 23: Fermentation and Early Human Diets",
+      "qFrom": 89,
+      "qTo": 92,
+      "html": "<p>Archaeological residue analyses of pottery shards from Neolithic settlements reveal that intentional fermentation of grains, dairy, and legumes began thousands of years before the rise of urban empires. Beyond preserving perishable harvests without refrigeration, lactic-acid fermentation breaks down indigestible starches and neutralizes plant toxins, increasing bioavailable nutrients. Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.</p>",
+      "text": "Archaeological residue analyses of pottery shards from Neolithic settlements reveal that intentional fermentation of grains, dairy, and legumes began thousands of years before the rise of urban empires. Beyond preserving perishable harvests without refrigeration, lactic-acid fermentation breaks down indigestible starches and neutralizes plant toxins, increasing bioavailable nutrients. Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets."
+    },
+    "bi-rc-p24": {
+      "id": "bi-rc-p24",
+      "kind": "passage",
+      "label": "Passage 24: Satellite Earth Observation and Supply Chains",
+      "qFrom": 93,
+      "qTo": 96,
+      "html": "<p>Until recently, tracking global commodity inventories relied on delayed government surveys and voluntary corporate disclosures. Today, constellations of low-Earth-orbit satellites capture daily multispectral imagery of oil tank shadows, port container queues, and crop moisture across continents. Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.</p>",
+      "text": "Until recently, tracking global commodity inventories relied on delayed government surveys and voluntary corporate disclosures. Today, constellations of low-Earth-orbit satellites capture daily multispectral imagery of oil tank shadows, port container queues, and crop moisture across continents. Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance."
+    },
+    "bi-rc-p25": {
+      "id": "bi-rc-p25",
+      "kind": "passage",
+      "label": "Passage 25: Sleep Spindles and Skill Consolidation",
+      "qFrom": 97,
+      "qTo": 100,
+      "html": "<p>Musicians and athletes often notice that a difficult motor sequence feels noticeably smoother the morning after a night's sleep than at the end of an exhausting practice session. Electroencephalogram studies link this overnight gain to brief bursts of brain activity during non-REM sleep called “sleep spindles,” which replay newly learned motor patterns between the hippocampus and motor cortex. Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.</p>",
+      "text": "Musicians and athletes often notice that a difficult motor sequence feels noticeably smoother the morning after a night's sleep than at the end of an exhausting practice session. Electroencephalogram studies link this overnight gain to brief bursts of brain activity during non-REM sleep called “sleep spindles,” which replay newly learned motor patterns between the hippocampus and motor cortex. Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "type": "single_choice",
+      "contextId": "bi-rc-p1",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "present a nuanced reassessment of urban biodiversity relative to industrial farmland"
+        },
+        {
+          "id": "B",
+          "label": "dismiss all recent empirical findings regarding urban pollinator corridors"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied urban pollinator corridors"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate urban pollinator corridors"
+        },
+        {
+          "id": "E",
+          "label": "argue that cities are superior to untouched forests for all wildlife"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present a nuanced reassessment of urban biodiversity relative to industrial farmland. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 2,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p1",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Unbroken old-growth forest canopies in city centers"
+        },
+        {
+          "id": "B",
+          "label": "Lower routine pesticide exposure than industrial monocultures"
+        },
+        {
+          "id": "C",
+          "label": "Continuous flowering across varied neighborhood plants"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Continuous flowering across varied neighborhood plants” and “Lower routine pesticide exposure than industrial monocultures” are directly supported by the text, whereas “Unbroken old-growth forest canopies in city centers” contradicts the passage."
+    },
+    {
+      "number": 3,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p1",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.",
+        "display": "“Still, ecologists caution against treating cities as ecological pana…”"
+      },
+      "explanationHtml": "<strong>“Still, ecologists caution against treating cities as ecological panaceas, noting that forest-interior specialists remain absent from urban cores.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 4,
+      "type": "single_choice",
+      "contextId": "bi-rc-p1",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "B",
+          "label": "Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves."
+        },
+        {
+          "id": "C",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “Residential gardens in the surveyed cities were selectively sampled only inside botanical reserves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 5,
+      "type": "single_choice",
+      "contextId": "bi-rc-p2",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "qualify a conventional narrative about how printing broadened literacy"
+        },
+        {
+          "id": "B",
+          "label": "summarize the biography of the researchers who studied pamphlets and early print culture"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding pamphlets and early print culture"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate pamphlets and early print culture"
+        },
+        {
+          "id": "E",
+          "label": "prove that Gutenberg's press had no effect on sixteenth-century Europe"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to qualify a conventional narrative about how printing broadened literacy. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 6,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p2",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Communal reading aloud in taverns and public spaces"
+        },
+        {
+          "id": "B",
+          "label": "Direct subsidies from royal libraries to artisans"
+        },
+        {
+          "id": "C",
+          "label": "Low purchase price compared with bound volumes"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Low purchase price compared with bound volumes” and “Communal reading aloud in taverns and public spaces” are directly supported by the text, whereas “Direct subsidies from royal libraries to artisans” contradicts the passage."
+    },
+    {
+      "number": 7,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p2",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.",
+        "display": "“Because pamphlets were frequently read aloud in taverns and guild ha…”"
+      },
+      "explanationHtml": "<strong>“Because pamphlets were frequently read aloud in taverns and guild halls, the social reach of print expanded much faster than individual book-ownership records suggest.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 8,
+      "type": "single_choice",
+      "contextId": "bi-rc-p2",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "B",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "C",
+          "label": "Archival estate inventories systematically omitted inexpensive bound books owned by artisans."
+        },
+        {
+          "id": "D",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> “Archival estate inventories systematically omitted inexpensive bound books owned by artisans.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 9,
+      "type": "single_choice",
+      "contextId": "bi-rc-p3",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate digital payments and spending salience"
+        },
+        {
+          "id": "B",
+          "label": "show that real-time budget feedback can narrow the spending gap between digital payments and cash"
+        },
+        {
+          "id": "C",
+          "label": "advocate banning credit cards in favor of physical currency"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied digital payments and spending salience"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding digital payments and spending salience"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to show that real-time budget feedback can narrow the spending gap between digital payments and cash. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 10,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p3",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Immediate display of remaining monthly budget balance"
+        },
+        {
+          "id": "B",
+          "label": "Mandatory three-day waiting periods before every purchase"
+        },
+        {
+          "id": "C",
+          "label": "Instant visibility of each transaction amount"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Instant visibility of each transaction amount” and “Immediate display of remaining monthly budget balance” are directly supported by the text, whereas “Mandatory three-day waiting periods before every purchase” contradicts the passage."
+    },
+    {
+      "number": 11,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p3",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Immediate feedback, rather than physical bills alone, appears to govern spending restraint.",
+        "display": "“Immediate feedback, rather than physical bills alone, appears to gov…”"
+      },
+      "explanationHtml": "<strong>“Immediate feedback, rather than physical bills alone, appears to govern spending restraint.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 12,
+      "type": "single_choice",
+      "contextId": "bi-rc-p3",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “Participants who opted into mobile alerts had already enrolled in personal debt-reduction programs.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 13,
+      "type": "single_choice",
+      "contextId": "bi-rc-p4",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate rooftop solar and evening peak demand"
+        },
+        {
+          "id": "B",
+          "label": "summarize the biography of the researchers who studied rooftop solar and evening peak demand"
+        },
+        {
+          "id": "C",
+          "label": "prove that home batteries are ineffective for residential energy storage"
+        },
+        {
+          "id": "D",
+          "label": "dismiss all recent empirical findings regarding rooftop solar and evening peak demand"
+        },
+        {
+          "id": "E",
+          "label": "evaluate a policy critique regarding solar subsidies and peak grid demand"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to evaluate a policy critique regarding solar subsidies and peak grid demand. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 14,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p4",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Households with solar panels often shift heavy appliance use to sunny afternoons"
+        },
+        {
+          "id": "B",
+          "label": "Evening residential electricity demand falls to zero after 6:00 p.m."
+        },
+        {
+          "id": "C",
+          "label": "Solar output drops sharply after sunset during evening peak hours"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Solar output drops sharply after sunset during evening peak hours” and “Households with solar panels often shift heavy appliance use to sunny afternoons” are directly supported by the text, whereas “Evening residential electricity demand falls to zero after 6:00 p.m.” contradicts the passage."
+    },
+    {
+      "number": 15,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p4",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.",
+        "display": "“Yet utility pilot programs elsewhere show that solar households freq…”"
+      },
+      "explanationHtml": "<strong>“Yet utility pilot programs elsewhere show that solar households frequently shift dishwashers, laundry, and vehicle charging to sunny afternoon hours, reducing their evening draw even without battery storage.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 16,
+      "type": "single_choice",
+      "contextId": "bi-rc-p4",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "In the coastal city, utility rate structures discourage running appliances during midday hours."
+        },
+        {
+          "id": "B",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "C",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> “In the coastal city, utility rate structures discourage running appliances during midday hours.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 17,
+      "type": "single_choice",
+      "contextId": "bi-rc-p5",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "dismiss all recent empirical findings regarding deep-sea hydrothermal ecosystems"
+        },
+        {
+          "id": "B",
+          "label": "argue that photosynthesis is less efficient than chemosynthesis on land"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied deep-sea hydrothermal ecosystems"
+        },
+        {
+          "id": "D",
+          "label": "explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life"
+        },
+        {
+          "id": "E",
+          "label": "propose international treaties to regulate deep-sea hydrothermal ecosystems"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to explain how deep-sea vent discoveries reshaped assumptions about the energy basis of life. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 18,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p5",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Hydrothermal vents occur exclusively on icy moons rather than Earth"
+        },
+        {
+          "id": "B",
+          "label": "Complex vent organisms thrive without direct access to sunlight"
+        },
+        {
+          "id": "C",
+          "label": "Chemosynthetic bacteria oxidize hydrogen sulfide to produce organic nutrients"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Chemosynthetic bacteria oxidize hydrogen sulfide to produce organic nutrients” and “Complex vent organisms thrive without direct access to sunlight” are directly supported by the text, whereas “Hydrothermal vents occur exclusively on icy moons rather than Earth” contradicts the passage."
+    },
+    {
+      "number": 19,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p5",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.",
+        "display": "“Consequently, astrobiologists now regard subsurface oceans on icy mo…”"
+      },
+      "explanationHtml": "<strong>“Consequently, astrobiologists now regard subsurface oceans on icy moons such as Europa and Enceladus as plausible candidates for life.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 20,
+      "type": "single_choice",
+      "contextId": "bi-rc-p5",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "B",
+          "label": "Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “Trace organic matter sinking from sunlit surface waters supplies 95% of vent organisms' calories.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 21,
+      "type": "single_choice",
+      "contextId": "bi-rc-p6",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate medieval guilds and innovation"
+        },
+        {
+          "id": "B",
+          "label": "offer a more balanced view of how medieval guilds influenced technical progress"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied medieval guilds and innovation"
+        },
+        {
+          "id": "D",
+          "label": "claim that medieval guilds actively promoted every labor-saving machine"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding medieval guilds and innovation"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to offer a more balanced view of how medieval guilds influenced technical progress. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 22,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p6",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Elimination of all formal trade regulations across Italy"
+        },
+        {
+          "id": "B",
+          "label": "Standardized apprenticeship training across craft workshops"
+        },
+        {
+          "id": "C",
+          "label": "Migration of journeymen carrying tacit skills between cities"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Standardized apprenticeship training across craft workshops” and “Migration of journeymen carrying tacit skills between cities” are directly supported by the text, whereas “Elimination of all formal trade regulations across Italy” contradicts the passage."
+    },
+    {
+      "number": 23,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p6",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.",
+        "display": "“Even when guild statutes formally resisted labor-saving looms, they …”"
+      },
+      "explanationHtml": "<strong>“Even when guild statutes formally resisted labor-saving looms, they simultaneously sustained the skilled workforce required to refine new dyes and optics.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 24,
+      "type": "single_choice",
+      "contextId": "bi-rc-p6",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "B",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "C",
+          "label": "Cities without craft guilds produced substantially higher rates of dye and optical innovation."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> “Cities without craft guilds produced substantially higher rates of dye and optical innovation.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 25,
+      "type": "single_choice",
+      "contextId": "bi-rc-p7",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate bilingualism and executive attention"
+        },
+        {
+          "id": "B",
+          "label": "distinguish settled findings on bilingual development from a more contested cognitive claim"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding bilingualism and executive attention"
+        },
+        {
+          "id": "D",
+          "label": "argue that bilingual education causes measurable delays in early childhood"
+        },
+        {
+          "id": "E",
+          "label": "summarize the biography of the researchers who studied bilingualism and executive attention"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to distinguish settled findings on bilingual development from a more contested cognitive claim. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 26,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p7",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Bilingual children achieve conceptual milestones comparable to monolinguals"
+        },
+        {
+          "id": "B",
+          "label": "Publication bias may have inflated early estimates of non-verbal executive advantages"
+        },
+        {
+          "id": "C",
+          "label": "Large-sample meta-analyses proved bilingualism impairs task-switching"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Bilingual children achieve conceptual milestones comparable to monolinguals” and “Publication bias may have inflated early estimates of non-verbal executive advantages” are directly supported by the text, whereas “Large-sample meta-analyses proved bilingualism impairs task-switching” contradicts the passage."
+    },
+    {
+      "number": 27,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p7",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.",
+        "display": "“More contentious is the claim that lifelong bilingualism confers a b…”"
+      },
+      "explanationHtml": "<strong>“More contentious is the claim that lifelong bilingualism confers a broad advantage on non-verbal executive-control tasks: while several small laboratory studies reported faster task-switching among bilinguals, recent large-sample meta-analyses find the effect diminishes sharply once publication bias is corrected.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 28,
+      "type": "single_choice",
+      "contextId": "bi-rc-p7",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "B",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The recent meta-analyses excluded all studies that tested fluent adult bilinguals."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> “The recent meta-analyses excluded all studies that tested fluent adult bilinguals.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 29,
+      "type": "single_choice",
+      "contextId": "bi-rc-p8",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate ancient roman marine concrete"
+        },
+        {
+          "id": "B",
+          "label": "propose replacing all modern bridges with unreinforced volcanic ash"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding ancient roman marine concrete"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied ancient roman marine concrete"
+        },
+        {
+          "id": "E",
+          "label": "explain the chemical mechanism behind the extraordinary durability of Roman marine concrete"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to explain the chemical mechanism behind the extraordinary durability of Roman marine concrete. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 30,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p8",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Residual lime clasts dissolve in seawater to seal microscopic cracks"
+        },
+        {
+          "id": "B",
+          "label": "Roman engineers embedded stainless-steel bars inside harbor piers"
+        },
+        {
+          "id": "C",
+          "label": "Volcanic ash reacting with lime and seawater forms interlocking crystals"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Volcanic ash reacting with lime and seawater forms interlocking crystals” and “Residual lime clasts dissolve in seawater to seal microscopic cracks” are directly supported by the text, whereas “Roman engineers embedded stainless-steel bars inside harbor piers” contradicts the passage."
+    },
+    {
+      "number": 31,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p8",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.",
+        "display": "“Whenever microscopic fractures appear, infiltrating seawater dissolv…”"
+      },
+      "explanationHtml": "<strong>“Whenever microscopic fractures appear, infiltrating seawater dissolves leftover lime clasts and precipitates fresh minerals that self-heal the cracks.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 32,
+      "type": "single_choice",
+      "contextId": "bi-rc-p8",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> “Surviving Roman piers were located exclusively in sheltered freshwater lagoons rather than open seas.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 33,
+      "type": "single_choice",
+      "contextId": "bi-rc-p9",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "present empirical evidence contradicting a popular rationale for open-plan offices"
+        },
+        {
+          "id": "B",
+          "label": "dismiss all recent empirical findings regarding open-plan offices and collaboration"
+        },
+        {
+          "id": "C",
+          "label": "propose international treaties to regulate open-plan offices and collaboration"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied open-plan offices and collaboration"
+        },
+        {
+          "id": "E",
+          "label": "demonstrate that instant messaging eliminates the need for office buildings"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to present empirical evidence contradicting a popular rationale for open-plan offices. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 34,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p9",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Face-to-face interaction declined sharply after walls were removed"
+        },
+        {
+          "id": "B",
+          "label": "Employees shifted toward email and instant messaging to preserve privacy"
+        },
+        {
+          "id": "C",
+          "label": "Ambient noise levels fell dramatically in open floor plans"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Face-to-face interaction declined sharply after walls were removed” and “Employees shifted toward email and instant messaging to preserve privacy” are directly supported by the text, whereas “Ambient noise levels fell dramatically in open floor plans” contradicts the passage."
+    },
+    {
+      "number": 35,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p9",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.",
+        "display": "“Confronted with constant ambient noise and zero visual privacy, empl…”"
+      },
+      "explanationHtml": "<strong>“Confronted with constant ambient noise and zero visual privacy, employees erected digital walls—wearing noise-canceling headphones and messaging colleagues seated ten feet away.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 36,
+      "type": "single_choice",
+      "contextId": "bi-rc-p9",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "The company simultaneously rolled out a mandatory new chat platform the same week walls were removed."
+        },
+        {
+          "id": "C",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “The company simultaneously rolled out a mandatory new chat platform the same week walls were removed.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 37,
+      "type": "single_choice",
+      "contextId": "bi-rc-p10",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate mycorrhizal networks in forests"
+        },
+        {
+          "id": "B",
+          "label": "contrast popular metaphors about forest fungal networks with evolutionary explanations"
+        },
+        {
+          "id": "C",
+          "label": "deny that carbon or chemical signals ever travel through mycorrhizal fungi"
+        },
+        {
+          "id": "D",
+          "label": "dismiss all recent empirical findings regarding mycorrhizal networks in forests"
+        },
+        {
+          "id": "E",
+          "label": "summarize the biography of the researchers who studied mycorrhizal networks in forests"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to contrast popular metaphors about forest fungal networks with evolutionary explanations. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 38,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p10",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Fungi act to maximize their own fitness rather than out of tree altruism"
+        },
+        {
+          "id": "B",
+          "label": "Isotope tracing confirms nutrient movement through fungal root linkages"
+        },
+        {
+          "id": "C",
+          "label": "Temperate forests lack fungal filaments beneath their soil"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Isotope tracing confirms nutrient movement through fungal root linkages” and “Fungi act to maximize their own fitness rather than out of tree altruism” are directly supported by the text, whereas “Temperate forests lack fungal filaments beneath their soil” contradicts the passage."
+    },
+    {
+      "number": 39,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p10",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.",
+        "display": "“Many forest ecologists, however, warn that such metaphors anthropomo…”"
+      },
+      "explanationHtml": "<strong>“Many forest ecologists, however, warn that such metaphors anthropomorphize natural selection: fungi transfer nutrients primarily to maximize their own reproductive fitness, not to safeguard struggling saplings.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 40,
+      "type": "single_choice",
+      "contextId": "bi-rc-p10",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "C",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "D",
+          "label": "Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves."
+        },
+        {
+          "id": "E",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “Fungi consistently divert scarce phosphorus away from healthy host trees toward unrelated dying saplings at a net cost to themselves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 41,
+      "type": "single_choice",
+      "contextId": "bi-rc-p11",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "summarize the biography of the researchers who studied algorithmic pricing and market volatility"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate algorithmic pricing and market volatility"
+        },
+        {
+          "id": "C",
+          "label": "highlight unintended market risks arising from automated dynamic pricing"
+        },
+        {
+          "id": "D",
+          "label": "dismiss all recent empirical findings regarding algorithmic pricing and market volatility"
+        },
+        {
+          "id": "E",
+          "label": "argue that static seasonal catalogs are more profitable for airlines"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to highlight unintended market risks arising from automated dynamic pricing. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 42,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p11",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Dynamic software updates prices continuously as inventory shifts"
+        },
+        {
+          "id": "B",
+          "label": "Interacting rival algorithms can trigger price spirals or tacitly high prices"
+        },
+        {
+          "id": "C",
+          "label": "Dynamic pricing requires explicit illegal agreements between rival executives"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Dynamic software updates prices continuously as inventory shifts” and “Interacting rival algorithms can trigger price spirals or tacitly high prices” are directly supported by the text, whereas “Dynamic pricing requires explicit illegal agreements between rival executives” contradicts the passage."
+    },
+    {
+      "number": 43,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p11",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.",
+        "display": "“Yet economists studying competitive e-commerce platforms warn that w…”"
+      },
+      "explanationHtml": "<strong>“Yet economists studying competitive e-commerce platforms warn that when rival algorithms continuously undercut or mirror one another without human oversight, minor demand shocks can trigger self-reinforcing price spirals—or tacitly elevated prices that mimic collusion without explicit agreement.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 44,
+      "type": "single_choice",
+      "contextId": "bi-rc-p11",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "D",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "E",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> “Retailers using dynamic pricing routinely cap automated adjustments within narrow daily price bands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 45,
+      "type": "single_choice",
+      "contextId": "bi-rc-p12",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate circadian rhythms and artificial blue light"
+        },
+        {
+          "id": "B",
+          "label": "prove that blue-light glasses completely cure insomnia"
+        },
+        {
+          "id": "C",
+          "label": "explain multiple mechanisms through which evening screen use delays sleep"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied circadian rhythms and artificial blue light"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding circadian rhythms and artificial blue light"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain multiple mechanisms through which evening screen use delays sleep. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 46,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p12",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Firelight suppresses melatonin more strongly than bright midday sunlight"
+        },
+        {
+          "id": "B",
+          "label": "Short-wavelength blue light suppresses evening melatonin secretion"
+        },
+        {
+          "id": "C",
+          "label": "Cognitive and emotional stimulation from evening feeds delays sleep onset"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Short-wavelength blue light suppresses evening melatonin secretion” and “Cognitive and emotional stimulation from evening feeds delays sleep onset” are directly supported by the text, whereas “Firelight suppresses melatonin more strongly than bright midday sunlight” contradicts the passage."
+    },
+    {
+      "number": 47,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p12",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.",
+        "display": "“However, sleep researchers emphasize that screen brightness and cogn…”"
+      },
+      "explanationHtml": "<strong>“However, sleep researchers emphasize that screen brightness and cognitive stimulation—such as scrolling emotionally charged news feeds—contribute just as heavily to delayed sleep as spectral wavelength alone.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 48,
+      "type": "single_choice",
+      "contextId": "bi-rc-p12",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "C",
+          "label": "Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters."
+        },
+        {
+          "id": "D",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "E",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> “Participants who read neutral e-books with blue-light filters slept no earlier than those reading without filters.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 49,
+      "type": "single_choice",
+      "contextId": "bi-rc-p13",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "summarize the biography of the researchers who studied the little ice age and agricultural adaptation"
+        },
+        {
+          "id": "B",
+          "label": "dismiss all recent empirical findings regarding the little ice age and agricultural adaptation"
+        },
+        {
+          "id": "C",
+          "label": "propose international treaties to regulate the little ice age and agricultural adaptation"
+        },
+        {
+          "id": "D",
+          "label": "show that societies responded unevenly rather than uniformly to Little Ice Age cooling"
+        },
+        {
+          "id": "E",
+          "label": "argue that temperatures actually warmed across Europe between 1300 and 1850"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to show that societies responded unevenly rather than uniformly to Little Ice Age cooling. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 50,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p13",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Diversifying crops and expanding grain trade cushioned some coastal economies"
+        },
+        {
+          "id": "B",
+          "label": "All European regions experienced identical levels of famine"
+        },
+        {
+          "id": "C",
+          "label": "Shorter growing seasons caused severe hardship in grain-dependent regions"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Shorter growing seasons caused severe hardship in grain-dependent regions” and “Diversifying crops and expanding grain trade cushioned some coastal economies” are directly supported by the text, whereas “All European regions experienced identical levels of famine” contradicts the passage."
+    },
+    {
+      "number": 51,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p13",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.",
+        "display": "“Recent climate historians, however, emphasize regional divergence: w…”"
+      },
+      "explanationHtml": "<strong>“Recent climate historians, however, emphasize regional divergence: while grain-dependent highlands suffered severely, Dutch merchants and farmers adapted by draining coastal marshes, diversifying into dairy and root crops, and building grain-import networks that buffered local shortfalls.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 52,
+      "type": "single_choice",
+      "contextId": "bi-rc-p13",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "C",
+          "label": "Dutch coastal regions experienced significantly milder cooling than inland European highlands."
+        },
+        {
+          "id": "D",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> “Dutch coastal regions experienced significantly milder cooling than inland European highlands.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 53,
+      "type": "single_choice",
+      "contextId": "bi-rc-p14",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate museum restorations and authenticity"
+        },
+        {
+          "id": "B",
+          "label": "summarize the biography of the researchers who studied museum restorations and authenticity"
+        },
+        {
+          "id": "C",
+          "label": "claim that yellowed varnish was always applied by Renaissance masters themselves"
+        },
+        {
+          "id": "D",
+          "label": "dismiss all recent empirical findings regarding museum restorations and authenticity"
+        },
+        {
+          "id": "E",
+          "label": "outline the central debate surrounding the thorough cleaning of Renaissance paintings"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to outline the central debate surrounding the thorough cleaning of Renaissance paintings. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 54,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p14",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Removing aged varnish often reveals unexpectedly vivid underlying pigments"
+        },
+        {
+          "id": "B",
+          "label": "Aggressive cleaning risks stripping intentional, irreplaceable surface glazes"
+        },
+        {
+          "id": "C",
+          "label": "Modern conservators can perfectly recreate lost Renaissance glazes"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Removing aged varnish often reveals unexpectedly vivid underlying pigments” and “Aggressive cleaning risks stripping intentional, irreplaceable surface glazes” are directly supported by the text, whereas “Modern conservators can perfectly recreate lost Renaissance glazes” contradicts the passage."
+    },
+    {
+      "number": 55,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p14",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.",
+        "display": "“Skeptics counter that aging alters oil binders irreversibly and that…”"
+      },
+      "explanationHtml": "<strong>“Skeptics counter that aging alters oil binders irreversibly and that some masters intentionally applied subtle tinted glazes now easily mistaken for grime; once removed, those delicate glazes can never be recovered.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 56,
+      "type": "single_choice",
+      "contextId": "bi-rc-p14",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "B",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "C",
+          "label": "Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> “Non-invasive spectroscopy can now distinguish original tinted glazes from later varnish with 99.9% accuracy.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 57,
+      "type": "single_choice",
+      "contextId": "bi-rc-p15",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "explain why vertical farming is viable for certain crops but not yet for staple grains"
+        },
+        {
+          "id": "B",
+          "label": "argue that vertical farms use more water than traditional irrigated fields"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied vertical farming energy economics"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate vertical farming energy economics"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding vertical farming energy economics"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain why vertical farming is viable for certain crops but not yet for staple grains. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 58,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p15",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Wheat and maize grow more cheaply indoors than in open fields"
+        },
+        {
+          "id": "B",
+          "label": "High lighting electricity costs restrict profitability mainly to leafy greens and herbs"
+        },
+        {
+          "id": "C",
+          "label": "Hydroponic vertical systems drastically reduce water use and runoff"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Hydroponic vertical systems drastically reduce water use and runoff” and “High lighting electricity costs restrict profitability mainly to leafy greens and herbs” are directly supported by the text, whereas “Wheat and maize grow more cheaply indoors than in open fields” contradicts the passage."
+    },
+    {
+      "number": 59,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p15",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.",
+        "display": "“Consequently, commercial operators remain economically competitive c…”"
+      },
+      "explanationHtml": "<strong>“Consequently, commercial operators remain economically competitive chiefly for fast-growing, perishable leafy greens and herbs, whereas calorie-dense staple crops like wheat and maize remain far cheaper to cultivate outdoors.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 60,
+      "type": "single_choice",
+      "contextId": "bi-rc-p15",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent."
+        },
+        {
+          "id": "E",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “Next-generation LEDs paired with surplus off-peak renewable power cut indoor lighting costs by 85 percent.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 61,
+      "type": "single_choice",
+      "contextId": "bi-rc-p16",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "explain how microplastics reach remote high-altitude and polar environments"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate microplastics in alpine snow"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding microplastics in alpine snow"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied microplastics in alpine snow"
+        },
+        {
+          "id": "E",
+          "label": "prove that Alpine hikers are the sole source of glacial microplastics"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to explain how microplastics reach remote high-altitude and polar environments. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 62,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p16",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Microplastics are restricted exclusively to coastal ocean currents"
+        },
+        {
+          "id": "B",
+          "label": "Snowfall deposits airborne microplastics onto remote glaciers"
+        },
+        {
+          "id": "C",
+          "label": "High-altitude winds transport lightweight synthetic fibers across long distances"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “High-altitude winds transport lightweight synthetic fibers across long distances” and “Snowfall deposits airborne microplastics onto remote glaciers” are directly supported by the text, whereas “Microplastics are restricted exclusively to coastal ocean currents” contradicts the passage."
+    },
+    {
+      "number": 63,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p16",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.",
+        "display": "“Atmospheric trajectory models indicate that microscopic plastic part…”"
+      },
+      "explanationHtml": "<strong>“Atmospheric trajectory models indicate that microscopic plastic particles become lofted into high-altitude wind currents from urban roadways and laundry exhaust, traveling hundreds of kilometers before settling with snowfall.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 64,
+      "type": "single_choice",
+      "contextId": "bi-rc-p16",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “The synthetic fibers found in Alpine cores matched specialized gear worn exclusively by local ski patrols.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 65,
+      "type": "single_choice",
+      "contextId": "bi-rc-p17",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "dismiss all recent empirical findings regarding spaced repetition vs. massed practice"
+        },
+        {
+          "id": "B",
+          "label": "summarize the biography of the researchers who studied spaced repetition vs. massed practice"
+        },
+        {
+          "id": "C",
+          "label": "explain why spaced practice outperforms cramming despite feeling less fluent"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate spaced repetition vs. massed practice"
+        },
+        {
+          "id": "E",
+          "label": "recommend avoiding all active recall during exam preparation"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain why spaced practice outperforms cramming despite feeling less fluent. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 66,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p17",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Intensive cramming creates short-term familiarity that feels like mastery"
+        },
+        {
+          "id": "B",
+          "label": "Spaced repetition feels easier and faster during initial study sessions"
+        },
+        {
+          "id": "C",
+          "label": "Effortful retrieval after partial forgetting strengthens long-term memory"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Intensive cramming creates short-term familiarity that feels like mastery” and “Effortful retrieval after partial forgetting strengthens long-term memory” are directly supported by the text, whereas “Spaced repetition feels easier and faster during initial study sessions” contradicts the passage."
+    },
+    {
+      "number": 67,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p17",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.",
+        "display": "“Allowing partial forgetting between reviews forces the brain to acti…”"
+      },
+      "explanationHtml": "<strong>“Allowing partial forgetting between reviews forces the brain to actively reconstruct memories, strengthening neural retrieval pathways even though the process feels more effortful in the moment.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 68,
+      "type": "single_choice",
+      "contextId": "bi-rc-p17",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "E",
+          "label": "Students tested just two hours after studying scored higher with cramming than with spaced review."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> “Students tested just two hours after studying scored higher with cramming than with spaced review.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 69,
+      "type": "single_choice",
+      "contextId": "bi-rc-p18",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "identify the physical mechanism responsible for the clear acoustics of Epidaurus"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate acoustic architecture of ancient greek theaters"
+        },
+        {
+          "id": "C",
+          "label": "validate ancient folklore about hidden bronze amplifying chambers"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied acoustic architecture of ancient greek theaters"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding acoustic architecture of ancient greek theaters"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to identify the physical mechanism responsible for the clear acoustics of Epidaurus. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 70,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p18",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Higher-frequency vocal sounds reflect clearly toward distant seats"
+        },
+        {
+          "id": "B",
+          "label": "Hidden bronze resonators amplify actors' whispers across the theater"
+        },
+        {
+          "id": "C",
+          "label": "Corrugated limestone seating filters out low-frequency background murmur"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Corrugated limestone seating filters out low-frequency background murmur” and “Higher-frequency vocal sounds reflect clearly toward distant seats” are directly supported by the text, whereas “Hidden bronze resonators amplify actors' whispers across the theater” contradicts the passage."
+    },
+    {
+      "number": 71,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p18",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.",
+        "display": "“Their periodic corrugated geometry acts as an acoustic filter that s…”"
+      },
+      "explanationHtml": "<strong>“Their periodic corrugated geometry acts as an acoustic filter that suppresses low-frequency background wind and crowd murmur while reflecting higher-frequency vocal tones cleanly toward the audience.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 72,
+      "type": "single_choice",
+      "contextId": "bi-rc-p18",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "C",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "D",
+          "label": "Covering the stone rows with plush cushions did not diminish vocal clarity at the back row."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “Covering the stone rows with plush cushions did not diminish vocal clarity at the back row.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 73,
+      "type": "single_choice",
+      "contextId": "bi-rc-p19",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "summarize the biography of the researchers who studied jevons paradox in energy efficiency"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate jevons paradox in energy efficiency"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding jevons paradox in energy efficiency"
+        },
+        {
+          "id": "D",
+          "label": "illustrate how efficiency improvements can paradoxically increase total resource consumption"
+        },
+        {
+          "id": "E",
+          "label": "claim that James Watt's steam engine used more coal per unit of work"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to illustrate how efficiency improvements can paradoxically increase total resource consumption. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 74,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p19",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Efficiency improvements always lower total aggregate consumption"
+        },
+        {
+          "id": "B",
+          "label": "Analysts recommend pairing efficiency standards with caps or pricing"
+        },
+        {
+          "id": "C",
+          "label": "Lower effective cost per unit of work can stimulate broader adoption"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Lower effective cost per unit of work can stimulate broader adoption” and “Analysts recommend pairing efficiency standards with caps or pricing” are directly supported by the text, whereas “Efficiency improvements always lower total aggregate consumption” contradicts the passage."
+    },
+    {
+      "number": 75,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p19",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.",
+        "display": "“Modern energy analysts still invoke this “rebound effect” to argue t…”"
+      },
+      "explanationHtml": "<strong>“Modern energy analysts still invoke this “rebound effect” to argue that efficiency gains work best when paired with overall carbon caps or pricing.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 76,
+      "type": "single_choice",
+      "contextId": "bi-rc-p19",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “In saturated markets where lighting demand is already met, switching to LEDs lowered total electricity usage.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 77,
+      "type": "single_choice",
+      "contextId": "bi-rc-p20",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "argue that bleached corals immediately turn into solid limestone rock"
+        },
+        {
+          "id": "B",
+          "label": "describe the biological trigger and consequences of coral bleaching"
+        },
+        {
+          "id": "C",
+          "label": "dismiss all recent empirical findings regarding coral bleaching and symbiotic algae"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate coral bleaching and symbiotic algae"
+        },
+        {
+          "id": "E",
+          "label": "summarize the biography of the researchers who studied coral bleaching and symbiotic algae"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> The passage as a whole is structured to describe the biological trigger and consequences of coral bleaching. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 78,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p20",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Modest ocean temperature spikes trigger expulsion of symbiotic algae"
+        },
+        {
+          "id": "B",
+          "label": "Corals obtain less than 5 percent of their energy from symbiotic algae"
+        },
+        {
+          "id": "C",
+          "label": "Bleached corals can recover if elevated temperatures subside rapidly"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "C"
+        ],
+        "display": "(A) and (C)"
+      },
+      "explanationHtml": "<strong>(A) and (C).</strong> Both “Modest ocean temperature spikes trigger expulsion of symbiotic algae” and “Bleached corals can recover if elevated temperatures subside rapidly” are directly supported by the text, whereas “Corals obtain less than 5 percent of their energy from symbiotic algae” contradicts the passage."
+    },
+    {
+      "number": 79,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p20",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.",
+        "display": "“Although bleached corals are not immediately dead and can recover if…”"
+      },
+      "explanationHtml": "<strong>“Although bleached corals are not immediately dead and can recover if waters cool quickly, prolonged thermal stress leaves reefs vulnerable to starvation and disease.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 80,
+      "type": "single_choice",
+      "contextId": "bi-rc-p20",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> “Certain heat-tolerant algal strains colonize recovering corals and prevent bleaching in subsequent heatwaves.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 81,
+      "type": "single_choice",
+      "contextId": "bi-rc-p21",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "correct a common misconception about the soundscape of early cinema"
+        },
+        {
+          "id": "B",
+          "label": "argue that synchronized dialogue ruined the artistic quality of cinema"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied silent film musical accompaniment"
+        },
+        {
+          "id": "D",
+          "label": "propose international treaties to regulate silent film musical accompaniment"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding silent film musical accompaniment"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<strong>(A).</strong> The passage as a whole is structured to correct a common misconception about the soundscape of early cinema. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 82,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p21",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Early film screenings were strictly required to remain completely silent"
+        },
+        {
+          "id": "B",
+          "label": "Live musicians routinely accompanied screenings in both small and grand theaters"
+        },
+        {
+          "id": "C",
+          "label": "Musical scores shaped emotional cues and smoothed visual transitions"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Live musicians routinely accompanied screenings in both small and grand theaters” and “Musical scores shaped emotional cues and smoothed visual transitions” are directly supported by the text, whereas “Early film screenings were strictly required to remain completely silent” contradicts the passage."
+    },
+    {
+      "number": 83,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p21",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.",
+        "display": "“Far from being a mere distraction to mask projector noise, live musi…”"
+      },
+      "explanationHtml": "<strong>“Far from being a mere distraction to mask projector noise, live music guided viewers' emotional interpretation and bridged abrupt visual transitions before synchronized dialogue arrived.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 84,
+      "type": "single_choice",
+      "contextId": "bi-rc-p21",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "B",
+          "label": "Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “Surviving theater ledgers show most neighborhood nickelodeons could not afford any live musicians.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 85,
+      "type": "single_choice",
+      "contextId": "bi-rc-p22",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate congestion pricing in metropolitan centers"
+        },
+        {
+          "id": "B",
+          "label": "dismiss all recent empirical findings regarding congestion pricing in metropolitan centers"
+        },
+        {
+          "id": "C",
+          "label": "compare highway expansion unfavorably with congestion pricing as a traffic remedy"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied congestion pricing in metropolitan centers"
+        },
+        {
+          "id": "E",
+          "label": "claim that Stockholm residents enthusiastically supported congestion charges before launch"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to compare highway expansion unfavorably with congestion pricing as a traffic remedy. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 86,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p22",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Widening highways often triggers induced demand that restores gridlock"
+        },
+        {
+          "id": "B",
+          "label": "Congestion charges lowered central traffic and funded public transit improvements"
+        },
+        {
+          "id": "C",
+          "label": "Public opposition to Stockholm's tolls grew stronger after travel times improved"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Widening highways often triggers induced demand that restores gridlock” and “Congestion charges lowered central traffic and funded public transit improvements” are directly supported by the text, whereas “Public opposition to Stockholm's tolls grew stronger after travel times improved” contradicts the passage."
+    },
+    {
+      "number": 87,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p22",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.",
+        "display": "“Public skepticism, initially fierce, subsided noticeably once commut…”"
+      },
+      "explanationHtml": "<strong>“Public skepticism, initially fierce, subsided noticeably once commuters experienced faster travel times.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 88,
+      "type": "single_choice",
+      "contextId": "bi-rc-p22",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "E",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<strong>(B).</strong> “Stockholm's traffic decline coincided with a severe economic recession that sharply reduced commuting.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 89,
+      "type": "single_choice",
+      "contextId": "bi-rc-p23",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "prove that fermentation was invented only after urban empires arose"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate fermentation and early human diets"
+        },
+        {
+          "id": "C",
+          "label": "explain the nutritional and preservation advantages of prehistoric food fermentation"
+        },
+        {
+          "id": "D",
+          "label": "summarize the biography of the researchers who studied fermentation and early human diets"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding fermentation and early human diets"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<strong>(C).</strong> The passage as a whole is structured to explain the nutritional and preservation advantages of prehistoric food fermentation. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 90,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p23",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Neolithic pottery shows no chemical evidence of fermented grains or dairy"
+        },
+        {
+          "id": "B",
+          "label": "Fermentation preserved perishable harvests prior to refrigeration"
+        },
+        {
+          "id": "C",
+          "label": "Microbial activity neutralized plant toxins and boosted nutrient availability"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "B",
+          "C"
+        ],
+        "display": "(B) and (C)"
+      },
+      "explanationHtml": "<strong>(B) and (C).</strong> Both “Fermentation preserved perishable harvests prior to refrigeration” and “Microbial activity neutralized plant toxins and boosted nutrient availability” are directly supported by the text, whereas “Neolithic pottery shows no chemical evidence of fermented grains or dairy” contradicts the passage."
+    },
+    {
+      "number": 91,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p23",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.",
+        "display": "“Some anthropologists therefore argue that microbial fermentation act…”"
+      },
+      "explanationHtml": "<strong>“Some anthropologists therefore argue that microbial fermentation acted as an “external stomach” that helped early agriculturalists survive on narrower staple diets.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 92,
+      "type": "single_choice",
+      "contextId": "bi-rc-p23",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria."
+        },
+        {
+          "id": "E",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “Chemical markers of fermentation on Neolithic pottery came primarily from post-burial soil bacteria.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 93,
+      "type": "single_choice",
+      "contextId": "bi-rc-p24",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "summarize the biography of the researchers who studied satellite earth observation and supply chains"
+        },
+        {
+          "id": "B",
+          "label": "propose international treaties to regulate satellite earth observation and supply chains"
+        },
+        {
+          "id": "C",
+          "label": "argue that government surveys are faster than daily orbital imagery"
+        },
+        {
+          "id": "D",
+          "label": "describe how satellite imaging transforms inventory tracking while noting a privacy concern"
+        },
+        {
+          "id": "E",
+          "label": "dismiss all recent empirical findings regarding satellite earth observation and supply chains"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> The passage as a whole is structured to describe how satellite imaging transforms inventory tracking while noting a privacy concern. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 94,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p24",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Unregulated high-resolution tracking raises commercial privacy concerns"
+        },
+        {
+          "id": "B",
+          "label": "Daily orbital imagery helps forecast regional food shortages earlier"
+        },
+        {
+          "id": "C",
+          "label": "Satellite imagery can monitor port queues only once per year"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Daily orbital imagery helps forecast regional food shortages earlier” and “Unregulated high-resolution tracking raises commercial privacy concerns” are directly supported by the text, whereas “Satellite imagery can monitor port queues only once per year” contradicts the passage."
+    },
+    {
+      "number": 95,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p24",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.",
+        "display": "“Financial analysts and humanitarian agencies alike use these real-ti…”"
+      },
+      "explanationHtml": "<strong>“Financial analysts and humanitarian agencies alike use these real-time feeds to anticipate regional food shortages weeks earlier—though privacy advocates warn that unregulated high-resolution monitoring also enables intrusive commercial surveillance.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 96,
+      "type": "single_choice",
+      "contextId": "bi-rc-p24",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "B",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "C",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        },
+        {
+          "id": "D",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "E",
+          "label": "Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> “Persistent cloud cover over key agricultural belts blocks optical satellite imaging during harvest season.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    },
+    {
+      "number": 97,
+      "type": "single_choice",
+      "contextId": "bi-rc-p25",
+      "renderMode": "html",
+      "promptHtml": "<p>The primary purpose of the passage is to</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "propose international treaties to regulate sleep spindles and skill consolidation"
+        },
+        {
+          "id": "B",
+          "label": "dismiss all recent empirical findings regarding sleep spindles and skill consolidation"
+        },
+        {
+          "id": "C",
+          "label": "summarize the biography of the researchers who studied sleep spindles and skill consolidation"
+        },
+        {
+          "id": "D",
+          "label": "claim that catching up on sleep two days later restores all lost motor learning"
+        },
+        {
+          "id": "E",
+          "label": "present neurological evidence showing how specific sleep phases consolidate motor skills"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<strong>(E).</strong> The passage as a whole is structured to present neurological evidence showing how specific sleep phases consolidate motor skills. The other choices either contradict the passage or introduce unsupported scope."
+    },
+    {
+      "number": 98,
+      "type": "multi_choice",
+      "contextId": "bi-rc-p25",
+      "renderMode": "html",
+      "promptHtml": "<p>According to the passage, which of the following statements are supported? <em>Indicate all that apply.</em></p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Sleep spindles during non-REM sleep replay newly practiced motor patterns"
+        },
+        {
+          "id": "B",
+          "label": "Missing sleep on the first night after training prevents the overnight skill gain"
+        },
+        {
+          "id": "C",
+          "label": "Exhausting late-night practice produces smoother performance than sleeping"
+        }
+      ],
+      "answer": {
+        "kind": "multi_id",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "display": "(A) and (B)"
+      },
+      "explanationHtml": "<strong>(A) and (B).</strong> Both “Sleep spindles during non-REM sleep replay newly practiced motor patterns” and “Missing sleep on the first night after training prevents the overnight skill gain” are directly supported by the text, whereas “Exhausting late-night practice produces smoother performance than sleeping” contradicts the passage."
+    },
+    {
+      "number": 99,
+      "type": "select_sentence",
+      "contextId": "bi-rc-p25",
+      "renderMode": "html",
+      "promptHtml": "<p>Select the sentence in the passage that introduces a key qualification, consequence, or primary explanatory conclusion.</p>",
+      "answer": {
+        "kind": "sentence",
+        "quote": "Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.",
+        "display": "“Notably, depriving subjects of sleep during the first night after tr…”"
+      },
+      "explanationHtml": "<strong>“Notably, depriving subjects of sleep during the first night after training eliminates the improvement even if they catch up on sleep two nights later.”</strong> This sentence delivers the passage's central qualification or explanatory takeaway."
+    },
+    {
+      "number": 100,
+      "type": "single_choice",
+      "contextId": "bi-rc-p25",
+      "renderMode": "html",
+      "promptHtml": "<p>Which of the following, if true, would most <strong>weaken</strong> the central conclusion or interpretation presented in the passage?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Public interest in the topic has grown steadily over the past ten years."
+        },
+        {
+          "id": "B",
+          "label": "The researchers published their findings in a peer-reviewed journal earlier this decade."
+        },
+        {
+          "id": "C",
+          "label": "A follow-up conference on the subject was hosted in three different countries."
+        },
+        {
+          "id": "D",
+          "label": "Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects."
+        },
+        {
+          "id": "E",
+          "label": "The initial study included a comprehensive bibliography of earlier literature."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<strong>(D).</strong> “Subjects who rested quietly awake for eight hours showed the exact same motor improvement as sleeping subjects.” introduces a direct confounding factor or counterexample that undercuts the passage's causal claim."
+    }
+  ]
+}
