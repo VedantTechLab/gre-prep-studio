@@ -1,7 +1,7 @@
 {
   "id": "bi-q16",
   "numberLabel": "Quant 16",
-  "title": "Probability, Combinatorics & Sets",
+  "title": "Probability, Combinatorics & Restrictions",
   "category": "Quant",
   "questionCount": 60,
   "matchedAnswerCount": 60,
@@ -9,853 +9,758 @@
   "questions": [
     {
       "type": "numeric",
-      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 6 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 15.0,
-        "display": "15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 1,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 4 red balls and 7 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.10909090909090909,
-        "fraction": [
-          6,
-          55
-        ],
-        "display": "6/55"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 6/55</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/11) × (3/10) = <strong>6/55</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>6/55</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 2,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>6/55.</strong> (4/11) × (3/10) = <strong>6/55</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 51 students, 36 take Biology, 41 take Chemistry, and 11 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 37.0,
-        "display": "37"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 37</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 36 + 41 + 11 − 51 = <strong>37</strong>.</li><li>Enter <strong>37</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 3,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>37.</strong> Both = 36 + 41 + 11 − 51 = <strong>37</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "20"
-        },
-        {
-          "id": "B",
-          "label": "24"
-        },
-        {
-          "id": "C",
-          "label": "25"
-        },
-        {
-          "id": "D",
-          "label": "60"
-        },
-        {
-          "id": "E",
-          "label": "120"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "E"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 4,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 5,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 9 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 84.0,
-        "display": "84"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 84</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>.</li><li>Enter <strong>84</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 6,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>84.</strong> C(9, 3) = 9! / (3!(6)!) = <strong>84</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 4 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.21428571428571427,
-        "fraction": [
-          3,
-          14
-        ],
-        "display": "3/14"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/8) × (3/7) = <strong>3/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 7,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 72 students, 37 take Biology, 44 take Chemistry, and 5 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 14.0,
-        "display": "14"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 14</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 37 + 44 + 5 − 72 = <strong>14</strong>.</li><li>Enter <strong>14</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 8,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>14.</strong> Both = 37 + 44 + 5 − 72 = <strong>14</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "30"
-        },
-        {
-          "id": "B",
-          "label": "36"
-        },
-        {
-          "id": "C",
-          "label": "120"
-        },
-        {
-          "id": "D",
-          "label": "360"
-        },
-        {
-          "id": "E",
-          "label": "720"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "E"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 9,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 10,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 20.0,
-        "display": "20"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 11,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 4 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.21428571428571427,
-        "fraction": [
-          3,
-          14
-        ],
-        "display": "3/14"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/8) × (3/7) = <strong>3/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 12,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>3/14.</strong> (4/8) × (3/7) = <strong>3/14</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 65 students, 36 take Biology, 32 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 7.0,
-        "display": "7"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 36 + 32 + 4 − 65 = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 13,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>7.</strong> Both = 36 + 32 + 4 − 65 = <strong>7</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 14,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 15,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 9 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 36.0,
-        "display": "36"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 36</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>.</li><li>Enter <strong>36</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 16,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>36.</strong> C(9, 2) = 9! / (2!(7)!) = <strong>36</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.2222222222222222,
-        "fraction": [
-          2,
-          9
-        ],
-        "display": "2/9"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 17,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 80 students, 58 take Biology, 57 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 50.0,
-        "display": "50"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 50</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 58 + 57 + 15 − 80 = <strong>50</strong>.</li><li>Enter <strong>50</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 18,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>50.</strong> Both = 58 + 57 + 15 − 80 = <strong>50</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 19,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 20,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 7 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 21.0,
-        "display": "21"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 21,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.2222222222222222,
-        "fraction": [
-          2,
-          9
-        ],
-        "display": "2/9"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 22,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 65 students, 48 take Biology, 34 take Chemistry, and 14 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 31.0,
-        "display": "31"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 48 + 34 + 14 − 65 = <strong>31</strong>.</li><li>Enter <strong>31</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 23,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>31.</strong> Both = 48 + 34 + 14 − 65 = <strong>31</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "20"
-        },
-        {
-          "id": "B",
-          "label": "24"
-        },
-        {
-          "id": "C",
-          "label": "25"
-        },
-        {
-          "id": "D",
-          "label": "60"
-        },
-        {
-          "id": "E",
-          "label": "120"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "E"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 24,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 25,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 20.0,
-        "display": "20"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 26,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 5 red balls and 7 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.15151515151515152,
-        "fraction": [
-          5,
-          33
-        ],
-        "display": "5/33"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/33</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/12) × (4/11) = <strong>5/33</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/33</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 27,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>5/33.</strong> (5/12) × (4/11) = <strong>5/33</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 47 students, 29 take Biology, 33 take Chemistry, and 6 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 21.0,
-        "display": "21"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 29 + 33 + 6 − 47 = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 28,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>21.</strong> Both = 29 + 33 + 6 − 47 = <strong>21</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 29,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 30,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 20.0,
-        "display": "20"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 31,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 4 red balls and 6 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.13333333333333333,
-        "fraction": [
-          2,
-          15
-        ],
-        "display": "2/15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/10) × (3/9) = <strong>2/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 32,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/15.</strong> (4/10) × (3/9) = <strong>2/15</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 56 students, 39 take Biology, 28 take Chemistry, and 14 take neither. How many take <strong>both</strong>?</p>",
+      "promptHtml": "<p>A committee of 4 delegates is to be selected from 7 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 4-person committees can be formed?</p>",
       "answer": {
         "kind": "numeric",
         "value": 25.0,
         "display": "25"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 39 + 28 + 14 − 56 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 25</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(7, 4) = 35.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 5 candidates: C(5, 2) = 10.</li><li>Valid committees = 35 − 10 = <strong>25</strong>.</li><li>Enter <strong>25</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>25.</strong> Use complementary counting (Total − Forbidden): Total committees = C(7, 4) = 35. Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 5 candidates: C(5, 2) = 10. Valid committees = 35 − 10 = <strong>25</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 keynote speakers be seated in a row of 7 chairs on a podium row if two specific keynote speakers <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1440"
+        },
+        {
+          "id": "B",
+          "label": "1800"
+        },
+        {
+          "id": "C",
+          "label": "3600"
+        },
+        {
+          "id": "D",
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 2,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 3 red, 4 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7333333333333333,
+        "fraction": [
+          11,
+          15
+        ],
+        "display": "11/15"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 11/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 4(3) + 3(2)] / [10(9)] = 24/90.</li><li>Thus P(different) = 1 − 24/90 = <strong>11/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>11/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 3,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>11/15.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 4(3) + 3(2)] / [10(9)] = 24/90. Thus P(different) = 1 − 24/90 = <strong>11/15</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 3 delegates is to be selected from 9 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 3-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 77.0,
+        "display": "77"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 77</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(9, 3) = 84.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 7 candidates: C(7, 1) = 7.</li><li>Valid committees = 84 − 7 = <strong>77</strong>.</li><li>Enter <strong>77</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 4,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>77.</strong> Use complementary counting (Total − Forbidden): Total committees = C(9, 3) = 84. Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 7 candidates: C(7, 1) = 7. Valid committees = 84 − 7 = <strong>77</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 directors be seated in a row of 7 chairs on a stage if two specific directors <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1440"
+        },
+        {
+          "id": "B",
+          "label": "1800"
+        },
+        {
+          "id": "C",
+          "label": "3600"
+        },
+        {
+          "id": "D",
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 5,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 2 red, 6 blue, and 5 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6666666666666666,
+        "fraction": [
+          2,
+          3
+        ],
+        "display": "2/3"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/3</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [2(1) + 6(5) + 5(4)] / [13(12)] = 52/156.</li><li>Thus P(different) = 1 − 52/156 = <strong>2/3</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 6,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>2/3.</strong> Use the complement 1 − P(same color): P(same) = [2(1) + 6(5) + 5(4)] / [13(12)] = 52/156. Thus P(different) = 1 − 52/156 = <strong>2/3</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Events <i>A</i> and <i>B</i> are <strong>independent</strong>, with <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">7</span></span></code>. What is the probability that at least one of the two events occurs? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.42857142857142855,
+        "fraction": [
+          3,
+          7
+        ],
+        "display": "3/7"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/7</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/3)(1/7) = 1/21.</li><li>By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/3 + 1/7 − 1/21 = <strong>3/7</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 7,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>3/7.</strong> For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/3)(1/7) = 1/21. By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/3 + 1/7 − 1/21 = <strong>3/7</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{0, 2, 3, 5, 6, 8, 9}</code> without repetition, how many 3-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 75.0,
+        "display": "75"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 3, 5, 9).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (5 choices).</li><li>Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 8,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>75.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 3, 5, 9). Next, the leading digit cannot be 0 or the chosen units digit (5 choices). Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 25-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 275.0,
+        "display": "275"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 275</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(25, 2) = 300 total pairs of vertices; subtracting the 25 exterior sides leaves 25(25 − 3)/2 = <strong>275</strong> diagonals.</li><li>Enter <strong>275</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 9,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>275.</strong> There are C(25, 2) = 300 total pairs of vertices; subtracting the 25 exterior sides leaves 25(25 − 3)/2 = <strong>275</strong> diagonals."
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a sample space, <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">3</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">7</span></span></code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>P</i>(<i>A</i> or <i>B</i>)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">5 / 7</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent!</li><li>If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 5/7 (equal); if mutually exclusive (when 2/3+1/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(2/3, 1/7) to min(1, 17/21).</li><li>Select <strong>(D)</strong>.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "number": 10,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent! If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 5/7 (equal); if mutually exclusive (when 2/3+1/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(2/3, 1/7) to min(1, 17/21). Select <strong>(D)</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{1, 2, 3, 4, 5, 6, 8}</code> without repetition, how many 3-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 90.0,
+        "display": "90"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 90</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 5).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (6 choices).</li><li>Remaining 1 slot(s) have 5 choice(s): 3 × 6 × 5 = <strong>90</strong>.</li><li>Enter <strong>90</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 11,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>90.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 5). Next, the leading digit cannot be 0 or the chosen units digit (6 choices). Remaining 1 slot(s) have 5 choice(s): 3 × 6 × 5 = <strong>90</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 11-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 44.0,
+        "display": "44"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 44</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(11, 2) = 55 total pairs of vertices; subtracting the 11 exterior sides leaves 11(11 − 3)/2 = <strong>44</strong> diagonals.</li><li>Enter <strong>44</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>44.</strong> There are C(11, 2) = 55 total pairs of vertices; subtracting the 11 exterior sides leaves 11(11 − 3)/2 = <strong>44</strong> diagonals."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Events <i>A</i> and <i>B</i> are <strong>independent</strong>, with <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">8</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">7</span></span></code>. What is the probability that at least one of the two events occurs? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.5535714285714286,
+        "fraction": [
+          31,
+          56
+        ],
+        "display": "31/56"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31/56</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (3/8)(2/7) = 3/28.</li><li>By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 3/8 + 2/7 − 3/28 = <strong>31/56</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>31/56</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 13,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31/56.</strong> For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (3/8)(2/7) = 3/28. By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 3/8 + 2/7 − 3/28 = <strong>31/56</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{0, 1, 4, 5, 7, 8}</code> without repetition, how many 3-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 48.0,
+        "display": "48"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 48</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 5, 7).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (4 choices).</li><li>Remaining 1 slot(s) have 4 choice(s): 3 × 4 × 4 = <strong>48</strong>.</li><li>Enter <strong>48</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>48.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 5, 7). Next, the leading digit cannot be 0 or the chosen units digit (4 choices). Remaining 1 slot(s) have 4 choice(s): 3 × 4 × 4 = <strong>48</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 18-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 135.0,
+        "display": "135"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 135</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(18, 2) = 153 total pairs of vertices; subtracting the 18 exterior sides leaves 18(18 − 3)/2 = <strong>135</strong> diagonals.</li><li>Enter <strong>135</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>135.</strong> There are C(18, 2) = 153 total pairs of vertices; subtracting the 18 exterior sides leaves 18(18 − 3)/2 = <strong>135</strong> diagonals."
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a sample space, <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">8</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span></code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>P</i>(<i>A</i> or <i>B</i>)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">5 / 8</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent!</li><li>If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 5/8 (equal); if mutually exclusive (when 3/8+2/5 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(3/8, 2/5) to min(1, 31/40).</li><li>Select <strong>(D)</strong>.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent! If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 5/8 (equal); if mutually exclusive (when 3/8+2/5 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(3/8, 2/5) to min(1, 31/40). Select <strong>(D)</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 2 red, 3 blue, and 5 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6888888888888889,
+        "fraction": [
+          31,
+          45
+        ],
+        "display": "31/45"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31/45</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [2(1) + 3(2) + 5(4)] / [10(9)] = 28/90.</li><li>Thus P(different) = 1 − 28/90 = <strong>31/45</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>31/45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31/45.</strong> Use the complement 1 − P(same color): P(same) = [2(1) + 3(2) + 5(4)] / [10(9)] = 28/90. Thus P(different) = 1 − 28/90 = <strong>31/45</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 4 delegates is to be selected from 8 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 4-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 55.0,
+        "display": "55"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 55</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(8, 4) = 70.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 6 candidates: C(6, 2) = 15.</li><li>Valid committees = 70 − 15 = <strong>55</strong>.</li><li>Enter <strong>55</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>55.</strong> Use complementary counting (Total − Forbidden): Total committees = C(8, 4) = 70. Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 6 candidates: C(6, 2) = 15. Valid committees = 70 − 15 = <strong>55</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{0, 2, 3, 4, 5, 7, 8}</code> without repetition, how many 3-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 75.0,
+        "display": "75"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 3, 5, 7).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (5 choices).</li><li>Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>75.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 3, 5, 7). Next, the leading digit cannot be 0 or the chosen units digit (5 choices). Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 12-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 54.0,
+        "display": "54"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 54</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(12, 2) = 66 total pairs of vertices; subtracting the 12 exterior sides leaves 12(12 − 3)/2 = <strong>54</strong> diagonals.</li><li>Enter <strong>54</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>54.</strong> There are C(12, 2) = 66 total pairs of vertices; subtracting the 12 exterior sides leaves 12(12 − 3)/2 = <strong>54</strong> diagonals."
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a sample space, <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">4</span><span class=\"mden\">5</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">7</span></span></code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>P</i>(<i>A</i> or <i>B</i>)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">29 / 35</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent!</li><li>If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 29/35 (equal); if mutually exclusive (when 4/5+1/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(4/5, 1/7) to min(1, 33/35).</li><li>Select <strong>(D)</strong>.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "number": 21,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> <strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent! If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 29/35 (equal); if mutually exclusive (when 4/5+1/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(4/5, 1/7) to min(1, 33/35). Select <strong>(D)</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{1, 2, 3, 4, 6, 7, 8}</code> without repetition, how many 4-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 360.0,
+        "display": "360"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 360</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 7).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (6 choices).</li><li>Remaining 2 slot(s) have 20 choice(s): 3 × 6 × 20 = <strong>360</strong>.</li><li>Enter <strong>360</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 22,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>360.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 7). Next, the leading digit cannot be 0 or the chosen units digit (6 choices). Remaining 2 slot(s) have 20 choice(s): 3 × 6 × 20 = <strong>360</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 19-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 152.0,
+        "display": "152"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 152</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(19, 2) = 171 total pairs of vertices; subtracting the 19 exterior sides leaves 19(19 − 3)/2 = <strong>152</strong> diagonals.</li><li>Enter <strong>152</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>152.</strong> There are C(19, 2) = 171 total pairs of vertices; subtracting the 19 exterior sides leaves 19(19 − 3)/2 = <strong>152</strong> diagonals."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 5 directors be seated in a row of 5 chairs on a press bench if two specific directors <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "36"
+        },
+        {
+          "id": "B",
+          "label": "48"
+        },
+        {
+          "id": "C",
+          "label": "72"
+        },
+        {
+          "id": "D",
+          "label": "96"
+        },
+        {
+          "id": "E",
+          "label": "120"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 5! = 120.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (4)! × 2! = 48.</li><li>Subtracting gives 120 − 48 = <strong>72</strong>.</li><li>Matching against the five choices gives <strong>(C) 72</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 5! = 120. Treat the pair as a single glued block to count adjacent arrangements: (4)! × 2! = 48. Subtracting gives 120 − 48 = <strong>72</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 6 red, 6 blue, and 4 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7,
+        "fraction": [
+          7,
+          10
+        ],
+        "display": "7/10"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 7/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [6(5) + 6(5) + 4(3)] / [16(15)] = 72/240.</li><li>Thus P(different) = 1 − 72/240 = <strong>7/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>7/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>7/10.</strong> Use the complement 1 − P(same color): P(same) = [6(5) + 6(5) + 4(3)] / [16(15)] = 72/240. Thus P(different) = 1 − 72/240 = <strong>7/10</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 3 delegates is to be selected from 13 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 3-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 275.0,
+        "display": "275"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 275</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(13, 3) = 286.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 11 candidates: C(11, 1) = 11.</li><li>Valid committees = 286 − 11 = <strong>275</strong>.</li><li>Enter <strong>275</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>275.</strong> Use complementary counting (Total − Forbidden): Total committees = C(13, 3) = 286. Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 11 candidates: C(11, 1) = 11. Valid committees = 286 − 11 = <strong>275</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 keynote speakers be seated in a row of 7 chairs on a panel table if two specific keynote speakers <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1440"
+        },
+        {
+          "id": "B",
+          "label": "1800"
+        },
+        {
+          "id": "C",
+          "label": "3600"
+        },
+        {
+          "id": "D",
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 5 red, 5 blue, and 4 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7142857142857143,
+        "fraction": [
+          5,
+          7
+        ],
+        "display": "5/7"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/7</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [5(4) + 5(4) + 4(3)] / [14(13)] = 52/182.</li><li>Thus P(different) = 1 − 52/182 = <strong>5/7</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 28,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/7.</strong> Use the complement 1 − P(same color): P(same) = [5(4) + 5(4) + 4(3)] / [14(13)] = 52/182. Thus P(different) = 1 − 52/182 = <strong>5/7</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 3 delegates is to be selected from 11 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 3-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 156.0,
+        "display": "156"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 156</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(11, 3) = 165.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 9 candidates: C(9, 1) = 9.</li><li>Valid committees = 165 − 9 = <strong>156</strong>.</li><li>Enter <strong>156</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>156.</strong> Use complementary counting (Total − Forbidden): Total committees = C(11, 3) = 165. Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 9 candidates: C(9, 1) = 9. Valid committees = 165 − 9 = <strong>156</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 6 red, 3 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6818181818181818,
+        "fraction": [
+          15,
+          22
+        ],
+        "display": "15/22"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15/22</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [6(5) + 3(2) + 3(2)] / [12(11)] = 42/132.</li><li>Thus P(different) = 1 − 42/132 = <strong>15/22</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>15/22</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15/22.</strong> Use the complement 1 − P(same color): P(same) = [6(5) + 3(2) + 3(2)] / [12(11)] = 42/132. Thus P(different) = 1 − 42/132 = <strong>15/22</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 5 delegates is to be selected from 10 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 5-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 196.0,
+        "display": "196"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 196</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(10, 5) = 252.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 8 candidates: C(8, 3) = 56.</li><li>Valid committees = 252 − 56 = <strong>196</strong>.</li><li>Enter <strong>196</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 31,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>196.</strong> Use complementary counting (Total − Forbidden): Total committees = C(10, 5) = 252. Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 8 candidates: C(8, 3) = 56. Valid committees = 252 − 56 = <strong>196</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 directors be seated in a row of 7 chairs on a panel table if two specific directors <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1440"
+        },
+        {
+          "id": "B",
+          "label": "1800"
+        },
+        {
+          "id": "C",
+          "label": "3600"
+        },
+        {
+          "id": "D",
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 3 red, 6 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6818181818181818,
+        "fraction": [
+          15,
+          22
+        ],
+        "display": "15/22"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15/22</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 6(5) + 3(2)] / [12(11)] = 42/132.</li><li>Thus P(different) = 1 − 42/132 = <strong>15/22</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>15/22</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 33,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>25.</strong> Both = 39 + 28 + 14 − 56 = <strong>25</strong>."
+      "rawExplanationHtml": "<strong>15/22.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 6(5) + 3(2)] / [12(11)] = 42/132. Thus P(different) = 1 − 42/132 = <strong>15/22</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "30"
-        },
-        {
-          "id": "B",
-          "label": "36"
-        },
-        {
-          "id": "C",
-          "label": "120"
-        },
-        {
-          "id": "D",
-          "label": "360"
-        },
-        {
-          "id": "E",
-          "label": "720"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 4 delegates is to be selected from 11 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 4-person committees can be formed?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "E"
+        "kind": "numeric",
+        "value": 294.0,
+        "display": "294"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 294</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(11, 4) = 330.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 9 candidates: C(9, 2) = 36.</li><li>Valid committees = 330 − 36 = <strong>294</strong>.</li><li>Enter <strong>294</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 34,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
+      "rawExplanationHtml": "<strong>294.</strong> Use complementary counting (Total − Forbidden): Total committees = C(11, 4) = 330. Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 9 candidates: C(9, 2) = 36. Valid committees = 330 − 36 = <strong>294</strong>."
     },
     {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 panelists be seated in a row of 7 chairs on a press bench if two specific panelists <strong>cannot</strong> sit next to each other?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "Quantity A is greater."
+          "label": "1440"
         },
         {
           "id": "B",
-          "label": "Quantity B is greater."
+          "label": "1800"
         },
         {
           "id": "C",
-          "label": "The two quantities are equal."
+          "label": "3600"
         },
         {
           "id": "D",
-          "label": "The relationship cannot be determined from the information given."
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 35,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 5 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 10.0,
-        "display": "10"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 36,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
     },
     {
       "type": "fraction",
-      "promptHtml": "<p>An urn holds 6 red balls and 4 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "promptHtml": "<p>A box contains 6 red, 4 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.3333333333333333,
+        "value": 0.6923076923076923,
         "fraction": [
-          1,
-          3
+          9,
+          13
         ],
-        "display": "1/3"
+        "display": "9/13"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 1/3</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(6/10) × (5/9) = <strong>1/3</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 37,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 9/13</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [6(5) + 4(3) + 3(2)] / [13(12)] = 48/156.</li><li>Thus P(different) = 1 − 48/156 = <strong>9/13</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>9/13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 36,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>1/3.</strong> (6/10) × (5/9) = <strong>1/3</strong>."
+      "rawExplanationHtml": "<strong>9/13.</strong> Use the complement 1 − P(same color): P(same) = [6(5) + 4(3) + 3(2)] / [13(12)] = 48/156. Thus P(different) = 1 − 48/156 = <strong>9/13</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Among 86 students, 44 take Biology, 54 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
+      "promptHtml": "<p>A committee of 5 delegates is to be selected from 8 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 5-person committees can be formed?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 27.0,
-        "display": "27"
+        "value": 36.0,
+        "display": "36"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 27</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 44 + 54 + 15 − 86 = <strong>27</strong>.</li><li>Enter <strong>27</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 38,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 36</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(8, 5) = 56.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 6 candidates: C(6, 3) = 20.</li><li>Valid committees = 56 − 20 = <strong>36</strong>.</li><li>Enter <strong>36</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 37,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>27.</strong> Both = 44 + 54 + 15 − 86 = <strong>27</strong>."
+      "rawExplanationHtml": "<strong>36.</strong> Use complementary counting (Total − Forbidden): Total committees = C(8, 5) = 56. Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 6 candidates: C(6, 3) = 20. Valid committees = 56 − 20 = <strong>36</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 6 different trophies be lined up on a shelf?</p>",
+      "promptHtml": "<p>In how many ways can 6 finalists be seated in a row of 6 chairs on a panel table if two specific finalists <strong>cannot</strong> sit next to each other?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "30"
+          "label": "240"
         },
         {
           "id": "B",
-          "label": "36"
+          "label": "480"
         },
         {
           "id": "C",
-          "label": "120"
+          "label": "481"
         },
         {
           "id": "D",
-          "label": "360"
+          "label": "600"
         },
         {
           "id": "E",
@@ -864,241 +769,279 @@
       ],
       "answer": {
         "kind": "single",
-        "choice": "E"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 6! = <strong>720</strong>.</li><li>Matching against the five choices gives <strong>(E) 720</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 6! = 720.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (5)! × 2! = 240.</li><li>Subtracting gives 720 − 240 = <strong>480</strong>.</li><li>Matching against the five choices gives <strong>(B) 480</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Total arrangements = 6! = 720. Treat the pair as a single glued block to count adjacent arrangements: (5)! × 2! = 240. Subtracting gives 720 − 240 = <strong>480</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 6 red, 5 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.6923076923076923,
+        "fraction": [
+          9,
+          13
+        ],
+        "display": "9/13"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 9/13</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [6(5) + 5(4) + 3(2)] / [14(13)] = 56/182.</li><li>Thus P(different) = 1 − 56/182 = <strong>9/13</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>9/13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 39,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 6! = <strong>720</strong>."
+      "rawExplanationHtml": "<strong>9/13.</strong> Use the complement 1 − P(same color): P(same) = [6(5) + 5(4) + 3(2)] / [14(13)] = 56/182. Thus P(different) = 1 − 56/182 = <strong>9/13</strong>."
     },
     {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
+      "type": "fraction",
+      "promptHtml": "<p>Events <i>A</i> and <i>B</i> are <strong>independent</strong>, with <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">2</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">3</span><span class=\"mden\">4</span></span></code>. What is the probability that at least one of the two events occurs? <em>Enter as a fraction.</em></p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 0.875,
+        "fraction": [
+          7,
+          8
+        ],
+        "display": "7/8"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 7/8</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/2)(3/4) = 3/8.</li><li>By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/2 + 3/4 − 3/8 = <strong>7/8</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>7/8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 40,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
+      "rawExplanationHtml": "<strong>7/8.</strong> For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/2)(3/4) = 3/8. By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/2 + 3/4 − 3/8 = <strong>7/8</strong>."
     },
     {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 6 candidates?</p>",
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 3 red, 5 blue, and 4 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
       "answer": {
         "kind": "numeric",
-        "value": 20.0,
-        "display": "20"
+        "value": 0.7121212121212122,
+        "fraction": [
+          47,
+          66
+        ],
+        "display": "47/66"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 20</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>.</li><li>Enter <strong>20</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 47/66</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 5(4) + 4(3)] / [12(11)] = 38/132.</li><li>Thus P(different) = 1 − 38/132 = <strong>47/66</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>47/66</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 41,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>20.</strong> C(6, 3) = 6! / (3!(3)!) = <strong>20</strong>."
+      "rawExplanationHtml": "<strong>47/66.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 5(4) + 4(3)] / [12(11)] = 38/132. Thus P(different) = 1 − 38/132 = <strong>47/66</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 5 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 3 delegates is to be selected from 8 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 3-person committees can be formed?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.2222222222222222,
-        "fraction": [
-          2,
-          9
-        ],
-        "display": "2/9"
+        "value": 50.0,
+        "display": "50"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 2/9</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(5/10) × (4/9) = <strong>2/9</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 50</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(8, 3) = 56.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 6 candidates: C(6, 1) = 6.</li><li>Valid committees = 56 − 6 = <strong>50</strong>.</li><li>Enter <strong>50</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 42,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/9.</strong> (5/10) × (4/9) = <strong>2/9</strong>."
+      "rawExplanationHtml": "<strong>50.</strong> Use complementary counting (Total − Forbidden): Total committees = C(8, 3) = 56. Committees containing <strong>both</strong> rivals require choosing the remaining 1 members from the other 6 candidates: C(6, 1) = 6. Valid committees = 56 − 6 = <strong>50</strong>."
     },
     {
-      "type": "numeric",
-      "promptHtml": "<p>Among 77 students, 65 take Biology, 53 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 directors be seated in a row of 7 chairs on a podium row if two specific directors <strong>cannot</strong> sit next to each other?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "1440"
+        },
+        {
+          "id": "B",
+          "label": "1800"
+        },
+        {
+          "id": "C",
+          "label": "3600"
+        },
+        {
+          "id": "D",
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
+        }
+      ],
       "answer": {
-        "kind": "numeric",
-        "value": 45.0,
-        "display": "45"
+        "kind": "single",
+        "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 65 + 53 + 4 − 77 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 43,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>45.</strong> Both = 65 + 53 + 4 − 77 = <strong>45</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
-        }
-      ],
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 3 red, 3 blue, and 2 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
       "answer": {
-        "kind": "single",
-        "choice": "D"
+        "kind": "numeric",
+        "value": 0.75,
+        "fraction": [
+          3,
+          4
+        ],
+        "display": "3/4"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/4</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 3(2) + 2(1)] / [8(7)] = 14/56.</li><li>Thus P(different) = 1 − 14/56 = <strong>3/4</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 44,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
+      "rawExplanationHtml": "<strong>3/4.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 3(2) + 2(1)] / [8(7)] = 14/56. Thus P(different) = 1 − 14/56 = <strong>3/4</strong>."
     },
     {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
+      "type": "fraction",
+      "promptHtml": "<p>Events <i>A</i> and <i>B</i> are <strong>independent</strong>, with <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">6</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">2</span></span></code>. What is the probability that at least one of the two events occurs? <em>Enter as a fraction.</em></p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 0.5833333333333334,
+        "fraction": [
+          7,
+          12
+        ],
+        "display": "7/12"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 7/12</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/6)(1/2) = 1/12.</li><li>By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/6 + 1/2 − 1/12 = <strong>7/12</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>7/12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 45,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
+      "rawExplanationHtml": "<strong>7/12.</strong> For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/6)(1/2) = 1/12. By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/6 + 1/2 − 1/12 = <strong>7/12</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>How many different committees of 3 people can be chosen from a pool of 5 candidates?</p>",
+      "promptHtml": "<p>Using only digits from the set <code>{0, 1, 2, 3, 4, 5, 6}</code> without repetition, how many 3-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
       "answer": {
         "kind": "numeric",
-        "value": 10.0,
-        "display": "10"
+        "value": 75.0,
+        "display": "75"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 75</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 5).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (5 choices).</li><li>Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>.</li><li>Enter <strong>75</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 46,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>10.</strong> C(5, 3) = 5! / (3!(2)!) = <strong>10</strong>."
+      "rawExplanationHtml": "<strong>75.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 1, 3, 5). Next, the leading digit cannot be 0 or the chosen units digit (5 choices). Remaining 1 slot(s) have 5 choice(s): 3 × 5 × 5 = <strong>75</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 6 red balls and 6 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 21-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.22727272727272727,
-        "fraction": [
-          5,
-          22
-        ],
-        "display": "5/22"
+        "value": 189.0,
+        "display": "189"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/22</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(6/12) × (5/11) = <strong>5/22</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/22</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 189</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(21, 2) = 210 total pairs of vertices; subtracting the 21 exterior sides leaves 21(21 − 3)/2 = <strong>189</strong> diagonals.</li><li>Enter <strong>189</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 47,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>5/22.</strong> (6/12) × (5/11) = <strong>5/22</strong>."
+      "rawExplanationHtml": "<strong>189.</strong> There are C(21, 2) = 210 total pairs of vertices; subtracting the 21 exterior sides leaves 21(21 − 3)/2 = <strong>189</strong> diagonals."
     },
     {
-      "type": "numeric",
-      "promptHtml": "<p>Among 79 students, 59 take Biology, 58 take Chemistry, and 15 take neither. How many take <strong>both</strong>?</p>",
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">In a sample space, <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">5</span></span></code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>P</i>(<i>A</i> or <i>B</i>)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">16 / 25</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
+        }
+      ],
       "answer": {
-        "kind": "numeric",
-        "value": 53.0,
-        "display": "53"
+        "kind": "single",
+        "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 53</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 59 + 58 + 15 − 79 = <strong>53</strong>.</li><li>Enter <strong>53</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent!</li><li>If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 16/25 (equal); if mutually exclusive (when 2/5+2/5 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(2/5, 2/5) to min(1, 4/5).</li><li>Select <strong>(D)</strong>.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 48,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>53.</strong> Both = 59 + 58 + 15 − 79 = <strong>53</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> <strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent! If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 16/25 (equal); if mutually exclusive (when 2/5+2/5 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(2/5, 2/5) to min(1, 4/5). Select <strong>(D)</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>Using only digits from the set <code>{0, 2, 4, 5, 6, 7, 9}</code> without repetition, how many 4-digit <strong>odd</strong> positive integers can be formed? (Note: the leading digit cannot be 0.)</p>",
       "answer": {
-        "kind": "single",
-        "choice": "D"
+        "kind": "numeric",
+        "value": 300.0,
+        "display": "300"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 300</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 5, 7, 9).</li><li>Next, the leading digit cannot be 0 or the chosen units digit (5 choices).</li><li>Remaining 2 slot(s) have 20 choice(s): 3 × 5 × 20 = <strong>300</strong>.</li><li>Enter <strong>300</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 49,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
+      "rawExplanationHtml": "<strong>300.</strong> Fill the most restricted slot <strong>first</strong>: units digit must be odd (3 choices: 5, 7, 9). Next, the leading digit cannot be 0 or the chosen units digit (5 choices). Remaining 2 slot(s) have 20 choice(s): 3 × 5 × 20 = <strong>300</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>How many diagonals does a convex 22-sided polygon have? (A diagonal connects any two non-adjacent vertices.)</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 209.0,
+        "display": "209"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 209</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>There are C(22, 2) = 231 total pairs of vertices; subtracting the 22 exterior sides leaves 22(22 − 3)/2 = <strong>209</strong> diagonals.</li><li>Enter <strong>209</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>209.</strong> There are C(22, 2) = 231 total pairs of vertices; subtracting the 22 exterior sides leaves 22(22 − 3)/2 = <strong>209</strong> diagonals."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>Events <i>A</i> and <i>B</i> are <strong>independent</strong>, with <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">4</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">7</span></span></code>. What is the probability that at least one of the two events occurs? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.4642857142857143,
+        "fraction": [
+          13,
+          28
+        ],
+        "display": "13/28"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 13/28</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/4)(2/7) = 1/14.</li><li>By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/4 + 2/7 − 1/14 = <strong>13/28</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>13/28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>13/28.</strong> For independent events, <i>P</i>(<i>A</i> ∩ <i>B</i>) = (1/4)(2/7) = 1/14. By inclusion–exclusion, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 1/4 + 2/7 − 1/14 = <strong>13/28</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 5 red, 5 blue, and 5 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7142857142857143,
+        "fraction": [
+          5,
+          7
+        ],
+        "display": "5/7"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 5/7</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [5(4) + 5(4) + 5(4)] / [15(14)] = 60/210.</li><li>Thus P(different) = 1 − 60/210 = <strong>5/7</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>5/7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>5/7.</strong> Use the complement 1 − P(same color): P(same) = [5(4) + 5(4) + 5(4)] / [15(14)] = 60/210. Thus P(different) = 1 − 60/210 = <strong>5/7</strong>."
     },
     {
       "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 5 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">31 / 32</div></div></div>",
+      "promptHtml": "<div class=\"q-given\">In a sample space, <code><i>P</i>(<i>A</i>) = <span class=\"mfrac\"><span class=\"mnum\">1</span><span class=\"mden\">3</span></span></code> and <code><i>P</i>(<i>B</i>) = <span class=\"mfrac\"><span class=\"mnum\">2</span><span class=\"mden\">7</span></span></code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>P</i>(<i>A</i> or <i>B</i>)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">11 / 21</div></div></div>",
       "choices": [
         {
           "id": "A",
@@ -1115,241 +1058,169 @@
         {
           "id": "D",
           "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 50,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>5</sup> = <strong>31/32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 6 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 15.0,
-        "display": "15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 51,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>15.</strong> C(6, 2) = 6! / (2!(4)!) = <strong>15</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>An urn holds 3 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.10714285714285714,
-        "fraction": [
-          3,
-          28
-        ],
-        "display": "3/28"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/28</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(3/8) × (2/7) = <strong>3/28</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 52,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>3/28.</strong> (3/8) × (2/7) = <strong>3/28</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Among 68 students, 45 take Biology, 50 take Chemistry, and 4 take neither. How many take <strong>both</strong>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 31.0,
-        "display": "31"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 31</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 45 + 50 + 4 − 68 = <strong>31</strong>.</li><li>Enter <strong>31</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 53,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>31.</strong> Both = 45 + 50 + 4 − 68 = <strong>31</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 4 different trophies be lined up on a shelf?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "6"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "16"
-        },
-        {
-          "id": "D",
-          "label": "24"
-        },
-        {
-          "id": "E",
-          "label": "25"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 4! = <strong>24</strong>.</li><li>Matching against the five choices gives <strong>(D) 24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 54,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent!</li><li>If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 11/21 (equal); if mutually exclusive (when 1/3+2/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(1/3, 2/7) to min(1, 13/21).</li><li>Select <strong>(D)</strong>.</li><li>Because two valid values produce <strong>different comparison outcomes</strong> (one makes A larger, the other makes B larger), the relationship cannot be uniquely determined → <strong>(D)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "number": 53,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> Number of permutations = 4! = <strong>24</strong>."
-    },
-    {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 3 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">7 / 8</div></div></div>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "Quantity A is greater."
-        },
-        {
-          "id": "B",
-          "label": "Quantity B is greater."
-        },
-        {
-          "id": "C",
-          "label": "The two quantities are equal."
-        },
-        {
-          "id": "D",
-          "label": "The relationship cannot be determined from the information given."
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
-      "number": 55,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>3</sup> = <strong>7/8</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>How many different committees of 2 people can be chosen from a pool of 7 candidates?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 21.0,
-        "display": "21"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 56,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>21.</strong> C(7, 2) = 7! / (2!(5)!) = <strong>21</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> <strong>Trap alert:</strong> the prompt does NOT state that <i>A</i> and <i>B</i> are independent! If independent, <i>P</i>(<i>A</i> ∪ <i>B</i>) = 11/21 (equal); if mutually exclusive (when 1/3+2/7 ≤ 1) or nested (<i>A</i> ⊂ <i>B</i> or <i>B</i> ⊂ <i>A</i>), <i>P</i>(<i>A</i> ∪ <i>B</i>) ranges from max(1/3, 2/7) to min(1, 13/21). Select <strong>(D)</strong>."
     },
     {
       "type": "fraction",
-      "promptHtml": "<p>An urn holds 4 red balls and 5 blue balls. If 2 balls are drawn without replacement, what is the probability both are red? <em>Enter as a fraction.</em></p>",
+      "promptHtml": "<p>A box contains 3 red, 3 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.16666666666666666,
+        "value": 0.75,
         "fraction": [
-          1,
-          6
+          3,
+          4
         ],
-        "display": "1/6"
+        "display": "3/4"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 1/6</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(4/9) × (3/8) = <strong>1/6</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 57,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 3/4</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 3(2) + 3(2)] / [9(8)] = 18/72.</li><li>Thus P(different) = 1 − 18/72 = <strong>3/4</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>3/4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 54,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>1/6.</strong> (4/9) × (3/8) = <strong>1/6</strong>."
+      "rawExplanationHtml": "<strong>3/4.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 3(2) + 3(2)] / [9(8)] = 18/72. Thus P(different) = 1 − 18/72 = <strong>3/4</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Among 70 students, 41 take Biology, 39 take Chemistry, and 5 take neither. How many take <strong>both</strong>?</p>",
+      "promptHtml": "<p>A committee of 5 delegates is to be selected from 7 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 5-person committees can be formed?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 15.0,
-        "display": "15"
+        "value": 11.0,
+        "display": "11"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Both = 41 + 39 + 5 − 70 = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 58,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(7, 5) = 21.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 5 candidates: C(5, 3) = 10.</li><li>Valid committees = 21 − 10 = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 55,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>15.</strong> Both = 41 + 39 + 5 − 70 = <strong>15</strong>."
+      "rawExplanationHtml": "<strong>11.</strong> Use complementary counting (Total − Forbidden): Total committees = C(7, 5) = 21. Committees containing <strong>both</strong> rivals require choosing the remaining 3 members from the other 5 candidates: C(5, 3) = 10. Valid committees = 21 − 10 = <strong>11</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In how many distinct orders can 5 different trophies be lined up on a shelf?</p>",
+      "promptHtml": "<p>In how many ways can 6 directors be seated in a row of 6 chairs on a podium row if two specific directors <strong>cannot</strong> sit next to each other?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "20"
+          "label": "240"
         },
         {
           "id": "B",
-          "label": "24"
+          "label": "480"
         },
         {
           "id": "C",
-          "label": "25"
+          "label": "481"
         },
         {
           "id": "D",
-          "label": "60"
+          "label": "600"
         },
         {
           "id": "E",
-          "label": "120"
+          "label": "720"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "E"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Number of permutations = 5! = <strong>120</strong>.</li><li>Matching against the five choices gives <strong>(E) 120</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 59,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 6! = 720.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (5)! × 2! = 240.</li><li>Subtracting gives 720 − 240 = <strong>480</strong>.</li><li>Matching against the five choices gives <strong>(B) 480</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 56,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(E).</strong> Number of permutations = 5! = <strong>120</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Total arrangements = 6! = 720. Treat the pair as a single glued block to count adjacent arrangements: (5)! × 2! = 240. Subtracting gives 720 − 240 = <strong>480</strong>."
     },
     {
-      "type": "qc",
-      "promptHtml": "<div class=\"q-given\">A fair coin is tossed 4 times.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\">Probability of getting at least one heads</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\">15 / 16</div></div></div>",
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 3 red, 5 blue, and 3 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7090909090909091,
+        "fraction": [
+          39,
+          55
+        ],
+        "display": "39/55"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 39/55</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [3(2) + 5(4) + 3(2)] / [11(10)] = 32/110.</li><li>Thus P(different) = 1 − 32/110 = <strong>39/55</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>39/55</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>39/55.</strong> Use the complement 1 − P(same color): P(same) = [3(2) + 5(4) + 3(2)] / [11(10)] = 32/110. Thus P(different) = 1 − 32/110 = <strong>39/55</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A committee of 4 delegates is to be selected from 9 candidates. However, two specific candidates refuse to serve on the committee together. How many valid 4-person committees can be formed?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 105.0,
+        "display": "105"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 105</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use complementary counting (Total − Forbidden): Total committees = C(9, 4) = 126.</li><li>Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 7 candidates: C(7, 2) = 21.</li><li>Valid committees = 126 − 21 = <strong>105</strong>.</li><li>Enter <strong>105</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>105.</strong> Use complementary counting (Total − Forbidden): Total committees = C(9, 4) = 126. Committees containing <strong>both</strong> rivals require choosing the remaining 2 members from the other 7 candidates: C(7, 2) = 21. Valid committees = 126 − 21 = <strong>105</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In how many ways can 7 musicians be seated in a row of 7 chairs on a press bench if two specific musicians <strong>cannot</strong> sit next to each other?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "Quantity A is greater."
+          "label": "1440"
         },
         {
           "id": "B",
-          "label": "Quantity B is greater."
+          "label": "1800"
         },
         {
           "id": "C",
-          "label": "The two quantities are equal."
+          "label": "3600"
         },
         {
           "id": "D",
-          "label": "The relationship cannot be determined from the information given."
+          "label": "4320"
+        },
+        {
+          "id": "E",
+          "label": "5040"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li>P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Total arrangements = 7! = 5040.</li><li>Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440.</li><li>Subtracting gives 5040 − 1440 = <strong>3600</strong>.</li><li>Matching against the five choices gives <strong>(C) 3600</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Total arrangements = 7! = 5040. Treat the pair as a single glued block to count adjacent arrangements: (6)! × 2! = 1440. Subtracting gives 5040 − 1440 = <strong>3600</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A box contains 6 red, 5 blue, and 5 green marbles. If 2 marbles are drawn at random without replacement, what is the probability that the 2 marbles are of <strong>different colors</strong>? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 0.7083333333333334,
+        "fraction": [
+          17,
+          24
+        ],
+        "display": "17/24"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Probability & Combinatorics</span><span class=\"exp-ans-pill\">Answer: 17/24</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Use the complement 1 − P(same color): P(same) = [6(5) + 5(4) + 5(4)] / [16(15)] = 70/240.</li><li>Thus P(different) = 1 − 70/240 = <strong>17/24</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>17/24</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 60,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> P(at least one heads) = 1 − (1/2)<sup>4</sup> = <strong>15/16</strong>."
+      "rawExplanationHtml": "<strong>17/24.</strong> Use the complement 1 − P(same color): P(same) = [6(5) + 5(4) + 5(4)] / [16(15)] = 70/240. Thus P(different) = 1 − 70/240 = <strong>17/24</strong>."
     }
   ]
 }

@@ -7,156 +7,165 @@
     {
       "id": "bi-q01",
       "numberLabel": "Quant 1",
-      "title": "Arithmetic & Order of Operations",
+      "title": "Arithmetic, Digit Sums & Telescoping",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 20,
-        "numeric": 20,
-        "single_choice": 20
+        "numeric": 31,
+        "qc": 19,
+        "fraction": 7,
+        "single_choice": 3
       }
     },
     {
       "id": "bi-q02",
       "numberLabel": "Quant 2",
-      "title": "Fractions, Decimals & Repeating Decimals",
+      "title": "Fractions, Repeating Decimals & Reciprocals",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 36,
-        "fraction": 12,
-        "single_choice": 12
+        "qc": 2,
+        "numeric": 3,
+        "multi_choice": 1,
+        "fraction": 37,
+        "single_choice": 17
       }
     },
     {
       "id": "bi-q03",
       "numberLabel": "Quant 3",
-      "title": "Percents & Percent Change",
+      "title": "Percents, Profit & Conditional Shares",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 20,
-        "numeric": 16,
-        "single_choice": 24
+        "single_choice": 17,
+        "numeric": 14,
+        "fraction": 21,
+        "qc": 8
       }
     },
     {
       "id": "bi-q04",
       "numberLabel": "Quant 4",
-      "title": "Ratios & Proportions",
+      "title": "Ratios, Shifting Proportions & Alloys",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "single_choice": 12,
-        "numeric": 36,
-        "qc": 12
+        "numeric": 26,
+        "single_choice": 6,
+        "qc": 17,
+        "fraction": 11
       }
     },
     {
       "id": "bi-q05",
       "numberLabel": "Quant 5",
-      "title": "Linear Equations & Systems",
+      "title": "Linear Systems & Integer Constraints",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "single_choice": 12,
-        "qc": 24
+        "numeric": 35,
+        "qc": 15,
+        "single_choice": 10
       }
     },
     {
       "id": "bi-q06",
       "numberLabel": "Quant 6",
-      "title": "Quadratics & Factoring",
+      "title": "Quadratics, Special Products & Roots",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "single_choice": 12,
-        "qc": 24
+        "qc": 21,
+        "numeric": 19,
+        "single_choice": 14,
+        "multi_choice": 6
       }
     },
     {
       "id": "bi-q07",
       "numberLabel": "Quant 7",
-      "title": "Inequalities & Absolute Values",
+      "title": "Inequalities, Absolute Values & Extrema",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 36,
-        "single_choice": 12,
-        "numeric": 12
+        "single_choice": 10,
+        "numeric": 22,
+        "qc": 28
       }
     },
     {
       "id": "bi-q08",
       "numberLabel": "Quant 8",
-      "title": "Functions, Formulas & Sequences",
+      "title": "Functions, Operators & Periodic Sequences",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 36,
-        "single_choice": 24
+        "single_choice": 20,
+        "numeric": 39,
+        "qc": 1
       }
     },
     {
       "id": "bi-q09",
       "numberLabel": "Quant 9",
-      "title": "Exponents & Roots",
+      "title": "Exponents, Radicals & Conjugates",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 36,
-        "single_choice": 12,
-        "numeric": 12
+        "qc": 22,
+        "numeric": 32,
+        "single_choice": 6
       }
     },
     {
       "id": "bi-q10",
       "numberLabel": "Quant 10",
-      "title": "Divisibility, Primes & Remainders",
+      "title": "Divisibility, Factorials & Remainders",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "single_choice": 24,
-        "qc": 12
+        "numeric": 37,
+        "single_choice": 15,
+        "qc": 8
       }
     },
     {
       "id": "bi-q11",
       "numberLabel": "Quant 11",
-      "title": "Number Properties",
+      "title": "Number Properties, Signs & Parity Traps",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 36,
-        "single_choice": 12,
-        "multi_choice": 12
+        "qc": 31,
+        "numeric": 10,
+        "single_choice": 10,
+        "multi_choice": 9
       }
     },
     {
       "id": "bi-q12",
       "numberLabel": "Quant 12",
-      "title": "Averages, Weighted Averages & Median",
+      "title": "Weighted Averages, Median Bounds & Sets",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "single_choice": 12,
-        "qc": 24,
-        "numeric": 24
+        "numeric": 36,
+        "multi_choice": 16,
+        "qc": 4,
+        "single_choice": 4
       }
     },
     {
@@ -167,62 +176,64 @@
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "qc": 36,
-        "numeric": 12,
-        "single_choice": 12
+        "single_choice": 20,
+        "numeric": 20,
+        "qc": 20
       }
     },
     {
       "id": "bi-q14",
       "numberLabel": "Quant 14",
-      "title": "Word Problems, Mixtures & Ages",
+      "title": "Mixtures, Tiered Rates & Venn Overlaps",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "single_choice": 24,
-        "fraction": 12
+        "numeric": 35,
+        "fraction": 1,
+        "single_choice": 24
       }
     },
     {
       "id": "bi-q15",
       "numberLabel": "Quant 15",
-      "title": "Rates, Work & Combined Speed",
+      "title": "Work, Opposing Drains & Relative Motion",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 26,
-        "single_choice": 24,
-        "fraction": 10
+        "numeric": 15,
+        "fraction": 29,
+        "qc": 11,
+        "single_choice": 5
       }
     },
     {
       "id": "bi-q16",
       "numberLabel": "Quant 16",
-      "title": "Probability, Combinatorics & Sets",
+      "title": "Probability, Combinatorics & Restrictions",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "fraction": 12,
-        "single_choice": 12,
-        "qc": 12
+        "numeric": 25,
+        "single_choice": 10,
+        "fraction": 20,
+        "qc": 5
       }
     },
     {
       "id": "bi-q17",
       "numberLabel": "Quant 17",
-      "title": "Geometry: Triangles, Circles & Solids",
+      "title": "Geometry: Inscribed Figures, Sectors & 3D",
       "category": "Quant",
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 20,
-        "qc": 30,
-        "single_choice": 10
+        "numeric": 29,
+        "fraction": 3,
+        "single_choice": 7,
+        "qc": 21
       }
     },
     {
@@ -233,10 +244,11 @@
       "questionCount": 60,
       "matchedAnswerCount": 60,
       "typeCounts": {
-        "numeric": 24,
-        "fraction": 12,
-        "qc": 12,
-        "single_choice": 12
+        "numeric": 33,
+        "multi_choice": 15,
+        "single_choice": 5,
+        "qc": 5,
+        "fraction": 2
       }
     },
     {
@@ -276,7 +288,7 @@
     {
       "id": "bi-v04",
       "numberLabel": "Verbal 4",
-      "title": "Reading Comprehension & Logic",
+      "title": "Reading Comprehension & Critical Reasoning",
       "category": "Verbal",
       "questionCount": 100,
       "matchedAnswerCount": 100,

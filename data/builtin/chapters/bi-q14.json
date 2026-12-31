@@ -1,7 +1,7 @@
 {
   "id": "bi-q14",
   "numberLabel": "Quant 14",
-  "title": "Word Problems, Mixtures & Ages",
+  "title": "Mixtures, Tiered Rates & Venn Overlaps",
   "category": "Quant",
   "questionCount": 60,
   "matchedAnswerCount": 60,
@@ -9,552 +9,515 @@
   "questions": [
     {
       "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 4 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "promptHtml": "<p>A 60-liter radiator is completely full of a 25% antifreeze solution. How many liters of the solution must be drained and replaced with <strong>100% pure antifreeze</strong> so that the resulting 60-liter mixture is 70% antifreeze?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 4.0,
-        "display": "4"
+        "value": 36.0,
+        "display": "36"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 36</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let <i>x</i> be the liters drained and replaced: (25/100)(60 − <i>x</i>) + 1(<i>x</i>) = (70/100)(60).</li><li>Simplifying gives (75/100)<i>x</i> = (45/100)(60) → <i>x</i> = 60(45)/(75) = <strong>36</strong>.</li><li>Enter <strong>36</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 1,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>4.</strong> 3<i>S</i> + 4 = 2(<i>S</i> + 4) → 3<i>S</i> + 4 = 2<i>S</i> + 8 → <i>S</i> = <strong>4</strong>."
+      "rawExplanationHtml": "<strong>36.</strong> Let <i>x</i> be the liters drained and replaced: (25/100)(60 − <i>x</i>) + 1(<i>x</i>) = (70/100)(60). Simplifying gives (75/100)<i>x</i> = (45/100)(60) → <i>x</i> = 60(45)/(75) = <strong>36</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 18 tickets totaling $180. Student tickets cost $7 and adult tickets cost $16. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "4"
-        },
-        {
-          "id": "B",
-          "label": "6"
-        },
-        {
-          "id": "C",
-          "label": "8"
-        },
-        {
-          "id": "D",
-          "label": "10"
-        },
-        {
-          "id": "E",
-          "label": "12"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>A sales representative earns a 6% commission on the first $30,000 of quarterly sales and 10% on all sales above $30,000. If her total quarterly commission was $5,300, what were her total quarterly sales, in dollars?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "B"
+        "kind": "numeric",
+        "value": 65000.0,
+        "display": "65000"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180.</li><li>Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(B) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 65000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $30,000 is 6% × $30,000 = $1,800.</li><li>Remaining commission = $5,300 − $1,800 = $3,500, earned at 10% → excess sales = $3,500 / 0.1 = $35,000.</li><li>Total sales = $30,000 + $35,000 = <strong>65000</strong>.</li><li>Enter <strong>65000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 18 and 7<i>s</i> + 16<i>a</i> = 180. Substituting <i>s</i> = 18 − <i>a</i> gives 9<i>a</i> = 54 → <i>a</i> = <strong>6</strong>."
+      "rawExplanationHtml": "<strong>65000.</strong> Commission on the first $30,000 is 6% × $30,000 = $1,800. Remaining commission = $5,300 − $1,800 = $3,500, earned at 10% → excess sales = $3,500 / 0.1 = $35,000. Total sales = $30,000 + $35,000 = <strong>65000</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>A 50-liter solution is 25% salt. If 15 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>3 years ago, Marcus was 5 times as old as Priya. In 12 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.18461538461538463,
-        "fraction": [
-          12,
-          65
-        ],
-        "display": "12/65"
+        "value": 36.0,
+        "display": "36"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/65</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 65 L.</li><li>Fraction = <strong>12/65</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/65</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 36</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 3 years ago be <i>u</i>, so Marcus was 5<i>u</i>.</li><li>From 3 years ago to 12 years from now is a span of 15 years: 5<i>u</i> + 15 = 2(<i>u</i> + 15) → 3<i>u</i> = 15 → <i>u</i> = 5.</li><li>Current ages are 5+3 = 8 and 25+3 = 28; sum = <strong>36</strong>.</li><li>Enter <strong>36</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>."
+      "rawExplanationHtml": "<strong>36.</strong> Let Priya's age 3 years ago be <i>u</i>, so Marcus was 5<i>u</i>. From 3 years ago to 12 years from now is a span of 15 years: 5<i>u</i> + 15 = 2(<i>u</i> + 15) → 3<i>u</i> = 15 → <i>u</i> = 5. Current ages are 5+3 = 8 and 25+3 = 28; sum = <strong>36</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $34 plus $17 per hour. If the total bill was $170, how many hours did the job take?</p>",
+      "promptHtml": "<p>A 50-liter radiator is completely full of a 25% antifreeze solution. How many liters of the solution must be drained and replaced with <strong>100% pure antifreeze</strong> so that the resulting 50-liter mixture is 70% antifreeze?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 8.0,
-        "display": "8"
+        "value": 30.0,
+        "display": "30"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(170 − 34) / 17 = 136/17 = <strong>8 hours</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 30</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let <i>x</i> be the liters drained and replaced: (25/100)(50 − <i>x</i>) + 1(<i>x</i>) = (70/100)(50).</li><li>Simplifying gives (75/100)<i>x</i> = (45/100)(50) → <i>x</i> = 50(45)/(75) = <strong>30</strong>.</li><li>Enter <strong>30</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 4,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>8.</strong> (170 − 34) / 17 = 136/17 = <strong>8 hours</strong>."
+      "rawExplanationHtml": "<strong>30.</strong> Let <i>x</i> be the liters drained and replaced: (25/100)(50 − <i>x</i>) + 1(<i>x</i>) = (70/100)(50). Simplifying gives (75/100)<i>x</i> = (45/100)(50) → <i>x</i> = 50(45)/(75) = <strong>30</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 99. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "32"
-        },
-        {
-          "id": "B",
-          "label": "33"
-        },
-        {
-          "id": "C",
-          "label": "34"
-        },
-        {
-          "id": "D",
-          "label": "35"
-        },
-        {
-          "id": "E",
-          "label": "36"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>A sales representative earns a 6% commission on the first $30,000 of quarterly sales and 12% on all sales above $30,000. If her total quarterly commission was $11,400, what were her total quarterly sales, in dollars?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 110000.0,
+        "display": "110000"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 99 / 3 = 33.</li><li>Greatest integer = <strong>34</strong>.</li><li>Matching against the five choices gives <strong>(C) 34</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 110000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $30,000 is 6% × $30,000 = $1,800.</li><li>Remaining commission = $11,400 − $1,800 = $9,600, earned at 12% → excess sales = $9,600 / 0.12 = $80,000.</li><li>Total sales = $30,000 + $80,000 = <strong>110000</strong>.</li><li>Enter <strong>110000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 99 / 3 = 33. Greatest integer = <strong>34</strong>."
+      "rawExplanationHtml": "<strong>110000.</strong> Commission on the first $30,000 is 6% × $30,000 = $1,800. Remaining commission = $11,400 − $1,800 = $9,600, earned at 12% → excess sales = $9,600 / 0.12 = $80,000. Total sales = $30,000 + $80,000 = <strong>110000</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 8 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "promptHtml": "<p>4 years ago, Marcus was 3 times as old as Priya. In 1 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 8.0,
-        "display": "8"
+        "value": 28.0,
+        "display": "28"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 28</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 4 years ago be <i>u</i>, so Marcus was 3<i>u</i>.</li><li>From 4 years ago to 1 years from now is a span of 5 years: 3<i>u</i> + 5 = 2(<i>u</i> + 5) → 1<i>u</i> = 5 → <i>u</i> = 5.</li><li>Current ages are 5+4 = 9 and 15+4 = 19; sum = <strong>28</strong>.</li><li>Enter <strong>28</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>."
+      "rawExplanationHtml": "<strong>28.</strong> Let Priya's age 4 years ago be <i>u</i>, so Marcus was 3<i>u</i>. From 4 years ago to 1 years from now is a span of 5 years: 3<i>u</i> + 5 = 2(<i>u</i> + 5) → 1<i>u</i> = 5 → <i>u</i> = 5. Current ages are 5+4 = 9 and 15+4 = 19; sum = <strong>28</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 19 tickets totaling $320. Student tickets cost $7 and adult tickets cost $24. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "8"
-        },
-        {
-          "id": "B",
-          "label": "9"
-        },
-        {
-          "id": "C",
-          "label": "11"
-        },
-        {
-          "id": "D",
-          "label": "13"
-        },
-        {
-          "id": "E",
-          "label": "15"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>A 80-liter radiator is completely full of a 20% antifreeze solution. How many liters of the solution must be drained and replaced with <strong>100% pure antifreeze</strong> so that the resulting 80-liter mixture is 50% antifreeze?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 30.0,
+        "display": "30"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320.</li><li>Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(C) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 30</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let <i>x</i> be the liters drained and replaced: (20/100)(80 − <i>x</i>) + 1(<i>x</i>) = (50/100)(80).</li><li>Simplifying gives (80/100)<i>x</i> = (30/100)(80) → <i>x</i> = 80(30)/(80) = <strong>30</strong>.</li><li>Enter <strong>30</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 7,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 19 and 7<i>s</i> + 24<i>a</i> = 320. Substituting <i>s</i> = 19 − <i>a</i> gives 17<i>a</i> = 187 → <i>a</i> = <strong>11</strong>."
+      "rawExplanationHtml": "<strong>30.</strong> Let <i>x</i> be the liters drained and replaced: (20/100)(80 − <i>x</i>) + 1(<i>x</i>) = (50/100)(80). Simplifying gives (80/100)<i>x</i> = (30/100)(80) → <i>x</i> = 80(30)/(80) = <strong>30</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>A 10-liter solution is 30% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>A sales representative earns a 6% commission on the first $20,000 of quarterly sales and 10% on all sales above $20,000. If her total quarterly commission was $7,700, what were her total quarterly sales, in dollars?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.1,
-        "fraction": [
-          1,
-          10
-        ],
-        "display": "1/10"
+        "value": 85000.0,
+        "display": "85000"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 3 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>1/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 85000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $20,000 is 6% × $20,000 = $1,200.</li><li>Remaining commission = $7,700 − $1,200 = $6,500, earned at 10% → excess sales = $6,500 / 0.1 = $65,000.</li><li>Total sales = $20,000 + $65,000 = <strong>85000</strong>.</li><li>Enter <strong>85000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>."
+      "rawExplanationHtml": "<strong>85000.</strong> Commission on the first $20,000 is 6% × $20,000 = $1,200. Remaining commission = $7,700 − $1,200 = $6,500, earned at 10% → excess sales = $6,500 / 0.1 = $65,000. Total sales = $20,000 + $65,000 = <strong>85000</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $34 plus $28 per hour. If the total bill was $118, how many hours did the job take?</p>",
+      "promptHtml": "<p>16 years ago, Marcus was 4 times as old as Priya. In 10 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 3.0,
-        "display": "3"
+        "value": 97.0,
+        "display": "97"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(118 − 34) / 28 = 84/28 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 97</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 16 years ago be <i>u</i>, so Marcus was 4<i>u</i>.</li><li>From 16 years ago to 10 years from now is a span of 26 years: 4<i>u</i> + 26 = 2(<i>u</i> + 26) → 2<i>u</i> = 26 → <i>u</i> = 13.</li><li>Current ages are 13+16 = 29 and 52+16 = 68; sum = <strong>97</strong>.</li><li>Enter <strong>97</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>3.</strong> (118 − 34) / 28 = 84/28 = <strong>3 hours</strong>."
+      "rawExplanationHtml": "<strong>97.</strong> Let Priya's age 16 years ago be <i>u</i>, so Marcus was 4<i>u</i>. From 16 years ago to 10 years from now is a span of 26 years: 4<i>u</i> + 26 = 2(<i>u</i> + 26) → 2<i>u</i> = 26 → <i>u</i> = 13. Current ages are 13+16 = 29 and 52+16 = 68; sum = <strong>97</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 81. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "26"
-        },
-        {
-          "id": "B",
-          "label": "27"
-        },
-        {
-          "id": "C",
-          "label": "28"
-        },
-        {
-          "id": "D",
-          "label": "29"
-        },
-        {
-          "id": "E",
-          "label": "30"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>A 80-liter radiator is completely full of a 25% antifreeze solution. How many liters of the solution must be drained and replaced with <strong>100% pure antifreeze</strong> so that the resulting 80-liter mixture is 70% antifreeze?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 48.0,
+        "display": "48"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 81 / 3 = 27.</li><li>Greatest integer = <strong>28</strong>.</li><li>Matching against the five choices gives <strong>(C) 28</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 48</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let <i>x</i> be the liters drained and replaced: (25/100)(80 − <i>x</i>) + 1(<i>x</i>) = (70/100)(80).</li><li>Simplifying gives (75/100)<i>x</i> = (45/100)(80) → <i>x</i> = 80(45)/(75) = <strong>48</strong>.</li><li>Enter <strong>48</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 10,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 81 / 3 = 27. Greatest integer = <strong>28</strong>."
+      "rawExplanationHtml": "<strong>48.</strong> Let <i>x</i> be the liters drained and replaced: (25/100)(80 − <i>x</i>) + 1(<i>x</i>) = (70/100)(80). Simplifying gives (75/100)<i>x</i> = (45/100)(80) → <i>x</i> = 80(45)/(75) = <strong>48</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 11 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "promptHtml": "<p>A sales representative earns a 6% commission on the first $20,000 of quarterly sales and 10% on all sales above $20,000. If her total quarterly commission was $4,200, what were her total quarterly sales, in dollars?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 11.0,
-        "display": "11"
+        "value": 50000.0,
+        "display": "50000"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 50000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $20,000 is 6% × $20,000 = $1,200.</li><li>Remaining commission = $4,200 − $1,200 = $3,000, earned at 10% → excess sales = $3,000 / 0.1 = $30,000.</li><li>Total sales = $20,000 + $30,000 = <strong>50000</strong>.</li><li>Enter <strong>50000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 11,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>."
+      "rawExplanationHtml": "<strong>50000.</strong> Commission on the first $20,000 is 6% × $20,000 = $1,200. Remaining commission = $4,200 − $1,200 = $3,000, earned at 10% → excess sales = $3,000 / 0.1 = $30,000. Total sales = $20,000 + $30,000 = <strong>50000</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 15 tickets totaling $210. Student tickets cost $6 and adult tickets cost $18. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "5"
-        },
-        {
-          "id": "B",
-          "label": "8"
-        },
-        {
-          "id": "C",
-          "label": "10"
-        },
-        {
-          "id": "D",
-          "label": "12"
-        },
-        {
-          "id": "E",
-          "label": "14"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>29 years ago, Marcus was 5 times as old as Priya. In 4 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 124.0,
+        "display": "124"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210.</li><li>Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(C) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 124</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 29 years ago be <i>u</i>, so Marcus was 5<i>u</i>.</li><li>From 29 years ago to 4 years from now is a span of 33 years: 5<i>u</i> + 33 = 2(<i>u</i> + 33) → 3<i>u</i> = 33 → <i>u</i> = 11.</li><li>Current ages are 11+29 = 40 and 55+29 = 84; sum = <strong>124</strong>.</li><li>Enter <strong>124</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 12,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 15 and 6<i>s</i> + 18<i>a</i> = 210. Substituting <i>s</i> = 15 − <i>a</i> gives 12<i>a</i> = 120 → <i>a</i> = <strong>10</strong>."
+      "rawExplanationHtml": "<strong>124.</strong> Let Priya's age 29 years ago be <i>u</i>, so Marcus was 5<i>u</i>. From 29 years ago to 4 years from now is a span of 33 years: 5<i>u</i> + 33 = 2(<i>u</i> + 33) → 3<i>u</i> = 33 → <i>u</i> = 11. Current ages are 11+29 = 40 and 55+29 = 84; sum = <strong>124</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>A 40-liter solution is 20% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>A 40-liter radiator is completely full of a 20% antifreeze solution. How many liters of the solution must be drained and replaced with <strong>100% pure antifreeze</strong> so that the resulting 40-liter mixture is 50% antifreeze?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.16,
-        "fraction": [
-          4,
-          25
-        ],
-        "display": "4/25"
+        "value": 15.0,
+        "display": "15"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4/25</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 8 L.</li><li>New total = 50 L.</li><li>Fraction = <strong>4/25</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>4/25</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let <i>x</i> be the liters drained and replaced: (20/100)(40 − <i>x</i>) + 1(<i>x</i>) = (50/100)(40).</li><li>Simplifying gives (80/100)<i>x</i> = (30/100)(40) → <i>x</i> = 40(30)/(80) = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 13,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>4/25.</strong> Salt = 8 L. New total = 50 L. Fraction = <strong>4/25</strong>."
+      "rawExplanationHtml": "<strong>15.</strong> Let <i>x</i> be the liters drained and replaced: (20/100)(40 − <i>x</i>) + 1(<i>x</i>) = (50/100)(40). Simplifying gives (80/100)<i>x</i> = (30/100)(40) → <i>x</i> = 40(30)/(80) = <strong>15</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $76 plus $31 per hour. If the total bill was $262, how many hours did the job take?</p>",
+      "promptHtml": "<p>A sales representative earns a 5% commission on the first $40,000 of quarterly sales and 15% on all sales above $40,000. If her total quarterly commission was $5,000, what were her total quarterly sales, in dollars?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 6.0,
-        "display": "6"
+        "value": 60000.0,
+        "display": "60000"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(262 − 76) / 31 = 186/31 = <strong>6 hours</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 60000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $40,000 is 5% × $40,000 = $2,000.</li><li>Remaining commission = $5,000 − $2,000 = $3,000, earned at 15% → excess sales = $3,000 / 0.15 = $20,000.</li><li>Total sales = $40,000 + $20,000 = <strong>60000</strong>.</li><li>Enter <strong>60000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 14,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>6.</strong> (262 − 76) / 31 = 186/31 = <strong>6 hours</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 84. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "27"
-        },
-        {
-          "id": "B",
-          "label": "28"
-        },
-        {
-          "id": "C",
-          "label": "29"
-        },
-        {
-          "id": "D",
-          "label": "30"
-        },
-        {
-          "id": "E",
-          "label": "31"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 84 / 3 = 28.</li><li>Greatest integer = <strong>29</strong>.</li><li>Matching against the five choices gives <strong>(C) 29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 15,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>."
+      "rawExplanationHtml": "<strong>60000.</strong> Commission on the first $40,000 is 5% × $40,000 = $2,000. Remaining commission = $5,000 − $2,000 = $3,000, earned at 15% → excess sales = $3,000 / 0.15 = $20,000. Total sales = $40,000 + $20,000 = <strong>60000</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 5 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "promptHtml": "<p>15 years ago, Marcus was 4 times as old as Priya. In 9 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 5.0,
-        "display": "5"
+        "value": 90.0,
+        "display": "90"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 5</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>.</li><li>Enter <strong>5</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 90</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 15 years ago be <i>u</i>, so Marcus was 4<i>u</i>.</li><li>From 15 years ago to 9 years from now is a span of 24 years: 4<i>u</i> + 24 = 2(<i>u</i> + 24) → 2<i>u</i> = 24 → <i>u</i> = 12.</li><li>Current ages are 12+15 = 27 and 48+15 = 63; sum = <strong>90</strong>.</li><li>Enter <strong>90</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>90.</strong> Let Priya's age 15 years ago be <i>u</i>, so Marcus was 4<i>u</i>. From 15 years ago to 9 years from now is a span of 24 years: 4<i>u</i> + 24 = 2(<i>u</i> + 24) → 2<i>u</i> = 24 → <i>u</i> = 12. Current ages are 12+15 = 27 and 48+15 = 63; sum = <strong>90</strong>."
+    },
+    {
+      "type": "fraction",
+      "promptHtml": "<p>A 40-liter vat is full of a 25% saline solution. How many liters must be drained and replaced with <strong>100% pure salt concentrate</strong> to produce a 75% solution? <em>Enter as a fraction.</em></p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 26.666666666666668,
+        "fraction": [
+          80,
+          3
+        ],
+        "display": "80/3"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 80/3</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>(25/100)(40 − <i>x</i>) + <i>x</i> = (75/100)(40) → <i>x</i> = 40(50) / (75) = <strong>80/3</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>80/3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
       "number": 16,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>5.</strong> 3<i>S</i> + 5 = 2(<i>S</i> + 5) → 3<i>S</i> + 5 = 2<i>S</i> + 10 → <i>S</i> = <strong>5</strong>."
+      "rawExplanationHtml": "<strong>80/3.</strong> (25/100)(40 − <i>x</i>) + <i>x</i> = (75/100)(40) → <i>x</i> = 40(50) / (75) = <strong>80/3</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A sales representative earns a 5% commission on the first $30,000 of quarterly sales and 10% on all sales above $30,000. If her total quarterly commission was $10,500, what were her total quarterly sales, in dollars?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 120000.0,
+        "display": "120000"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 120000</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Commission on the first $30,000 is 5% × $30,000 = $1,500.</li><li>Remaining commission = $10,500 − $1,500 = $9,000, earned at 10% → excess sales = $9,000 / 0.1 = $90,000.</li><li>Total sales = $30,000 + $90,000 = <strong>120000</strong>.</li><li>Enter <strong>120000</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>120000.</strong> Commission on the first $30,000 is 5% × $30,000 = $1,500. Remaining commission = $10,500 − $1,500 = $9,000, earned at 10% → excess sales = $9,000 / 0.1 = $90,000. Total sales = $30,000 + $90,000 = <strong>120000</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>25 years ago, Marcus was 4 times as old as Priya. In 3 years from now, Marcus will be twice as old as Priya. What is the sum of their ages right now?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 120.0,
+        "display": "120"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 120</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Let Priya's age 25 years ago be <i>u</i>, so Marcus was 4<i>u</i>.</li><li>From 25 years ago to 3 years from now is a span of 28 years: 4<i>u</i> + 28 = 2(<i>u</i> + 28) → 2<i>u</i> = 28 → <i>u</i> = 14.</li><li>Current ages are 14+25 = 39 and 56+25 = 81; sum = <strong>120</strong>.</li><li>Enter <strong>120</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>120.</strong> Let Priya's age 25 years ago be <i>u</i>, so Marcus was 4<i>u</i>. From 25 years ago to 3 years from now is a span of 28 years: 4<i>u</i> + 28 = 2(<i>u</i> + 28) → 2<i>u</i> = 28 → <i>u</i> = 14. Current ages are 14+25 = 39 and 56+25 = 81; sum = <strong>120</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>A theater sold 23 tickets totaling $295. Student tickets cost $9 and adult tickets cost $20. How many adult tickets were sold?</p>",
+      "promptHtml": "<p>In a survey of 120 commuters, 80 use the subway and 93 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "6"
+          "label": "13"
         },
         {
           "id": "B",
-          "label": "8"
+          "label": "27"
         },
         {
           "id": "C",
-          "label": "10"
+          "label": "40"
         },
         {
           "id": "D",
-          "label": "12"
+          "label": "53"
         },
         {
           "id": "E",
-          "label": "15"
+          "label": "80"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295.</li><li>Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(B) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 17,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 23 and 9<i>s</i> + 20<i>a</i> = 295. Substituting <i>s</i> = 23 − <i>a</i> gives 11<i>a</i> = 88 → <i>a</i> = <strong>8</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 40-liter solution is 30% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.18461538461538463,
-        "fraction": [
-          12,
-          65
-        ],
-        "display": "12/65"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/65</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 65 L.</li><li>Fraction = <strong>12/65</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/65</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 18,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>12/65.</strong> Salt = 12 L. New total = 65 L. Fraction = <strong>12/65</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $30 plus $22 per hour. If the total bill was $228, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 9.0,
-        "display": "9"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(228 − 30) / 22 = 198/22 = <strong>9 hours</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(80, 93) = 80.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 80 + 93 − 120 = 53.</li><li>Thus <i>M</i> − <i>m</i> = 80 − 53 = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(B) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 19,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>9.</strong> (228 − 30) / 22 = 198/22 = <strong>9 hours</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(80, 93) = 80. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 80 + 93 − 120 = 53. Thus <i>M</i> − <i>m</i> = 80 − 53 = <strong>27</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 108. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $20 per crate. After 20 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 20% total profit?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "35"
+          "label": "$24.00"
         },
         {
           "id": "B",
-          "label": "36"
+          "label": "$25.30"
         },
         {
           "id": "C",
-          "label": "37"
+          "label": "$28.80"
         },
         {
           "id": "D",
-          "label": "38"
+          "label": "$29.80"
         },
         {
           "id": "E",
-          "label": "39"
+          "label": "$32.80"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 108 / 3 = 36.</li><li>Greatest integer = <strong>37</strong>.</li><li>Matching against the five choices gives <strong>(C) 37</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $20 × 1.2 = $2,880.00 across 100 sellable crates → <strong>$28.80</strong>.</li><li>Matching against the five choices gives <strong>(C) $28.80</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 20,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Target revenue = 120 × $20 × 1.2 = $2,880.00 across 100 sellable crates → <strong>$28.80</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
+      "promptHtml": "<p>Of 176 analysts at a summit, 104 speak Python, 45 speak SQL, and 38 speak R. Exactly 8 analysts speak all three languages, and 13 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 10.0,
-        "display": "10"
+        "value": 8.0,
+        "display": "8"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 176 − 13 = 163.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 187, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 163 = 187 − (Exactly 2) − 2(8) → Exactly 2 = 187 − 16 − 163 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 176 − 13 = 163. In <i>A</i> + <i>B</i> + <i>C</i> = 187, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 163 = 187 − (Exactly 2) − 2(8) → Exactly 2 = 187 − 16 − 163 = <strong>8</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>A theater sold 17 tickets totaling $253. Student tickets cost $8 and adult tickets cost $21. How many adult tickets were sold?</p>",
+      "promptHtml": "<p>In a survey of 100 commuters, 71 use the subway and 54 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "7"
+          "label": "17"
         },
         {
           "id": "B",
-          "label": "8"
+          "label": "25"
         },
         {
           "id": "C",
-          "label": "9"
+          "label": "29"
         },
         {
           "id": "D",
-          "label": "11"
+          "label": "46"
         },
         {
           "id": "E",
-          "label": "13"
+          "label": "54"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253.</li><li>Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(C) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(71, 54) = 54.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 71 + 54 − 100 = 25.</li><li>Thus <i>M</i> − <i>m</i> = 54 − 25 = <strong>29</strong>.</li><li>Matching against the five choices gives <strong>(C) 29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 17 and 8<i>s</i> + 21<i>a</i> = 253. Substituting <i>s</i> = 17 − <i>a</i> gives 13<i>a</i> = 117 → <i>a</i> = <strong>9</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 20-liter solution is 40% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.26666666666666666,
-        "fraction": [
-          4,
-          15
-        ],
-        "display": "4/15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 8 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>4/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>4/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 23,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>4/15.</strong> Salt = 8 L. New total = 30 L. Fraction = <strong>4/15</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $55 plus $17 per hour. If the total bill was $174, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 7.0,
-        "display": "7"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(174 − 55) / 17 = 119/17 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 24,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>7.</strong> (174 − 55) / 17 = 119/17 = <strong>7 hours</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(71, 54) = 54. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 71 + 54 − 100 = 25. Thus <i>M</i> − <i>m</i> = 54 − 25 = <strong>29</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 75. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>A vendor buys 50 crates of berries at $18 per crate. After 15 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 20% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$21.60"
+        },
+        {
+          "id": "B",
+          "label": "$25.71"
+        },
+        {
+          "id": "C",
+          "label": "$27.36"
+        },
+        {
+          "id": "D",
+          "label": "$30.86"
+        },
+        {
+          "id": "E",
+          "label": "$34.86"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 50 × $18 × 1.2 = $1,080.00 across 35 sellable crates → <strong>$30.86</strong>.</li><li>Matching against the five choices gives <strong>(D) $30.86</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 23,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 50 × $18 × 1.2 = $1,080.00 across 35 sellable crates → <strong>$30.86</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 114 analysts at a summit, 57 speak Python, 46 speak SQL, and 54 speak R. Exactly 8 analysts speak all three languages, and 11 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 38.0,
+        "display": "38"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 38</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 114 − 11 = 103.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 157, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 103 = 157 − (Exactly 2) − 2(8) → Exactly 2 = 157 − 16 − 103 = <strong>38</strong>.</li><li>Enter <strong>38</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 24,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>38.</strong> At least one language = 114 − 11 = 103. In <i>A</i> + <i>B</i> + <i>C</i> = 157, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 103 = 157 − (Exactly 2) − 2(8) → Exactly 2 = 157 − 16 − 103 = <strong>38</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 120 commuters, 68 use the subway and 84 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "16"
+        },
+        {
+          "id": "B",
+          "label": "32"
+        },
+        {
+          "id": "C",
+          "label": "36"
+        },
+        {
+          "id": "D",
+          "label": "52"
+        },
+        {
+          "id": "E",
+          "label": "68"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(68, 84) = 68.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 68 + 84 − 120 = 32.</li><li>Thus <i>M</i> − <i>m</i> = 68 − 32 = <strong>36</strong>.</li><li>Matching against the five choices gives <strong>(C) 36</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 25,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(68, 84) = 68. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 68 + 84 − 120 = 32. Thus <i>M</i> − <i>m</i> = 68 − 32 = <strong>36</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A vendor buys 100 crates of berries at $30 per crate. After 10 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 40% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$33.33"
+        },
+        {
+          "id": "B",
+          "label": "$42.00"
+        },
+        {
+          "id": "C",
+          "label": "$43.17"
+        },
+        {
+          "id": "D",
+          "label": "$46.67"
+        },
+        {
+          "id": "E",
+          "label": "$50.67"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 100 × $30 × 1.4 = $4,200.00 across 90 sellable crates → <strong>$46.67</strong>.</li><li>Matching against the five choices gives <strong>(D) $46.67</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 26,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 100 × $30 × 1.4 = $4,200.00 across 90 sellable crates → <strong>$46.67</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 100 analysts at a summit, 54 speak Python, 66 speak SQL, and 43 speak R. Exactly 9 analysts speak all three languages, and 17 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 62.0,
+        "display": "62"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 62</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 100 − 17 = 83.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 163, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 83 = 163 − (Exactly 2) − 2(9) → Exactly 2 = 163 − 18 − 83 = <strong>62</strong>.</li><li>Enter <strong>62</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>62.</strong> At least one language = 100 − 17 = 83. In <i>A</i> + <i>B</i> + <i>C</i> = 163, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 83 = 163 − (Exactly 2) − 2(9) → Exactly 2 = 163 − 18 − 83 = <strong>62</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 250 commuters, 181 use the subway and 157 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
@@ -562,115 +525,83 @@
         },
         {
           "id": "B",
-          "label": "25"
+          "label": "69"
         },
         {
           "id": "C",
-          "label": "26"
+          "label": "88"
         },
         {
           "id": "D",
-          "label": "27"
+          "label": "93"
         },
         {
           "id": "E",
-          "label": "28"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 75 / 3 = 25.</li><li>Greatest integer = <strong>26</strong>.</li><li>Matching against the five choices gives <strong>(C) 26</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 25,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 75 / 3 = 25. Greatest integer = <strong>26</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 11 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 11.0,
-        "display": "11"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 11</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>.</li><li>Enter <strong>11</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 26,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>11.</strong> 3<i>S</i> + 11 = 2(<i>S</i> + 11) → 3<i>S</i> + 11 = 2<i>S</i> + 22 → <i>S</i> = <strong>11</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 26 tickets totaling $377. Student tickets cost $12 and adult tickets cost $17. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "11"
-        },
-        {
-          "id": "B",
-          "label": "13"
-        },
-        {
-          "id": "C",
-          "label": "14"
-        },
-        {
-          "id": "D",
-          "label": "15"
-        },
-        {
-          "id": "E",
-          "label": "17"
+          "label": "157"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377.</li><li>Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(B) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 27,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 26 and 12<i>s</i> + 17<i>a</i> = 377. Substituting <i>s</i> = 26 − <i>a</i> gives 5<i>a</i> = 65 → <i>a</i> = <strong>13</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 30-liter solution is 25% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.175,
-        "fraction": [
-          7,
-          40
-        ],
-        "display": "7/40"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7/40</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 7 L.</li><li>New total = 40 L.</li><li>Fraction = <strong>7/40</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>7/40</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(181, 157) = 157.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 181 + 157 − 250 = 88.</li><li>Thus <i>M</i> − <i>m</i> = 157 − 88 = <strong>69</strong>.</li><li>Matching against the five choices gives <strong>(B) 69</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 28,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>7/40.</strong> Salt = 7 L. New total = 40 L. Fraction = <strong>7/40</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $47 plus $31 per hour. If the total bill was $264, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 7.0,
-        "display": "7"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(264 − 47) / 31 = 217/31 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 29,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>7.</strong> (264 − 47) / 31 = 217/31 = <strong>7 hours</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(181, 157) = 157. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 181 + 157 − 250 = 88. Thus <i>M</i> − <i>m</i> = 157 − 88 = <strong>69</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 60. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $15 per crate. After 5 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 25% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$15.65"
+        },
+        {
+          "id": "B",
+          "label": "$16.07"
+        },
+        {
+          "id": "C",
+          "label": "$18.75"
+        },
+        {
+          "id": "D",
+          "label": "$19.57"
+        },
+        {
+          "id": "E",
+          "label": "$23.57"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $15 × 1.25 = $2,250.00 across 115 sellable crates → <strong>$19.57</strong>.</li><li>Matching against the five choices gives <strong>(D) $19.57</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 29,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 120 × $15 × 1.25 = $2,250.00 across 115 sellable crates → <strong>$19.57</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 165 analysts at a summit, 82 speak Python, 52 speak SQL, and 46 speak R. Exactly 7 analysts speak all three languages, and 7 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 165 − 7 = 158.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 180, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 158 = 180 − (Exactly 2) − 2(7) → Exactly 2 = 180 − 14 − 158 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 30,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 165 − 7 = 158. In <i>A</i> + <i>B</i> + <i>C</i> = 180, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 158 = 180 − (Exactly 2) − 2(7) → Exactly 2 = 180 − 14 − 158 = <strong>8</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 250 commuters, 157 use the subway and 176 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
@@ -678,583 +609,255 @@
         },
         {
           "id": "B",
-          "label": "20"
+          "label": "74"
         },
         {
           "id": "C",
-          "label": "21"
+          "label": "83"
         },
         {
           "id": "D",
-          "label": "22"
+          "label": "93"
         },
         {
           "id": "E",
-          "label": "23"
+          "label": "157"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "C"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 60 / 3 = 20.</li><li>Greatest integer = <strong>21</strong>.</li><li>Matching against the five choices gives <strong>(C) 21</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 30,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 60 / 3 = 20. Greatest integer = <strong>21</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 6 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 6.0,
-        "display": "6"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(157, 176) = 157.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 157 + 176 − 250 = 83.</li><li>Thus <i>M</i> − <i>m</i> = 157 − 83 = <strong>74</strong>.</li><li>Matching against the five choices gives <strong>(B) 74</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 31,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(157, 176) = 157. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 157 + 176 − 250 = 83. Thus <i>M</i> − <i>m</i> = 157 − 83 = <strong>74</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>A theater sold 16 tickets totaling $240. Student tickets cost $11 and adult tickets cost $19. How many adult tickets were sold?</p>",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $12 per crate. After 12 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 25% total profit?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "6"
+          "label": "$13.17"
         },
         {
           "id": "B",
-          "label": "8"
+          "label": "$13.33"
         },
         {
           "id": "C",
-          "label": "9"
+          "label": "$15.00"
         },
         {
           "id": "D",
-          "label": "10"
+          "label": "$16.67"
         },
         {
           "id": "E",
-          "label": "12"
+          "label": "$20.67"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "B"
+        "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240.</li><li>Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(B) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $12 × 1.25 = $1,800.00 across 108 sellable crates → <strong>$16.67</strong>.</li><li>Matching against the five choices gives <strong>(D) $16.67</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 32,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 16 and 11<i>s</i> + 19<i>a</i> = 240. Substituting <i>s</i> = 16 − <i>a</i> gives 8<i>a</i> = 64 → <i>a</i> = <strong>8</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 120 × $12 × 1.25 = $1,800.00 across 108 sellable crates → <strong>$16.67</strong>."
     },
     {
-      "type": "fraction",
-      "promptHtml": "<p>A 20-liter solution is 10% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
+      "type": "numeric",
+      "promptHtml": "<p>Of 148 analysts at a summit, 58 speak Python, 59 speak SQL, and 53 speak R. Exactly 11 analysts speak all three languages, and 8 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 0.044444444444444446,
-        "fraction": [
-          2,
-          45
-        ],
-        "display": "2/45"
+        "value": 8.0,
+        "display": "8"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 2/45</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 2 L.</li><li>New total = 45 L.</li><li>Fraction = <strong>2/45</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 148 − 8 = 140.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 170, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 140 = 170 − (Exactly 2) − 2(11) → Exactly 2 = 170 − 22 − 140 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 33,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/45.</strong> Salt = 2 L. New total = 45 L. Fraction = <strong>2/45</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $35 plus $17 per hour. If the total bill was $154, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 7.0,
-        "display": "7"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(154 − 35) / 17 = 119/17 = <strong>7 hours</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 34,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>7.</strong> (154 − 35) / 17 = 119/17 = <strong>7 hours</strong>."
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 148 − 8 = 140. In <i>A</i> + <i>B</i> + <i>C</i> = 170, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 140 = 170 − (Exactly 2) − 2(11) → Exactly 2 = 170 − 22 − 140 = <strong>8</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 33. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>In a survey of 250 commuters, 189 use the subway and 184 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "10"
-        },
-        {
-          "id": "B",
-          "label": "11"
-        },
-        {
-          "id": "C",
-          "label": "12"
-        },
-        {
-          "id": "D",
-          "label": "13"
-        },
-        {
-          "id": "E",
-          "label": "14"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 33 / 3 = 11.</li><li>Greatest integer = <strong>12</strong>.</li><li>Matching against the five choices gives <strong>(C) 12</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 35,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 33 / 3 = 11. Greatest integer = <strong>12</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 10.0,
-        "display": "10"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 36,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 24 tickets totaling $350. Student tickets cost $10 and adult tickets cost $20. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "9"
-        },
-        {
-          "id": "B",
-          "label": "11"
-        },
-        {
-          "id": "C",
-          "label": "12"
-        },
-        {
-          "id": "D",
-          "label": "13"
-        },
-        {
-          "id": "E",
-          "label": "15"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "B"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350.</li><li>Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>.</li><li>Matching against the five choices gives <strong>(B) 11</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 37,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 24 and 10<i>s</i> + 20<i>a</i> = 350. Substituting <i>s</i> = 24 − <i>a</i> gives 10<i>a</i> = 110 → <i>a</i> = <strong>11</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 40-liter solution is 30% salt. If 10 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.24,
-        "fraction": [
-          6,
-          25
-        ],
-        "display": "6/25"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6/25</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 50 L.</li><li>Fraction = <strong>6/25</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>6/25</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 38,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>6/25.</strong> Salt = 12 L. New total = 50 L. Fraction = <strong>6/25</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $51 plus $30 per hour. If the total bill was $171, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 4.0,
-        "display": "4"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(171 − 51) / 30 = 120/30 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 39,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>4.</strong> (171 − 51) / 30 = 120/30 = <strong>4 hours</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 87. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "28"
-        },
-        {
-          "id": "B",
-          "label": "29"
-        },
-        {
-          "id": "C",
-          "label": "30"
-        },
-        {
-          "id": "D",
-          "label": "31"
-        },
-        {
-          "id": "E",
-          "label": "32"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 87 / 3 = 29.</li><li>Greatest integer = <strong>30</strong>.</li><li>Matching against the five choices gives <strong>(C) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 40,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 87 / 3 = 29. Greatest integer = <strong>30</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 8 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 8.0,
-        "display": "8"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 41,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>8.</strong> 3<i>S</i> + 8 = 2(<i>S</i> + 8) → 3<i>S</i> + 8 = 2<i>S</i> + 16 → <i>S</i> = <strong>8</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 22 tickets totaling $326. Student tickets cost $8 and adult tickets cost $23. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "8"
-        },
-        {
-          "id": "B",
-          "label": "10"
-        },
-        {
-          "id": "C",
-          "label": "11"
-        },
-        {
-          "id": "D",
-          "label": "12"
-        },
-        {
-          "id": "E",
-          "label": "14"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "B"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326.</li><li>Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>.</li><li>Matching against the five choices gives <strong>(B) 10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 42,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 22 and 8<i>s</i> + 23<i>a</i> = 326. Substituting <i>s</i> = 22 − <i>a</i> gives 15<i>a</i> = 150 → <i>a</i> = <strong>10</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 50-liter solution is 20% salt. If 25 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.13333333333333333,
-        "fraction": [
-          2,
-          15
-        ],
-        "display": "2/15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 2/15</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 10 L.</li><li>New total = 75 L.</li><li>Fraction = <strong>2/15</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>2/15</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 43,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>2/15.</strong> Salt = 10 L. New total = 75 L. Fraction = <strong>2/15</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $39 plus $14 per hour. If the total bill was $151, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 8.0,
-        "display": "8"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(151 − 39) / 14 = 112/14 = <strong>8 hours</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 44,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>8.</strong> (151 − 39) / 14 = 112/14 = <strong>8 hours</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 78. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "25"
-        },
-        {
-          "id": "B",
-          "label": "26"
-        },
-        {
-          "id": "C",
-          "label": "27"
-        },
-        {
-          "id": "D",
-          "label": "28"
-        },
-        {
-          "id": "E",
-          "label": "29"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 78 / 3 = 26.</li><li>Greatest integer = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(C) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 45,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 78 / 3 = 26. Greatest integer = <strong>27</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 10 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 10.0,
-        "display": "10"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 10</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>.</li><li>Enter <strong>10</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 46,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>10.</strong> 3<i>S</i> + 10 = 2(<i>S</i> + 10) → 3<i>S</i> + 10 = 2<i>S</i> + 20 → <i>S</i> = <strong>10</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 24 tickets totaling $442. Student tickets cost $12 and adult tickets cost $23. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "10"
-        },
-        {
-          "id": "B",
-          "label": "12"
-        },
-        {
-          "id": "C",
-          "label": "14"
-        },
-        {
-          "id": "D",
-          "label": "16"
-        },
-        {
-          "id": "E",
-          "label": "18"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442.</li><li>Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>.</li><li>Matching against the five choices gives <strong>(C) 14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 47,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>s</i> + <i>a</i> = 24 and 12<i>s</i> + 23<i>a</i> = 442. Substituting <i>s</i> = 24 − <i>a</i> gives 11<i>a</i> = 154 → <i>a</i> = <strong>14</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 50-liter solution is 10% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.07142857142857142,
-        "fraction": [
-          1,
-          14
-        ],
-        "display": "1/14"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/14</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 5 L.</li><li>New total = 70 L.</li><li>Fraction = <strong>1/14</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 48,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>1/14.</strong> Salt = 5 L. New total = 70 L. Fraction = <strong>1/14</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $66 plus $23 per hour. If the total bill was $135, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 3.0,
-        "display": "3"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(135 − 66) / 23 = 69/23 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 49,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>3.</strong> (135 − 66) / 23 = 69/23 = <strong>3 hours</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 84. What is the greatest of the three integers?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "27"
-        },
-        {
-          "id": "B",
-          "label": "28"
-        },
-        {
-          "id": "C",
-          "label": "29"
-        },
-        {
-          "id": "D",
-          "label": "30"
-        },
-        {
-          "id": "E",
-          "label": "31"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 84 / 3 = 28.</li><li>Greatest integer = <strong>29</strong>.</li><li>Matching against the five choices gives <strong>(C) 29</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 50,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 84 / 3 = 28. Greatest integer = <strong>29</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 7 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 7.0,
-        "display": "7"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 7</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>.</li><li>Enter <strong>7</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 51,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>7.</strong> 3<i>S</i> + 7 = 2(<i>S</i> + 7) → 3<i>S</i> + 7 = 2<i>S</i> + 14 → <i>S</i> = <strong>7</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>A theater sold 12 tickets totaling $194. Student tickets cost $12 and adult tickets cost $22. How many adult tickets were sold?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "3"
-        },
-        {
-          "id": "B",
           "label": "5"
         },
         {
+          "id": "B",
+          "label": "61"
+        },
+        {
           "id": "C",
-          "label": "6"
+          "label": "66"
         },
         {
           "id": "D",
-          "label": "7"
+          "label": "123"
         },
         {
           "id": "E",
-          "label": "9"
+          "label": "184"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194.</li><li>Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>.</li><li>Matching against the five choices gives <strong>(B) 5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 52,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(189, 184) = 184.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 189 + 184 − 250 = 123.</li><li>Thus <i>M</i> − <i>m</i> = 184 − 123 = <strong>61</strong>.</li><li>Matching against the five choices gives <strong>(B) 61</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 34,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 12 and 12<i>s</i> + 22<i>a</i> = 194. Substituting <i>s</i> = 12 − <i>a</i> gives 10<i>a</i> = 50 → <i>a</i> = <strong>5</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 10-liter solution is 30% salt. If 20 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.1,
-        "fraction": [
-          1,
-          10
-        ],
-        "display": "1/10"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 1/10</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 3 L.</li><li>New total = 30 L.</li><li>Fraction = <strong>1/10</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>1/10</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 53,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>1/10.</strong> Salt = 3 L. New total = 30 L. Fraction = <strong>1/10</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $68 plus $26 per hour. If the total bill was $172, how many hours did the job take?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 4.0,
-        "display": "4"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(172 − 68) / 26 = 104/26 = <strong>4 hours</strong>.</li><li>Enter <strong>4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 54,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>4.</strong> (172 − 68) / 26 = 104/26 = <strong>4 hours</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(189, 184) = 184. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 189 + 184 − 250 = 123. Thus <i>M</i> − <i>m</i> = 184 − 123 = <strong>61</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 108. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>A vendor buys 80 crates of berries at $20 per crate. After 10 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 20% total profit?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "35"
+          "label": "$22.86"
+        },
+        {
+          "id": "B",
+          "label": "$23.93"
+        },
+        {
+          "id": "C",
+          "label": "$24.00"
+        },
+        {
+          "id": "D",
+          "label": "$27.43"
+        },
+        {
+          "id": "E",
+          "label": "$31.43"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 80 × $20 × 1.2 = $1,920.00 across 70 sellable crates → <strong>$27.43</strong>.</li><li>Matching against the five choices gives <strong>(D) $27.43</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 80 × $20 × 1.2 = $1,920.00 across 70 sellable crates → <strong>$27.43</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 121 analysts at a summit, 45 speak Python, 56 speak SQL, and 41 speak R. Exactly 5 analysts speak all three languages, and 6 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 17.0,
+        "display": "17"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 121 − 6 = 115.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 142, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 115 = 142 − (Exactly 2) − 2(5) → Exactly 2 = 142 − 10 − 115 = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>17.</strong> At least one language = 121 − 6 = 115. In <i>A</i> + <i>B</i> + <i>C</i> = 142, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 115 = 142 − (Exactly 2) − 2(5) → Exactly 2 = 142 − 10 − 115 = <strong>17</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 200 commuters, 149 use the subway and 110 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "39"
+        },
+        {
+          "id": "B",
+          "label": "51"
+        },
+        {
+          "id": "C",
+          "label": "59"
+        },
+        {
+          "id": "D",
+          "label": "90"
+        },
+        {
+          "id": "E",
+          "label": "110"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(149, 110) = 110.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 149 + 110 − 200 = 59.</li><li>Thus <i>M</i> − <i>m</i> = 110 − 59 = <strong>51</strong>.</li><li>Matching against the five choices gives <strong>(B) 51</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(149, 110) = 110. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 149 + 110 − 200 = 59. Thus <i>M</i> − <i>m</i> = 110 − 59 = <strong>51</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $20 per crate. After 8 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 50% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$21.43"
+        },
+        {
+          "id": "B",
+          "label": "$28.64"
+        },
+        {
+          "id": "C",
+          "label": "$30.00"
+        },
+        {
+          "id": "D",
+          "label": "$32.14"
+        },
+        {
+          "id": "E",
+          "label": "$36.14"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $20 × 1.5 = $3,600.00 across 112 sellable crates → <strong>$32.14</strong>.</li><li>Matching against the five choices gives <strong>(D) $32.14</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 38,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 120 × $20 × 1.5 = $3,600.00 across 112 sellable crates → <strong>$32.14</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 114 analysts at a summit, 49 speak Python, 51 speak SQL, and 63 speak R. Exactly 10 analysts speak all three languages, and 16 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 45.0,
+        "display": "45"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 114 − 16 = 98.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 163, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 98 = 163 − (Exactly 2) − 2(10) → Exactly 2 = 163 − 20 − 98 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 39,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>45.</strong> At least one language = 114 − 16 = 98. In <i>A</i> + <i>B</i> + <i>C</i> = 163, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 98 = 163 − (Exactly 2) − 2(10) → Exactly 2 = 163 − 20 − 98 = <strong>45</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 120 commuters, 98 use the subway and 62 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "22"
         },
         {
           "id": "B",
@@ -1262,142 +865,495 @@
         },
         {
           "id": "C",
-          "label": "37"
+          "label": "40"
         },
         {
           "id": "D",
-          "label": "38"
+          "label": "58"
         },
         {
           "id": "E",
-          "label": "39"
+          "label": "62"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "C"
+        "choice": "A"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 108 / 3 = 36.</li><li>Greatest integer = <strong>37</strong>.</li><li>Matching against the five choices gives <strong>(C) 37</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 55,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(98, 62) = 62.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 98 + 62 − 120 = 40.</li><li>Thus <i>M</i> − <i>m</i> = 62 − 40 = <strong>22</strong>.</li><li>Matching against the five choices gives <strong>(A) 22</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 40,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 108 / 3 = 36. Greatest integer = <strong>37</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Elena is currently 3 times as old as Sam. In 6 years, Elena will be twice as old as Sam. How old is Sam right now?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 6.0,
-        "display": "6"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 56,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>6.</strong> 3<i>S</i> + 6 = 2(<i>S</i> + 6) → 3<i>S</i> + 6 = 2<i>S</i> + 12 → <i>S</i> = <strong>6</strong>."
+      "rawExplanationHtml": "<strong>(A).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(98, 62) = 62. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 98 + 62 − 120 = 40. Thus <i>M</i> − <i>m</i> = 62 − 40 = <strong>22</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>A theater sold 20 tickets totaling $208. Student tickets cost $8 and adult tickets cost $16. How many adult tickets were sold?</p>",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $25 per crate. After 15 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 50% total profit?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "4"
+          "label": "$28.57"
         },
         {
           "id": "B",
-          "label": "6"
+          "label": "$37.50"
         },
         {
           "id": "C",
-          "label": "8"
+          "label": "$39.36"
         },
         {
           "id": "D",
-          "label": "10"
+          "label": "$42.86"
         },
         {
           "id": "E",
-          "label": "14"
+          "label": "$46.86"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $25 × 1.5 = $4,500.00 across 105 sellable crates → <strong>$42.86</strong>.</li><li>Matching against the five choices gives <strong>(D) $42.86</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 41,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 120 × $25 × 1.5 = $4,500.00 across 105 sellable crates → <strong>$42.86</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 115 analysts at a summit, 60 speak Python, 48 speak SQL, and 45 speak R. Exactly 7 analysts speak all three languages, and 7 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 31.0,
+        "display": "31"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 31</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 115 − 7 = 108.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 153, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 108 = 153 − (Exactly 2) − 2(7) → Exactly 2 = 153 − 14 − 108 = <strong>31</strong>.</li><li>Enter <strong>31</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>31.</strong> At least one language = 115 − 7 = 108. In <i>A</i> + <i>B</i> + <i>C</i> = 153, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 108 = 153 − (Exactly 2) − 2(7) → Exactly 2 = 153 − 14 − 108 = <strong>31</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 120 commuters, 74 use the subway and 86 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "12"
+        },
+        {
+          "id": "B",
+          "label": "34"
+        },
+        {
+          "id": "C",
+          "label": "40"
+        },
+        {
+          "id": "D",
+          "label": "46"
+        },
+        {
+          "id": "E",
+          "label": "74"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208.</li><li>Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>.</li><li>Matching against the five choices gives <strong>(B) 6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 57,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(74, 86) = 74.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 74 + 86 − 120 = 40.</li><li>Thus <i>M</i> − <i>m</i> = 74 − 40 = <strong>34</strong>.</li><li>Matching against the five choices gives <strong>(B) 34</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 43,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>s</i> + <i>a</i> = 20 and 8<i>s</i> + 16<i>a</i> = 208. Substituting <i>s</i> = 20 − <i>a</i> gives 8<i>a</i> = 48 → <i>a</i> = <strong>6</strong>."
-    },
-    {
-      "type": "fraction",
-      "promptHtml": "<p>A 40-liter solution is 30% salt. If 15 liters of pure water are added, what fraction of the new solution is salt? <em>Enter as a fraction.</em></p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 0.21818181818181817,
-        "fraction": [
-          12,
-          55
-        ],
-        "display": "12/55"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 12/55</span></div><ol class=\"exp-steps\"><li>Translate the problem into a clear <strong>Part / Whole</strong> or algebraic fraction setup.</li><li>Salt = 12 L.</li><li>New total = 55 L.</li><li>Fraction = <strong>12/55</strong>.</li><li>Note that on the GRE, equivalent fractions (such as unreduced forms) are accepted, though simplifying gives <strong>12/55</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Read the question stem carefully to make sure your denominator is the right reference total.</div></div>",
-      "number": 58,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>12/55.</strong> Salt = 12 L. New total = 55 L. Fraction = <strong>12/55</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(74, 86) = 74. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 74 + 86 − 120 = 40. Thus <i>M</i> − <i>m</i> = 74 − 40 = <strong>34</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A repair technician charges a flat fee of $55 plus $33 per hour. If the total bill was $154, how many hours did the job take?</p>",
+      "promptHtml": "<p>A wholesaler buys 80 ceramic vases at $18 each. During shipping, 20 vases break and cannot be sold. At what price (in dollars) must each remaining vase be sold to earn an overall profit of 25% on the total outlay?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 3.0,
-        "display": "3"
+        "value": 30.0,
+        "display": "30"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>(154 − 55) / 33 = 99/33 = <strong>3 hours</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 59,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 30</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total cost = 80 × $18 = $1,440.</li><li>Target revenue (+25%) = $1,800.</li><li>Spread across the 60 intact vases: $1,800 / 60 = <strong>$30</strong> per vase.</li><li>Enter <strong>30</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 44,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>3.</strong> (154 − 55) / 33 = 99/33 = <strong>3 hours</strong>."
+      "rawExplanationHtml": "<strong>30.</strong> Total cost = 80 × $18 = $1,440. Target revenue (+25%) = $1,800. Spread across the 60 intact vases: $1,800 / 60 = <strong>$30</strong> per vase."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 110 analysts at a summit, 42 speak Python, 63 speak SQL, and 60 speak R. Exactly 12 analysts speak all three languages, and 6 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 37.0,
+        "display": "37"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 37</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 110 − 6 = 104.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 165, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 104 = 165 − (Exactly 2) − 2(12) → Exactly 2 = 165 − 24 − 104 = <strong>37</strong>.</li><li>Enter <strong>37</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 45,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>37.</strong> At least one language = 110 − 6 = 104. In <i>A</i> + <i>B</i> + <i>C</i> = 165, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 104 = 165 − (Exactly 2) − 2(12) → Exactly 2 = 165 − 24 − 104 = <strong>37</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>The sum of three consecutive integers is 36. What is the greatest of the three integers?</p>",
+      "promptHtml": "<p>In a survey of 200 commuters, 130 use the subway and 142 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "11"
-        },
-        {
-          "id": "B",
           "label": "12"
         },
         {
+          "id": "B",
+          "label": "58"
+        },
+        {
           "id": "C",
-          "label": "13"
+          "label": "70"
         },
         {
           "id": "D",
-          "label": "14"
+          "label": "72"
         },
         {
           "id": "E",
-          "label": "15"
+          "label": "130"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(130, 142) = 130.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 130 + 142 − 200 = 72.</li><li>Thus <i>M</i> − <i>m</i> = 130 − 72 = <strong>58</strong>.</li><li>Matching against the five choices gives <strong>(B) 58</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(130, 142) = 130. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 130 + 142 − 200 = 72. Thus <i>M</i> − <i>m</i> = 130 − 72 = <strong>58</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A wholesaler buys 60 ceramic vases at $30 each. During shipping, 20 vases break and cannot be sold. At what price (in dollars) must each remaining vase be sold to earn an overall profit of 40% on the total outlay?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 63.0,
+        "display": "63"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 63</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total cost = 60 × $30 = $1,800.</li><li>Target revenue (+40%) = $2,520.</li><li>Spread across the 40 intact vases: $2,520 / 40 = <strong>$63</strong> per vase.</li><li>Enter <strong>63</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>63.</strong> Total cost = 60 × $30 = $1,800. Target revenue (+40%) = $2,520. Spread across the 40 intact vases: $2,520 / 40 = <strong>$63</strong> per vase."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 132 analysts at a summit, 58 speak Python, 50 speak SQL, and 44 speak R. Exactly 8 analysts speak all three languages, and 17 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 21.0,
+        "display": "21"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 132 − 17 = 115.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 152, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 115 = 152 − (Exactly 2) − 2(8) → Exactly 2 = 152 − 16 − 115 = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>21.</strong> At least one language = 132 − 17 = 115. In <i>A</i> + <i>B</i> + <i>C</i> = 152, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 115 = 152 − (Exactly 2) − 2(8) → Exactly 2 = 152 − 16 − 115 = <strong>21</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 250 commuters, 163 use the subway and 187 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "24"
+        },
+        {
+          "id": "B",
+          "label": "63"
+        },
+        {
+          "id": "C",
+          "label": "87"
+        },
+        {
+          "id": "D",
+          "label": "100"
+        },
+        {
+          "id": "E",
+          "label": "163"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "B"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(163, 187) = 163.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 163 + 187 − 250 = 100.</li><li>Thus <i>M</i> − <i>m</i> = 163 − 100 = <strong>63</strong>.</li><li>Matching against the five choices gives <strong>(B) 63</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(163, 187) = 163. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 163 + 187 − 250 = 100. Thus <i>M</i> − <i>m</i> = 163 − 100 = <strong>63</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A vendor buys 60 crates of berries at $18 per crate. After 15 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 35% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$24.00"
+        },
+        {
+          "id": "B",
+          "label": "$24.30"
+        },
+        {
+          "id": "C",
+          "label": "$28.90"
+        },
+        {
+          "id": "D",
+          "label": "$32.40"
+        },
+        {
+          "id": "E",
+          "label": "$36.40"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 60 × $18 × 1.35 = $1,458.00 across 45 sellable crates → <strong>$32.40</strong>.</li><li>Matching against the five choices gives <strong>(D) $32.40</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 60 × $18 × 1.35 = $1,458.00 across 45 sellable crates → <strong>$32.40</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 152 analysts at a summit, 43 speak Python, 58 speak SQL, and 63 speak R. Exactly 7 analysts speak all three languages, and 8 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 6.0,
+        "display": "6"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 152 − 8 = 144.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 164, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 144 = 164 − (Exactly 2) − 2(7) → Exactly 2 = 164 − 14 − 144 = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>6.</strong> At least one language = 152 − 8 = 144. In <i>A</i> + <i>B</i> + <i>C</i> = 164, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 144 = 164 − (Exactly 2) − 2(7) → Exactly 2 = 164 − 14 − 144 = <strong>6</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 100 commuters, 65 use the subway and 65 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "0"
+        },
+        {
+          "id": "B",
+          "label": "30"
+        },
+        {
+          "id": "C",
+          "label": "35"
+        },
+        {
+          "id": "D",
+          "label": "36"
+        },
+        {
+          "id": "E",
+          "label": "65"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Middle integer = 36 / 3 = 12.</li><li>Greatest integer = <strong>13</strong>.</li><li>Matching against the five choices gives <strong>(C) 13</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(65, 65) = 65.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 65 + 65 − 100 = 30.</li><li>Thus <i>M</i> − <i>m</i> = 65 − 30 = <strong>35</strong>.</li><li>Matching against the five choices gives <strong>(C) 35</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(65, 65) = 65. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 65 + 65 − 100 = 30. Thus <i>M</i> − <i>m</i> = 65 − 30 = <strong>35</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A wholesaler buys 60 ceramic vases at $12 each. During shipping, 20 vases break and cannot be sold. At what price (in dollars) must each remaining vase be sold to earn an overall profit of 50% on the total outlay?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 27.0,
+        "display": "27"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 27</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total cost = 60 × $12 = $720.</li><li>Target revenue (+50%) = $1,080.</li><li>Spread across the 40 intact vases: $1,080 / 40 = <strong>$27</strong> per vase.</li><li>Enter <strong>27</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>27.</strong> Total cost = 60 × $12 = $720. Target revenue (+50%) = $1,080. Spread across the 40 intact vases: $1,080 / 40 = <strong>$27</strong> per vase."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 175 analysts at a summit, 67 speak Python, 66 speak SQL, and 58 speak R. Exactly 12 analysts speak all three languages, and 16 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 175 − 16 = 159.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 191, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 159 = 191 − (Exactly 2) − 2(12) → Exactly 2 = 191 − 24 − 159 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 175 − 16 = 159. In <i>A</i> + <i>B</i> + <i>C</i> = 191, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 159 = 191 − (Exactly 2) − 2(12) → Exactly 2 = 191 − 24 − 159 = <strong>8</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 150 commuters, 85 use the subway and 99 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "14"
+        },
+        {
+          "id": "B",
+          "label": "34"
+        },
+        {
+          "id": "C",
+          "label": "51"
+        },
+        {
+          "id": "D",
+          "label": "65"
+        },
+        {
+          "id": "E",
+          "label": "85"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(85, 99) = 85.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 85 + 99 − 150 = 34.</li><li>Thus <i>M</i> − <i>m</i> = 85 − 34 = <strong>51</strong>.</li><li>Matching against the five choices gives <strong>(C) 51</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 55,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(85, 99) = 85. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 85 + 99 − 150 = 34. Thus <i>M</i> − <i>m</i> = 85 − 34 = <strong>51</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A vendor buys 120 crates of berries at $20 per crate. After 10 crates spoil, at what price per remaining crate must the vendor sell the rest to achieve a 35% total profit?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "$21.82"
+        },
+        {
+          "id": "B",
+          "label": "$25.95"
+        },
+        {
+          "id": "C",
+          "label": "$27.00"
+        },
+        {
+          "id": "D",
+          "label": "$29.45"
+        },
+        {
+          "id": "E",
+          "label": "$33.45"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "D"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Target revenue = 120 × $20 × 1.35 = $3,240.00 across 110 sellable crates → <strong>$29.45</strong>.</li><li>Matching against the five choices gives <strong>(D) $29.45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 56,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(D).</strong> Target revenue = 120 × $20 × 1.35 = $3,240.00 across 110 sellable crates → <strong>$29.45</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 164 analysts at a summit, 88 speak Python, 51 speak SQL, and 41 speak R. Exactly 9 analysts speak all three languages, and 10 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 164 − 10 = 154.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 180, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 154 = 180 − (Exactly 2) − 2(9) → Exactly 2 = 180 − 18 − 154 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 57,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 164 − 10 = 154. In <i>A</i> + <i>B</i> + <i>C</i> = 180, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 154 = 180 − (Exactly 2) − 2(9) → Exactly 2 = 180 − 18 − 154 = <strong>8</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>In a survey of 150 commuters, 120 use the subway and 84 use commuter buses. If <i>M</i> is the maximum possible number of commuters who use both and <i>m</i> is the minimum possible number who use both, what is <code><i>M</i> − <i>m</i></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "30"
+        },
+        {
+          "id": "B",
+          "label": "36"
+        },
+        {
+          "id": "C",
+          "label": "54"
+        },
+        {
+          "id": "D",
+          "label": "66"
+        },
+        {
+          "id": "E",
+          "label": "84"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(120, 84) = 84.</li><li>Minimum overlap occurs when Nobody uses neither: <i>m</i> = 120 + 84 − 150 = 54.</li><li>Thus <i>M</i> − <i>m</i> = 84 − 54 = <strong>30</strong>.</li><li>Matching against the five choices gives <strong>(A) 30</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Maximum overlap occurs when the smaller group lies completely inside the larger: <i>M</i> = min(120, 84) = 84. Minimum overlap occurs when Nobody uses neither: <i>m</i> = 120 + 84 − 150 = 54. Thus <i>M</i> − <i>m</i> = 84 − 54 = <strong>30</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>A wholesaler buys 80 ceramic vases at $20 each. During shipping, 10 vases break and cannot be sold. At what price (in dollars) must each remaining vase be sold to earn an overall profit of 40% on the total outlay?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 32.0,
+        "display": "32"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 32</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Total cost = 80 × $20 = $1,600.</li><li>Target revenue (+40%) = $2,240.</li><li>Spread across the 70 intact vases: $2,240 / 70 = <strong>$32</strong> per vase.</li><li>Enter <strong>32</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>32.</strong> Total cost = 80 × $20 = $1,600. Target revenue (+40%) = $2,240. Spread across the 70 intact vases: $2,240 / 70 = <strong>$32</strong> per vase."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>Of 171 analysts at a summit, 77 speak Python, 65 speak SQL, and 45 speak R. Exactly 12 analysts speak all three languages, and 16 speak none of the three. How many analysts speak <strong>exactly two</strong> of the three languages?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 8.0,
+        "display": "8"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Word Problems & Translation</span><span class=\"exp-ans-pill\">Answer: 8</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>At least one language = 171 − 16 = 155.</li><li>In <i>A</i> + <i>B</i> + <i>C</i> = 187, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 155 = 187 − (Exactly 2) − 2(12) → Exactly 2 = 187 − 24 − 155 = <strong>8</strong>.</li><li>Enter <strong>8</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 60,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> Middle integer = 36 / 3 = 12. Greatest integer = <strong>13</strong>."
+      "rawExplanationHtml": "<strong>8.</strong> At least one language = 171 − 16 = 155. In <i>A</i> + <i>B</i> + <i>C</i> = 187, people in exactly 2 sets are double-counted (+1 extra) and people in all 3 sets are triple-counted (+2 extra): 155 = 187 − (Exactly 2) − 2(12) → Exactly 2 = 187 − 24 − 155 = <strong>8</strong>."
     }
   ]
 }

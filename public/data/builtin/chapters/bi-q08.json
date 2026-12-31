@@ -1,1355 +1,1288 @@
 {
   "id": "bi-q08",
   "numberLabel": "Quant 8",
-  "title": "Functions, Formulas & Sequences",
+  "title": "Functions, Operators & Periodic Sequences",
   "category": "Quant",
   "questionCount": 60,
   "matchedAnswerCount": 60,
   "contexts": {},
   "questions": [
     {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 5<i>x</i> + 1</code>, what is <code><i>f</i>(1)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": -2.0,
-        "display": "-2"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>.</li><li>Enter <strong>-2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 1,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>-2.</strong> Substitute <i>x</i> = 1: 2(1) − 5(1) + 1 = <strong>-2</strong>."
-    },
-    {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 10 and each subsequent term increases by 3. What is the 18th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 6</code>, <code><i>a</i><sub>2</sub> = 3</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>125</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "58"
+          "label": "-6"
         },
         {
           "id": "B",
-          "label": "61"
+          "label": "-3"
         },
         {
           "id": "C",
-          "label": "62"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "64"
+          "label": "6"
         },
         {
           "id": "E",
-          "label": "180"
+          "label": "9"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>.</li><li>Matching against the five choices gives <strong>(B) 61</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 6, 3, -3, -6, -3, 3, 6, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 125 ≡ 5 (mod 6), <i>a</i><sub>125</sub> = <i>a</i><sub>5</sub> = <strong>-3</strong>.</li><li>Matching against the five choices gives <strong>(B) -3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 1,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(B).</strong> Write out the first 7 terms to spot the hidden period: 6, 3, -3, -6, -3, 3, 6, … The sequence repeats every <strong>6 terms</strong>! Since 125 ≡ 5 (mod 6), <i>a</i><sub>125</sub> = <i>a</i><sub>5</sub> = <strong>-3</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 1<i>n</i></code> for all positive integers <i>n</i>. What is the 13th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 126.0,
+        "display": "126"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 126</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 13] − [5(12<sup>2</sup>) + 12] = 858 − 732 = <strong>126</strong>.</li><li>Enter <strong>126</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 2,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>18</sub> = 10 + (18 − 1)(3) = 10 + 51 = <strong>61</strong>."
+      "rawExplanationHtml": "<strong>126.</strong> Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 13] − [5(12<sup>2</sup>) + 12] = 858 − 732 = <strong>126</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 4</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 5) = <i>x</i><sup>2</sup> + 0<i>x</i> + 6</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-11)</code>?</p>",
       "answer": {
         "kind": "numeric",
-        "value": -28.0,
-        "display": "-28"
+        "value": 15.0,
+        "display": "15"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -28</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 0, -4, -12, -28.</li><li>So <i>a</i><sub>5</sub> = <strong>-28</strong>.</li><li>Enter <strong>-28</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 5 = -11 → 2<i>x</i> = -6 → <i>x</i> = -3.</li><li>Substitute <i>x</i> = -3 into the right side: 1(-3<sup>2</sup>) + (0)(-3) + 6 = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 3,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>-28.</strong> Terms: 2, 0, -4, -12, -28. So <i>a</i><sub>5</sub> = <strong>-28</strong>."
+      "rawExplanationHtml": "<strong>15.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 5 = -11 → 2<i>x</i> = -6 → <i>x</i> = -3. Substitute <i>x</i> = -3 into the right side: 1(-3<sup>2</sup>) + (0)(-3) + 6 = <strong>15</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(6))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 2</code>, <code><i>a</i><sub>2</sub> = 11</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>138</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "21"
+          "label": "-11"
         },
         {
           "id": "B",
-          "label": "23"
+          "label": "-9"
         },
         {
           "id": "C",
-          "label": "72"
+          "label": "2"
         },
         {
           "id": "D",
-          "label": "98"
+          "label": "9"
         },
         {
           "id": "E",
-          "label": "103"
+          "label": "11"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "D"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(6) = 3(6) + 3 = 21.</li><li>Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>.</li><li>Matching against the five choices gives <strong>(D) 98</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 2, 11, 9, -2, -11, -9, 2, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>-9</strong>.</li><li>Matching against the five choices gives <strong>(B) -9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 4,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 3 = 21. Then <i>f</i>(21) = 5(21) − 7 = <strong>98</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Write out the first 7 terms to spot the hidden period: 2, 11, 9, -2, -11, -9, 2, … The sequence repeats every <strong>6 terms</strong>! Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>-9</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>9 ★ 5</code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> − 4<i>n</i></code> for all positive integers <i>n</i>. What is the 11th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 71.0,
-        "display": "71"
+        "value": 101.0,
+        "display": "101"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 71</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>.</li><li>Enter <strong>71</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 101</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>11</sub> = <i>S</i><sub>11</sub> − <i>S</i><sub>10</sub> = [5(11<sup>2</sup>) − 44] − [5(10<sup>2</sup>) − 40] = 561 − 460 = <strong>101</strong>.</li><li>Enter <strong>101</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 5,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>71.</strong> 9<sup>2</sup> − 2(5) = 81 − 10 = <strong>71</strong>."
+      "rawExplanationHtml": "<strong>101.</strong> Use the identity <i>a</i><sub>11</sub> = <i>S</i><sub>11</sub> − <i>S</i><sub>10</sub> = [5(11<sup>2</sup>) − 44] − [5(10<sup>2</sup>) − 40] = 561 − 460 = <strong>101</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 1<i>x</i> + 6</code>, what is <code><i>f</i>(3)</code>?</p>",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 2) = 3<i>x</i><sup>2</sup> + 3<i>x</i> + 8</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(14)</code>?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 21.0,
-        "display": "21"
+        "value": 68.0,
+        "display": "68"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 21</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>.</li><li>Enter <strong>21</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 68</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 2 = 14 → 4<i>x</i> = 16 → <i>x</i> = 4.</li><li>Substitute <i>x</i> = 4 into the right side: 3(4<sup>2</sup>) + (3)(4) + 8 = <strong>68</strong>.</li><li>Enter <strong>68</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 6,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>21.</strong> Substitute <i>x</i> = 3: 2(9) − 1(3) + 6 = <strong>21</strong>."
+      "rawExplanationHtml": "<strong>68.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 2 = 14 → 4<i>x</i> = 16 → <i>x</i> = 4. Substitute <i>x</i> = 4 into the right side: 3(4<sup>2</sup>) + (3)(4) + 8 = <strong>68</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 8. What is the 9th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 2</code>, <code><i>a</i><sub>2</sub> = 5</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>90</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "27"
+          "label": "-5"
         },
         {
           "id": "B",
-          "label": "59"
+          "label": "-3"
         },
         {
           "id": "C",
-          "label": "67"
+          "label": "2"
         },
         {
           "id": "D",
-          "label": "68"
+          "label": "3"
         },
         {
           "id": "E",
-          "label": "75"
+          "label": "5"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "C"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>.</li><li>Matching against the five choices gives <strong>(C) 67</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 2, 5, 3, -2, -5, -3, 2, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 90 ≡ 6 (mod 6), <i>a</i><sub>90</sub> = <i>a</i><sub>6</sub> = <strong>-3</strong>.</li><li>Matching against the five choices gives <strong>(B) -3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 7,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>9</sub> = 3 + (9 − 1)(8) = 3 + 64 = <strong>67</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Write out the first 7 terms to spot the hidden period: 2, 5, 3, -2, -5, -3, 2, … The sequence repeats every <strong>6 terms</strong>! Since 90 ≡ 6 (mod 6), <i>a</i><sub>90</sub> = <i>a</i><sub>6</sub> = <strong>-3</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 4</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 4<i>n</i><sup>2</sup> + 4<i>n</i></code> for all positive integers <i>n</i>. What is the 13th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 83.0,
-        "display": "83"
+        "value": 104.0,
+        "display": "104"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 83</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 5, 11, 29, 83.</li><li>So <i>a</i><sub>5</sub> = <strong>83</strong>.</li><li>Enter <strong>83</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 104</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [4(13<sup>2</sup>) + 52] − [4(12<sup>2</sup>) + 48] = 728 − 624 = <strong>104</strong>.</li><li>Enter <strong>104</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 8,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>83.</strong> Terms: 3, 5, 11, 29, 83. So <i>a</i><sub>5</sub> = <strong>83</strong>."
+      "rawExplanationHtml": "<strong>104.</strong> Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [4(13<sup>2</sup>) + 52] − [4(12<sup>2</sup>) + 48] = 728 − 624 = <strong>104</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 3</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "13"
-        },
-        {
-          "id": "B",
-          "label": "19"
-        },
-        {
-          "id": "C",
-          "label": "55"
-        },
-        {
-          "id": "D",
-          "label": "73"
-        },
-        {
-          "id": "E",
-          "label": "77"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 6) = 2<i>x</i><sup>2</sup> − 4<i>x</i> + 3</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(10)</code>?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "D"
+        "kind": "numeric",
+        "value": 19.0,
+        "display": "19"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 4(4) + 3 = 19.</li><li>Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>.</li><li>Matching against the five choices gives <strong>(D) 73</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 6 = 10 → 4<i>x</i> = 16 → <i>x</i> = 4.</li><li>Substitute <i>x</i> = 4 into the right side: 2(4<sup>2</sup>) + (-4)(4) + 3 = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 9,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 4(19) − 3 = <strong>73</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>7 ★ 2</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 45.0,
-        "display": "45"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 10,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 3<i>x</i><sup>2</sup> − 3<i>x</i> + 3</code>, what is <code><i>f</i>(-3)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 39.0,
-        "display": "39"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 39</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>.</li><li>Enter <strong>39</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 11,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>39.</strong> Substitute <i>x</i> = -3: 3(9) − 3(-3) + 3 = <strong>39</strong>."
+      "rawExplanationHtml": "<strong>19.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 6 = 10 → 4<i>x</i> = 16 → <i>x</i> = 4. Substitute <i>x</i> = 4 into the right side: 2(4<sup>2</sup>) + (-4)(4) + 3 = <strong>19</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 4 and each subsequent term increases by 7. What is the 19th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 8</code>, <code><i>a</i><sub>2</sub> = 3</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>121</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "76"
+          "label": "-8"
         },
         {
           "id": "B",
-          "label": "123"
+          "label": "-5"
         },
         {
           "id": "C",
-          "label": "130"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "131"
+          "label": "5"
         },
         {
           "id": "E",
-          "label": "137"
+          "label": "8"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "C"
+        "choice": "E"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>.</li><li>Matching against the five choices gives <strong>(C) 130</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 12,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 8, 3, -5, -8, -3, 5, 8, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 121 ≡ 1 (mod 6), <i>a</i><sub>121</sub> = <i>a</i><sub>1</sub> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(E) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 10,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>19</sub> = 4 + (19 − 1)(7) = 4 + 126 = <strong>130</strong>."
+      "rawExplanationHtml": "<strong>(E).</strong> Write out the first 7 terms to spot the hidden period: 8, 3, -5, -8, -3, 5, 8, … The sequence repeats every <strong>6 terms</strong>! Since 121 ≡ 1 (mod 6), <i>a</i><sub>121</sub> = <i>a</i><sub>1</sub> = <strong>8</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 6<i>n</i><sup>2</sup> + 6<i>n</i></code> for all positive integers <i>n</i>. What is the 17th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 33.0,
-        "display": "33"
+        "value": 204.0,
+        "display": "204"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 5, 9, 17, 33.</li><li>So <i>a</i><sub>5</sub> = <strong>33</strong>.</li><li>Enter <strong>33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 13,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 204</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>17</sub> = <i>S</i><sub>17</sub> − <i>S</i><sub>16</sub> = [6(17<sup>2</sup>) + 102] − [6(16<sup>2</sup>) + 96] = 1836 − 1632 = <strong>204</strong>.</li><li>Enter <strong>204</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 11,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>33.</strong> Terms: 3, 5, 9, 17, 33. So <i>a</i><sub>5</sub> = <strong>33</strong>."
+      "rawExplanationHtml": "<strong>204.</strong> Use the identity <i>a</i><sub>17</sub> = <i>S</i><sub>17</sub> − <i>S</i><sub>16</sub> = [6(17<sup>2</sup>) + 102] − [6(16<sup>2</sup>) + 96] = 1836 − 1632 = <strong>204</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 2) = 3<i>x</i><sup>2</sup> − 1<i>x</i> + 2</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(6)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 46.0,
+        "display": "46"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 46</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 2 = 6 → 2<i>x</i> = 8 → <i>x</i> = 4.</li><li>Substitute <i>x</i> = 4 into the right side: 3(4<sup>2</sup>) + (-1)(4) + 2 = <strong>46</strong>.</li><li>Enter <strong>46</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 12,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>46.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 2 = 6 → 2<i>x</i> = 8 → <i>x</i> = 4. Substitute <i>x</i> = 4 into the right side: 3(4<sup>2</sup>) + (-1)(4) + 2 = <strong>46</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 2</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(3))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 8</code>, <code><i>a</i><sub>2</sub> = 7</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>74</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "10"
+          "label": "-8"
         },
         {
           "id": "B",
-          "label": "14"
+          "label": "-7"
         },
         {
           "id": "C",
-          "label": "42"
+          "label": "1"
         },
         {
           "id": "D",
-          "label": "54"
+          "label": "7"
         },
         {
           "id": "E",
-          "label": "58"
+          "label": "8"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(3) = 4(3) + 2 = 14.</li><li>Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>.</li><li>Matching against the five choices gives <strong>(D) 54</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 14,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 8, 7, -1, -8, -7, 1, 8, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 74 ≡ 2 (mod 6), <i>a</i><sub>74</sub> = <i>a</i><sub>2</sub> = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(D) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 13,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 4(3) + 2 = 14. Then <i>f</i>(14) = 4(14) − 2 = <strong>54</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> Write out the first 7 terms to spot the hidden period: 8, 7, -1, -8, -7, 1, 8, … The sequence repeats every <strong>6 terms</strong>! Since 74 ≡ 2 (mod 6), <i>a</i><sub>74</sub> = <i>a</i><sub>2</sub> = <strong>7</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>4 ★ 5</code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 3<i>n</i><sup>2</sup> + 1<i>n</i></code> for all positive integers <i>n</i>. What is the 15th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 88.0,
+        "display": "88"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 88</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [3(15<sup>2</sup>) + 15] − [3(14<sup>2</sup>) + 14] = 690 − 602 = <strong>88</strong>.</li><li>Enter <strong>88</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 14,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>88.</strong> Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [3(15<sup>2</sup>) + 15] − [3(14<sup>2</sup>) + 14] = 690 − 602 = <strong>88</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 7) = 4<i>x</i><sup>2</sup> + 1<i>x</i> + 6</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(5)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 74.0,
+        "display": "74"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 74</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 7 = 5 → 3<i>x</i> = 12 → <i>x</i> = 4.</li><li>Substitute <i>x</i> = 4 into the right side: 4(4<sup>2</sup>) + (1)(4) + 6 = <strong>74</strong>.</li><li>Enter <strong>74</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 15,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>74.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 7 = 5 → 3<i>x</i> = 12 → <i>x</i> = 4. Substitute <i>x</i> = 4 into the right side: 4(4<sup>2</sup>) + (1)(4) + 6 = <strong>74</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 7</code>, <code><i>a</i><sub>2</sub> = 6</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>79</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-7"
+        },
+        {
+          "id": "B",
+          "label": "-6"
+        },
+        {
+          "id": "C",
+          "label": "1"
+        },
+        {
+          "id": "D",
+          "label": "6"
+        },
+        {
+          "id": "E",
+          "label": "7"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 7, 6, -1, -7, -6, 1, 7, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 79 ≡ 1 (mod 6), <i>a</i><sub>79</sub> = <i>a</i><sub>1</sub> = <strong>7</strong>.</li><li>Matching against the five choices gives <strong>(E) 7</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 16,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Write out the first 7 terms to spot the hidden period: 7, 6, -1, -7, -6, 1, 7, … The sequence repeats every <strong>6 terms</strong>! Since 79 ≡ 1 (mod 6), <i>a</i><sub>79</sub> = <i>a</i><sub>1</sub> = <strong>7</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 4<i>n</i><sup>2</sup> + 6<i>n</i></code> for all positive integers <i>n</i>. What is the 12th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 98.0,
+        "display": "98"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 98</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>12</sub> = <i>S</i><sub>12</sub> − <i>S</i><sub>11</sub> = [4(12<sup>2</sup>) + 72] − [4(11<sup>2</sup>) + 66] = 648 − 550 = <strong>98</strong>.</li><li>Enter <strong>98</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 17,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>98.</strong> Use the identity <i>a</i><sub>12</sub> = <i>S</i><sub>12</sub> − <i>S</i><sub>11</sub> = [4(12<sup>2</sup>) + 72] − [4(11<sup>2</sup>) + 66] = 648 − 550 = <strong>98</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 2) = 4<i>x</i><sup>2</sup> − 3<i>x</i> + 6</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(6)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 16.0,
+        "display": "16"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 16</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 2 = 6 → 4<i>x</i> = 8 → <i>x</i> = 2.</li><li>Substitute <i>x</i> = 2 into the right side: 4(2<sup>2</sup>) + (-3)(2) + 6 = <strong>16</strong>.</li><li>Enter <strong>16</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 18,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>16.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 2 = 6 → 4<i>x</i> = 8 → <i>x</i> = 2. Substitute <i>x</i> = 2 into the right side: 4(2<sup>2</sup>) + (-3)(2) + 6 = <strong>16</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 8</code>, <code><i>a</i><sub>2</sub> = 3</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>127</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-8"
+        },
+        {
+          "id": "B",
+          "label": "-5"
+        },
+        {
+          "id": "C",
+          "label": "3"
+        },
+        {
+          "id": "D",
+          "label": "5"
+        },
+        {
+          "id": "E",
+          "label": "8"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 8, 3, -5, -8, -3, 5, 8, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 127 ≡ 1 (mod 6), <i>a</i><sub>127</sub> = <i>a</i><sub>1</sub> = <strong>8</strong>.</li><li>Matching against the five choices gives <strong>(E) 8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 19,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Write out the first 7 terms to spot the hidden period: 8, 3, -5, -8, -3, 5, 8, … The sequence repeats every <strong>6 terms</strong>! Since 127 ≡ 1 (mod 6), <i>a</i><sub>127</sub> = <i>a</i><sub>1</sub> = <strong>8</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 4<i>n</i><sup>2</sup> </code> for all positive integers <i>n</i>. What is the 25th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 196.0,
+        "display": "196"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 196</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>25</sub> = <i>S</i><sub>25</sub> − <i>S</i><sub>24</sub> = [4(25<sup>2</sup>) + 0] − [4(24<sup>2</sup>) + 0] = 2500 − 2304 = <strong>196</strong>.</li><li>Enter <strong>196</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 20,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>196.</strong> Use the identity <i>a</i><sub>25</sub> = <i>S</i><sub>25</sub> − <i>S</i><sub>24</sub> = [4(25<sup>2</sup>) + 0] − [4(24<sup>2</sup>) + 0] = 2500 − 2304 = <strong>196</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 6) = <i>x</i><sup>2</sup> − 5<i>x</i> + 6</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(9)</code>?</p>",
       "answer": {
         "kind": "numeric",
         "value": 6.0,
         "display": "6"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 15,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>6.</strong> 4<sup>2</sup> − 2(5) = 16 − 10 = <strong>6</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 4<i>x</i> + 3</code>, what is <code><i>f</i>(-4)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 83.0,
-        "display": "83"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 83</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>.</li><li>Enter <strong>83</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 16,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>83.</strong> Substitute <i>x</i> = -4: 4(16) − 4(-4) + 3 = <strong>83</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 7. What is the 11th term?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "33"
-        },
-        {
-          "id": "B",
-          "label": "66"
-        },
-        {
-          "id": "C",
-          "label": "73"
-        },
-        {
-          "id": "D",
-          "label": "74"
-        },
-        {
-          "id": "E",
-          "label": "80"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>.</li><li>Matching against the five choices gives <strong>(C) 73</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 17,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>11</sub> = 3 + (11 − 1)(7) = 3 + 70 = <strong>73</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 5</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 365.0,
-        "display": "365"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 365</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 5, 14, 41, 122, 365.</li><li>So <i>a</i><sub>5</sub> = <strong>365</strong>.</li><li>Enter <strong>365</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 18,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>365.</strong> Terms: 5, 14, 41, 122, 365. So <i>a</i><sub>5</sub> = <strong>365</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 5</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "18"
-        },
-        {
-          "id": "B",
-          "label": "20"
-        },
-        {
-          "id": "C",
-          "label": "63"
-        },
-        {
-          "id": "D",
-          "label": "85"
-        },
-        {
-          "id": "E",
-          "label": "90"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 3(5) + 3 = 18.</li><li>Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>.</li><li>Matching against the five choices gives <strong>(D) 85</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 19,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 3(5) + 3 = 18. Then <i>f</i>(18) = 5(18) − 5 = <strong>85</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 4</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 1.0,
-        "display": "1"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 1</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>.</li><li>Enter <strong>1</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 20,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>1.</strong> 3<sup>2</sup> − 2(4) = 9 − 8 = <strong>1</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 2<i>x</i> + 2</code>, what is <code><i>f</i>(0)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 2.0,
-        "display": "2"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 6</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 6 = 9 → 3<i>x</i> = 15 → <i>x</i> = 5.</li><li>Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (-5)(5) + 6 = <strong>6</strong>.</li><li>Enter <strong>6</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 21,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 0: 2(0) − 2(0) + 2 = <strong>2</strong>."
+      "rawExplanationHtml": "<strong>6.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 6 = 9 → 3<i>x</i> = 15 → <i>x</i> = 5. Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (-5)(5) + 6 = <strong>6</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 12 and each subsequent term increases by 8. What is the 20th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 7</code>, <code><i>a</i><sub>2</sub> = 3</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>138</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "156"
+          "label": "-7"
         },
         {
           "id": "B",
-          "label": "164"
+          "label": "-4"
         },
         {
           "id": "C",
-          "label": "165"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "172"
+          "label": "4"
         },
         {
           "id": "E",
-          "label": "240"
+          "label": "7"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "B"
+        "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>.</li><li>Matching against the five choices gives <strong>(B) 164</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 7, 3, -4, -7, -3, 4, 7, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>4</strong>.</li><li>Matching against the five choices gives <strong>(D) 4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 22,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>20</sub> = 12 + (20 − 1)(8) = 12 + 152 = <strong>164</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> Write out the first 7 terms to spot the hidden period: 7, 3, -4, -7, -3, 4, 7, … The sequence repeats every <strong>6 terms</strong>! Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>4</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 3<i>n</i><sup>2</sup> − 1<i>n</i></code> for all positive integers <i>n</i>. What is the 15th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 2.0,
-        "display": "2"
+        "value": 86.0,
+        "display": "86"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 2, 2, 2, 2.</li><li>So <i>a</i><sub>5</sub> = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 86</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [3(15<sup>2</sup>) − 15] − [3(14<sup>2</sup>) − 14] = 660 − 574 = <strong>86</strong>.</li><li>Enter <strong>86</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 23,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>2.</strong> Terms: 2, 2, 2, 2, 2. So <i>a</i><sub>5</sub> = <strong>2</strong>."
+      "rawExplanationHtml": "<strong>86.</strong> Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [3(15<sup>2</sup>) − 15] − [3(14<sup>2</sup>) − 14] = 660 − 574 = <strong>86</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 1</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(6))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "20"
-        },
-        {
-          "id": "B",
-          "label": "23"
-        },
-        {
-          "id": "C",
-          "label": "71"
-        },
-        {
-          "id": "D",
-          "label": "79"
-        },
-        {
-          "id": "E",
-          "label": "83"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 1) = 2<i>x</i><sup>2</sup> − 5<i>x</i> + 7</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(15)</code>?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "D"
+        "kind": "numeric",
+        "value": 19.0,
+        "display": "19"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(6) = 3(6) + 2 = 20.</li><li>Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>.</li><li>Matching against the five choices gives <strong>(D) 79</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 1 = 15 → 4<i>x</i> = 16 → <i>x</i> = 4.</li><li>Substitute <i>x</i> = 4 into the right side: 2(4<sup>2</sup>) + (-5)(4) + 7 = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 24,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(6) = 3(6) + 2 = 20. Then <i>f</i>(20) = 4(20) − 1 = <strong>79</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>7 ★ 2</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 45.0,
-        "display": "45"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 45</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>.</li><li>Enter <strong>45</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 25,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>45.</strong> 7<sup>2</sup> − 2(2) = 49 − 4 = <strong>45</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 4<i>x</i> + 8</code>, what is <code><i>f</i>(-2)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 24.0,
-        "display": "24"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 24</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>.</li><li>Enter <strong>24</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 26,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>24.</strong> Substitute <i>x</i> = -2: 2(4) − 4(-2) + 8 = <strong>24</strong>."
+      "rawExplanationHtml": "<strong>19.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 1 = 15 → 4<i>x</i> = 16 → <i>x</i> = 4. Substitute <i>x</i> = 4 into the right side: 2(4<sup>2</sup>) + (-5)(4) + 7 = <strong>19</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 9 and each subsequent term increases by 9. What is the 20th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 6</code>, <code><i>a</i><sub>2</sub> = 8</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>136</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "171"
+          "label": "-8"
         },
         {
           "id": "B",
-          "label": "179"
+          "label": "-6"
         },
         {
           "id": "C",
-          "label": "180"
+          "label": "2"
         },
         {
           "id": "D",
-          "label": "181"
+          "label": "6"
         },
         {
           "id": "E",
-          "label": "189"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>.</li><li>Matching against the five choices gives <strong>(C) 180</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 27,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>20</sub> = 9 + (20 − 1)(9) = 9 + 171 = <strong>180</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 123.0,
-        "display": "123"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 123</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 6, 15, 42, 123.</li><li>So <i>a</i><sub>5</sub> = <strong>123</strong>.</li><li>Enter <strong>123</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 28,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>123.</strong> Terms: 3, 6, 15, 42, 123. So <i>a</i><sub>5</sub> = <strong>123</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 4</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "21"
-        },
-        {
-          "id": "B",
-          "label": "22"
-        },
-        {
-          "id": "C",
-          "label": "86"
-        },
-        {
-          "id": "D",
-          "label": "106"
-        },
-        {
-          "id": "E",
-          "label": "111"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 4(5) + 2 = 22.</li><li>Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>.</li><li>Matching against the five choices gives <strong>(D) 106</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 29,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 4(5) + 2 = 22. Then <i>f</i>(22) = 5(22) − 4 = <strong>106</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 12</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": -15.0,
-        "display": "-15"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>.</li><li>Enter <strong>-15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 30,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>-15.</strong> 3<sup>2</sup> − 2(12) = 9 − 24 = <strong>-15</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 4<i>x</i> + 2</code>, what is <code><i>f</i>(2)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 2.0,
-        "display": "2"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 31,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>2.</strong> Substitute <i>x</i> = 2: 2(4) − 4(2) + 2 = <strong>2</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 8 and each subsequent term increases by 8. What is the 13th term?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "96"
-        },
-        {
-          "id": "B",
-          "label": "103"
-        },
-        {
-          "id": "C",
-          "label": "104"
-        },
-        {
-          "id": "D",
-          "label": "105"
-        },
-        {
-          "id": "E",
-          "label": "112"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>.</li><li>Matching against the five choices gives <strong>(C) 104</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 32,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>13</sub> = 8 + (13 − 1)(8) = 8 + 96 = <strong>104</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": -13.0,
-        "display": "-13"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -13</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 1, -1, -5, -13.</li><li>So <i>a</i><sub>5</sub> = <strong>-13</strong>.</li><li>Enter <strong>-13</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 33,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>-13.</strong> Terms: 2, 1, -1, -5, -13. So <i>a</i><sub>5</sub> = <strong>-13</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 6</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 2</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "10"
-        },
-        {
-          "id": "B",
-          "label": "22"
-        },
-        {
-          "id": "C",
-          "label": "34"
-        },
-        {
-          "id": "D",
-          "label": "35"
-        },
-        {
-          "id": "E",
-          "label": "38"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "C"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 2(4) + 2 = 10.</li><li>Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>.</li><li>Matching against the five choices gives <strong>(C) 34</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 34,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> First compute <i>g</i>(4) = 2(4) + 2 = 10. Then <i>f</i>(10) = 4(10) − 6 = <strong>34</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 2</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 32.0,
-        "display": "32"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 32</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>.</li><li>Enter <strong>32</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 35,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>32.</strong> 6<sup>2</sup> − 2(2) = 36 − 4 = <strong>32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 3<i>x</i> + 4</code>, what is <code><i>f</i>(2)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 18.0,
-        "display": "18"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 36,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 5(4) − 3(2) + 4 = <strong>18</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 11 and each subsequent term increases by 3. What is the 12th term?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "41"
-        },
-        {
-          "id": "B",
-          "label": "44"
-        },
-        {
-          "id": "C",
-          "label": "45"
-        },
-        {
-          "id": "D",
-          "label": "47"
-        },
-        {
-          "id": "E",
-          "label": "132"
+          "label": "8"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>.</li><li>Matching against the five choices gives <strong>(B) 44</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 37,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 6, 8, 2, -6, -8, -2, 6, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 136 ≡ 4 (mod 6), <i>a</i><sub>136</sub> = <i>a</i><sub>4</sub> = <strong>-6</strong>.</li><li>Matching against the five choices gives <strong>(B) -6</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 25,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(B).</strong> <i>a</i><sub>12</sub> = 11 + (12 − 1)(3) = 11 + 33 = <strong>44</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Write out the first 7 terms to spot the hidden period: 6, 8, 2, -6, -8, -2, 6, … The sequence repeats every <strong>6 terms</strong>! Since 136 ≡ 4 (mod 6), <i>a</i><sub>136</sub> = <i>a</i><sub>4</sub> = <strong>-6</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 2</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 3<i>n</i><sup>2</sup> </code> for all positive integers <i>n</i>. What is the 18th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 17.0,
-        "display": "17"
+        "value": 105.0,
+        "display": "105"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 2, 3, 5, 9, 17.</li><li>So <i>a</i><sub>5</sub> = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 38,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 105</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>18</sub> = <i>S</i><sub>18</sub> − <i>S</i><sub>17</sub> = [3(18<sup>2</sup>) + 0] − [3(17<sup>2</sup>) + 0] = 972 − 867 = <strong>105</strong>.</li><li>Enter <strong>105</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 26,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>17.</strong> Terms: 2, 3, 5, 9, 17. So <i>a</i><sub>5</sub> = <strong>17</strong>."
+      "rawExplanationHtml": "<strong>105.</strong> Use the identity <i>a</i><sub>18</sub> = <i>S</i><sub>18</sub> − <i>S</i><sub>17</sub> = [3(18<sup>2</sup>) + 0] − [3(17<sup>2</sup>) + 0] = 972 − 867 = <strong>105</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 2) = 4<i>x</i><sup>2</sup> + 3<i>x</i> + 4</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(4)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 26.0,
+        "display": "26"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 26</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 2 = 4 → 3<i>x</i> = 6 → <i>x</i> = 2.</li><li>Substitute <i>x</i> = 2 into the right side: 4(2<sup>2</sup>) + (3)(2) + 4 = <strong>26</strong>.</li><li>Enter <strong>26</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 27,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>26.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 2 = 4 → 3<i>x</i> = 6 → <i>x</i> = 2. Substitute <i>x</i> = 2 into the right side: 4(2<sup>2</sup>) + (3)(2) + 4 = <strong>26</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 4</code>, what is <code><i>f</i>(<i>g</i>(3))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 5</code>, <code><i>a</i><sub>2</sub> = 12</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>76</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "8"
+          "label": "-12"
         },
         {
           "id": "B",
-          "label": "10"
+          "label": "-5"
         },
         {
           "id": "C",
-          "label": "20"
+          "label": "5"
         },
         {
           "id": "D",
-          "label": "43"
+          "label": "7"
         },
         {
           "id": "E",
-          "label": "48"
+          "label": "12"
         }
       ],
       "answer": {
         "kind": "single",
-        "choice": "D"
+        "choice": "B"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(3) = 2(3) + 4 = 10.</li><li>Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>.</li><li>Matching against the five choices gives <strong>(D) 43</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 39,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (B)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 5, 12, 7, -5, -12, -7, 5, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 76 ≡ 4 (mod 6), <i>a</i><sub>76</sub> = <i>a</i><sub>4</sub> = <strong>-5</strong>.</li><li>Matching against the five choices gives <strong>(B) -5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 28,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(3) = 2(3) + 4 = 10. Then <i>f</i>(10) = 5(10) − 7 = <strong>43</strong>."
+      "rawExplanationHtml": "<strong>(B).</strong> Write out the first 7 terms to spot the hidden period: 5, 12, 7, -5, -12, -7, 5, … The sequence repeats every <strong>6 terms</strong>! Since 76 ≡ 4 (mod 6), <i>a</i><sub>76</sub> = <i>a</i><sub>4</sub> = <strong>-5</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>3 ★ 6</code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> − 1<i>n</i></code> for all positive integers <i>n</i>. What is the 19th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": -3.0,
-        "display": "-3"
+        "value": 184.0,
+        "display": "184"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>.</li><li>Enter <strong>-3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 40,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 184</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>19</sub> = <i>S</i><sub>19</sub> − <i>S</i><sub>18</sub> = [5(19<sup>2</sup>) − 19] − [5(18<sup>2</sup>) − 18] = 1786 − 1602 = <strong>184</strong>.</li><li>Enter <strong>184</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 29,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>-3.</strong> 3<sup>2</sup> − 2(6) = 9 − 12 = <strong>-3</strong>."
+      "rawExplanationHtml": "<strong>184.</strong> Use the identity <i>a</i><sub>19</sub> = <i>S</i><sub>19</sub> − <i>S</i><sub>18</sub> = [5(19<sup>2</sup>) − 19] − [5(18<sup>2</sup>) − 18] = 1786 − 1602 = <strong>184</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 2<i>x</i> + 1</code>, what is <code><i>f</i>(2)</code>?</p>",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 6) = <i>x</i><sup>2</sup> − 3<i>x</i> + 1</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-2)</code>?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 17.0,
-        "display": "17"
+        "value": -1.0,
+        "display": "-1"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 17</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>.</li><li>Enter <strong>17</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 41,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -1</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 6 = -2 → 2<i>x</i> = 4 → <i>x</i> = 2.</li><li>Substitute <i>x</i> = 2 into the right side: 1(2<sup>2</sup>) + (-3)(2) + 1 = <strong>-1</strong>.</li><li>Enter <strong>-1</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 30,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>17.</strong> Substitute <i>x</i> = 2: 5(4) − 2(2) + 1 = <strong>17</strong>."
+      "rawExplanationHtml": "<strong>-1.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 6 = -2 → 2<i>x</i> = 4 → <i>x</i> = 2. Substitute <i>x</i> = 2 into the right side: 1(2<sup>2</sup>) + (-3)(2) + 1 = <strong>-1</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 8 and each subsequent term increases by 8. What is the 18th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 4</code>, <code><i>a</i><sub>2</sub> = 3</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>84</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "136"
+          "label": "-4"
         },
         {
           "id": "B",
-          "label": "143"
+          "label": "-3"
         },
         {
           "id": "C",
-          "label": "144"
+          "label": "1"
         },
         {
           "id": "D",
-          "label": "145"
+          "label": "3"
         },
         {
           "id": "E",
-          "label": "152"
+          "label": "4"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>.</li><li>Matching against the five choices gives <strong>(C) 144</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 42,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 4, 3, -1, -4, -3, 1, 4, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 84 ≡ 6 (mod 6), <i>a</i><sub>84</sub> = <i>a</i><sub>6</sub> = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(C) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 31,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 8 + (18 − 1)(8) = 8 + 136 = <strong>144</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Write out the first 7 terms to spot the hidden period: 4, 3, -1, -4, -3, 1, 4, … The sequence repeats every <strong>6 terms</strong>! Since 84 ≡ 6 (mod 6), <i>a</i><sub>84</sub> = <i>a</i><sub>6</sub> = <strong>1</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 5<i>n</i></code> for all positive integers <i>n</i>. What is the 15th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 150.0,
+        "display": "150"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 150</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [5(15<sup>2</sup>) + 75] − [5(14<sup>2</sup>) + 70] = 1200 − 1050 = <strong>150</strong>.</li><li>Enter <strong>150</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 32,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>150.</strong> Use the identity <i>a</i><sub>15</sub> = <i>S</i><sub>15</sub> − <i>S</i><sub>14</sub> = [5(15<sup>2</sup>) + 75] − [5(14<sup>2</sup>) + 70] = 1200 − 1050 = <strong>150</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 6) = 3<i>x</i><sup>2</sup> − 1<i>x</i> + 8</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-10)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 22.0,
+        "display": "22"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 22</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 6 = -10 → 2<i>x</i> = -4 → <i>x</i> = -2.</li><li>Substitute <i>x</i> = -2 into the right side: 3(-2<sup>2</sup>) + (-1)(-2) + 8 = <strong>22</strong>.</li><li>Enter <strong>22</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 33,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>22.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 6 = -10 → 2<i>x</i> = -4 → <i>x</i> = -2. Substitute <i>x</i> = -2 into the right side: 3(-2<sup>2</sup>) + (-1)(-2) + 8 = <strong>22</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 9</code>, <code><i>a</i><sub>2</sub> = 8</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>109</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-9"
+        },
+        {
+          "id": "B",
+          "label": "-8"
+        },
+        {
+          "id": "C",
+          "label": "1"
+        },
+        {
+          "id": "D",
+          "label": "8"
+        },
+        {
+          "id": "E",
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "E"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (E)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 9, 8, -1, -9, -8, 1, 9, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 109 ≡ 1 (mod 6), <i>a</i><sub>109</sub> = <i>a</i><sub>1</sub> = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(E) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 34,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(E).</strong> Write out the first 7 terms to spot the hidden period: 9, 8, -1, -9, -8, 1, 9, … The sequence repeats every <strong>6 terms</strong>! Since 109 ≡ 1 (mod 6), <i>a</i><sub>109</sub> = <i>a</i><sub>1</sub> = <strong>9</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 6<i>n</i></code> for all positive integers <i>n</i>. What is the 17th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 171.0,
+        "display": "171"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 171</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>17</sub> = <i>S</i><sub>17</sub> − <i>S</i><sub>16</sub> = [5(17<sup>2</sup>) + 102] − [5(16<sup>2</sup>) + 96] = 1547 − 1376 = <strong>171</strong>.</li><li>Enter <strong>171</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 35,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>171.</strong> Use the identity <i>a</i><sub>17</sub> = <i>S</i><sub>17</sub> − <i>S</i><sub>16</sub> = [5(17<sup>2</sup>) + 102] − [5(16<sup>2</sup>) + 96] = 1547 − 1376 = <strong>171</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 6) = 4<i>x</i><sup>2</sup> + 5<i>x</i> + 9</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-10)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 15.0,
+        "display": "15"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 15</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 6 = -10 → 2<i>x</i> = -4 → <i>x</i> = -2.</li><li>Substitute <i>x</i> = -2 into the right side: 4(-2<sup>2</sup>) + (5)(-2) + 9 = <strong>15</strong>.</li><li>Enter <strong>15</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 36,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>15.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 6 = -10 → 2<i>x</i> = -4 → <i>x</i> = -2. Substitute <i>x</i> = -2 into the right side: 4(-2<sup>2</sup>) + (5)(-2) + 9 = <strong>15</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 3</code>, <code><i>a</i><sub>2</sub> = 4</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>65</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-4"
+        },
+        {
+          "id": "B",
+          "label": "-3"
+        },
+        {
+          "id": "C",
+          "label": "1"
+        },
+        {
+          "id": "D",
+          "label": "3"
+        },
+        {
+          "id": "E",
+          "label": "4"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 3, 4, 1, -3, -4, -1, 3, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 65 ≡ 5 (mod 6), <i>a</i><sub>65</sub> = <i>a</i><sub>5</sub> = <strong>-4</strong>.</li><li>Matching against the five choices gives <strong>(A) -4</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 37,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Write out the first 7 terms to spot the hidden period: 3, 4, 1, -3, -4, -1, 3, … The sequence repeats every <strong>6 terms</strong>! Since 65 ≡ 5 (mod 6), <i>a</i><sub>65</sub> = <i>a</i><sub>5</sub> = <strong>-4</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 6<i>n</i><sup>2</sup> − 2<i>n</i></code> for all positive integers <i>n</i>. What is the 21th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
         "value": 244.0,
         "display": "244"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 244</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 10, 28, 82, 244.</li><li>So <i>a</i><sub>5</sub> = <strong>244</strong>.</li><li>Enter <strong>244</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 43,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 244</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>21</sub> = <i>S</i><sub>21</sub> − <i>S</i><sub>20</sub> = [6(21<sup>2</sup>) − 42] − [6(20<sup>2</sup>) − 40] = 2604 − 2360 = <strong>244</strong>.</li><li>Enter <strong>244</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 38,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>244.</strong> Terms: 4, 10, 28, 82, 244. So <i>a</i><sub>5</sub> = <strong>244</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 3<i>x</i> − 1</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "13"
-        },
-        {
-          "id": "B",
-          "label": "14"
-        },
-        {
-          "id": "C",
-          "label": "31"
-        },
-        {
-          "id": "D",
-          "label": "38"
-        },
-        {
-          "id": "E",
-          "label": "41"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 2(5) + 3 = 13.</li><li>Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>.</li><li>Matching against the five choices gives <strong>(D) 38</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 44,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(5) = 2(5) + 3 = 13. Then <i>f</i>(13) = 3(13) − 1 = <strong>38</strong>."
+      "rawExplanationHtml": "<strong>244.</strong> Use the identity <i>a</i><sub>21</sub> = <i>S</i><sub>21</sub> − <i>S</i><sub>20</sub> = [6(21<sup>2</sup>) − 42] − [6(20<sup>2</sup>) − 40] = 2604 − 2360 = <strong>244</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 3</code>?</p>",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 1) = 4<i>x</i><sup>2</sup> + 6<i>x</i> + 9</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(5)</code>?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 30.0,
-        "display": "30"
+        "value": 63.0,
+        "display": "63"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 30</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>.</li><li>Enter <strong>30</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 45,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 63</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 1 = 5 → 2<i>x</i> = 6 → <i>x</i> = 3.</li><li>Substitute <i>x</i> = 3 into the right side: 4(3<sup>2</sup>) + (6)(3) + 9 = <strong>63</strong>.</li><li>Enter <strong>63</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 39,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>30.</strong> 6<sup>2</sup> − 2(3) = 36 − 6 = <strong>30</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 1<i>x</i> + 1</code>, what is <code><i>f</i>(-2)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 19.0,
-        "display": "19"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 46,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>19.</strong> Substitute <i>x</i> = -2: 4(4) − 1(-2) + 1 = <strong>19</strong>."
+      "rawExplanationHtml": "<strong>63.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 1 = 5 → 2<i>x</i> = 6 → <i>x</i> = 3. Substitute <i>x</i> = 3 into the right side: 4(3<sup>2</sup>) + (6)(3) + 9 = <strong>63</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 5. What is the 18th term?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 7</code>, <code><i>a</i><sub>2</sub> = 10</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>117</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "54"
+          "label": "-10"
         },
         {
           "id": "B",
-          "label": "83"
+          "label": "-7"
         },
         {
           "id": "C",
-          "label": "88"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "89"
+          "label": "7"
         },
         {
           "id": "E",
-          "label": "93"
+          "label": "10"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>.</li><li>Matching against the five choices gives <strong>(C) 88</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 47,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 7, 10, 3, -7, -10, -3, 7, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 117 ≡ 3 (mod 6), <i>a</i><sub>117</sub> = <i>a</i><sub>3</sub> = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(C) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 40,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>18</sub> = 3 + (18 − 1)(5) = 3 + 85 = <strong>88</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Write out the first 7 terms to spot the hidden period: 7, 10, 3, -7, -10, -3, 7, … The sequence repeats every <strong>6 terms</strong>! Since 117 ≡ 3 (mod 6), <i>a</i><sub>117</sub> = <i>a</i><sub>3</sub> = <strong>3</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 3</code> and <code><i>a</i><sub><i>n</i></sub> = 3<i>a</i><sub><i>n</i>−1</sub> − 2</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 1<i>n</i></code> for all positive integers <i>n</i>. What is the 14th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 163.0,
-        "display": "163"
+        "value": 136.0,
+        "display": "136"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 163</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 3, 7, 19, 55, 163.</li><li>So <i>a</i><sub>5</sub> = <strong>163</strong>.</li><li>Enter <strong>163</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 48,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 136</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>14</sub> = <i>S</i><sub>14</sub> − <i>S</i><sub>13</sub> = [5(14<sup>2</sup>) + 14] − [5(13<sup>2</sup>) + 13] = 994 − 858 = <strong>136</strong>.</li><li>Enter <strong>136</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 41,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>163.</strong> Terms: 3, 7, 19, 55, 163. So <i>a</i><sub>5</sub> = <strong>163</strong>."
+      "rawExplanationHtml": "<strong>136.</strong> Use the identity <i>a</i><sub>14</sub> = <i>S</i><sub>14</sub> − <i>S</i><sub>13</sub> = [5(14<sup>2</sup>) + 14] − [5(13<sup>2</sup>) + 13] = 994 − 858 = <strong>136</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 7) = 4<i>x</i><sup>2</sup> − 3<i>x</i> + 9</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(11)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 135.0,
+        "display": "135"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 135</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 7 = 11 → 3<i>x</i> = 18 → <i>x</i> = 6.</li><li>Substitute <i>x</i> = 6 into the right side: 4(6<sup>2</sup>) + (-3)(6) + 9 = <strong>135</strong>.</li><li>Enter <strong>135</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 42,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>135.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 7 = 11 → 3<i>x</i> = 18 → <i>x</i> = 6. Substitute <i>x</i> = 6 into the right side: 4(6<sup>2</sup>) + (-3)(6) + 9 = <strong>135</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i> − 6</code> and <code><i>g</i>(<i>x</i>) = 4<i>x</i> + 3</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 8</code>, <code><i>a</i><sub>2</sub> = 6</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>114</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
+          "label": "-8"
+        },
+        {
+          "id": "B",
+          "label": "-6"
+        },
+        {
+          "id": "C",
           "label": "2"
         },
         {
-          "id": "B",
-          "label": "11"
-        },
-        {
-          "id": "C",
-          "label": "19"
-        },
-        {
           "id": "D",
-          "label": "32"
+          "label": "6"
         },
         {
           "id": "E",
-          "label": "34"
-        }
-      ],
-      "answer": {
-        "kind": "single",
-        "choice": "D"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 4(4) + 3 = 19.</li><li>Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>.</li><li>Matching against the five choices gives <strong>(D) 32</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 49,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 4(4) + 3 = 19. Then <i>f</i>(19) = 2(19) − 6 = <strong>32</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>5 ★ 11</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 3.0,
-        "display": "3"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 3</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>.</li><li>Enter <strong>3</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 50,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>3.</strong> 5<sup>2</sup> − 2(11) = 25 − 22 = <strong>3</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i><sup>2</sup> − 3<i>x</i> + 8</code>, what is <code><i>f</i>(2)</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 18.0,
-        "display": "18"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 51,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>18.</strong> Substitute <i>x</i> = 2: 4(4) − 3(2) + 8 = <strong>18</strong>."
-    },
-    {
-      "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 6 and each subsequent term increases by 9. What is the 10th term?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "60"
-        },
-        {
-          "id": "B",
-          "label": "78"
-        },
-        {
-          "id": "C",
-          "label": "87"
-        },
-        {
-          "id": "D",
-          "label": "88"
-        },
-        {
-          "id": "E",
-          "label": "96"
+          "label": "8"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>.</li><li>Matching against the five choices gives <strong>(C) 87</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 52,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 8, 6, -2, -8, -6, 2, 8, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 114 ≡ 6 (mod 6), <i>a</i><sub>114</sub> = <i>a</i><sub>6</sub> = <strong>2</strong>.</li><li>Matching against the five choices gives <strong>(C) 2</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 43,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>10</sub> = 6 + (10 − 1)(9) = 6 + 81 = <strong>87</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> Write out the first 7 terms to spot the hidden period: 8, 6, -2, -8, -6, 2, 8, … The sequence repeats every <strong>6 terms</strong>! Since 114 ≡ 6 (mod 6), <i>a</i><sub>114</sub> = <i>a</i><sub>6</sub> = <strong>2</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 1</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 6<i>n</i><sup>2</sup> + 1<i>n</i></code> for all positive integers <i>n</i>. What is the 9th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 103.0,
+        "display": "103"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 103</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>9</sub> = <i>S</i><sub>9</sub> − <i>S</i><sub>8</sub> = [6(9<sup>2</sup>) + 9] − [6(8<sup>2</sup>) + 8] = 495 − 392 = <strong>103</strong>.</li><li>Enter <strong>103</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 44,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>103.</strong> Use the identity <i>a</i><sub>9</sub> = <i>S</i><sub>9</sub> − <i>S</i><sub>8</sub> = [6(9<sup>2</sup>) + 9] − [6(8<sup>2</sup>) + 8] = 495 − 392 = <strong>103</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 1) = <i>x</i><sup>2</sup> + 4<i>x</i> + 4</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(19)</code>?</p>",
       "answer": {
         "kind": "numeric",
         "value": 49.0,
         "display": "49"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 49</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 7, 13, 25, 49.</li><li>So <i>a</i><sub>5</sub> = <strong>49</strong>.</li><li>Enter <strong>49</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 53,
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 49</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 1 = 19 → 4<i>x</i> = 20 → <i>x</i> = 5.</li><li>Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (4)(5) + 4 = <strong>49</strong>.</li><li>Enter <strong>49</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 45,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>49.</strong> Terms: 4, 7, 13, 25, 49. So <i>a</i><sub>5</sub> = <strong>49</strong>."
+      "rawExplanationHtml": "<strong>49.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 1 = 19 → 4<i>x</i> = 20 → <i>x</i> = 5. Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (4)(5) + 4 = <strong>49</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 4<i>x</i> − 7</code> and <code><i>g</i>(<i>x</i>) = 2<i>x</i> + 5</code>, what is <code><i>f</i>(<i>g</i>(4))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 6</code>, <code><i>a</i><sub>2</sub> = 9</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>63</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "9"
+          "label": "-9"
         },
         {
           "id": "B",
-          "label": "13"
+          "label": "-6"
         },
         {
           "id": "C",
-          "label": "23"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "45"
+          "label": "6"
         },
         {
           "id": "E",
-          "label": "49"
+          "label": "9"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 6, 9, 3, -6, -9, -3, 6, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 63 ≡ 3 (mod 6), <i>a</i><sub>63</sub> = <i>a</i><sub>3</sub> = <strong>3</strong>.</li><li>Matching against the five choices gives <strong>(C) 3</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 46,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Write out the first 7 terms to spot the hidden period: 6, 9, 3, -6, -9, -3, 6, … The sequence repeats every <strong>6 terms</strong>! Since 63 ≡ 3 (mod 6), <i>a</i><sub>63</sub> = <i>a</i><sub>3</sub> = <strong>3</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 2<i>n</i></code> for all positive integers <i>n</i>. What is the 13th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 127.0,
+        "display": "127"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 127</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 26] − [5(12<sup>2</sup>) + 24] = 871 − 744 = <strong>127</strong>.</li><li>Enter <strong>127</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 47,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>127.</strong> Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 26] − [5(12<sup>2</sup>) + 24] = 871 − 744 = <strong>127</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 5) = 2<i>x</i><sup>2</sup> + 5<i>x</i> + 9</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(10)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 84.0,
+        "display": "84"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 84</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 5 = 10 → 3<i>x</i> = 15 → <i>x</i> = 5.</li><li>Substitute <i>x</i> = 5 into the right side: 2(5<sup>2</sup>) + (5)(5) + 9 = <strong>84</strong>.</li><li>Enter <strong>84</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 48,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>84.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 5 = 10 → 3<i>x</i> = 15 → <i>x</i> = 5. Substitute <i>x</i> = 5 into the right side: 2(5<sup>2</sup>) + (5)(5) + 9 = <strong>84</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 5</code>, <code><i>a</i><sub>2</sub> = 4</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>138</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-5"
+        },
+        {
+          "id": "B",
+          "label": "-4"
+        },
+        {
+          "id": "C",
+          "label": "1"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "5"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "C"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 5, 4, -1, -5, -4, 1, 5, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>1</strong>.</li><li>Matching against the five choices gives <strong>(C) 1</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 49,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(C).</strong> Write out the first 7 terms to spot the hidden period: 5, 4, -1, -5, -4, 1, 5, … The sequence repeats every <strong>6 terms</strong>! Since 138 ≡ 6 (mod 6), <i>a</i><sub>138</sub> = <i>a</i><sub>6</sub> = <strong>1</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 2<i>n</i><sup>2</sup> − 2<i>n</i></code> for all positive integers <i>n</i>. What is the 16th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 60.0,
+        "display": "60"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 60</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>16</sub> = <i>S</i><sub>16</sub> − <i>S</i><sub>15</sub> = [2(16<sup>2</sup>) − 32] − [2(15<sup>2</sup>) − 30] = 480 − 420 = <strong>60</strong>.</li><li>Enter <strong>60</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 50,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>60.</strong> Use the identity <i>a</i><sub>16</sub> = <i>S</i><sub>16</sub> − <i>S</i><sub>15</sub> = [2(16<sup>2</sup>) − 32] − [2(15<sup>2</sup>) − 30] = 480 − 420 = <strong>60</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(4<i>x</i> − 4) = <i>x</i><sup>2</sup> + 1<i>x</i> + 3</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(16)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 33.0,
+        "display": "33"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 33</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 4<i>x</i> − 4 = 16 → 4<i>x</i> = 20 → <i>x</i> = 5.</li><li>Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (1)(5) + 3 = <strong>33</strong>.</li><li>Enter <strong>33</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 51,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>33.</strong> Do not invert the whole function—just match the input! Set 4<i>x</i> − 4 = 16 → 4<i>x</i> = 20 → <i>x</i> = 5. Substitute <i>x</i> = 5 into the right side: 1(5<sup>2</sup>) + (1)(5) + 3 = <strong>33</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 5</code>, <code><i>a</i><sub>2</sub> = 4</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>58</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-5"
+        },
+        {
+          "id": "B",
+          "label": "-4"
+        },
+        {
+          "id": "C",
+          "label": "1"
+        },
+        {
+          "id": "D",
+          "label": "4"
+        },
+        {
+          "id": "E",
+          "label": "5"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 5, 4, -1, -5, -4, 1, 5, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 58 ≡ 4 (mod 6), <i>a</i><sub>58</sub> = <i>a</i><sub>4</sub> = <strong>-5</strong>.</li><li>Matching against the five choices gives <strong>(A) -5</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 52,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Write out the first 7 terms to spot the hidden period: 5, 4, -1, -5, -4, 1, 5, … The sequence repeats every <strong>6 terms</strong>! Since 58 ≡ 4 (mod 6), <i>a</i><sub>58</sub> = <i>a</i><sub>4</sub> = <strong>-5</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> + 5<i>n</i></code> for all positive integers <i>n</i>. What is the 13th term of the sequence?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 130.0,
+        "display": "130"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 130</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 65] − [5(12<sup>2</sup>) + 60] = 910 − 780 = <strong>130</strong>.</li><li>Enter <strong>130</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 53,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>130.</strong> Use the identity <i>a</i><sub>13</sub> = <i>S</i><sub>13</sub> − <i>S</i><sub>12</sub> = [5(13<sup>2</sup>) + 65] − [5(12<sup>2</sup>) + 60] = 910 − 780 = <strong>130</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(2<i>x</i> − 1) = 2<i>x</i><sup>2</sup> + 0<i>x</i> + 1</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-5)</code>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 2<i>x</i> − 1 = -5 → 2<i>x</i> = -4 → <i>x</i> = -2.</li><li>Substitute <i>x</i> = -2 into the right side: 2(-2<sup>2</sup>) + (0)(-2) + 1 = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 54,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Do not invert the whole function—just match the input! Set 2<i>x</i> − 1 = -5 → 2<i>x</i> = -4 → <i>x</i> = -2. Substitute <i>x</i> = -2 into the right side: 2(-2<sup>2</sup>) + (0)(-2) + 1 = <strong>9</strong>."
+    },
+    {
+      "type": "single_choice",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 2</code>, <code><i>a</i><sub>2</sub> = 11</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>135</sub></code>?</p>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "-11"
+        },
+        {
+          "id": "B",
+          "label": "-9"
+        },
+        {
+          "id": "C",
+          "label": "2"
+        },
+        {
+          "id": "D",
+          "label": "9"
+        },
+        {
+          "id": "E",
+          "label": "11"
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "D"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(4) = 2(4) + 5 = 13.</li><li>Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>.</li><li>Matching against the five choices gives <strong>(D) 45</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 54,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(D).</strong> First compute <i>g</i>(4) = 2(4) + 5 = 13. Then <i>f</i>(13) = 4(13) − 7 = <strong>45</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>4 ★ 10</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": -4.0,
-        "display": "-4"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: -4</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>.</li><li>Enter <strong>-4</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (D)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 2, 11, 9, -2, -11, -9, 2, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 135 ≡ 3 (mod 6), <i>a</i><sub>135</sub> = <i>a</i><sub>3</sub> = <strong>9</strong>.</li><li>Matching against the five choices gives <strong>(D) 9</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
       "number": 55,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>-4.</strong> 4<sup>2</sup> − 2(10) = 16 − 20 = <strong>-4</strong>."
+      "rawExplanationHtml": "<strong>(D).</strong> Write out the first 7 terms to spot the hidden period: 2, 11, 9, -2, -11, -9, 2, … The sequence repeats every <strong>6 terms</strong>! Since 135 ≡ 3 (mod 6), <i>a</i><sub>135</sub> = <i>a</i><sub>3</sub> = <strong>9</strong>."
     },
     {
       "type": "numeric",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 5<i>x</i><sup>2</sup> − 4<i>x</i> + 1</code>, what is <code><i>f</i>(-2)</code>?</p>",
+      "promptHtml": "<p>The sum of the first <i>n</i> terms of a sequence is given by <code><i>S</i><sub><i>n</i></sub> = 5<i>n</i><sup>2</sup> − 2<i>n</i></code> for all positive integers <i>n</i>. What is the 19th term of the sequence?</p>",
       "answer": {
         "kind": "numeric",
-        "value": 29.0,
-        "display": "29"
+        "value": 183.0,
+        "display": "183"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 29</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>.</li><li>Enter <strong>29</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 183</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Use the identity <i>a</i><sub>19</sub> = <i>S</i><sub>19</sub> − <i>S</i><sub>18</sub> = [5(19<sup>2</sup>) − 38] − [5(18<sup>2</sup>) − 36] = 1767 − 1584 = <strong>183</strong>.</li><li>Enter <strong>183</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 56,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>29.</strong> Substitute <i>x</i> = -2: 5(4) − 4(-2) + 1 = <strong>29</strong>."
+      "rawExplanationHtml": "<strong>183.</strong> Use the identity <i>a</i><sub>19</sub> = <i>S</i><sub>19</sub> − <i>S</i><sub>18</sub> = [5(19<sup>2</sup>) − 38] − [5(18<sup>2</sup>) − 36] = 1767 − 1584 = <strong>183</strong>."
     },
     {
-      "type": "single_choice",
-      "promptHtml": "<p>In an arithmetic sequence, the first term is 3 and each subsequent term increases by 7. What is the 15th term?</p>",
-      "choices": [
-        {
-          "id": "A",
-          "label": "45"
-        },
-        {
-          "id": "B",
-          "label": "94"
-        },
-        {
-          "id": "C",
-          "label": "101"
-        },
-        {
-          "id": "D",
-          "label": "102"
-        },
-        {
-          "id": "E",
-          "label": "108"
-        }
-      ],
+      "type": "numeric",
+      "promptHtml": "<p>The function <i>f</i> satisfies <code><i>f</i>(3<i>x</i> − 3) = 3<i>x</i><sup>2</sup> − 3<i>x</i> + 2</code> for all real numbers <i>x</i>. What is the value of <code><i>f</i>(-3)</code>?</p>",
       "answer": {
-        "kind": "single",
-        "choice": "C"
+        "kind": "numeric",
+        "value": 2.0,
+        "display": "2"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li><i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>.</li><li>Matching against the five choices gives <strong>(C) 101</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 2</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Do not invert the whole function—just match the input!</li><li>Set 3<i>x</i> − 3 = -3 → 3<i>x</i> = 0 → <i>x</i> = 0.</li><li>Substitute <i>x</i> = 0 into the right side: 3(0<sup>2</sup>) + (-3)(0) + 2 = <strong>2</strong>.</li><li>Enter <strong>2</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
       "number": 57,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> <i>a</i><sub>15</sub> = 3 + (15 − 1)(7) = 3 + 98 = <strong>101</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>A sequence satisfies <code><i>a</i><sub>1</sub> = 4</code> and <code><i>a</i><sub><i>n</i></sub> = 2<i>a</i><sub><i>n</i>−1</sub> − 3</code> for <i>n</i> ≥ 2. What is <code><i>a</i><sub>5</sub></code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 19.0,
-        "display": "19"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 19</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Terms: 4, 5, 7, 11, 19.</li><li>So <i>a</i><sub>5</sub> = <strong>19</strong>.</li><li>Enter <strong>19</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
-      "number": 58,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>19.</strong> Terms: 4, 5, 7, 11, 19. So <i>a</i><sub>5</sub> = <strong>19</strong>."
+      "rawExplanationHtml": "<strong>2.</strong> Do not invert the whole function—just match the input! Set 3<i>x</i> − 3 = -3 → 3<i>x</i> = 0 → <i>x</i> = 0. Substitute <i>x</i> = 0 into the right side: 3(0<sup>2</sup>) + (-3)(0) + 2 = <strong>2</strong>."
     },
     {
       "type": "single_choice",
-      "promptHtml": "<p>If <code><i>f</i>(<i>x</i>) = 2<i>x</i> − 5</code> and <code><i>g</i>(<i>x</i>) = 3<i>x</i> + 1</code>, what is <code><i>f</i>(<i>g</i>(5))</code>?</p>",
+      "promptHtml": "<p>A sequence is defined by <code><i>a</i><sub>1</sub> = 3</code>, <code><i>a</i><sub>2</sub> = 8</code>, and <code><i>a</i><sub><i>n</i></sub> = <i>a</i><sub><i>n</i>−1</sub> − <i>a</i><sub><i>n</i>−2</sub></code> for all integers <i>n</i> ≥ 3. What is the value of <code><i>a</i><sub>89</sub></code>?</p>",
       "choices": [
         {
           "id": "A",
-          "label": "5"
+          "label": "-8"
         },
         {
           "id": "B",
-          "label": "16"
+          "label": "-5"
         },
         {
           "id": "C",
-          "label": "27"
+          "label": "3"
         },
         {
           "id": "D",
-          "label": "28"
+          "label": "5"
         },
         {
           "id": "E",
-          "label": "29"
+          "label": "8"
+        }
+      ],
+      "answer": {
+        "kind": "single",
+        "choice": "A"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (A)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>Write out the first 7 terms to spot the hidden period: 3, 8, 5, -3, -8, -5, 3, … The sequence repeats every <strong>6 terms</strong>!</li><li>Since 89 ≡ 5 (mod 6), <i>a</i><sub>89</sub> = <i>a</i><sub>5</sub> = <strong>-8</strong>.</li><li>Matching against the five choices gives <strong>(A) -8</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
+      "number": 58,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>(A).</strong> Write out the first 7 terms to spot the hidden period: 3, 8, 5, -3, -8, -5, 3, … The sequence repeats every <strong>6 terms</strong>! Since 89 ≡ 5 (mod 6), <i>a</i><sub>89</sub> = <i>a</i><sub>5</sub> = <strong>-8</strong>."
+    },
+    {
+      "type": "numeric",
+      "promptHtml": "<p>For all real numbers <i>a</i> and <i>b</i>, define <code><i>a</i> ◊ <i>b</i> = <i>ab</i> − <i>a</i> − <i>b</i> + 3</code>. If <code><i>x</i> ◊ 4 = 26</code>, what is the value of <i>x</i>?</p>",
+      "answer": {
+        "kind": "numeric",
+        "value": 9.0,
+        "display": "9"
+      },
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 9</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>Expand using the definition: <i>x</i>(4) − <i>x</i> − 4 + 3 = 26 → 3<i>x</i> + (-1) = 26 → 3<i>x</i> = 27 → <i>x</i> = <strong>9</strong>.</li><li>Enter <strong>9</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "number": 59,
+      "contextId": null,
+      "renderMode": "html",
+      "rawExplanationHtml": "<strong>9.</strong> Expand using the definition: <i>x</i>(4) − <i>x</i> − 4 + 3 = 26 → 3<i>x</i> + (-1) = 26 → 3<i>x</i> = 27 → <i>x</i> = <strong>9</strong>."
+    },
+    {
+      "type": "qc",
+      "promptHtml": "<div class=\"q-given\">For all real numbers <i>x</i>, <code><i>f</i>(<i>x</i>) = (<i>x</i> − 3)<sup>2</sup> + 17</code>.</div><div class=\"qc-grid\"><div class=\"qc-col\"><div class=\"qc-head\">Quantity A</div><div class=\"qc-val\"><i>f</i>(-3.5)</div></div><div class=\"qc-col\"><div class=\"qc-head\">Quantity B</div><div class=\"qc-val\"><i>f</i>(9.5)</div></div></div>",
+      "choices": [
+        {
+          "id": "A",
+          "label": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "label": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "label": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "label": "The relationship cannot be determined from the information given."
         }
       ],
       "answer": {
         "kind": "single",
         "choice": "C"
       },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Translate the stem cleanly and spot any structure or shortcut before multiplying out.</li><li>First compute <i>g</i>(5) = 3(5) + 1 = 16.</li><li>Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>.</li><li>Matching against the five choices gives <strong>(C) 27</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> Always scan the answer choices before doing heavy math—close choices require exact arithmetic, while spread-out choices invite fast estimation.</div></div>",
-      "number": 59,
-      "contextId": null,
-      "renderMode": "html",
-      "rawExplanationHtml": "<strong>(C).</strong> First compute <i>g</i>(5) = 3(5) + 1 = 16. Then <i>f</i>(16) = 2(16) − 5 = <strong>27</strong>."
-    },
-    {
-      "type": "numeric",
-      "promptHtml": "<p>Define the operation <code><i>a</i> ★ <i>b</i> = <i>a</i><sup>2</sup> − 2<i>b</i></code>. What is <code>6 ★ 9</code>?</p>",
-      "answer": {
-        "kind": "numeric",
-        "value": 18.0,
-        "display": "18"
-      },
-      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: 18</span></div><ol class=\"exp-steps\"><li>Set up the relationship from the prompt before plugging numbers into the calculator.</li><li>6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>.</li><li>Enter <strong>18</strong> directly into the numeric box (sanity-check sign and units).</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Numeric Entry there are no answer choices to backsolve from—do a 5-second estimation check to confirm the magnitude makes sense.</div></div>",
+      "explanationHtml": "<div class=\"exp-rich\"><div class=\"exp-top-row\"><span class=\"exp-concept-badge\">Functions & Sequences</span><span class=\"exp-ans-pill\">Answer: (C)</span></div><ol class=\"exp-steps\"><li>Identify what is given above the columns and compare <strong>Quantity A</strong> and <strong>Quantity B</strong> directly rather than calculating unnecessary extras.</li><li><i>f</i>(<i>x</i>) is symmetric around its vertex at <i>x</i> = 3 and grows strictly with distance |<i>x</i> − 3|.</li><li>Distance in A is |-3.5 − 3| = 6.5; distance in B is |9.5 − 3| = 6.5.</li><li>Both simplified expressions yield the exact same value in every valid case → <strong>(C)</strong>.</li></ol><div class=\"exp-tip\"><strong>45s GRE Tip:</strong> On Quantitative Comparison, always try to disprove a single outcome by plugging in negatives, 0, 1, or fractions (e.g., 0.5) before selecting (A), (B), or (C).</div></div>",
       "number": 60,
       "contextId": null,
       "renderMode": "html",
-      "rawExplanationHtml": "<strong>18.</strong> 6<sup>2</sup> − 2(9) = 36 − 18 = <strong>18</strong>."
+      "rawExplanationHtml": "<strong>(C).</strong> <i>f</i>(<i>x</i>) is symmetric around its vertex at <i>x</i> = 3 and grows strictly with distance |<i>x</i> − 3|. Distance in A is |-3.5 − 3| = 6.5; distance in B is |9.5 − 3| = 6.5."
     }
   ]
 }
