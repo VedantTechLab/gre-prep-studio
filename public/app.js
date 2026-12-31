@@ -993,6 +993,9 @@ function renderActiveQuestion() {
   } else {
     revealBtn.classList.add("hidden");
   }
+  const skipBtn = document.getElementById("btn-skip-q");
+  skipBtn.classList.toggle("hidden", rec.submitted);
+  skipBtn.textContent = sess.index === sess.questions.length - 1 ? "Finish →" : "Next →";
   document.getElementById("btn-next-q").classList.toggle("hidden", !rec.submitted);
   document.getElementById("btn-next-q").textContent =
     sess.index === sess.questions.length - 1 ? "Finish Session →" : "Next →";
@@ -2896,6 +2899,7 @@ document.addEventListener("DOMContentLoaded", () => {
       renderActiveQuestion();
     }
   });
+  document.getElementById("btn-skip-q").addEventListener("click", () => advanceQuestion(1));
   document.getElementById("btn-next-q").addEventListener("click", () => advanceQuestion(1));
   document.getElementById("btn-prev-q").addEventListener("click", () => advanceQuestion(-1));
 
