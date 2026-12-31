@@ -141,6 +141,10 @@ function attemptKey(secId, qNum) {
   return `${secId}:${qNum}`;
 }
 
+function questionProgressKey(docId, q) {
+  return attemptKey((q && q._originSecId) || docId, (q && q._originNum) || q.number);
+}
+
 function userStorageKey() {
   const em = (state.user && state.user.email) ? state.user.email.toLowerCase() : "guest";
   return `gre5lb_progress_${em}`;
@@ -571,6 +575,10 @@ function renderDashboard() {
 
   const flaggedTotal = Object.values(state.progress.flagged).filter(Boolean).length;
   document.getElementById("stat-flagged").textContent = String(flaggedTotal);
+  const flagSub = document.getElementById("stat-flagged-sub");
+  if (flagSub) {
+    flagSub.textContent = flaggedTotal > 0 ? "Click to review saved →" : "Click to view bookmarks";
+  }
 
   // Category counts — auto-hide tabs with 0 chapters so there are no dead buttons
   const sections = state.manifest.sections || [];
@@ -849,11 +857,12 @@ function showView(name) {
   document.getElementById("view-exam").classList.toggle("hidden", name !== "exam");
   document.getElementById("view-results").classList.toggle("hidden", name !== "results");
   document.getElementById("view-report").classList.toggle("hidden", name !== "report");
+  document.getElementById("view-bookmarks").classList.toggle("hidden", name !== "bookmarks");
   document.getElementById("view-admin").classList.toggle("hidden", name !== "admin");
-  // Show Home in topbar only on Report/Admin (Dashboard is already Home; Results has Home & Report right in its header)
+  // Show Home in topbar only on inner pages (Dashboard is already Home; Results has Home & Report right in its header)
   const homeBtn = document.getElementById("btn-nav-home");
   if (homeBtn) {
-    homeBtn.classList.toggle("hidden", name !== "report" && name !== "admin");
+    homeBtn.classList.toggle("hidden", name !== "report" && name !== "bookmarks" && name !== "admin");
   }
   const repBtn = document.getElementById("btn-open-report");
   if (repBtn) {
@@ -894,12 +903,12 @@ function renderActiveQuestion() {
   if (isVerbalQ) document.getElementById("calc-widget").classList.add("hidden");
   document.getElementById("btn-zoom-q").classList.toggle("hidden", Boolean(q.promptHtml));
 
-  // Flag button state
-  const fKey = attemptKey(doc.id, q.number);
+  // Bookmark button state (top-right of question card)
+  const fKey = questionProgressKey(doc.id, q);
   const isFlagged = Boolean(state.progress.flagged[fKey]);
   const flagBtn = document.getElementById("btn-flag");
   flagBtn.classList.toggle("flagged", isFlagged);
-  flagBtn.textContent = isFlagged ? "★ Flagged" : "Flag";
+  document.getElementById("flag-label").textContent = isFlagged ? "Bookmarked" : "Bookmark";
 
   // Shared Passage / Chart Split-Pane (supports both HTML passages & PDF slices!)
   const workspace = document.getElementById("exam-workspace");
@@ -1671,7 +1680,7 @@ function renderScorecard(filter = "all") {
     wrong: recs.filter((r) => !r.submitted || r.correct !== true).length,
     overtime: recs.filter((r) => !r.onTime || r.timedOut).length,
     correct: recs.filter((r) => r.correct === true).length,
-    flagged: recs.filter((r) => Boolean(state.progress.flagged[attemptKey(doc.id, r.question.number)])).length,
+    flagged: recs.filter((r) => Boolean(state.progress.flagged[questionProgressKey(doc.id, r.question)])).length,
   };
   let nonEmptyBuckets = 0;
   document.querySelectorAll("#review-filters .chip-btn").forEach((b) => {
@@ -1689,7 +1698,7 @@ function renderScorecard(filter = "all") {
   list.innerHTML = "";
 
   const visible = recs.filter((r) => {
-    const isFlagged = Boolean(state.progress.flagged[attemptKey(doc.id, r.question.number)]);
+    const isFlagged = Boolean(state.progress.flagged[questionProgressKey(doc.id, r.question)]);
     if (filter === "wrong") return !r.submitted || r.correct !== true;
     if (filter === "overtime") return !r.onTime || r.timedOut;
     if (filter === "correct") return r.correct === true;
@@ -2063,6 +2072,184 @@ function exportReportCSV() {
   URL.revokeObjectURL(url);
 }
 
+/* BOOKMARKED QUESTIONS VIEW */
+async function renderBookmarksView() {
+  const list = document.getElementById("bookmarks-list");
+  const subEl = document.getElementById("bm-subtitle");
+  const practiceBtn = document.getElementById("btn-practice-bookmarks");
+
+  const rawKeys = Object.entries(state.progress.flagged)
+    .filter(([, val]) => Boolean(val))
+    .map(([k]) => k);
+
+  if (!rawKeys.length) {
+    subEl.textContent = "0 saved questions";
+    practiceBtn.classList.add("hidden");
+    list.innerHTML = `
+      <div class="bm-empty-card">
+        <div class="pdf-solo-icon" style="margin:0 auto 10px" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>No Bookmarked Questions Yet</h3>
+        <p>Click the <strong>Bookmark</strong> button on the top right of any question while solving to save it here for quick review.</p>
+      </div>
+    `;
+    return;
+  }
+
+  list.innerHTML = `<div class="stat-card"><p class="stat-sub">Loading your bookmarked questions…</p></div>`;
+
+  // Group bookmarked keys by chapter section id
+  const bySec = new Map();
+  for (const k of rawKeys) {
+    const idx = k.lastIndexOf(":");
+    if (idx <= 0) continue;
+    const secId = k.slice(0, idx);
+    const qNum = Number(k.slice(idx + 1));
+    if (!qNum) continue;
+    if (!bySec.has(secId)) bySec.set(secId, []);
+    bySec.get(secId).push({ key: k, secId, qNum });
+  }
+
+  // Load chapter docs for every section that has bookmarks (check builtin + book manifests)
+  const resolved = [];
+  for (const [secId, entries] of bySec.entries()) {
+    let doc = null;
+    const isBuiltin = secId.startsWith("bi-");
+    const prevBank = state.activeBank;
+    try {
+      const cacheKey = `${isBuiltin ? "builtin" : "book"}:${secId}`;
+      if (state.chaptersCache[cacheKey]) {
+        doc = state.chaptersCache[cacheKey];
+      } else {
+        const url = isBuiltin
+          ? `/api/builtin/chapter/${encodeURIComponent(secId)}`
+          : `/api/chapter/${encodeURIComponent(secId)}`;
+        const res = await fetch(url).catch(() => null);
+        if (res && res.ok) {
+          doc = await res.json();
+          state.chaptersCache[cacheKey] = doc;
+        } else if (!isBuiltin && state.clientPdfDoc && state.manifests.book) {
+          const secMeta = (state.manifests.book.sections || []).find((s) => s.id === secId);
+          if (secMeta && secMeta._pdfRange) {
+            doc = await extractClientPdfChapter(secMeta);
+            state.chaptersCache[cacheKey] = doc;
+          }
+        }
+      }
+    } catch (_) {}
+    void prevBank;
+    if (!doc) continue;
+
+    for (const ent of entries) {
+      const q = (doc.questions || []).find((x) => x.number === ent.qNum);
+      if (q) resolved.push({ key: ent.key, doc, q });
+    }
+  }
+
+  if (!resolved.length) {
+    subEl.textContent = "0 saved questions available in this bank";
+    practiceBtn.classList.add("hidden");
+    list.innerHTML = `<div class="bm-empty-card"><h3>No Bookmarked Questions Found</h3><p>Bookmark any question while solving to see it here.</p></div>`;
+    return;
+  }
+
+  const chCount = new Set(resolved.map((r) => r.doc.id)).size;
+  subEl.textContent = `${resolved.length} saved question${resolved.length === 1 ? "" : "s"} across ${chCount} chapter${chCount === 1 ? "" : "s"}`;
+  practiceBtn.classList.remove("hidden");
+  state._bookmarkedItems = resolved;
+
+  list.innerHTML = "";
+  for (const itemData of resolved) {
+    const { key, doc, q } = itemData;
+    const att = state.progress.attempts[key];
+    const item = document.createElement("article");
+    item.className = "review-item";
+
+    const statusBadge = att
+      ? `<span class="status-pill ${att.correct ? "ok" : "err"}">${att.correct ? "✓ Solved" : "✕ Missed"} · ${(att.timeMs / 1000).toFixed(0)}s</span>`
+      : `<span class="status-pill warn">Unsolved</span>`;
+
+    const qBodyHtml = q.promptHtml
+      ? `<div class="html-question">${q.promptHtml}</div>`
+      : `<img loading="lazy" class="rev-q-img" alt="Problem #${q.number}" />`;
+    const expBodyHtml = q.explanationHtml
+      ? `<div class="html-explanation">${q.explanationHtml}</div>`
+      : `<img loading="lazy" class="rev-exp-img" alt="Explanation for Problem #${q.number}" />`;
+
+    item.innerHTML = `
+      <div class="review-item-head">
+        <div class="review-badges">
+          <span class="exam-chapter-badge">${escapeHtml(doc.numberLabel)} · ${escapeHtml(doc.title)}</span>
+          <span class="q-num-chip">Problem #${q.number}</span>
+          <span class="q-type-pill">${TYPE_LABELS[q.type] || q.type}</span>
+          ${statusBadge}
+        </div>
+        <div class="bm-item-actions">
+          <button type="button" class="btn btn-sm btn-secondary bm-practice-one">Practice</button>
+          <button type="button" class="btn btn-sm btn-ghost bm-remove-one" title="Remove bookmark">Remove</button>
+        </div>
+      </div>
+      <div class="pdf-slice-frame">${qBodyHtml}</div>
+      <details class="review-details-toggle">
+        <summary>View Step-by-Step Solution</summary>
+        <div class="pdf-slice-frame" style="margin-top:8px">${expBodyHtml}</div>
+      </details>
+    `;
+
+    if (!q.promptHtml) {
+      const rqImg = item.querySelector(".rev-q-img");
+      resolveSliceSrc(q.questionSpans).then((s) => { if (s) rqImg.src = s; });
+    }
+    if (!q.explanationHtml) {
+      const reImg = item.querySelector(".rev-exp-img");
+      resolveSliceSrc(q.explanationSpans).then((s) => { if (s) reImg.src = s; });
+    }
+
+    item.querySelector(".bm-practice-one").addEventListener("click", () => {
+      launchBookmarksSession([itemData]);
+    });
+    item.querySelector(".bm-remove-one").addEventListener("click", () => {
+      delete state.progress.flagged[key];
+      saveProgress();
+      renderBookmarksView();
+    });
+
+    list.appendChild(item);
+  }
+}
+
+function launchBookmarksSession(items) {
+  if (!items || !items.length) return;
+  const mergedContexts = {};
+  const chosen = items.map((it, idx) => {
+    if (it.q.contextId && it.doc.contexts && it.doc.contexts[it.q.contextId]) {
+      mergedContexts[`${it.doc.id}__${it.q.contextId}`] = it.doc.contexts[it.q.contextId];
+    }
+    return {
+      ...it.q,
+      number: idx + 1,
+      _originSecId: it.doc.id,
+      _originNum: it.q.number,
+      contextId: it.q.contextId ? `${it.doc.id}__${it.q.contextId}` : null,
+    };
+  });
+  const virtualDoc = {
+    id: `bookmarks-${Date.now()}`,
+    numberLabel: "Bookmarks",
+    title: `Bookmarked Review (${chosen.length} Q${chosen.length === 1 ? "" : "s"})`,
+    category: "Custom",
+    questionCount: chosen.length,
+    contexts: mergedContexts,
+    questions: chosen,
+  };
+  launchSession(virtualDoc, chosen, {
+    limitSec: state.progress.settings.defaultTimeSec ?? 45,
+    timeoutMode: state.progress.settings.timeoutMode || "strict",
+    feedbackMode: "instant",
+  });
+}
+
 /* OWNER ADMIN DASHBOARD */
 function openAdminAuthDialog() {
   if (state.adminKey) {
@@ -2305,7 +2492,7 @@ function openPalette() {
     btn.className = "pal-btn";
     if (idx === sess.index) btn.classList.add("current");
     if (r.submitted) btn.classList.add(r.correct ? "done-ok" : "done-err");
-    if (state.progress.flagged[attemptKey(sess.chapter.id, r.question.number)]) {
+    if (state.progress.flagged[questionProgressKey(sess.chapter.id, r.question)]) {
       btn.classList.add("flagged");
     }
     btn.textContent = r.question.number;
@@ -2524,6 +2711,23 @@ document.addEventListener("DOMContentLoaded", () => {
     renderReportView();
   });
 
+  // Bookmarks card on Home page
+  const openBookmarks = () => {
+    showView("bookmarks");
+    renderBookmarksView();
+  };
+  const bmCard = document.getElementById("stat-bookmarks-card");
+  bmCard.addEventListener("click", openBookmarks);
+  bmCard.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      openBookmarks();
+    }
+  });
+  document.getElementById("btn-practice-bookmarks").addEventListener("click", () => {
+    launchBookmarksSession(state._bookmarkedItems || []);
+  });
+
   // Bank switcher (Built-In Instant Bank vs Manhattan 5 lb. Book)
   document.querySelectorAll("#bank-switcher .chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => switchQuestionBank(btn.dataset.bank, true));
@@ -2623,8 +2827,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const sess = state.session;
     if (!sess) return;
     const q = sess.records[sess.index].question;
-    const k = attemptKey(sess.chapter.id, q.number);
-    state.progress.flagged[k] = !state.progress.flagged[k];
+    const k = questionProgressKey(sess.chapter.id, q);
+    if (state.progress.flagged[k]) delete state.progress.flagged[k];
+    else state.progress.flagged[k] = true;
     saveProgress();
     renderActiveQuestion();
   });
@@ -2760,7 +2965,7 @@ document.addEventListener("DOMContentLoaded", () => {
       togglePause();
       return;
     }
-    if (key === "F") {
+    if (key === "F" || key === "B") {
       e.preventDefault();
       document.getElementById("btn-flag").click();
       return;
