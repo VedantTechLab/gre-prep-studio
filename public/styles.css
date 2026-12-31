@@ -686,10 +686,11 @@ button, input, select {
   font-size: 0.9rem;
 }
 
-.bank-switcher-right {
+.filter-bar-right {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .ch-hover-arrow {

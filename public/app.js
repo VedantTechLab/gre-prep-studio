@@ -1,4 +1,4 @@
-/* Manhattan 5 lb. GRE Timed Test Taker — Frontend Application */
+/* GRE Prep Studio — Timed Practice Bank & Custom Test Maker */
 
 const TYPE_LABELS = {
   qc: "Quantitative Comparison",
@@ -223,31 +223,14 @@ async function signInUser(name, email) {
 }
 
 async function loadInitialData() {
-  const [healthRes, builtinRes, bookRes] = await Promise.all([
-    fetch("/api/health").catch(() => null),
-    fetch("/api/builtin/manifest").catch(() => null),
-    fetch("/api/manifest").catch(() => null),
-  ]);
-  if (healthRes && healthRes.ok) {
-    const h = await healthRes.json();
-    state.hasServerSlice = Boolean(h.hasServerSlice);
-  } else {
-    state.hasServerSlice = false;
-  }
+  const builtinRes = await fetch("/api/builtin/manifest").catch(() => null);
+  state.hasServerSlice = false;
+  state.manifest = builtinRes && builtinRes.ok ? await builtinRes.json() : null;
+  state.manifests.builtin = state.manifest;
 
-  state.manifests.builtin = builtinRes && builtinRes.ok ? await builtinRes.json() : null;
-  state.manifests.book = bookRes && bookRes.ok ? await bookRes.json() : null;
-
-  // Default to the 1,520-question Built-In GRE Practice Bank (zero PDF needed!)
-  const defaultBank = state.manifests.builtin ? "builtin" : "book";
-  switchQuestionBank(defaultBank, false);
-
-  if (!state.hasServerSlice) {
-    fetch("/book.pdf", { method: "HEAD" })
-      .then((r) => {
-        if (r.ok) loadClientPdfFromSource("/book.pdf", "Bundled Manhattan 5 lb. PDF loaded");
-      })
-      .catch(() => {});
+  const subEl = document.getElementById("brand-sub");
+  if (subEl && state.manifest) {
+    subEl.textContent = `${state.manifest.totalQuestions.toLocaleString()} Timed Practice Questions · Custom Test Maker`;
   }
 
   // Check if user already signed in previously
@@ -273,255 +256,14 @@ async function loadInitialData() {
   }
 }
 
-function isAwaitingManhattanPdf() {
-  return state.activeBank === "book" && !state.hasServerSlice && !state.clientPdfDoc;
-}
-
-function syncDashboardVisibility() {
-  const awaitingPdf = isAwaitingManhattanPdf();
-  document.getElementById("pdf-upload-banner").classList.toggle("hidden", !awaitingPdf);
-  document.getElementById("dashboard-stats-strip").classList.toggle("hidden", awaitingPdf);
-  document.getElementById("dashboard-filter-bar").classList.toggle("hidden", awaitingPdf);
-  document.getElementById("chapters-grid").classList.toggle("hidden", awaitingPdf);
-  document.getElementById("btn-open-testmaker").classList.toggle("hidden", awaitingPdf);
-  const showChangePdf = state.activeBank === "book" && !state.hasServerSlice && Boolean(state.clientPdfDoc);
-  document.getElementById("btn-change-pdf").classList.toggle("hidden", !showChangePdf);
-
-  const onDash = !document.getElementById("view-dashboard").classList.contains("hidden");
-  const repBtn = document.getElementById("btn-open-report");
-  if (repBtn && onDash) {
-    repBtn.classList.toggle("hidden", awaitingPdf);
-  }
-}
-
-function switchQuestionBank(bank, shouldRender = true) {
-  state.activeBank = bank;
-  state.manifest = bank === "book"
-    ? state.manifests.book
-    : (state.manifests.builtin || state.manifests.book);
-  state.filterCategory = "All";
-  document.querySelectorAll("#bank-switcher .chip-btn").forEach((b) => {
-    b.classList.toggle("active", b.dataset.bank === bank);
-  });
-  document.querySelectorAll("#category-tabs .tab-btn").forEach((b) => {
-    b.classList.toggle("active", b.dataset.cat === "All");
-  });
-  syncDashboardVisibility();
-  const subEl = document.getElementById("brand-sub");
-  if (subEl) {
-    if (bank === "builtin" && state.manifest) {
-      subEl.textContent = `${state.manifest.totalQuestions.toLocaleString()} Timed Practice Questions · Custom Test Maker`;
-    } else if (bank === "book" && state.manifest) {
-      subEl.textContent = `Manhattan 5 lb. Book Mode · ${state.manifest.totalQuestions.toLocaleString()} Problems`;
-    } else {
-      subEl.textContent = "Manhattan 5 lb. Book Mode · Private Browser PDF";
-    }
-  }
-  if (shouldRender) renderDashboard();
-}
-
-async function resolveOutlinePageNumber(pdfDoc, dest) {
-  if (!dest) return null;
-  let explicit = dest;
-  if (typeof dest === "string") {
-    explicit = await pdfDoc.getDestination(dest);
-  }
-  if (!Array.isArray(explicit) || !explicit[0]) return null;
-  const idx = await pdfDoc.getPageIndex(explicit[0]);
-  return idx + 1;
-}
-
-async function buildBookManifestFromClientPdf(pdfDoc) {
-  const outline = (await pdfDoc.getOutline()) || [];
-  const entries = [];
-  for (const item of outline) {
-    const startPage = await resolveOutlinePageNumber(pdfDoc, item.dest);
-    let ansPage = null;
-    if (Array.isArray(item.items)) {
-      const ansItem = item.items.find((sub) => /answer/i.test(sub.title || ""));
-      if (ansItem) ansPage = await resolveOutlinePageNumber(pdfDoc, ansItem.dest);
-    }
-    if (startPage) {
-      entries.push({ title: String(item.title || "").trim(), startPage, ansPage });
-    }
-  }
-  const sections = [];
-  for (let i = 0; i < entries.length; i++) {
-    const cur = entries[i];
-    const m = cur.title.match(/^(\d+)\.\s+(.+)$/);
-    if (!m || !cur.ansPage) continue;
-    const chNum = Number(m[1]);
-    const cleanTitle = m[2].trim();
-    const nextStart = entries[i + 1] ? entries[i + 1].startPage : pdfDoc.numPages + 1;
-    const endPage = Math.max(cur.ansPage, nextStart - 1);
-    const category = chNum <= 2 ? "Diagnostic" : chNum <= 6 ? "Verbal" : "Quant";
-    sections.push({
-      id: `ch-${String(chNum).padStart(2, "0")}`,
-      numberLabel: `Ch. ${chNum}`,
-      title: cleanTitle,
-      category,
-      questionCount: Math.max(15, (cur.ansPage - cur.startPage) * 2),
-      typeCounts: {},
-      _pdfRange: { startPage: cur.startPage, ansPage: cur.ansPage, endPage },
-    });
-  }
-  if (!sections.length) return null;
-  const totalQuestions = sections.reduce((s, c) => s + c.questionCount, 0);
-  return {
-    bookTitle: "Manhattan 5 lb. Book (Browser PDF)",
-    totalSections: sections.length,
-    totalQuestions,
-    sections,
-  };
-}
-
-async function extractClientPdfChapter(secMeta) {
-  const doc = state.clientPdfDoc;
-  const rng = secMeta._pdfRange;
-  if (!doc || !rng) throw new Error("PDF range unavailable");
-
-  async function scanNumberedAnchors(fromPage, toPage, isAnswerSection) {
-    const anchors = [];
-    let expected = 1;
-    for (let p = fromPage; p <= toPage; p++) {
-      const page = await doc.getPage(p);
-      const tc = await page.getTextContent();
-      const linesByY = new Map();
-      for (const it of tc.items) {
-        if (!it.str || !it.str.trim()) continue;
-        const x = it.transform[4];
-        const y = Math.round(it.transform[5]);
-        if (!linesByY.has(y)) linesByY.set(y, []);
-        linesByY.get(y).push({ x, y: it.transform[5], str: it.str });
-      }
-      const ys = Array.from(linesByY.keys()).sort((a, b) => b - a);
-      for (const yKey of ys) {
-        const parts = linesByY.get(yKey).sort((a, b) => a.x - b.x);
-        const leftX = parts[0].x;
-        if (leftX > 125) continue;
-        const lineText = parts.map((pt) => pt.str).join(" ").trim();
-        const m = lineText.match(/^(\d{1,3})\.\s*(.*)$/);
-        if (!m) continue;
-        const num = Number(m[1]);
-        if (num === expected || (num > expected && num <= expected + 3)) {
-          anchors.push({ num, page: p, yTop: Math.min(735, parts[0].y + 16), rest: m[2] || "", fullLine: lineText });
-          expected = num + 1;
-        } else if (isAnswerSection && anchors.length === 0 && num === 1) {
-          anchors.push({ num, page: p, yTop: Math.min(735, parts[0].y + 16), rest: m[2] || "", fullLine: lineText });
-          expected = 2;
-        }
-      }
-    }
-    const map = new Map();
-    for (let i = 0; i < anchors.length; i++) {
-      const cur = anchors[i];
-      const nxt = anchors[i + 1];
-      const spans = [];
-      if (nxt && nxt.page === cur.page) {
-        spans.push({ page: cur.page, yBottom: Math.max(58, nxt.yTop - 6), yTop: cur.yTop });
-      } else {
-        spans.push({ page: cur.page, yBottom: 62, yTop: cur.yTop });
-        const lastP = nxt ? nxt.page : Math.min(toPage, cur.page + 1);
-        for (let mp = cur.page + 1; mp < lastP; mp++) {
-          spans.push({ page: mp, yBottom: 62, yTop: 724 });
-        }
-        if (nxt && nxt.page > cur.page && nxt.yTop < 705) {
-          spans.push({ page: nxt.page, yBottom: Math.max(58, nxt.yTop - 6), yTop: 724 });
-        }
-      }
-      map.set(cur.num, { ...cur, spans });
-    }
-    return map;
-  }
-
-  const [qMap, aMap] = await Promise.all([
-    scanNumberedAnchors(rng.startPage, rng.ansPage - 1, false),
-    scanNumberedAnchors(rng.ansPage, rng.endPage, true),
-  ]);
-
-  const questions = [];
-  const nums = Array.from(qMap.keys()).sort((a, b) => a - b);
-  for (const n of nums) {
-    const qa = qMap.get(n);
-    const aa = aMap.get(n);
-    const ansLine = aa ? aa.rest : "";
-    const choiceMatch = ansLine.match(/^\(?([A-E])\)?[\.\):,\s]/);
-    let qType = "single_choice";
-    let choices = ["A", "B", "C", "D", "E"].map((id) => ({ id, label: `Option (${id}) — see problem above` }));
-    let answer = { kind: "single", choice: choiceMatch ? choiceMatch[1] : "A", display: choiceMatch ? `(${choiceMatch[1]})` : ansLine.slice(0, 24) };
-
-    if (!choiceMatch) {
-      const numMatch = ansLine.match(/^(-?\d+(?:\.\d+)?)\b/);
-      if (numMatch && secMeta.category !== "Verbal") {
-        qType = "numeric";
-        choices = [];
-        answer = { kind: "numeric", value: Number(numMatch[1]), display: numMatch[1] };
-      }
-    }
-    questions.push({
-      number: n,
-      type: qType,
-      choices,
-      answer,
-      questionSpans: qa.spans,
-      explanationSpans: aa ? aa.spans : qa.spans,
-    });
-  }
-  secMeta.questionCount = questions.length || secMeta.questionCount;
-  return {
-    id: secMeta.id,
-    numberLabel: secMeta.numberLabel,
-    title: secMeta.title,
-    category: secMeta.category,
-    questionCount: questions.length,
-    contexts: {},
-    questions,
-  };
-}
-
 async function getChapterDoc(secId) {
-  const cacheKey = `${state.activeBank}:${secId}`;
+  const cacheKey = `builtin:${secId}`;
   if (state.chaptersCache[cacheKey]) return state.chaptersCache[cacheKey];
-  const url = state.activeBank === "builtin"
-    ? `/api/builtin/chapter/${encodeURIComponent(secId)}`
-    : `/api/chapter/${encodeURIComponent(secId)}`;
-  const res = await fetch(url).catch(() => null);
-  if (res && res.ok) {
-    const doc = await res.json();
-    state.chaptersCache[cacheKey] = doc;
-    return doc;
-  }
-  if (state.activeBank === "book" && state.clientPdfDoc && state.manifest) {
-    const secMeta = (state.manifest.sections || []).find((s) => s.id === secId);
-    if (secMeta && secMeta._pdfRange) {
-      const doc = await extractClientPdfChapter(secMeta);
-      state.chaptersCache[cacheKey] = doc;
-      renderDashboard();
-      return doc;
-    }
-  }
-  throw new Error("Failed to load chapter");
-}
-
-async function loadClientPdfFromSource(src, label) {
-  const statusEl = document.getElementById("pdf-banner-status");
-  statusEl.textContent = "Reading PDF privately in your browser…";
-  try {
-    const pdfjsLib = await ensurePdfJsLoaded();
-    const doc = await pdfjsLib.getDocument(src).promise;
-    state.clientPdfDoc = doc;
-    state.clientSliceCache = {};
-    if (!state.manifests.book) {
-      state.manifests.book = await buildBookManifestFromClientPdf(doc);
-    }
-    if (state.activeBank === "book") {
-      state.manifest = state.manifests.book;
-    }
-    statusEl.textContent = `✓ ${label} (${doc.numPages} pages loaded).`;
-    switchQuestionBank(state.activeBank, true);
-  } catch (err) {
-    statusEl.textContent = `Could not load PDF: ${err.message}`;
-  }
+  const res = await fetch(`/api/builtin/chapter/${encodeURIComponent(secId)}`);
+  if (!res.ok) throw new Error("Failed to load chapter");
+  const doc = await res.json();
+  state.chaptersCache[cacheKey] = doc;
+  return doc;
 }
 
 /* THEME & DEFAULT TIMER */
@@ -541,8 +283,6 @@ function syncDefaultTimerUI(sec) {
 
 /* DASHBOARD RENDERING */
 function renderDashboard() {
-  syncDashboardVisibility();
-  if (isAwaitingManhattanPdf()) return;
   if (!state.manifest) return;
   const attempts = Object.values(state.progress.attempts);
   const solvedCount = attempts.length;
@@ -580,33 +320,16 @@ function renderDashboard() {
     flagSub.textContent = flaggedTotal > 0 ? "Click to review saved →" : "Click to view bookmarks";
   }
 
-  // Category counts — auto-hide tabs with 0 chapters so there are no dead buttons
+  // Category counts
   const sections = state.manifest.sections || [];
   const catCounts = {
     All: sections.length,
     Quant: sections.filter((s) => s.category === "Quant").length,
     Verbal: sections.filter((s) => s.category === "Verbal").length,
-    Diagnostic: sections.filter((s) => s.category === "Diagnostic").length,
-    "Practice Sections": sections.filter((s) => s.category === "Practice Sections").length,
   };
   document.getElementById("cnt-All").textContent = catCounts.All;
   document.getElementById("cnt-Quant").textContent = catCounts.Quant;
   document.getElementById("cnt-Verbal").textContent = catCounts.Verbal;
-  document.getElementById("cnt-Diagnostic").textContent = catCounts.Diagnostic;
-  document.getElementById("cnt-Practice").textContent = catCounts["Practice Sections"];
-
-  document.querySelectorAll("#category-tabs .tab-btn").forEach((btn) => {
-    const cat = btn.dataset.cat;
-    if (cat !== "All") {
-      btn.classList.toggle("hidden", !catCounts[cat]);
-    }
-  });
-  if (state.filterCategory !== "All" && !catCounts[state.filterCategory]) {
-    state.filterCategory = "All";
-    document.querySelectorAll("#category-tabs .tab-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.cat === "All");
-    });
-  }
 
   const q = state.searchQuery.trim().toLowerCase();
   const filtered = sections.filter((sec) => {
@@ -866,7 +589,7 @@ function showView(name) {
   }
   const repBtn = document.getElementById("btn-open-report");
   if (repBtn) {
-    repBtn.classList.toggle("hidden", name !== "dashboard" || isAwaitingManhattanPdf());
+    repBtn.classList.toggle("hidden", name !== "dashboard");
   }
   if (name !== "exam") {
     document.getElementById("calc-widget").classList.add("hidden");
@@ -897,11 +620,10 @@ function renderActiveQuestion() {
     prevTag.classList.add("hidden");
   }
 
-  // Smart contextual tools: hide Calculator on Verbal questions & Enlarge on HTML questions
+  // Smart contextual tools: hide Calculator on Verbal questions
   const isVerbalQ = ["tc_1", "tc_2", "tc_3", "se", "select_sentence"].includes(q.type) || doc.category === "Verbal";
   document.getElementById("btn-calc").classList.toggle("hidden", isVerbalQ);
   if (isVerbalQ) document.getElementById("calc-widget").classList.add("hidden");
-  document.getElementById("btn-zoom-q").classList.toggle("hidden", Boolean(q.promptHtml));
 
   // Bookmark button state (top-right of question card)
   const fKey = questionProgressKey(doc.id, q);
@@ -1541,7 +1263,7 @@ function renderExplanationCard(rec) {
     expHtml.classList.remove("hidden");
     expHtml.innerHTML = q.explanationHtml;
   } else if (q.explanationSpans && q.explanationSpans.length) {
-    expEyebrow.textContent = "Manhattan Prep Solution";
+    expEyebrow.textContent = "Step-by-Step Solution";
     expHtml.classList.add("hidden");
     expImg.classList.remove("hidden");
     resolveSliceSrc(q.explanationSpans).then((src) => {
@@ -2071,7 +1793,7 @@ function exportReportCSV() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `gre_5lb_stats_report_${new Date().toISOString().slice(0, 10)}.csv`;
+  a.download = `gre_prep_stats_report_${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -2143,34 +1865,13 @@ async function renderBookmarksView() {
     bySec.get(secId).push({ key: k, secId, qNum });
   }
 
-  // Load chapter docs for every section that has bookmarks (check builtin + book manifests)
+  // Load chapter docs for every section that has bookmarks
   const resolved = [];
   for (const [secId, entries] of bySec.entries()) {
     let doc = null;
-    const isBuiltin = secId.startsWith("bi-");
-    const prevBank = state.activeBank;
     try {
-      const cacheKey = `${isBuiltin ? "builtin" : "book"}:${secId}`;
-      if (state.chaptersCache[cacheKey]) {
-        doc = state.chaptersCache[cacheKey];
-      } else {
-        const url = isBuiltin
-          ? `/api/builtin/chapter/${encodeURIComponent(secId)}`
-          : `/api/chapter/${encodeURIComponent(secId)}`;
-        const res = await fetch(url).catch(() => null);
-        if (res && res.ok) {
-          doc = await res.json();
-          state.chaptersCache[cacheKey] = doc;
-        } else if (!isBuiltin && state.clientPdfDoc && state.manifests.book) {
-          const secMeta = (state.manifests.book.sections || []).find((s) => s.id === secId);
-          if (secMeta && secMeta._pdfRange) {
-            doc = await extractClientPdfChapter(secMeta);
-            state.chaptersCache[cacheKey] = doc;
-          }
-        }
-      }
+      doc = await getChapterDoc(secId);
     } catch (_) {}
-    void prevBank;
     if (!doc) continue;
 
     for (const ent of entries) {
@@ -2659,14 +2360,6 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("auth-overlay").classList.remove("hidden");
   });
 
-  // Client-side PDF Upload (for Vercel / cloud mode)
-  document.getElementById("pdf-file-input").addEventListener("change", async (e) => {
-    const file = e.target.files && e.target.files[0];
-    if (!file) return;
-    const buf = await file.arrayBuffer();
-    await loadClientPdfFromSource({ data: new Uint8Array(buf) }, file.name);
-  });
-
   // Owner Admin Dashboard events (hidden from public UI — access via /?admin=1 or Cmd+Shift+A)
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.shiftKey && e.key.toLowerCase() === "a") {
@@ -2765,11 +2458,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.getElementById("btn-practice-bookmarks").addEventListener("click", () => {
     launchBookmarksSession(state._bookmarkedItems || []);
-  });
-
-  // Bank switcher (Built-In Instant Bank vs Manhattan 5 lb. Book)
-  document.querySelectorAll("#bank-switcher .chip-btn").forEach((btn) => {
-    btn.addEventListener("click", () => switchQuestionBank(btn.dataset.bank, true));
   });
 
   // Custom Test Maker events
@@ -2871,10 +2559,6 @@ document.addEventListener("DOMContentLoaded", () => {
     else state.progress.flagged[k] = true;
     saveProgress();
     renderActiveQuestion();
-  });
-
-  document.getElementById("btn-zoom-q").addEventListener("click", () => {
-    document.getElementById("question-slice-wrap").classList.toggle("zoomed");
   });
 
   document.getElementById("btn-submit").addEventListener("click", () => submitCurrentQuestion(false, false));

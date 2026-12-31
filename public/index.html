@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GRE Prep Studio — 1,520+ Timed Practice Bank &amp; Test Maker</title>
-  <link rel="stylesheet" href="/styles.css?v=7" />
+  <link rel="stylesheet" href="/styles.css?v=8" />
 </head>
 <body>
   <!-- TOP NAVIGATION BAR (Dashboard Mode) -->
@@ -43,32 +43,6 @@
 
   <!-- VIEW 1: CHAPTER DASHBOARD -->
   <main id="view-dashboard" class="container">
-    <!-- Question Bank Switcher + Custom Test Maker CTA -->
-    <div class="bank-switcher-bar">
-      <div class="preset-group segmented-control" id="bank-switcher" role="group" aria-label="Choose question bank">
-        <button type="button" class="chip-btn active" data-bank="builtin">Practice Bank (1,520 Qs)</button>
-        <button type="button" class="chip-btn" data-bank="book">Manhattan 5 lb. PDF</button>
-      </div>
-      <div class="bank-switcher-right">
-        <label id="btn-change-pdf" for="pdf-file-input" class="btn btn-ghost btn-sm hidden">Change PDF</label>
-        <button type="button" id="btn-open-testmaker" class="btn btn-primary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          <span>Custom Test</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Exclusive Manhattan 5 lb. PDF Upload View (shown alone when Manhattan tab is selected before upload) -->
-    <section id="pdf-upload-banner" class="pdf-upload-solo hidden">
-      <div class="pdf-solo-icon" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="M9 15l3-3 3 3"/></svg>
-      </div>
-      <h3>Upload Your Manhattan 5 lb. PDF</h3>
-      <p id="pdf-banner-status">Select your <em>5 lb. Book of GRE Practice Problems (4th Edition)</em> PDF. It renders 100% privately inside your browser — nothing is uploaded to a server.</p>
-      <label class="btn btn-primary pdf-upload-cta" for="pdf-file-input">Upload Manhattan 5 lb. PDF</label>
-      <input type="file" id="pdf-file-input" accept="application/pdf" class="hidden" />
-    </section>
-
     <section id="dashboard-stats-strip" class="stats-strip" aria-label="Overall preparation statistics">
       <div class="stat-card stat-indigo">
         <div class="stat-head">
@@ -77,7 +51,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
           </span>
         </div>
-        <strong class="stat-value" id="stat-solved">0 <small>/ 1,508</small></strong>
+        <strong class="stat-value" id="stat-solved">0 <small>/ 1,520</small></strong>
         <div class="mini-progress"><div id="stat-solved-bar" style="width:0%"></div></div>
       </div>
       <div class="stat-card stat-emerald">
@@ -114,19 +88,23 @@
 
     <section id="dashboard-filter-bar" class="filter-bar">
       <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filter chapters by section">
-        <button type="button" class="tab-btn active" data-cat="All">All <span class="tab-count" id="cnt-All">44</span></button>
-        <button type="button" class="tab-btn" data-cat="Quant">Quant <span class="tab-count" id="cnt-Quant">24</span></button>
+        <button type="button" class="tab-btn active" data-cat="All">All <span class="tab-count" id="cnt-All">22</span></button>
+        <button type="button" class="tab-btn" data-cat="Quant">Quant <span class="tab-count" id="cnt-Quant">18</span></button>
         <button type="button" class="tab-btn" data-cat="Verbal">Verbal <span class="tab-count" id="cnt-Verbal">4</span></button>
-        <button type="button" class="tab-btn" data-cat="Diagnostic">Diagnostic <span class="tab-count" id="cnt-Diagnostic">2</span></button>
-        <button type="button" class="tab-btn" data-cat="Practice Sections">Practice Sets <span class="tab-count" id="cnt-Practice">14</span></button>
       </div>
 
-      <div class="search-wrap">
-        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-          <circle cx="9" cy="9" r="5.8"></circle>
-          <path d="M13.5 13.5L17 17" stroke-linecap="round"></path>
-        </svg>
-        <input type="search" id="chapter-search" placeholder="Filter chapters…" aria-label="Search chapters" />
+      <div class="filter-bar-right">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.8"></circle>
+            <path d="M13.5 13.5L17 17" stroke-linecap="round"></path>
+          </svg>
+          <input type="search" id="chapter-search" placeholder="Filter chapters…" aria-label="Search chapters" />
+        </div>
+        <button type="button" id="btn-open-testmaker" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span>Custom Test</span>
+        </button>
       </div>
     </section>
 
@@ -211,7 +189,6 @@
             <span class="q-num-chip" id="q-num-chip">Problem #1</span>
             <div class="q-meta-right">
               <span id="q-prev-attempt" class="prev-attempt-tag hidden"></span>
-              <button type="button" id="btn-zoom-q" class="tiny-btn" title="Toggle enlarged figure view">Enlarge</button>
               <button type="button" id="btn-flag" class="q-bookmark-btn" title="Bookmark question (B or F)">
                 <svg class="bm-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
                 <span id="flag-label">Bookmark</span>
@@ -348,7 +325,7 @@
     <section class="stats-strip">
       <div class="stat-card">
         <div class="stat-head">
-          <span class="stat-label">Book Completion</span>
+          <span class="stat-label">Bank Completion</span>
           <span class="stat-icon indigo" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           </span>
@@ -812,6 +789,6 @@
     <button type="button" id="calc-transfer" class="calc-transfer-btn">Transfer to Answer</button>
   </aside>
 
-  <script src="/app.js?v=7" defer></script>
+  <script src="/app.js?v=8" defer></script>
 </body>
 </html>
