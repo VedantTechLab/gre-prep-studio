@@ -1743,6 +1743,7 @@ function renderScorecard(filter = "all") {
         <span class="stat-sub">${(r.elapsedMs / 1000).toFixed(1)}s${limitSec ? ` / ${limitSec}s` : ""} · Your Answer: <strong>${escapeHtml(userAnsStr)}</strong> · Official: <strong>${escapeHtml(corrAnsStr)}</strong></span>
       </div>
       <div class="pdf-slice-frame">${qBodyHtml}</div>
+      ${renderStaticOptionsHtml(q)}
       <details class="review-details-toggle" ${!r.correct ? "open" : ""}>
         <summary>View Step-by-Step Solution</summary>
         <div class="pdf-slice-frame" style="margin-top:8px">${expBodyHtml}</div>
@@ -2072,6 +2073,34 @@ function exportReportCSV() {
   URL.revokeObjectURL(url);
 }
 
+function renderStaticOptionsHtml(q) {
+  if (!q) return "";
+  if (q.choices && q.choices.length) {
+    const hasRealLabels = q.type === "qc" || q.choices.some((c) => c.label && !c.label.startsWith("Choice (") && !c.label.startsWith("Option ("));
+    if (!hasRealLabels && !q.promptHtml) return "";
+    const isMulti = q.type === "multi_choice" || q.type === "se";
+    const items = q.choices.map((c, idx) => `
+      <div class="review-opt-item">
+        <span class="choice-marker ${isMulti ? "square" : ""}">${isMulti ? idx + 1 : escapeHtml(c.id)}</span>
+        <span>${escapeHtml(c.label || `Option (${c.id})`)}</span>
+      </div>
+    `).join("");
+    return `<div class="review-options-list ${q.type === "se" ? "se-grid" : ""}">${items}</div>`;
+  }
+  if (q.blanks && q.blanks.length) {
+    const cols = q.blanks.map((b) => `
+      <div class="tc-col">
+        <div class="tc-col-title">${escapeHtml(b.label)}</div>
+        <div class="tc-col-options">
+          ${(b.options || []).map((w) => `<div class="review-opt-item"><span>${escapeHtml(w)}</span></div>`).join("")}
+        </div>
+      </div>
+    `).join("");
+    return `<div class="tc-columns review-tc-cols">${cols}</div>`;
+  }
+  return "";
+}
+
 /* BOOKMARKED QUESTIONS VIEW */
 async function renderBookmarksView() {
   const list = document.getElementById("bookmarks-list");
@@ -2176,6 +2205,11 @@ async function renderBookmarksView() {
     const expBodyHtml = q.explanationHtml
       ? `<div class="html-explanation">${q.explanationHtml}</div>`
       : `<img loading="lazy" class="rev-exp-img" alt="Explanation for Problem #${q.number}" />`;
+    const ctxObj = q.contextId && doc.contexts ? doc.contexts[q.contextId] : null;
+    const ctxHtmlBlock = ctxObj && ctxObj.html
+      ? `<details class="review-details-toggle" style="margin-bottom:10px"><summary>${escapeHtml(ctxObj.label || "View Passage / Reference Chart")}</summary><div class="pdf-slice-frame" style="margin-top:8px"><div class="html-passage">${ctxObj.html}</div></div></details>`
+      : "";
+    const optionsHtml = renderStaticOptionsHtml(q);
 
     item.innerHTML = `
       <div class="review-item-head">
@@ -2190,7 +2224,9 @@ async function renderBookmarksView() {
           <button type="button" class="btn btn-sm btn-ghost bm-remove-one" title="Remove bookmark">Remove</button>
         </div>
       </div>
+      ${ctxHtmlBlock}
       <div class="pdf-slice-frame">${qBodyHtml}</div>
+      ${optionsHtml}
       <details class="review-details-toggle">
         <summary>View Step-by-Step Solution</summary>
         <div class="pdf-slice-frame" style="margin-top:8px">${expBodyHtml}</div>
